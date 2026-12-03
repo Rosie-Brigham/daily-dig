@@ -1,0 +1,883 @@
+{
+ "date": "2026-12-03",
+ "generatedAt": "2026-12-03T05:20:33.556Z",
+ "totalReadSeconds": 1096,
+ "posts": [
+  {
+   "id": "17600098",
+   "title": "Festival of Empire",
+   "description": "1911 event at The Crystal Palace in England",
+   "topic": "london",
+   "topicLabel": "London",
+   "url": "https://en.wikipedia.org/wiki/Festival_of_Empire",
+   "cover": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/87/Festival_of_Empire_1911_from_Candian_House.jpg",
+    "width": 1280,
+    "height": 751,
+    "page": "https://commons.wikimedia.org/wiki/File:Festival_of_Empire_1911_from_Candian_House.jpg",
+    "artist": "Unknown authorUnknown author",
+    "license": "Public domain"
+   },
+   "cards": [
+    {
+     "text": "Festival of Empire was a major imperial exhibition held at London's Crystal Palace from 12 May to 1 October 1911, organized to celebrate the coronation of King George V and to showcase the cultural, industrial, and military accomplishments of the British Empire. It was the largest single event held at the Crystal Palace in London since its opening.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/4/47/Festival_of_Empire_1911_Map_%28cropped%29.jpg",
+      "width": 1280,
+      "height": 1730,
+      "page": "https://commons.wikimedia.org/wiki/File:Festival_of_Empire_1911_Map_(cropped).jpg",
+      "artist": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "caption": "Map of the event"
+     }
+    },
+    {
+     "text": "The original intention had been that Edward VII would open it in 1910, however, this was postponed after his death shortly before the planned opening day. The Festival contained a display of landscapes and exhibits from the British Empire, mainly the dominion countries, to encourage emigration to those nations; and it contained a large scale pageant dramatising British history.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Festival_of_Empire_1911_NZ_Building.jpg",
+      "width": 1280,
+      "height": 952,
+      "page": "https://commons.wikimedia.org/wiki/File:Festival_of_Empire_1911_NZ_Building.jpg",
+      "artist": "Campbell Gray",
+      "license": "Public domain",
+      "caption": "New Zealand replica Parliament Building (based on old New Zealand Parliament Buildings)"
+     }
+    },
+    {
+     "text": "It was described at the time as 'a social gathering of the British family' encouraging the 'firmer welding of those invisible bonds which hold together the greatest empire the world has ever known'.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/8/80/Festival_of_Empire_1911_Canadian_Building.jpg",
+      "width": 1280,
+      "height": 755,
+      "page": "https://commons.wikimedia.org/wiki/File:Festival_of_Empire_1911_Canadian_Building.jpg",
+      "artist": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "caption": "Canadian Building (replica of the original Centre Block in Ottawa)"
+     }
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 55
+  },
+  {
+   "id": "58008339",
+   "title": "Siege of Berwick (1333)",
+   "description": "Second War of Scottish Independence battle",
+   "topic": "scotland",
+   "topicLabel": "Scotland",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Berwick_(1333)",
+   "cover": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/71/Edouard_III_devant_Berwick.jpg",
+    "width": 1280,
+    "height": 1434,
+    "page": "https://commons.wikimedia.org/wiki/File:Edouard_III_devant_Berwick.jpg",
+    "artist": "Chroniques de Jean Froissart",
+    "license": "Public domain"
+   },
+   "cards": [
+    {
+     "text": "The siege of Berwick lasted four months in 1333 and resulted in the Scottish-held town of Berwick-upon-Tweed being captured by an English army commanded by King Edward III (r. 1327–1377). The year before, Edward Balliol had seized the Scottish Crown, surreptitiously supported by Edward III. He was shortly thereafter expelled from the kingdom by a popular uprising. Edward III used this as a casus belli and invaded Scotland.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Scotland_relief_location_map.jpg",
+      "width": 1280,
+      "height": 1683,
+      "page": "https://commons.wikimedia.org/wiki/File:Scotland_relief_location_map.jpg",
+      "artist": "Scotland_location_map.svg: Eric Gaba, NordNordWest derivative work: Uwe Dedering",
+      "license": "CC BY-SA 3.0",
+      "caption": ""
+     }
+    },
+    {
+     "text": "The immediate target was the strategically important border town of Berwick. An advance force laid siege to the town in March. Edward III and the main English army joined it in May and pressed the attack. A large Scottish army advanced to relieve the town. After unsuccessfully manoeuvring for position and knowing that Berwick was on the verge of surrender, the Scots felt compelled to attack the English at Halidon Hill on 19 July.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Berwick_Castle_-_geograph.org.uk_-_768511.jpg",
+      "width": 1280,
+      "height": 960,
+      "page": "https://commons.wikimedia.org/wiki/File:Berwick_Castle_-_geograph.org.uk_-_768511.jpg",
+      "artist": "Euan Nelson",
+      "license": "CC BY-SA 2.0",
+      "caption": "A section of the medieval town walls of Berwick"
+     }
+    },
+    {
+     "text": "The Scots suffered a crushing defeat, and Berwick surrendered on terms the next day. Balliol was reinstalled as king of Scotland after ceding a large part of his territory to Edward III and agreeing to do homage for the balance.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Ms.Thott.290.2%C2%BA_016v.jpg/1280px-Ms.Thott.290.2%C2%BA_016v.jpg",
+      "width": 1280,
+      "height": 1854,
+      "page": "https://commons.wikimedia.org/wiki/File:Ms.Thott.290.2%C2%BA_016v.jpg",
+      "artist": "Hans Talhoffer",
+      "license": "Public domain",
+      "caption": "15th century depiction of a counterweight trebuchet"
+     }
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 63
+  },
+  {
+   "id": "3432855",
+   "title": "Ghost of Christmas Present",
+   "description": "Fictional character by Charles Dickens",
+   "topic": "folklore",
+   "topicLabel": "Folklore",
+   "url": "https://en.wikipedia.org/wiki/Ghost_of_Christmas_Present",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Scrooges_third_visitor-John_Leech%2C1843.jpg/1280px-Scrooges_third_visitor-John_Leech%2C1843.jpg",
+    "width": 1280,
+    "height": 2058,
+    "page": "https://commons.wikimedia.org/wiki/File:Scrooges_third_visitor-John_Leech,1843.jpg",
+    "artist": "John Leech",
+    "license": "Public domain"
+   },
+   "cards": [
+    {
+     "text": "The Ghost of Christmas Present is a fictional character in Charles Dickens' 1843 novella A Christmas Carol. The Ghost is one of three spirits that appear to miser Ebenezer Scrooge to offer him a chance of redemption. Following a visit from the ghost of his deceased business partner, Jacob Marley, Scrooge receives nocturnal visits from three Ghosts of Christmas, each representing a different period in Scrooge's life.",
+     "image": null
+    },
+    {
+     "text": "The Ghost of Christmas Present is concerned with Scrooge's current life and the present Christmas Day. The Ghost of Christmas Present is presented as a personification of the Christmas spirit, and in the novella's first edition hand-coloured drawing by John Leech resembles early-Victorian images of Father Christmas. The spirit first appears to Scrooge on a throne made of traditional Christmas foodstuffs that would have been familiar to Dickens's more prosperous readers. ",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Portrait_of_Charles_John_Huffman_Dickens.png",
+      "width": 1280,
+      "height": 1677,
+      "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Charles_John_Huffman_Dickens.png",
+      "artist": "Margaret Gillies",
+      "license": "Public domain",
+      "caption": "Dickens portrait by Margaret Gillies (1843), painted during the period when he was writing A Christmas Carol."
+     }
+    },
+    {
+     "text": "The spirit becomes the mouthpiece for Dickens's view on social reform and Christian charity: generosity and goodwill to all men – especially to the poor – and celebration of Christmas Day.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Old_Christmas%2C_Illustrated_London_News_24_Dec_1842.jpg",
+      "width": 1280,
+      "height": 1584,
+      "page": "https://commons.wikimedia.org/wiki/File:Old_Christmas,_Illustrated_London_News_24_Dec_1842.jpg",
+      "artist": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "caption": "Engraving of Old Christmas 1842  - Illustrated London News (December 1842)."
+     }
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 56
+  },
+  {
+   "id": "14198098",
+   "title": "Artists of the Tudor court",
+   "description": "Painters and limners engaged by the Tudor dynasty between 1485 and 1603",
+   "topic": "medieval-england",
+   "topicLabel": "Medieval England",
+   "url": "https://en.wikipedia.org/wiki/Artists_of_the_Tudor_court",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Elizabeth_I_Rainbow_Portrait3.jpg/1280px-Elizabeth_I_Rainbow_Portrait3.jpg",
+    "width": 1280,
+    "height": 1623,
+    "page": "https://commons.wikimedia.org/wiki/File:Elizabeth_I_Rainbow_Portrait3.jpg",
+    "artist": "Formerly attributed to Marcus Gheeraerts the Younger / Formerly attributed to Is",
+    "license": "Public domain"
+   },
+   "cards": [
+    {
+     "text": "The artists of the Tudor court are the painters and limners engaged by the monarchs of England's Tudor dynasty and their courtiers between 1485 and 1603, from the reign of Henry VII to the death of Elizabeth I.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Hans_Holbein_the_Younger_-_Jane_Seymour%2C_Queen_of_England_-_Google_Art_Project.jpg/1280px-Hans_Holbein_the_Younger_-_Jane_Seymour%2C_Queen_of_England_-_Google_Art_Project.jpg",
+      "width": 1280,
+      "height": 2060,
+      "page": "https://commons.wikimedia.org/wiki/File:Hans_Holbein_the_Younger_-_Jane_Seymour,_Queen_of_England_-_Google_Art_Project.jpg",
+      "artist": "Hans Holbein the Younger",
+      "license": "Public domain",
+      "caption": "Portrait of Jane Seymour by Holbein, 1536–37"
+     }
+    },
+    {
+     "text": "Typically managing a group of assistants and apprentices in a workshop or studio, many of these artists produced works across several disciplines, including portrait miniatures, large-scale panel portraits on wood, illuminated manuscripts, heraldric emblems, and elaborate decorative schemes for masques, tournaments, and other events.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Holbein_Jane_Seymour_drawing.jpg",
+      "width": 1280,
+      "height": 2239,
+      "page": "https://commons.wikimedia.org/wiki/File:Holbein_Jane_Seymour_drawing.jpg",
+      "artist": "Hans Holbein the Younger",
+      "license": "Public domain",
+      "caption": "Drawing of Jane Seymour by Holbein, 1536–37"
+     }
+    },
+    {
+     "text": "Although there were English artists throughout the period, many artists were foreigners, especially from the Low Countries, but also from Italy and Germany. Some only stayed for short periods, but many for several years or the rest of their lives.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/3/37/Nonsuch_Palace_watercolour_detail.jpg",
+      "width": 1280,
+      "height": 606,
+      "page": "https://commons.wikimedia.org/wiki/File:Nonsuch_Palace_watercolour_detail.jpg",
+      "artist": "Joris Hoefnagel",
+      "license": "Public domain",
+      "caption": "Detail of Georg Hoefnagel's 1568 watercolour of the south frontage of Nonsuch Palace, one of the only two good images - which differ considerably. The stucco reliefs are shown in blue-ish grey."
+     }
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 48
+  },
+  {
+   "id": "13164183",
+   "title": "B Bond Warehouse",
+   "description": "",
+   "topic": "bristol",
+   "topicLabel": "Bristol",
+   "url": "https://en.wikipedia.org/wiki/B_Bond_Warehouse",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Bbondwarehouse.JPG/1280px-Bbondwarehouse.JPG",
+    "width": 1280,
+    "height": 925,
+    "page": "https://commons.wikimedia.org/wiki/File:Bbondwarehouse.JPG",
+    "artist": "Rodw",
+    "license": "Public domain"
+   },
+   "cards": [
+    {
+     "text": "B Bond Warehouse (grid reference ST570720) is a former bonded warehouse built to serve Bristol Harbour. Built in 1908, B Bond was the second of three warehouses constructed close to Cumberland Basin to meet the demands of the tobacco import boom of the early 20th century. A Bond was built in 1905 and C Bond in 1919. All three warehouses are Grade II listed buildings.",
+     "image": null
+    },
+    {
+     "text": "B Bond was the first major building in Britain constructed using the reinforced concrete system pioneered by Edmond Coignet. It was built by Cowlins Construction. The open plan structure, which is nine storeys high and has an 18-window range, was created in two equal parts separated by central spine wall.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Bbondwarehouse2.JPG/1280px-Bbondwarehouse2.JPG",
+      "width": 1280,
+      "height": 764,
+      "page": "https://commons.wikimedia.org/wiki/File:Bbondwarehouse2.JPG",
+      "artist": "Rodw",
+      "license": "Public domain",
+      "caption": ""
+     }
+    },
+    {
+     "text": "In addition to the concrete structure, the warehouse was built using black bricks, patent red bricks and blue engineering bricks, with Pennant stone steps, terracotta details and a Welsh slate roof. In the 1990s it was still being used for the storage of wines and spirits. The building is now owned by Bristol City Council. The western half houses Bristol Archives (which holds the extensive archives of the city of Bristol) as well as other council offices.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Bbondwarehousecreate.JPG/1280px-Bbondwarehousecreate.JPG",
+      "width": 1280,
+      "height": 960,
+      "page": "https://commons.wikimedia.org/wiki/File:Bbondwarehousecreate.JPG",
+      "artist": "Rodw",
+      "license": "Public domain",
+      "caption": ""
+     }
+    },
+    {
+     "text": "The brickwork of the exterior of the building was refurbished by John Perkins Construction using bricks which matched the originals. The eastern side is occupied by the CREATE Centre, which includes an energy-saving Ecohome designed by Bruges Tozer Architects. The CREATE Centre also houses several organisations working in sustainable development, including the city council's sustainability teams.",
+     "image": null
+    },
+    {
+     "text": "In 2015 a quarter of a million books and reference materials were moved from Bristol Central Library to the B Bond Warehouse to make space for refurbishment and the development of a school at the library building.",
+     "image": null
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 86
+  },
+  {
+   "id": "29643755",
+   "title": "Guisborough Helmet",
+   "description": "Roman cavalry bronze helmet found in 1864",
+   "topic": "archaeology",
+   "topicLabel": "Archaeology",
+   "url": "https://en.wikipedia.org/wiki/Guisborough_Helmet",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Guisborough_Helmet_front_left.jpg/1280px-Guisborough_Helmet_front_left.jpg",
+    "width": 1280,
+    "height": 1359,
+    "page": "https://commons.wikimedia.org/wiki/File:Guisborough_Helmet_front_left.jpg",
+    "artist": "Prioryman",
+    "license": "CC BY-SA 4.0"
+   },
+   "cards": [
+    {
+     "text": "The Guisborough Helmet is a Roman cavalry bronze helmet found in 1864 near Guisborough in the North Riding of Yorkshire, England. It was originally fitted with a pair of protective cheek-pieces, which have not survived; the holes by which they were attached can be seen in front of the helmet's ear guards.",
+     "image": null
+    },
+    {
+     "text": "It is lavishly decorated with incised, punched and embossed figures, indicating that it was probably used for displays or cavalry tournaments, though it may well have been intended to be worn in battle as well. The helmet was found in what appears to have been a carefully arranged deposition in a bed of gravel, distant from any known Roman sites.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Guisborough_helmet_findsite.jpg",
+      "width": 1280,
+      "height": 960,
+      "page": "https://commons.wikimedia.org/wiki/File:Guisborough_helmet_findsite.jpg",
+      "artist": "Prioryman",
+      "license": "CC BY-SA 3.0",
+      "caption": "The Guisborough Helmet was found at this spot during the construction of a road leading under the Cleveland Railway's now-demolished line, of which the abutments can still be seen"
+     }
+    },
+    {
+     "text": "After it was recovered during road works it was donated to the British Museum in London, where it was restored and is currently on display.",
+     "image": null
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 44
+  },
+  {
+   "id": "867154",
+   "title": "Battle of Largs",
+   "description": "1263 battle of the Scottish-Norwegian War",
+   "topic": "medieval-scotland",
+   "topicLabel": "Medieval Scotland",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Largs",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Battle_of_Largs_%28detail%29%2C_1263.JPG/1280px-Battle_of_Largs_%28detail%29%2C_1263.JPG",
+    "width": 1280,
+    "height": 1846,
+    "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Largs_(detail),_1263.JPG",
+    "artist": "William Hole",
+    "license": "CC BY-SA 3.0"
+   },
+   "cards": [
+    {
+     "text": "The Battle of Largs (2 October 1263) was a battle between the kingdoms of Norway and Scotland, on the Firth of Clyde near Largs, Scotland. The conflict formed part of the Norwegian expedition against Scotland in 1263, in which Haakon Haakonsson, King of Norway attempted to reassert Norwegian sovereignty over the western seaboard of Scotland.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Scotland_relief_location_map.jpg",
+      "width": 1280,
+      "height": 1683,
+      "page": "https://commons.wikimedia.org/wiki/File:Scotland_relief_location_map.jpg",
+      "artist": "Scotland_location_map.svg: Eric Gaba, NordNordWest derivative work: Uwe Dedering",
+      "license": "CC BY-SA 3.0",
+      "caption": ""
+     }
+    },
+    {
+     "text": "Victory was achieved by the Scots with a crafty three-tiered strategy on the part of the young Scottish king, Alexander III: plodding diplomacy forced the campaign to bad weather months and a ferocious storm ravaged the Norwegian fleet, stripping it of many vessels and supplies and making the forces on the Scottish coast vulnerable to an attack that forced the Norwegians into a hasty retreat that was to end their 500-year history of invasion, and leaving Scotland to consolidate its resources into building the nation.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Norwegian_realm_map%2C_1263.png",
+      "width": 1280,
+      "height": 489,
+      "page": "https://commons.wikimedia.org/wiki/File:Norwegian_realm_map,_1263.png",
+      "artist": "Brianann MacAmhlaidh",
+      "license": "CC BY-SA 3.0",
+      "caption": "The Norwegian realm in 1263, at about the time of the Battle of Largs"
+     }
+    },
+    {
+     "text": "Since the beginning of the 12th century, Largs in the north Ayrshire area of Scotland had lain at the periphery of the Norwegian realm, ruled by magnates who recognised the overlordship of the kings of Norway. In the mid-13th century, two Scottish kings, Alexander II and his son Alexander III, attempted to incorporate the region into their own realm.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Battle_of_Largs_%28Viking_ships_detail%29%2C_1263.JPG/1280px-Battle_of_Largs_%28Viking_ships_detail%29%2C_1263.JPG",
+      "width": 1280,
+      "height": 1793,
+      "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Largs_(Viking_ships_detail),_1263.JPG",
+      "artist": "William Hole",
+      "license": "CC BY-SA 3.0",
+      "caption": "Haakon's ships depicted on William Hole's mural in the Scottish National Portrait Gallery"
+     }
+    },
+    {
+     "text": "Following Alexander III's early, failed attempts to purchase the islands from the Norwegian king, the Scots launched military operations to end the issue altogether by asserting royal sovereignty over all of western Scotland. Haakon responded to the Scottish aggression by leading a massive Norwegian fleet, thought to number in the thousands of vessels, that reached the Hebrides in the summer of 1263.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/5/57/AM_47_fol_%28E%29_-_Eirspennill%2C_139v_cropped.jpg",
+      "width": 1280,
+      "height": 1685,
+      "page": "https://commons.wikimedia.org/wiki/File:AM_47_fol_(E)_-_Eirspennill,_139v_cropped.jpg",
+      "artist": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "caption": ""
+     }
+    },
+    {
+     "text": "Realising that the Scots were tremendously outnumbered by an experienced and mobile enemy, Alexander III sought a protracted diplomatic intervention that would buy time to acquire more troops and possibly force the Norwegians into the stormy autumn and winter months where an invasion could be stalled due to weather. By late September, Haakon's fleet occupied the Firth of Clyde and the temperate days were almost at an end.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Chronicle_of_Melrose%2C_55r_cropped.jpg",
+      "width": 1280,
+      "height": 1542,
+      "page": "https://commons.wikimedia.org/wiki/File:Chronicle_of_Melrose,_55r_cropped.jpg",
+      "artist": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "caption": ""
+     }
+    }
+   ],
+   "truncated": true,
+   "readSeconds": 110
+  },
+  {
+   "id": "51211833",
+   "title": "History of Queen Mary University of London",
+   "description": "",
+   "topic": "london",
+   "topicLabel": "London",
+   "url": "https://en.wikipedia.org/wiki/History_of_Queen_Mary_University_of_London",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Queen_Mary_University_of_London_coat_of_arms.svg/1280px-Queen_Mary_University_of_London_coat_of_arms.svg.png",
+    "width": 1280,
+    "height": 1074,
+    "page": "https://commons.wikimedia.org/wiki/File:Queen_Mary_University_of_London_coat_of_arms.svg",
+    "artist": "AlexD",
+    "license": "CC BY-SA 3.0"
+   },
+   "cards": [
+    {
+     "text": "The history of Queen Mary University of London lies in the mergers, over the years, of four older colleges: Queen Mary College, Westfield College, St Bartholomew's Hospital Medical College and the London Hospital Medical College. In 1989 Queen Mary merged with Westfield College to form \"Queen Mary & Westfield College\". Although teaching began at the London Hospital Medical College in 1785, it did not become part of Queen Mary until 1995.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/19/Batl-chs01.jpg",
+      "width": 1280,
+      "height": 959,
+      "page": "https://commons.wikimedia.org/wiki/File:Batl-chs01.jpg",
+      "artist": "The original uploader was Nevilley at English Wikipedia.",
+      "license": "CC BY-SA 3.0",
+      "caption": "Part of the Charterhouse Square site"
+     }
+    },
+    {
+     "text": "In that same year the two medical schools merged to form the School of Medicine and Dentistry at Queen Mary & Westfield College. In 2000, the college adopted the working title of Queen Mary, University of London, while retaining the legal name Queen Mary and Westfield College. In 2013 the legal name of the institution was changed to Queen Mary University of London.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/4/43/QMUL-Wind-Tunnel-1909.jpg",
+      "width": 1280,
+      "height": 944,
+      "page": "https://en.wikipedia.org/wiki/File:QMUL-Wind-Tunnel-1909.jpg",
+      "artist": "Patrick Y Alexander, A P Thurston,",
+      "license": "CC-BY-SA-3.0",
+      "caption": "The ground-breaking wind tunnel built in the first ever Aeronautical department in the UK."
+     }
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 47
+  },
+  {
+   "id": "31930240",
+   "title": "Scotland in the modern era",
+   "description": "",
+   "topic": "scotland",
+   "topicLabel": "Scotland",
+   "url": "https://en.wikipedia.org/wiki/Scotland_in_the_modern_era",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Atlas_Van_der_Hagen-KW1049B11_038-SCOTIA_REGNUM_cum_insulis_adjacentibus.jpeg/1280px-Atlas_Van_der_Hagen-KW1049B11_038-SCOTIA_REGNUM_cum_insulis_adjacentibus.jpeg",
+    "width": 1280,
+    "height": 995,
+    "page": "https://commons.wikimedia.org/wiki/File:Atlas_Van_der_Hagen-KW1049B11_038-SCOTIA_REGNUM_cum_insulis_adjacentibus.jpeg",
+    "artist": "Joan Blaeu",
+    "license": "Public domain"
+   },
+   "cards": [
+    {
+     "text": "Scotland in the modern era, from the end of the Jacobite risings and beginnings of industrialisation in the 18th century to the present day, has played a major part in the economic, military and political history of the United Kingdom, British Empire and Europe, while recurring issues over the status of Scotland, its status and identity have dominated political debate.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/WIGTOWNSHIRE_Civil_Parish_map.jpg/1280px-WIGTOWNSHIRE_Civil_Parish_map.jpg",
+      "width": 1280,
+      "height": 851,
+      "page": "https://commons.wikimedia.org/wiki/File:WIGTOWNSHIRE_Civil_Parish_map.jpg",
+      "artist": "The Imperial gazetteer of Scotland. Vol.II. by Rev. John Marius Wilson. https://",
+      "license": "Public domain",
+      "caption": "A map showing the civil parishes of Wigtownshire c. 1854"
+     }
+    },
+    {
+     "text": "Scotland made a major contribution to the intellectual life of Europe, particularly in the Enlightenment, producing major figures including the economist Adam Smith, philosophers Francis Hutcheson and David Hume, and scientists William Cullen, Joseph Black and James Hutton. In the 19th century major figures included James Watt, James Clerk Maxwell, Lord Kelvin and Sir Walter Scott.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/AdamSmith.jpg/1280px-AdamSmith.jpg",
+      "width": 1280,
+      "height": 1910,
+      "page": "https://commons.wikimedia.org/wiki/File:AdamSmith.jpg",
+      "artist": "Etching created by Cadell and Davies (1811), John Horsburgh (1828) or R.C. Bell ",
+      "license": "Public domain",
+      "caption": "Adam Smith, the \"father of modern economics\""
+     }
+    },
+    {
+     "text": "Scotland's economic contribution to the Empire and the Industrial Revolution included its banking system and the development of cotton, coal mining, shipbuilding and an extensive railway network. Industrialisation and changes to agriculture and society led to depopulation and clearances of the largely rural highlands, migration to the towns and mass emigration, where Scots made a major contribution to the development of countries including the US, Canada, Australia and New Zealand.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Dr_Webster_sermon%2C_c.1750.jpg",
+      "width": 1280,
+      "height": 1437,
+      "page": "https://commons.wikimedia.org/wiki/File:Dr_Webster_sermon,_c.1750.jpg",
+      "artist": "John Kay",
+      "license": "Public domain",
+      "caption": "An 18th-century congregation"
+     }
+    },
+    {
+     "text": "In the 20th century, Scotland played a major role in the British and allied effort in the two world wars and began to suffer a sharp industrial decline, going through periods of considerable political instability. The decline was particularly acute in the second half of the 20th century, but was compensated for to a degree by the development of an extensive oil industry, technological manufacturing and a growing service sector.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Disruption_forming_Free_Kirk.jpg/1280px-Disruption_forming_Free_Kirk.jpg",
+      "width": 1280,
+      "height": 575,
+      "page": "https://commons.wikimedia.org/wiki/File:Disruption_forming_Free_Kirk.jpg",
+      "artist": "Unknown",
+      "license": "Public domain",
+      "caption": "The Disruption Assembly of 1843, painted by David Octavius Hill"
+     }
+    },
+    {
+     "text": "This period also saw increasing debates about the place of Scotland within the United Kingdom, the rise of the Scottish National Party and after a referendum in 1999 the establishment of a devolved Scottish Parliament.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/b/bb/NewlanarkNL06.jpg",
+      "width": 1280,
+      "height": 960,
+      "page": "https://commons.wikimedia.org/wiki/File:NewlanarkNL06.jpg",
+      "artist": "user:R Pollack",
+      "license": "Public domain",
+      "caption": "New Lanark, cotton mills and housing on the River Clyde, founded in 1786"
+     }
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 100
+  },
+  {
+   "id": "1687518",
+   "title": "Tatzelwurm",
+   "description": "Mythical creature",
+   "topic": "folklore",
+   "topicLabel": "Folklore",
+   "url": "https://en.wikipedia.org/wiki/Tatzelwurm",
+   "cover": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Dalla_Torre%281887%29-Drachensage-217-Bergstuz_oder_Stollwurm.jpg",
+    "width": 1280,
+    "height": 2209,
+    "page": "https://commons.wikimedia.org/wiki/File:Dalla_Torre(1887)-Drachensage-217-Bergstuz_oder_Stollwurm.jpg",
+    "artist": "Karl Wilhelm von Dalla Torre (14 July 1850 – 6 April 1928)",
+    "license": "CC BY-SA 4.0"
+   },
+   "cards": [
+    {
+     "text": "In the folklore of the Alpine region of south-central Europe, the Tatzelwurm (German: [ˈtatsl̩ˌvʊʁm]), Stollenwurm, or Stollwurm is a lizard-like creature, essentially a sort of dragon (see Germanic dragon), often described as having the face of a cat and a serpent-like body which may be slender or stubby. It is further described as having either four short legs or two forelegs with no hindlimbs, the latter a trait shared with many lindworms.",
+     "image": null
+    },
+    {
+     "text": "Stories of essentially the same creature also exist in the folklore of South Sweden. The creature is sometimes said to be venomous, or to attack with poisonous breath (a common trait in dragons, see atter), and to make a high-pitched or hissing sound.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Tatzelwurm_%28cropped%29.jpg/1280px-Tatzelwurm_%28cropped%29.jpg",
+      "width": 1280,
+      "height": 960,
+      "page": "https://commons.wikimedia.org/wiki/File:Tatzelwurm_(cropped).jpg",
+      "artist": "Abrasax",
+      "license": "CC BY-SA 3.0 de",
+      "caption": "Fountain in Kobern-Gondorf"
+     }
+    },
+    {
+     "text": "Anecdotes describing encounters with the creature or briefly described lore about them can be found in several areas of Europe, including the Austrian, Bavarian, French, Italian and Swiss Alps. It has several other regional names, including Bergstutz, Springwurm, Praatzelwurm, and in French, arassas.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Houghton_Swi_607.23_-_Ouresipho%C3%ADtes_helveticus%2C_fig_X.jpg/1280px-Houghton_Swi_607.23_-_Ouresipho%C3%ADtes_helveticus%2C_fig_X.jpg",
+      "width": 1280,
+      "height": 1408,
+      "page": "https://commons.wikimedia.org/wiki/File:Houghton_Swi_607.23_-_Ouresipho%C3%ADtes_helveticus,_fig_X.jpg",
+      "artist": "Johann Jakob Scheuchzer (author)",
+      "license": "Public domain",
+      "caption": "Depiction of the cat-faced \"mountain dragon\" of the Swiss Alps claimed to have been encountered in Sarganserland, c. 1660.[22][11]"
+     }
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 53
+  },
+  {
+   "id": "24053010",
+   "title": "Stamford ware",
+   "description": "Type of lead-glazed earthenware",
+   "topic": "medieval-england",
+   "topicLabel": "Medieval England",
+   "url": "https://en.wikipedia.org/wiki/Stamford_ware",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Early_Medieval_Stamford_ware_sherds_%28FindID_499542%29.jpg/1280px-Early_Medieval_Stamford_ware_sherds_%28FindID_499542%29.jpg",
+    "width": 1280,
+    "height": 960,
+    "page": "https://commons.wikimedia.org/wiki/File:Early_Medieval_Stamford_ware_sherds_(FindID_499542).jpg",
+    "artist": "Leicestershire County Council, Wendy Scott, 2012-04-23 12:51:04",
+    "license": "CC BY-SA 4.0"
+   },
+   "cards": [
+    {
+     "text": "Stamford ware is a type of lead-glazed earthenware, one of the earliest forms of glazed ceramics manufactured in England. It was produced in Stamford, Lincolnshire between the ninth and thirteenth centuries. It was widely traded across Britain and the near continent. The most popular forms were jugs, spouted pitchers, and small bowls. Distribution of Stamford ware has been used to map trade routes of the period.",
+     "image": null
+    },
+    {
+     "text": "Early Stamford glazes are essentially lead glazes, and it has been suggested they were unique among early English glazes as they contain traces of silver but not tin. The glaze was applied with a brush and can be pale yellow, orange, pale green and smoke blue. This depended on many factors including glaze composition, iron content and whether fired in reduced or oxidised conditions.",
+     "image": null
+    },
+    {
+     "text": "Examples can be seen at Stamford Museum and elsewhere. Greenish Anglo-Saxon pottery discovered in the town in 1950 suggests lead glaze was in use in early times. A medieval kiln was found during work at Stamford School in 1963, and a much earlier one in Stamford Castle in 1976.",
+     "image": null
+    },
+    {
+     "text": "Various modern potters have produced work inspired by Stamford ware, including Joba in Stamford in the 1970s. No potter is currently making salt glaze work in the area.",
+     "image": null
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 58
+  },
+  {
+   "id": "74112028",
+   "title": "Jews Acre, Bristol",
+   "description": "Jewish burial ground in Bristol, England",
+   "topic": "bristol",
+   "topicLabel": "Bristol",
+   "url": "https://en.wikipedia.org/wiki/Jews_Acre,_Bristol",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Queen_Elizabeth%27s_hospital%2C_Brandon_Hill%2C_Bristol%3B_students_Wellcome_V0012269.jpg/1280px-Queen_Elizabeth%27s_hospital%2C_Brandon_Hill%2C_Bristol%3B_students_Wellcome_V0012269.jpg",
+    "width": 1280,
+    "height": 998,
+    "page": "https://commons.wikimedia.org/wiki/File:Queen_Elizabeth%27s_hospital,_Brandon_Hill,_Bristol;_students_Wellcome_V0012269.jpg",
+    "artist": "Unknown",
+    "license": "CC BY 4.0"
+   },
+   "cards": [
+    {
+     "text": "The Jews Acre (alias Jews Churchyard) in Cliftonwood, Bristol, England was the burial ground of Bristol's medieval Jewish community from the late 12th century until the expulsion of the Jews from England in 1290. Bristol's Jews lived a mile east in the centre of the town, initially around the head of the harbour - an area that was later known as the Old Jewry.",
+     "image": null
+    },
+    {
+     "text": "It was one of England's smaller Jewish communities, never exceeding about fifteen households. If the average household had five people, the mean population would have been about seventy-five people. Life expectancy at birth in pre-modern societies rarely exceed forty, with at least 2.5 per cent of any community dying each year. That would imply about two interments per year in the cemetery.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Jewrie_Lane.jpg/1280px-Jewrie_Lane.jpg",
+      "width": 1280,
+      "height": 1041,
+      "page": "https://commons.wikimedia.org/wiki/File:Jewrie_Lane.jpg",
+      "artist": "James Millerd and unknown later editors.",
+      "license": "Public domain",
+      "caption": "The Old Jewry (Jewrie Lane) in Bristol lay about a mile from the cemetery, in the centre of the city."
+     }
+    },
+    {
+     "text": "Jews Acre is associated with Jacob's Well, which lies about a hundred metres further down the valley. The well is believed to have been a bet tohorah (ritual bath) where corpses were washed prior to interment in the cemetery. After a body had been buried, those involved would also have used the water from the well to ritually purify themselves.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/9f/The_ould_Jurie_1640.jpg",
+      "width": 1280,
+      "height": 285,
+      "page": "https://commons.wikimedia.org/wiki/File:The_ould_Jurie_1640.jpg",
+      "artist": "Evan T Jones",
+      "license": "CC BY-SA 4.0",
+      "caption": "'The ould Jurie': Bristol street name recorded in a 1640 rental"
+     }
+    },
+    {
+     "text": "The Jews Acre, was known by that name, or as 'the Jews Churchyard', until the nineteenth century. For instance, a 1788 lease for 'the Jews church yard', records it as being a property on Brandon Hill adjoining 'Jews Acre'. Both place names suggest that contemporaries understood the field to be the burial ground of the medieval Jewish community. ",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Jews_Acre_on_Brandon_Hill_plan_1823.jpg/1280px-Jews_Acre_on_Brandon_Hill_plan_1823.jpg",
+      "width": 1280,
+      "height": 960,
+      "page": "https://commons.wikimedia.org/wiki/File:Jews_Acre_on_Brandon_Hill_plan_1823.jpg",
+      "artist": "Y. & J. P. Surge Surveyors",
+      "license": "CC BY-SA 4.0",
+      "caption": "Jews Acre on Brandon Hill plan 1823"
+     }
+    },
+    {
+     "text": "The Jews Acre was bought in 1847 by Queen Elizabeth's Hospital (also known as 'QEH'), an independent school in Bristol. Founded in 1586, the school had previously been based in the centre of the city, but decided to move to a new, greener site, on the edge of Clifton. The property known as Jews Acre became the boundary of the school.",
+     "image": null
+    }
+   ],
+   "truncated": true,
+   "readSeconds": 96
+  },
+  {
+   "id": "38811345",
+   "title": "Bitterley Hoard",
+   "description": "Archaeological discovery in Shropshire, England",
+   "topic": "archaeology",
+   "topicLabel": "Archaeology",
+   "url": "https://en.wikipedia.org/wiki/Bitterley_Hoard",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Bitterley_Hoard.jpg/1280px-Bitterley_Hoard.jpg",
+    "width": 1280,
+    "height": 960,
+    "page": "https://commons.wikimedia.org/wiki/File:Bitterley_Hoard.jpg",
+    "artist": "portableantiquities",
+    "license": "CC BY 2.0"
+   },
+   "cards": [
+    {
+     "text": "The Bitterley Hoard is the largest post medieval / English Civil War Coin Hoard found to date from Shropshire, England. It was discovered on 17 February 2011 by a metal detector user near the village of Bitterley, South Shropshire. The find consists of one gold coin and 137 high denomination silver coins. These were placed within a high quality leather purse which was contained within a pottery vessel called a tyg.",
+     "image": null
+    },
+    {
+     "text": "The earliest coin was from the reign of Edward VI, the latest from the Bristol Provincial Mint of Charles I, indicating it was buried after early 1644. On 28 June 2012 the coin hoard was declared as Treasure under the 1996 Treasure Act by the Coroner for Shropshire. and has been valued by the independent treasure valuation committee of the Department for Culture, Media and Sport.",
+     "image": null
+    },
+    {
+     "text": "Shropshire Museum Service has expressed an interest in acquiring the hoard for display at Ludlow Museum. Funds are being raised via public subscription by the Friends of Ludlow Museum.",
+     "image": null
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 47
+  },
+  {
+   "id": "36309414",
+   "title": "Architecture of Scotland in the Middle Ages",
+   "description": "Types of architecture within Scotland in the Middle Ages",
+   "topic": "medieval-scotland",
+   "topicLabel": "Medieval Scotland",
+   "url": "https://en.wikipedia.org/wiki/Architecture_of_Scotland_in_the_Middle_Ages",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Am_linlithgow_palace_north_west.jpg/1280px-Am_linlithgow_palace_north_west.jpg",
+    "width": 1280,
+    "height": 960,
+    "page": "https://commons.wikimedia.org/wiki/File:Am_linlithgow_palace_north_west.jpg",
+    "artist": "Alistair McMillan",
+    "license": "CC BY-SA 2.0"
+   },
+   "cards": [
+    {
+     "text": "The architecture of Scotland in the Middle Ages includes all buildings within the modern borders of Scotland, between the departure of the Romans from Northern Britain in the early fifth century and the adoption of the Renaissance in the early sixteenth century, and includes vernacular, ecclesiastical, royal, aristocratic and military constructions. The first surviving houses in Scotland go back 9500 years.",
+     "image": null
+    },
+    {
+     "text": "There is evidence of different forms of stone and wooden houses exist and earthwork hill forts from the Iron Age. The arrival of the Romans led to the abandonment of many of these forts. After the departure of the Romans in the fifth century, there is evidence of the building of a series of smaller \"nucleated\" constructions sometimes utilizing major geographical features, as at Dunadd and Dumbarton.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Morlanich_Longhouse_2004.jpg/1280px-Morlanich_Longhouse_2004.jpg",
+      "width": 1280,
+      "height": 960,
+      "page": "https://commons.wikimedia.org/wiki/File:Morlanich_Longhouse_2004.jpg",
+      "artist": "Willieangus at English Wikipedia",
+      "license": "Public domain",
+      "caption": "The Moirlanich Longhouse is a blackhouse built in the nineteenth century in the traditional manner with a cruck frame."
+     }
+    },
+    {
+     "text": "In the following centuries new forms of construction emerged throughout Scotland that would come to define the landscape. Medieval vernacular architecture utilised local building materials, including cruck constructed houses, turf walls, and clay, with a heavy reliance on stone. Medieval parish church architecture was typically simpler than in England, but there were grander ecclesiastical buildings in the Romanesque and Gothic styles.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Glasgow-cathedral-may-2007.jpg/1280px-Glasgow-cathedral-may-2007.jpg",
+      "width": 1280,
+      "height": 1532,
+      "page": "https://commons.wikimedia.org/wiki/File:Glasgow-cathedral-may-2007.jpg",
+      "artist": "No machine-readable author provided. Julesn84 assumed (based on copyright claims",
+      "license": "CC BY 3.0",
+      "caption": "The Gothic front of Glasgow Cathedral"
+     }
+    },
+    {
+     "text": "From the early fifteenth century, the introduction of Renaissance styles included the selective use of Romanesque forms in church architecture, as in the nave of Dunkeld Cathedral. Castles arrived in Scotland with the introduction of feudalism in the twelfth century. Initially these were wooden motte-and-bailey constructions, but many were replaced by stone castles with a high curtain wall.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Dunstaffnage_Castle_20080428.jpg",
+      "width": 1280,
+      "height": 746,
+      "page": "https://commons.wikimedia.org/wiki/File:Dunstaffnage_Castle_20080428.jpg",
+      "artist": "Otter",
+      "license": "CC BY-SA 3.0",
+      "caption": "Dunstaffnage Castle is one of the oldest surviving \"castles of enceinte\", mostly dating from the thirteenth century."
+     }
+    },
+    {
+     "text": "In the late Middle Ages, new castles were built, some on a grander scale, and others, particularly in the borders, as simpler tower houses. Gunpowder weaponry led to the use of gun ports, platforms to mount guns and walls adapted to resist bombardment. There was a phase of Renaissance palace building from the late fifteenth century, beginning at Linlithgow.",
+     "image": null
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 96
+  },
+  {
+   "id": "3173865",
+   "title": "Cateran",
+   "description": "Scottish warrior",
+   "topic": "scotland",
+   "topicLabel": "Scotland",
+   "url": "https://en.wikipedia.org/wiki/Cateran",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/The_Wounded_Cateran_by_R._Carrick%2C_Exhibition_of_the_New_Society_of_Painters_in_Water_Colours%2C_from_the_%22Illustrated_London_News%22_MET_DP841105.jpg/1280px-The_Wounded_Cateran_by_R._Carrick%2C_Exhibition_of_the_New_Society_of_Painters_in_Water_Colours%2C_from_the_%22Illustrated_London_News%22_MET_DP841105.jpg",
+    "width": 1280,
+    "height": 1093,
+    "page": "https://commons.wikimedia.org/wiki/File:The_Wounded_Cateran_by_R._Carrick,_Exhibition_of_the_New_Society_of_Painters_in_Water_Colours,_from_the_%22Illustrated_London_News%22_MET_DP841105.jpg",
+    "artist": "Joseph Lionel Williams / After Robert Carrick",
+    "license": "Public domain"
+   },
+   "cards": [
+    {
+     "text": "The term cateran (from the Gaelic ceathairne, a collective word meaning \"peasantry\") historically referred to a band of fighting men of a Scotland Highland clan; hence the term applied to the Highland, and later to any, marauders or cattle-lifters. An individual member is a ceithernach or catanach, but Walter Scott calls an individual a cateran (e.g. in Rob Roy, Chronicles of the Canongate).",
+     "image": null
+    },
+    {
+     "text": "According to Randy Lee Eichoff it derives from Old Celtic 'cat' (battle, war) and 'nach' (man, fellow) Catanach means war-man, warrior. Its plural is ceithern or ceithrenn or caithereine or kettering or kettenring and several other spellings. They are mentioned in the Dunkeld Litany:",
+     "image": null
+    },
+    {
+     "text": "Magnus Magnusson states that some Highland chieftains retained substantial private armies of professional soldiers, known as 'ceatharn', to be used against their neighbours Problems arose when the third royal son of King Robert II, Alexander Stewart, Earl of Buchan (the King's Lieutenant for areas of Scotland north of the Moray Firth) began using a force of 'caterans' himself. Subsequently, the word 'cateran' came to refer to those Highland bandits or malefactors.",
+     "image": null
+    },
+    {
+     "text": "Caterans feature in many Scottish novels and short stories, notably Hamish MacTavish Mhor in Walter Scott's 'The Highland Widow'. Stories of the Cateran cattle-raiding tradition of the Scottish clans can be found in 'School of the Moon' by Stuart McHardy.",
+     "image": null
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 61
+  },
+  {
+   "id": "602241",
+   "title": "Ongentheow",
+   "description": "Semi-legendary Swedish king",
+   "topic": "folklore",
+   "topicLabel": "Folklore",
+   "url": "https://en.wikipedia.org/wiki/Ongentheow",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Ynglingesaga_17_Gehard_Munthe.jpg/1280px-Ynglingesaga_17_Gehard_Munthe.jpg",
+    "width": 1280,
+    "height": 1232,
+    "page": "https://commons.wikimedia.org/wiki/File:Ynglingesaga_17_Gehard_Munthe.jpg",
+    "artist": "Gerhard Munthe",
+    "license": "Public domain"
+   },
+   "cards": [
+    {
+     "text": "Ongentheow (Old English: Ongenþeow, Ongenþio, Ongendþeow; Old Norse: Angantýr; died c. 515) was the name of a semi-legendary Swedish king of the house of Scylfings, who appears in Old English sources. He is generally identified with the Swedish king Egil Vendelcrow mentioned in Ynglingatal, Historia Norwegiae and in Ynglinga saga.",
+     "image": null
+    },
+    {
+     "text": "The reason why they are thought to have been the same is that each has the same position in the line of Swedish kings and is described as the father of Ohthere and grandfather of Eadgils. The name Ongentheow contains as its second element þeōw \"servant, slave\". The first appears to be ongēan \"against, opposite\".",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Ongentheow%27s_alleged_tumulus_2009_Old_Upsala.jpg",
+      "width": 1280,
+      "height": 960,
+      "page": "https://commons.wikimedia.org/wiki/File:Ongentheow%27s_alleged_tumulus_2009_Old_Upsala.jpg",
+      "artist": "Jacob Truedson Demitz for Ristesson",
+      "license": "Public domain",
+      "caption": "Middle royal tumulus at Old Upsala, suggested grave of King Ongentheow/Egil"
+     }
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 35
+  },
+  {
+   "id": "10409242",
+   "title": "Christ Church with St Ewen, Bristol",
+   "description": "Church in Bristol, England",
+   "topic": "bristol",
+   "topicLabel": "Bristol",
+   "url": "https://en.wikipedia.org/wiki/Christ_Church_with_St_Ewen,_Bristol",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Christ_Church_with_St_Ewen%2C_Bristol%2C_from_south-west.jpg/1280px-Christ_Church_with_St_Ewen%2C_Bristol%2C_from_south-west.jpg",
+    "width": 1280,
+    "height": 1925,
+    "page": "https://commons.wikimedia.org/wiki/File:Christ_Church_with_St_Ewen,_Bristol,_from_south-west.jpg",
+    "artist": "Rwendland",
+    "license": "CC BY-SA 4.0"
+   },
+   "cards": [
+    {
+     "text": "Christ Church with St Ewen (grid reference ST588730) is a Church of England parish church in Broad Street, Bristol, England.  Christ Church was built between 1786 and 1791. The tower appears to have been designed by Thomas Paty who was architect to the vestry, and the body of the church by his son William, and built by Thomas Paty and Sons, replacing a medieval one.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Christchurch_with_St_Ewen%2C_Bristol%2C_BRO_Picbox-4-BCh-3a%2C_1250x1250.jpg",
+      "width": 1280,
+      "height": 2462,
+      "page": "https://commons.wikimedia.org/wiki/File:Christchurch_with_St_Ewen,_Bristol,_BRO_Picbox-4-BCh-3a,_1250x1250.jpg",
+      "artist": "Unknown, delineator is J Willis, sculptor is W Lander. Dated c.1838, Image from ",
+      "license": "Public domain",
+      "caption": "Printed engraving of Christ Church with St Ewen, Bristol, UK, from c. 1838 looking north onto the doorway and church tower. On the left and right of the image can be seen the surrounding shops on Broad Street. The image shows 4 children and a cat in a street scene."
+     }
+    },
+    {
+     "text": "The entrance and refurbished interior are by Henry Williams in 1883. The building was restored by Priest-in-charge Rev. G. S. Zimmern in 1973. On the tower quarter-boy figures strike the quarter hours on the automaton clock. It has been designated as a Grade II* listed building.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Christ_Church_with_St_Ewen_clock.jpg/1280px-Christ_Church_with_St_Ewen_clock.jpg",
+      "width": 1280,
+      "height": 857,
+      "page": "https://commons.wikimedia.org/wiki/File:Christ_Church_with_St_Ewen_clock.jpg",
+      "artist": "Matt Neale from UK",
+      "license": "CC BY-SA 2.0",
+      "caption": "Clock on the tower"
+     }
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 41
+  }
+ ]
+}
