@@ -1,718 +1,222 @@
 {
- "date": "2026-12-04",
- "generatedAt": "2026-12-04T06:12:17.606Z",
- "totalReadSeconds": 933,
+ "date": "2026-12-05",
+ "generatedAt": "2026-12-05T14:32:52.249Z",
+ "totalReadSeconds": 1215,
  "posts": [
   {
-   "id": "16363784",
-   "title": "Attributed arms",
-   "description": "Coats of arms given to a person retrospectively",
-   "topic": "folklore",
-   "topicLabel": "Folklore",
-   "url": "https://en.wikipedia.org/wiki/Attributed_arms",
-   "cover": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/8/86/Jesus_Coat_of_Arms_2.jpg",
-    "width": 1280,
-    "height": 1497,
-    "page": "https://commons.wikimedia.org/wiki/File:Jesus_Coat_of_Arms_2.jpg",
-    "artist": "Unknown authorUnknown author",
-    "license": "Public domain"
-   },
-   "cards": [
-    {
-     "text": "Attributed arms are Western European coats of arms given retrospectively to persons real or fictitious who died before the start of the age of heraldry in the latter half of the 12th century. Once coats of arms were the established fashion of the ruling class, society expected a king to be armigerous.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/5/54/Arth_tapestry2.jpg",
-      "width": 1280,
-      "height": 2247,
-      "page": "https://commons.wikimedia.org/wiki/File:Arth_tapestry2.jpg",
-      "artist": "Unknown authorUnknown author",
-      "license": "Public domain",
-      "caption": "Arthur as one of the Nine Worthies, tapestry, c. 1385"
-     }
-    },
-    {
-     "text": "Arms were assigned to the knights of the Round Table, and then to biblical figures, to Roman and Greek heroes, and to kings and popes who had not historically borne arms. Individual authors often attributed different arms for the same person, although the arms for major figures eventually became fixed.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/BNF116-40.jpg/1280px-BNF116-40.jpg",
-      "width": 1280,
-      "height": 1502,
-      "page": "https://commons.wikimedia.org/wiki/File:BNF116-40.jpg",
-      "artist": "Évrard d'Espinques",
-      "license": "Public domain",
-      "caption": "Lancelot (arms with three red bends) and Tristan from a 15th-century manuscript"
-     }
-    },
-    {
-     "text": "Notable arms attributed to biblical figures include the arms of Jesus based on the instruments of the Passion, and the shield of the Trinity. Medieval literature attributed coats of arms to the Nine Worthies, including Alexander the Great, Julius Caesar, and King Arthur. Arms were given to many kings predating heraldry, including Edward the Confessor and William I of England. These attributed arms were sometimes used in practice as quarterings in the arms of their descendants.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Baiser1.jpg/1280px-Baiser1.jpg",
-      "width": 1280,
-      "height": 998,
-      "page": "https://commons.wikimedia.org/wiki/File:Baiser1.jpg",
-      "artist": "Unknown authorUnknown author",
-      "license": "Public domain",
-      "caption": "Tristan and Iseult kissing, with attributed arms on a field of green in center"
-     }
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 62
-  },
-  {
-   "id": "30865599",
-   "title": "Alba",
-   "description": "Scottish Gaelic name for Scotland",
-   "topic": "medieval-scotland",
-   "topicLabel": "Medieval Scotland",
-   "url": "https://en.wikipedia.org/wiki/Alba",
-   "cover": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Alexander_III_and_Ollamh_R%C3%ADgh.JPG",
-    "width": 1280,
-    "height": 1124,
-    "page": "https://commons.wikimedia.org/wiki/File:Alexander_III_and_Ollamh_R%C3%ADgh.JPG",
-    "artist": "Unknown authorUnknown author",
-    "license": "Public domain"
-   },
-   "cards": [
-    {
-     "text": "Alba ( AL-bə, AL-və, Scottish Gaelic: [ˈal̪ˠəpə]) is the Gaelic name for Scotia. It is also, in English-language historiography, used to refer to the polity of Picts and Scotti united in the ninth century as the Scotia, until it developed into the Kingdom of Scotland of the late Middle Ages following the absorption of Strathclyde and English-speaking Lothian in the 12th century.",
-     "image": null
-    },
-    {
-     "text": "It is cognate with the Irish term Alba (gen. Alban, dat. Albain) and the Manx Gaelic term Nalbin, the two other Gaelic languagess Insular Celtic languages, as well as contemporary words used in Cornish language (Alban) and Welsh language (Yr Alban), both of which are Brythonic Insular Celtic languages. The third surviving Brythonic language, Breton, instead uses Bro-Skos, meaning 'country of the Scots'.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Britain.peoples.original.traditional.jpg/1280px-Britain.peoples.original.traditional.jpg",
-      "width": 1280,
-      "height": 2374,
-      "page": "https://commons.wikimedia.org/wiki/File:Britain.peoples.original.traditional.jpg",
-      "artist": "my work",
-      "license": "CC BY-SA 3.0",
-      "caption": "The peoples of Britain"
-     }
-    },
-    {
-     "text": "In the past, these terms were names for Great Britain as a whole, related to the Brythonic name Albion.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Failte_Scottish.jpg/1280px-Failte_Scottish.jpg",
-      "width": 1280,
-      "height": 1266,
-      "page": "https://commons.wikimedia.org/wiki/File:Failte_Scottish.jpg",
-      "artist": "Fayenatic london",
-      "license": "CC BY-SA 3.0",
-      "caption": "Scotland welcomes arrivals on the A7: Fàilte gu Alba."
-     }
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 50
-  },
-  {
-   "id": "424296",
-   "title": "Jack Cade's Rebellion",
-   "description": "Popular revolt in England, 1450",
-   "topic": "medieval-england",
-   "topicLabel": "Medieval England",
-   "url": "https://en.wikipedia.org/wiki/Jack_Cade%27s_Rebellion",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/The_History_of_the_Old_Kent_Road_-_7_%282793392566%29.jpg/1280px-The_History_of_the_Old_Kent_Road_-_7_%282793392566%29.jpg",
-    "width": 1280,
-    "height": 1539,
-    "page": "https://commons.wikimedia.org/wiki/File:The_History_of_the_Old_Kent_Road_-_7_(2793392566).jpg",
-    "artist": "Paul Simpson[dead link] from London, England",
-    "license": "CC BY 2.0"
-   },
-   "cards": [
-    {
-     "text": "Jack Cade's Rebellion or Cade's Rebellion was a popular revolt in 1450 against the government of England, which took place in South East England between the months of April and July. It stemmed from local grievances regarding the corruption, maladministration and abuse of power of the king's closest advisors and local officials, as well as recent military losses in France during the Hundred Years' War.",
-     "image": null
-    },
-    {
-     "text": "Leading an army of men from South East England, Jack Cade marched on London in order to force the government to reform the administration and remove from power the \"traitors\" deemed responsible for bad governance. Apart from the Cornish rebellion of 1497, it was the largest popular uprising to take place in England during the 15th century.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Depiction_of_the_English_rebel_Jack_Cade%2C_as_represented_in_Shakespeare%27s_Henry_VI%2C_Part_2.jpg",
-      "width": 1280,
-      "height": 931,
-      "page": "https://commons.wikimedia.org/wiki/File:Depiction_of_the_English_rebel_Jack_Cade,_as_represented_in_Shakespeare%27s_Henry_VI,_Part_2.jpg",
-      "artist": "Charles Lucy",
-      "license": "Public domain",
-      "caption": "Lord Saye and Sele brought before Cade on 4 July"
-     }
-    },
-    {
-     "text": "Despite Cade's attempt to keep his men under control, once the rebel forces had entered London they began to loot. The citizens of London turned on the rebels and forced them out of the city in a bloody battle on London Bridge. To end the bloodshed the rebels were issued pardons by the king and told to return home. Cade fled but was later caught on 12 July 1450 by Alexander Iden, a future High Sheriff of Kent.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Henry_VI%2C_Part_2%2C_Act_4%2C_Scene_6_%2897721374%29.jpg/1280px-Henry_VI%2C_Part_2%2C_Act_4%2C_Scene_6_%2897721374%29.jpg",
-      "width": 1280,
-      "height": 1503,
-      "page": "https://commons.wikimedia.org/wiki/File:Henry_VI,_Part_2,_Act_4,_Scene_6_(97721374).jpg",
-      "artist": "John Gilbert",
-      "license": "Public domain",
-      "caption": "1881 drawing by John Gilbert of Cade sitting on London Stone in a performance of Henry VI"
-     }
-    },
-    {
-     "text": "As a result of the skirmish with Iden, the mortally wounded Cade died before reaching London for trial. The Jack Cade Rebellion has been perceived as a reflection of the social, political, and economic issues of the time period and as a precursor to the Wars of the Roses, which saw the decline of the Lancaster dynasty and the rise of the House of York.",
-     "image": null
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 81
-  },
-  {
-   "id": "55181581",
-   "title": "Boxford Roman mosaic",
-   "description": "Roman mosaic in Berkshire, England",
+   "id": "62124328",
+   "title": "Havering hoard",
+   "description": "",
    "topic": "archaeology",
    "topicLabel": "Archaeology",
-   "url": "https://en.wikipedia.org/wiki/Boxford_Roman_mosaic",
+   "url": "https://en.wikipedia.org/wiki/Havering_hoard",
    "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Boxford_roman_mosaic1.jpg/1280px-Boxford_roman_mosaic1.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Havering_hoard1.jpg/1280px-Havering_hoard1.jpg",
     "width": 1280,
-    "height": 668,
-    "page": "https://commons.wikimedia.org/wiki/File:Boxford_roman_mosaic1.jpg",
-    "artist": "12dstring",
+    "height": 1129,
+    "page": "https://commons.wikimedia.org/wiki/File:Havering_hoard1.jpg",
+    "artist": "Udimu",
     "license": "CC BY-SA 4.0"
    },
    "cards": [
     {
-     "text": "Boxford Roman mosaic is a mosaic at Boxford, West Berkshire, England, discovered during an archaeological dig in August 2017. It dates from the Roman period. The 4th century (AD) mosaic is over 6 metres (20 ft) long. Its central panel is thought to show Bellerophon, at the court of either Iobates or Proteus, battling Chimera.",
+     "text": "The Havering hoard is a hoard of 453 late Bronze Age (900 to 800 BC) artefacts found at a site overlooking the River Thames in Rainham, London, in 2018. It is the largest bronze-age hoard to be found in London and the third-largest in the United Kingdom. The discovery was made during an archaeological investigation of the site prior to its use for gravel extraction.",
      "image": null
     },
     {
-     "text": "Anthony Beeson, an expert on Roman mosaics, said it is \"without question the most exciting mosaic discovery made in Britain in the last 50 years and must take a premier place amongst those Romano-British works of art that have come down to modern Britons.\"",
+     "text": "The finds included weapons, tools and ingots, but only a small quantity of jewellery. It was unusual in being buried in four separate locations; most bronze-age hoards previously excavated have been concentrated in a single location. Some of the items are from continental Europe, demonstrating links with that region.",
      "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Volunteers_excavating_the_Boxford_Roman_mosaic_2017.jpg/1280px-Volunteers_excavating_the_Boxford_Roman_mosaic_2017.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Havering_hoard_3.jpg/1280px-Havering_hoard_3.jpg",
       "width": 1280,
       "height": 1707,
-      "page": "https://commons.wikimedia.org/wiki/File:Volunteers_excavating_the_Boxford_Roman_mosaic_2017.jpg",
-      "artist": "Dannicus Cotswold",
+      "page": "https://commons.wikimedia.org/wiki/File:Havering_hoard_3.jpg",
+      "artist": "Udimu",
       "license": "CC BY-SA 4.0",
-      "caption": "The mosaic during excavation in 2017"
+      "caption": "Havering bronze-age hoard 3"
      }
+    },
+    {
+     "text": "Several proposals have been put forward for the origin of the hoard, which include a collection of goods for recycling, an attempt by a single individual to control the bronze trade in the area or the large-scale abandonment of bronze goods at the start of the Iron Age. The artefacts are currently on exhibition at the Museum of London Docklands, after which they will be on display at the Havering Museum in Romford.",
+     "image": null
     }
    ],
    "truncated": false,
-   "readSeconds": 34
+   "readSeconds": 57
   },
   {
-   "id": "51291117",
-   "title": "Cornwallis Crescent, Bristol",
-   "description": "Crescent of Georgian townhouses in Bristol, England",
+   "id": "29570543",
+   "title": "Bristol Coalfield",
+   "description": "Coalfield in west England",
    "topic": "bristol",
    "topicLabel": "Bristol",
-   "url": "https://en.wikipedia.org/wiki/Cornwallis_Crescent,_Bristol",
+   "url": "https://en.wikipedia.org/wiki/Bristol_Coalfield",
    "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/2-9_Cornwallis_Crescent%2C_Clifton%2C_Bristol%2C_April_2019.jpg/1280px-2-9_Cornwallis_Crescent%2C_Clifton%2C_Bristol%2C_April_2019.jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/79/British.coalfields.19th.century.jpg",
     "width": 1280,
-    "height": 960,
-    "page": "https://commons.wikimedia.org/wiki/File:2-9_Cornwallis_Crescent,_Clifton,_Bristol,_April_2019.jpg",
-    "artist": "No Swan So Fine",
-    "license": "CC BY-SA 4.0"
+    "height": 2373,
+    "page": "https://commons.wikimedia.org/wiki/File:British.coalfields.19th.century.jpg",
+    "artist": "myself",
+    "license": "CC BY-SA 3.0"
    },
    "cards": [
     {
-     "text": "Cornwallis Crescent is a late 18th-century crescent of Georgian town houses, located between York Gardens and Cornwallis Avenue in the Clifton area of Bristol, England. The postcode is within the Hotwells and Harbourside ward and electoral division, which is in the constituency of Bristol West.",
+     "text": "The Bristol Coalfield is a geologically complex coalfield in the west of England. Comprising the coal-bearing rocks arranged around the Coalpit Heath Syncline and Kingsdown Anticline, it extends beneath the eastern parts of the city of Bristol and northwards through southern Gloucestershire. The coalfield is sometimes referred to together with the Somerset Coalfield, which lies to its south, as the Bristol and Somerset Coalfield.",
      "image": null
     },
     {
-     "text": "The crescent, with private communal gardens, is located within the Clifton conservation area which has listed buildings and mid Georgian style which are constructed in brick with a limestone ashlar front and the rear of render over brick with limestone dressings. It has a slate mansard half-hipped roof. Each three-storey house has an attic and basement which has a double-depth plan.",
+     "text": "There are also two outlying coal-mining areas, the Severn Coalfield and the Nailsea Basin which are described below. Several coal seams are named in the sequence in the Bristol Coalfield. The seams are listed stratigraphically with the uppermost (youngest) at the head of the list and the lowermost (oldest) at the foot. Not all seams are named, nor are all seams present at any one location.",
      "image": null
+    },
+    {
+     "text": "Upper Coal Measures Pensford No 1 Pensford No 2 Pensford No 3 Bromley No 4 Bromley No 5 Rock Vein of Brislington Salridge Mangotsfield (?Salridge) Stinking Corston Cock (?=Millgrit & Rag) Coke Chick (?=Buff) Hen (?=Parrot) Coking Lower and Middle Coal Measures New Smith's (?Yate Little, Warmley) ?Yate Hard Lower Five Kingswood & Bedminster Great Giller Inn Kingswood Little Soundwell Hard Venture Ashton Great Ashton Little",
+     "image": null
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 55
+  },
+  {
+   "id": "27105301",
+   "title": "First Universal Races Congress",
+   "description": "1911 international anti-racist conference in UK",
+   "topic": "london",
+   "topicLabel": "London",
+   "url": "https://en.wikipedia.org/wiki/First_Universal_Races_Congress",
+   "cover": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Universal_Races_Congress_seated_outside_the_entrance_to_the_Imperial_Institute%2C_London%2C_1911.jpg",
+    "width": 1280,
+    "height": 1044,
+    "page": "https://commons.wikimedia.org/wiki/File:Universal_Races_Congress_seated_outside_the_entrance_to_the_Imperial_Institute,_London,_1911.jpg",
+    "artist": "Unknown authorUnknown author",
+    "license": "Public domain"
+   },
+   "cards": [
+    {
+     "text": "The First Universal Races Congress met in 1911 for four days at the University of London as an early effort at anti-racism. Speakers from a number of countries discussed race relations and how to improve them. The congress, with 2,100 attendees, was organised by prominent humanists of that era; it was conceived of a result of comments in 1906 by Felix Adler and primarily executed by Gustav Spiller, a leader in the British Ethical Union (now Humanists UK).",
+     "image": null
+    },
+    {
+     "text": "Philip Stanhope was president of the congress, and William Pember Reeves chaired its executive committee.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/3/35/Principal_delegates_at_the_first_Universal_Races_Congress%2C_1911.png",
+      "width": 1280,
+      "height": 720,
+      "page": "https://commons.wikimedia.org/wiki/File:Principal_delegates_at_the_first_Universal_Races_Congress,_1911.png",
+      "artist": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "caption": "Principal delegates at the first Universal Races Congress, 1911"
+     }
     }
    ],
    "truncated": false,
    "readSeconds": 32
   },
   {
-   "id": "82107113",
-   "title": "Chinese super embassy project",
-   "description": "Relocation project in London, England",
-   "topic": "london",
-   "topicLabel": "London",
-   "url": "https://en.wikipedia.org/wiki/Chinese_super_embassy_project",
+   "id": "49946",
+   "title": "Gododdin",
+   "description": "Sub-Roman kingdom of Northern Britain",
+   "topic": "medieval-england",
+   "topicLabel": "Medieval England",
+   "url": "https://en.wikipedia.org/wiki/Gododdin",
    "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/The_Royal_Mint%2C_London_%28378803870%29.jpg/1280px-The_Royal_Mint%2C_London_%28378803870%29.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Yr.Hen.Ogledd.550.650.Koch.jpg/1280px-Yr.Hen.Ogledd.550.650.Koch.jpg",
     "width": 1280,
-    "height": 783,
-    "page": "https://commons.wikimedia.org/wiki/File:The_Royal_Mint,_London_(378803870).jpg",
-    "artist": "Steve Cadman from London, U.K.",
-    "license": "CC BY-SA 2.0"
+    "height": 1531,
+    "page": "https://commons.wikimedia.org/wiki/File:Yr.Hen.Ogledd.550.650.Koch.jpg",
+    "artist": "myself",
+    "license": "CC BY-SA 3.0"
    },
    "cards": [
     {
-     "text": "The \"super embassy\" project refers to the overall project of the Ministry of Foreign Affairs of China to relocate its embassy in the United Kingdom from its current location in Portland Place, London, to the former site of the Royal Mint on the north bank of the River Thames, adjacent to the Tower of London, and to carry out large-scale expansion and renovation.",
+     "text": "The Gododdin (Welsh pronunciation: [ɡɔˈdɔðɪn]) were a Brittonic people of north-eastern Britannia, the area known as the Hen Ogledd or Old North (modern south-east Scotland and north-east England), in the sub-Roman period. Descendants of the Votadini, they are best known as the subject of the 6th-century Welsh poem Y Gododdin, which memorialises the Battle of Catraeth and is attributed to Aneirin.",
      "image": null
     },
     {
-     "text": "The project was launched in 2018. The Ministry of Foreign Affairs of China purchased a plot of land of about 5 acres for about £255 million and planned to build a comprehensive diplomatic facility with a total floor area of about 57,000 square meters. After completion, the embassy is expected to become the largest diplomatic institution of China in Europe, and also the largest foreign embassy and consulate in the United Kingdom.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Building_of_Chinese_Embassy_in_the_Portland_Place_in_London%2C_June_2013_%282%29.jpg/1280px-Building_of_Chinese_Embassy_in_the_Portland_Place_in_London%2C_June_2013_%282%29.jpg",
-      "width": 1280,
-      "height": 853,
-      "page": "https://commons.wikimedia.org/wiki/File:Building_of_Chinese_Embassy_in_the_Portland_Place_in_London,_June_2013_(2).jpg",
-      "artist": "Chmee2",
-      "license": "CC BY-SA 3.0",
-      "caption": "Building of Chinese Embassy in the Portland Place in London, June 2013"
-     }
-    },
-    {
-     "text": "Since the plan was made public, its location and design have been controversial. As the base is close to the City of London and has underground fiber optic communication facilities carrying sensitive information, British and American intelligence agencies and some politicians have expressed concern about potential espionage activities and data security risks.",
-     "image": null
-    },
-    {
-     "text": "In addition, some space uses were obscured in the planning documents submitted for review, which aroused concern among human rights groups and some Hong Kong communities who have moved to the UK, who believed that the site could be used for cross-border repression or secret detention of dissidents.",
-     "image": null
-    },
-    {
-     "text": "Although the application was rejected by the Tower Hamlets London Borough Council in 2022 on the grounds of public safety and privacy concerns, the British government subsequently regained the approval authority and officially approved the project on 20 January 2026 after completing multiple rounds of diplomatic and security assessments. This decision is generally interpreted as a pragmatic choice made by the UK between national security considerations and maintaining and improving Sino-British economic and trade relations.",
+     "text": "The name Gododdin is the Modern Welsh form, but the name appeared in Old Welsh as Guotodin and derived from the tribal name Votadini recorded in Classical sources, such as in Greek texts from the Roman period.",
      "image": null
     }
    ],
    "truncated": false,
-   "readSeconds": 89
+   "readSeconds": 30
   },
   {
-   "id": "23994976",
-   "title": "William Ogilvie of Pittensear",
-   "description": "Scottish classicist, numismatist and author on land reform",
-   "topic": "scotland",
-   "topicLabel": "Scotland",
-   "url": "https://en.wikipedia.org/wiki/William_Ogilvie_of_Pittensear",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/e7/William_Ogilvie_of_Pittensear.pdf/page1-960px-William_Ogilvie_of_Pittensear.pdf.jpg",
-    "width": 1280,
-    "height": 1706,
-    "page": "https://en.wikipedia.org/wiki/File:William_Ogilvie_of_Pittensear.pdf",
-    "artist": "Kegan Paul, Trench, Trübner & Co. (Life time: 1819 (the year of the artist's sub",
-    "license": "PD-US"
-   },
-   "cards": [
-    {
-     "text": "William Ogilvie of Pittensear FRSE FSA (Scot) (1736–14 February 1819), known as the Rebel Professor and described by his biographer as the \"Euclid of Land law Reform\", was a Scottish classicist, numismatist and author of an influential historic land reform treatise. Published in London in 1781, An Essay on the Right of Property in Land was issued anonymously, necessarily it seems in a revolutionary age.",
-     "image": null
-    },
-    {
-     "text": "As with John Locke, John Stuart Mill, Thomas Paine, Adam Smith and others—Ogilvie is seen as a leading proto-Georgist thinker. His masterwork was republished in 1838, then in 1891 (reprinted 1970) as the heart and subject of a much larger new work titled Birthright in Land, and in more recent years has been republished twice in modern, further expanded editions, using that same title.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/4/48/Frontispiece%2C_William_Ogilvie%27s_%28published_anonymously%29_%281782%29_An_Essay_on_the_Right_of_Property_in_Land%2C_%26c.jpg",
-      "width": 1280,
-      "height": 1973,
-      "page": "https://commons.wikimedia.org/wiki/File:Frontispiece,_William_Ogilvie%27s_(published_anonymously)_(1782)_An_Essay_on_the_Right_of_Property_in_Land,_%26c.jpg",
-      "artist": "William Ogilvie (Life time: 1819)",
-      "license": "Public domain",
-      "caption": ""
-     }
-    },
-    {
-     "text": "Ogilvie is cited as an influence by reformers internationally.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Frontispiece_to_Birthright_in_Land.jpg/1280px-Frontispiece_to_Birthright_in_Land.jpg",
-      "width": 1280,
-      "height": 2049,
-      "page": "https://commons.wikimedia.org/wiki/File:Frontispiece_to_Birthright_in_Land.jpg",
-      "artist": "Kegan Paul, Trench, Trübner & Co. (Life time: n/a)",
-      "license": "Public domain",
-      "caption": ""
-     }
-    },
-    {
-     "text": "The principal authority and main published source of information on William Ogilvie and his life is his 19th-century biographer DC MacDonald, who says:The facts known about Ogilvie's life are exceedingly scanty, and would of themselves be of little importance; but when considered along with the conception we form of the man as displayed on every page of his book, the smallest scrap of authentic information will in these days be of some interest, not only to \"men of enlarged and inquisitive minds\", but also to readers in general.",
-     "image": null
-    },
-    {
-     "text": "It is in the book, however, and in the book alone, that we meet face to face with the author. Ogilvie instilled his soul into it, and he left us evidence that it was the chief aim of his life. We, therefore, should as soon think of separating the man Isaiah from the Book of Isaiah, as we should of separating the man Ogilvie from the book of Ogilvie.",
-     "image": null
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 89
-  },
-  {
-   "id": "5133532",
-   "title": "Black Bull of Norroway",
-   "description": "Scottish fairy tale",
-   "topic": "folklore",
-   "topicLabel": "Folklore",
-   "url": "https://en.wikipedia.org/wiki/Black_Bull_of_Norroway",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Page_20_illustration_in_More_English_Fairy_Tales.png/1280px-Page_20_illustration_in_More_English_Fairy_Tales.png",
-    "width": 1280,
-    "height": 994,
-    "page": "https://commons.wikimedia.org/wiki/File:Page_20_illustration_in_More_English_Fairy_Tales.png",
-    "artist": "John D. Batten",
-    "license": "Public domain"
-   },
-   "cards": [
-    {
-     "text": "\"The Black Bull of Norroway\" is a fairy tale from Scotland. A version titled \"The Black Bull of Norroway\" in the 1870 edition of Popular Rhymes of Scotland was reprinted in an Anglicised version by Joseph Jacobs in his 1894 book More English Fairy Tales.",
-     "image": null
-    },
-    {
-     "text": "It was included within The Blue Fairy Book by Andrew Lang, English Fairy Tales by Flora Annie Steel, Scottish Folk Tales by Ruth Manning-Sanders, and A Book Of British Fairytales by Alan Garner. J. R. R. Tolkien cited it in the essay \"On Fairy-Stories\" as the example of a \"eucatastrophe\".",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Page_facing_24_illustration_in_More_English_Fairy_Tales.png/1280px-Page_facing_24_illustration_in_More_English_Fairy_Tales.png",
-      "width": 1280,
-      "height": 1683,
-      "page": "https://commons.wikimedia.org/wiki/File:Page_facing_24_illustration_in_More_English_Fairy_Tales.png",
-      "artist": "John D. Batten",
-      "license": "Public domain",
-      "caption": "Illustration from More English Fairy Tales, by John D. Batten[2]"
-     }
-    },
-    {
-     "text": "It is Aarne–Thompson–Uther type 425A, \"The Animal (Monster) as Bridegroom\". Others of this type include, The Brown Bear of Norway, The Daughter of the Skies, East of the Sun and West of the Moon, The Enchanted Pig, The Tale of the Hoodie, Master Semolina, The Sprig of Rosemary, The Enchanted Snake, and White-Bear-King-Valemon.",
-     "image": null
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 47
-  },
-  {
-   "id": "39521961",
-   "title": "Christianisation of Scotland",
-   "description": "Conversion of country to Christianity",
+   "id": "39964522",
+   "title": "Education in Medieval Scotland",
+   "description": "",
    "topic": "medieval-scotland",
    "topicLabel": "Medieval Scotland",
-   "url": "https://en.wikipedia.org/wiki/Christianisation_of_Scotland",
+   "url": "https://en.wikipedia.org/wiki/Education_in_Medieval_Scotland",
    "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/KellsFol032vChristEnthroned.jpg/1280px-KellsFol032vChristEnthroned.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Tower_of_St._Salvator%27s_College%2C_St._Andrews_Fife.jpg/1280px-Tower_of_St._Salvator%27s_College%2C_St._Andrews_Fife.jpg",
     "width": 1280,
-    "height": 1668,
-    "page": "https://commons.wikimedia.org/wiki/File:KellsFol032vChristEnthroned.jpg",
-    "artist": "Unattributed",
-    "license": "Public domain"
+    "height": 1707,
+    "page": "https://commons.wikimedia.org/wiki/File:Tower_of_St._Salvator%27s_College,_St._Andrews_Fife.jpg",
+    "artist": "Kim Traynor",
+    "license": "CC BY-SA 3.0"
    },
    "cards": [
     {
-     "text": "The Christianisation of Scotland was the process by which Christianity spread in what is now Scotland, which took place principally between the fifth and tenth centuries. Christianity was probably introduced to what is now Lowland Scotland by Roman soldiers stationed in the north of the province of Britannia.",
+     "text": "Education in Medieval Scotland includes all forms of education within the modern borders of Scotland, between the departure of the Romans from Britain in the fifth century, until the establishment of the Renaissance late fifteenth century and early sixteenth century. Few sources on Scottish education survived the Medieval era. In the early Middle Ages, Scotland was an oral society, with verbal rather than literary education.",
      "image": null
     },
     {
-     "text": "After the collapse of Roman authority in 410 AD, Christianity is presumed to have survived among the British enclaves in the south of what is now Scotland, but retreated as the pagan Anglo-Saxons advanced. Traditional narratives depict Scotland as largely converted by Irish missions associated with figures such as St. Columba, from the fifth to the seventh centuries, but many of these figures were later constructs or founded monasteries and collegiate churches in areas to which Christianity had already spread.",
+     "text": "Though there are indications of a Gaelic education system similar to that of Ireland, few details are known. The establishment of Christianity from the sixth century brought Latin to Scotland as a scholarly and written language. Monasteries served as major repositories of knowledge and education, often running schools.",
      "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/6/69/Gundestrup_antlered_figure.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/John_Mair.jpg/1280px-John_Mair.jpg",
       "width": 1280,
-      "height": 931,
-      "page": "https://commons.wikimedia.org/wiki/File:Gundestrup_antlered_figure.jpg",
-      "artist": "derivative work: Fuzzypeg★ Detail_of_antlered_figure_on_the_Gundestrup_Cauldron.",
-      "license": "CC BY-SA 3.0",
-      "caption": "The \"Cernunnos\" type antlered figure on the Gundestrup Cauldron found in Denmark"
-     }
-    },
-    {
-     "text": "Scholars have identified a distinctive form of Celtic Christianity, in which abbots were more significant than bishops, attitudes to clerical celibacy were more relaxed, and there were significant differences in practice with Roman Christianity, particularly the form of tonsure and the method of calculating Easter, although most of these issues had been resolved by the mid-seventh century.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Early_Medieval_Scotland_areas.png",
-      "width": 1280,
-      "height": 1810,
-      "page": "https://commons.wikimedia.org/wiki/File:Early_Medieval_Scotland_areas.png",
-      "artist": "Users Angusmclellan, Angusmclellan, Angusmclellan on en.wikipedia",
+      "height": 847,
+      "page": "https://commons.wikimedia.org/wiki/File:John_Mair.jpg",
+      "artist": "Unknown authorUnknown author",
       "license": "Public domain",
-      "caption": "Major political centres in early Medieval Scotland"
+      "caption": "John Mair, one of the most successful products of the Medieval Scottish educational system"
      }
     },
     {
-     "text": "After the reconversion of Scandinavian Scotland in the tenth century, Christianity under papal authority was the dominant religion of the kingdom. The process of Christianisation was also significant in the development of Scottish national identity, the Hiberno-Scottish mission to Continental Europe, the development of Insular art, and the introduction of Latin and formal education.",
-     "image": null
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 74
-  },
-  {
-   "id": "538449",
-   "title": "Battle of Hatfield Chase",
-   "description": "Battle between the kingdoms of Northumbria, Gwynedd and Mercia (633 AD)",
-   "topic": "medieval-england",
-   "topicLabel": "Medieval England",
-   "url": "https://en.wikipedia.org/wiki/Battle_of_Hatfield_Chase",
-   "cover": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/3/32/Death_of_Edwin_of_Northumbria_at_Hatfield_-_F._H._Townsend.jpg",
-    "width": 1280,
-    "height": 1272,
-    "page": "https://commons.wikimedia.org/wiki/File:Death_of_Edwin_of_Northumbria_at_Hatfield_-_F._H._Townsend.jpg",
-    "artist": "F. H. Townsend",
-    "license": "Public domain"
-   },
-   "cards": [
+     "text": "In the High Middle Ages, new sources of education arose, such as song and grammar schools designed to train priests with emphases on music and Latin grammar, respectively. The number and size of these schools expanded rapidly after the 1380s. By the end of the Middle Ages, all the main burghs and some small towns had grammar schools.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Henry_Wardlaw.jpg",
+      "width": 1280,
+      "height": 1903,
+      "page": "https://commons.wikimedia.org/wiki/File:Henry_Wardlaw.jpg",
+      "artist": "Calgacus",
+      "license": "CC BY 3.0",
+      "caption": "Bust of Bishop Henry Wardlaw, founder of St. Andrews University"
+     }
+    },
     {
-     "text": "The Battle of Hatfield Chase (Old English: Hæðfeld; Old Welsh: Meigen) was fought on 12 October 633 It pitted the Northumbrians against an alliance of Gwynedd and Mercia. The Northumbrians were led by Edwin and the Gwynedd-Mercian alliance was led by Cadwallon ap Cadfan and Penda. The site of the battle was a marshy area about 8 miles (13 km) northeast of Doncaster on the south bank of the River Don, though this location has been disputed.",
+     "text": "Educational provision was probably much weaker in rural areas, but there were petty or reading schools in rural areas, providing an elementary education. There was also the development of private tuition in the families of lords and wealthy burghers that sometimes developed into \"household schools\". Girls of noble families were taught in nunneries and by the end of the fifteenth century Edinburgh also had schools for girls.",
      "image": null
     },
     {
-     "text": "It was a decisive victory for Gwynedd and the Mercians: Edwin was killed and his army defeated, leading to the temporary collapse of Northumbria.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Saint_King_Edwin_of_Northumbria.jpg/1280px-Saint_King_Edwin_of_Northumbria.jpg",
-      "width": 1280,
-      "height": 1667,
-      "page": "https://commons.wikimedia.org/wiki/File:Saint_King_Edwin_of_Northumbria.jpg",
-      "artist": "DaveWebster14",
-      "license": "CC BY 2.0",
-      "caption": "Depiction of Edwin at St Mary, Sledmere, Yorkshire."
-     }
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 34
-  },
-  {
-   "id": "23108102",
-   "title": "Gristhorpe Man",
-   "description": "Bronze-age burial in Yorkshire, England",
-   "topic": "archaeology",
-   "topicLabel": "Archaeology",
-   "url": "https://en.wikipedia.org/wiki/Gristhorpe_Man",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Gristhorpe_Man_-_2.jpg/1280px-Gristhorpe_Man_-_2.jpg",
-    "width": 1280,
-    "height": 853,
-    "page": "https://commons.wikimedia.org/wiki/File:Gristhorpe_Man_-_2.jpg",
-    "artist": "Emőke Dénes",
-    "license": "CC BY-SA 4.0"
-   },
-   "cards": [
-    {
-     "text": "The remains of Gristhorpe Man (died c. 2000 BC) were found buried in a coffin in Gristhorpe, North Yorkshire, England. They have been identified as a Bronze Age warrior chieftain. A few other examples of burial in a scooped-out oak tree have been found in Scotland and East Anglia, but it was an unusual method of inhumation in the United Kingdom and the remains found near Scarborough, are the best preserved.",
-     "image": null
-    },
-    {
-     "text": "The remains were discovered in 1834 in a burial mound near Gristhorpe and excavated under the auspices of the Scarborough Philosophical Society. The Bronze Age remains were originally donated to the Rotunda Museum in Scarborough and a report of the excavation was published in the same year by the precocious 17-year-old William Williamson, the son of the Museum curator. They were taken to Bradford in 2005 for a new evaluation directed by Drs.",
-     "image": null
-    },
-    {
-     "text": "Nigel Melton and Janet Montgomery, while the museum was being refurbished.",
+     "text": "There is documentary evidence for about 100 schools of these different kinds before the Reformation. The Education Act 1496 decreed that all sons of barons and freeholders of substance should attend grammar schools to learn \"perfyct Latyne\". All this resulted in an increase in literacy, with perhaps 60 per cent of the nobility being literate by the end of the period.",
      "image": null
     }
    ],
-   "truncated": false,
-   "readSeconds": 44
+   "truncated": true,
+   "readSeconds": 90
   },
   {
-   "id": "57256570",
-   "title": "Mary le Port Street, Bristol",
-   "description": "Former street in Bristol, England",
-   "topic": "bristol",
-   "topicLabel": "Bristol",
-   "url": "https://en.wikipedia.org/wiki/Mary_le_Port_Street,_Bristol",
-   "cover": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/2/25/St_Mary_le_Port_Church%2C_Bristol%2C_BRO_Picbox-3-Blitz-4a%2C_1250x1250.jpg",
-    "width": 1280,
-    "height": 1660,
-    "page": "https://commons.wikimedia.org/wiki/File:St_Mary_le_Port_Church,_Bristol,_BRO_Picbox-3-Blitz-4a,_1250x1250.jpg",
-    "artist": "Unknown, postmarked June 1940, Image from the collections of Bristol Record Offi",
-    "license": "Public domain"
-   },
-   "cards": [
-    {
-     "text": "Mary le Port Street (also known as St Mary le Port Street, Maryleport Street or Maryport Street) was an important thoroughfare from an early stage in the development of the settlement of Bristol, England, linking the area around St Peter's Church and, later, Bristol Castle with the Saxon core of the town to the west at High Street, Wine Street, Corn Street and Broad Street.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Location_map_United_Kingdom_Bristol_Central1.png/1280px-Location_map_United_Kingdom_Bristol_Central1.png",
-      "width": 1280,
-      "height": 1142,
-      "page": "https://commons.wikimedia.org/wiki/File:Location_map_United_Kingdom_Bristol_Central1.png",
-      "artist": "OpenStreetMap",
-      "license": "CC BY-SA 3.0",
-      "caption": ""
-     }
-    },
-    {
-     "text": "It was heavily damaged by aerial bombing in 1940, and was relegated to an unnamed service road and footway in post-war reconstruction of the area. Recent versions of the Bristol Local Plan have sought to re-instate this street and some of the surrounding historic street layout, to improve the link between the shopping area of Broadmead and the St Nicholas Market area.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Maryleport_Street_1889.jpg/1280px-Maryleport_Street_1889.jpg",
-      "width": 1280,
-      "height": 1986,
-      "page": "https://commons.wikimedia.org/wiki/File:Maryleport_Street_1889.jpg",
-      "artist": "Samuel Loxton (artist)",
-      "license": "Public domain",
-      "caption": "Mery le Port Street, 1889"
-     }
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 45
-  },
-  {
-   "id": "932268",
-   "title": "Franco-British Exhibition",
-   "description": "Exhibition (World's Fair) held in London",
-   "topic": "london",
-   "topicLabel": "London",
-   "url": "https://en.wikipedia.org/wiki/Franco-British_Exhibition",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Franco-British_Exhibition.jpg/1280px-Franco-British_Exhibition.jpg",
-    "width": 1280,
-    "height": 747,
-    "page": "https://commons.wikimedia.org/wiki/File:Franco-British_Exhibition.jpg",
-    "artist": "Unknown",
-    "license": "Public domain"
-   },
-   "cards": [
-    {
-     "text": "The Franco-British Exhibition was a large public fair held in London between 14 May and 31 October 1908. It was the first in the series of the White City Exhibitions. The exhibition attracted 8 million visitors and celebrated the Entente Cordiale signed in 1904 by the United Kingdom and France. The chief architect of the buildings was John Belcher.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/4/41/Franco-British_Exhibition_1908_souvenir_stamp.JPG",
-      "width": 1280,
-      "height": 814,
-      "page": "https://commons.wikimedia.org/wiki/File:Franco-British_Exhibition_1908_souvenir_stamp.JPG",
-      "artist": "Franco-British Exhibition (1908)",
-      "license": "Public domain",
-      "caption": "Franco–British Exhibition 1908 souvenir stamp"
-     }
-    },
-    {
-     "text": "The Exhibition was held in an area of west London near Shepherd's Bush which is now called White City: the area acquired its name from the exhibition buildings which were all painted white. The 1908 Summer Olympics fencing events were held in the district alongside the festivities.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/e/e5/In_Elite_Gardens%2C_Franco-British_Exhibition.jpg",
-      "width": 1280,
-      "height": 799,
-      "page": "https://commons.wikimedia.org/wiki/File:In_Elite_Gardens,_Franco-British_Exhibition.jpg",
-      "artist": "Unknown photographer",
-      "license": "Public domain",
-      "caption": "In Elite Gardens"
-     }
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 40
-  },
-  {
-   "id": "12102228",
-   "title": "Hercules Ross",
-   "description": "Scottish merchant (1745–1816)",
+   "id": "1799819",
+   "title": "Lord Warden of the Marches",
+   "description": "English military post",
    "topic": "scotland",
    "topicLabel": "Scotland",
-   "url": "https://en.wikipedia.org/wiki/Hercules_Ross",
+   "url": "https://en.wikipedia.org/wiki/Lord_Warden_of_the_Marches",
    "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/MA%281829%29_p.344_-_Rossie_Castle_-_John_Preston_Neale.jpg/1280px-MA%281829%29_p.344_-_Rossie_Castle_-_John_Preston_Neale.jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Anglo-Scottish_Marches_v1.png",
     "width": 1280,
-    "height": 851,
-    "page": "https://commons.wikimedia.org/wiki/File:MA(1829)_p.344_-_Rossie_Castle_-_John_Preston_Neale.jpg",
-    "artist": "Thomas Hosmer Shepherd",
-    "license": "Public domain"
-   },
-   "cards": [
-    {
-     "text": "Hercules Ross (1745 – 25 December 1816) was a Scottish merchant, who made a fortune in Jamaica, became an intimate friend of Horatio Nelson and figured prominently, if briefly, in the campaign for the abolition of the slave trade. Fiona Scharlau characterises Ross as 'a supreme example of the poor boy who worked hard in a foreign country, creating a life of opportunities that lead to fulfillment of the rags-to-riches dream of the sojourner.'",
-     "image": null
-    },
-    {
-     "text": "He ended his days at Rossie Castle, a large house which he had built on land acquired by him in Forfarshire.",
-     "image": null
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 29
-  },
-  {
-   "id": "33064864",
-   "title": "Abingdon Sword",
-   "description": "Late Anglo-Saxon iron sword and hilt",
-   "topic": "medieval-england",
-   "topicLabel": "Medieval England",
-   "url": "https://en.wikipedia.org/wiki/Abingdon_Sword",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Abingdon_Sword_2014.JPG/1280px-Abingdon_Sword_2014.JPG",
-    "width": 1280,
-    "height": 2447,
-    "page": "https://commons.wikimedia.org/wiki/File:Abingdon_Sword_2014.JPG",
-    "artist": "Geni",
-    "license": "Public domain"
-   },
-   "cards": [
-    {
-     "text": "The Abingdon Sword is a late Anglo-Saxon iron sword and hilt believed to be from the late 9th or early 10th century; only the first few inches of the blade remain attached to the hilt. The sword was found in 1874 at Bog Mill (possibly Buggs Mill, on the River Ock), near the town of Abingdon on the River Thames in Berkshire (now Oxfordshire) in England.",
-     "image": null
-    },
-    {
-     "text": "It is held in the collection of the Ashmolean Museum in Oxford, north of Abingdon. The Abingdon Sword has silver mounts inlaid with niello in the Trewhiddle style. The sword's guard has interlaced animal motifs. Ornamentation includes symbols of the Evangelists. The pommel of the sword has two animal heads for decoration.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/7/79/Reproduction_of_the_Abingdon_Sword_at_Abingdon_Museum.jpg",
-      "width": 1280,
-      "height": 6661,
-      "page": "https://commons.wikimedia.org/wiki/File:Reproduction_of_the_Abingdon_Sword_at_Abingdon_Museum.jpg",
-      "artist": "Jonathan Bowen",
-      "license": "CC BY-SA 3.0",
-      "caption": "Reproduction of the Abingdon Sword on display at Abingdon County Hall Museum.[1]"
-     }
-    },
-    {
-     "text": "A reproduction of the Abingdon Sword has been on display at Abingdon County Hall Museum since it reopened in 2012. The style of the guards and pommel also suggest the sword dates from the late ninth to tenth century.",
-     "image": null
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 49
-  },
-  {
-   "id": "78895637",
-   "title": "Bolton Percy hoard",
-   "description": "9th-century coin hoard",
-   "topic": "archaeology",
-   "topicLabel": "Archaeology",
-   "url": "https://en.wikipedia.org/wiki/Bolton_Percy_hoard",
-   "cover": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/b/be/Bolton_Percy_hoard_-_York_Museums_Trust.jpg",
-    "width": 1280,
-    "height": 850,
-    "page": "https://commons.wikimedia.org/wiki/File:Bolton_Percy_hoard_-_York_Museums_Trust.jpg",
-    "artist": "York Museums Trust",
+    "height": 1236,
+    "page": "https://commons.wikimedia.org/wiki/File:Anglo-Scottish_Marches_v1.png",
+    "artist": "Lategreatanddeadpics",
     "license": "CC BY-SA 4.0"
    },
    "cards": [
     {
-     "text": "The Bolton Percy hoard is a hoard of Northumbrian stycas that were recovered close to the village of Bolton Percy in North Yorkshire, England, on two occasions over a century apart. The discovery of the first parcel of coins took place in 1846; the second discovery by schoolboys in 1967. Hugh Pagan connected the concealment with a date of c. 866 coinciding with the Viking attack on York or its aftermath.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/2/24/Coins_from_the_Bolton_Percy_hoard_-_York_Museums_Trust_YORYM_1976.6.2.jpg",
-      "width": 1280,
-      "height": 1565,
-      "page": "https://commons.wikimedia.org/wiki/File:Coins_from_the_Bolton_Percy_hoard_-_York_Museums_Trust_YORYM_1976.6.2.jpg",
-      "artist": "York Museums Trust",
-      "license": "CC BY-SA 4.0",
-      "caption": "Coins from the hoard (York Museums Trust)"
-     }
-    },
-    {
-     "text": "Material from the hoard, as well as the vessel, is primarily held in the Yorkshire Museum, but coins from it are also in the collections of the British Museum, Leeds City Museum and Danum Museum.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Wooden_fragments_connected_to_Bolton_Percy_hoard_-_York_Museums_Trust.jpg",
-      "width": 1280,
-      "height": 850,
-      "page": "https://commons.wikimedia.org/wiki/File:Wooden_fragments_connected_to_Bolton_Percy_hoard_-_York_Museums_Trust.jpg",
-      "artist": "York Museums Trust",
-      "license": "CC BY-SA 4.0",
-      "caption": ""
-     }
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 40
-  },
-  {
-   "id": "7047395",
-   "title": "Great Bristol Half Marathon",
-   "description": "Half marathon in Bristol, UK",
-   "topic": "bristol",
-   "topicLabel": "Bristol",
-   "url": "https://en.wikipedia.org/wiki/Great_Bristol_Half_Marathon",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Bristol_Half_Marathon.jpg/1280px-Bristol_Half_Marathon.jpg",
-    "width": 1280,
-    "height": 960,
-    "page": "https://commons.wikimedia.org/wiki/File:Bristol_Half_Marathon.jpg",
-    "artist": "Steve Gregory",
-    "license": "CC BY-SA 2.5"
-   },
-   "cards": [
-    {
-     "text": "The Great Bristol Half Marathon is an annual road running event held on the streets of Bristol, UK. The route is at sea level and starts on Anchor Road outside We The Curious.",
+     "text": "The Lord Warden of the Marches was an office in the governments of Scotland and England. The holders were responsible for the security of the border between the two nations, and often took part in military action. They were also responsible, along with Conservators of the Truce, for administering the special type of border law known as March law.",
      "image": null
     },
     {
-     "text": "Participants make their way toward Hotwells before heading under the Clifton Suspension Bridge and along the Portway toward Sea Mills before returning the same way then navigating around Cumberland Basin then along Spike Island before crossing Prince Street Bridge, circling Queen Square then heading to Castle Park via St Mary Redcliffe and Temple Circus. The final mile and a half take place in the Old City and Bristol City Centre before crossing the finish line back at Anchor Road.",
-     "image": null
-    },
-    {
-     "text": "The runner's village is located at Millennium Square.",
+     "text": "The Marches on both sides of the border were traditionally split into West, Middle, and East, each with their own warden answerable to the Lord Warden-general. The English Western March was based on Carlisle and the Eastern March on Berwick-upon-Tweed. The offices became unnecessary after the union of the crowns of England and Scotland under King James in 1603.",
      "image": null
     }
    ],
@@ -720,52 +224,640 @@
    "readSeconds": 35
   },
   {
-   "id": "34514320",
-   "title": "Patrick Neill (naturalist)",
-   "description": "British botanist (1776–1851)",
-   "topic": "scotland",
-   "topicLabel": "Scotland",
-   "url": "https://en.wikipedia.org/wiki/Patrick_Neill_(naturalist)",
+   "id": "143817",
+   "title": "Vortigern",
+   "description": "5th-century ruler in Sub-Roman Britain",
+   "topic": "folklore",
+   "topicLabel": "Folklore",
+   "url": "https://en.wikipedia.org/wiki/Vortigern",
    "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/The_grave_of_Patrick_Neill%2C_Warriston_Cemetery.jpg/1280px-The_grave_of_Patrick_Neill%2C_Warriston_Cemetery.jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/3/37/Vortigern_and_Rowena.png",
     "width": 1280,
-    "height": 1922,
-    "page": "https://commons.wikimedia.org/wiki/File:The_grave_of_Patrick_Neill,_Warriston_Cemetery.jpg",
-    "artist": "Stephencdickson",
-    "license": "CC BY-SA 4.0"
+    "height": 1898,
+    "page": "https://commons.wikimedia.org/wiki/File:Vortigern_and_Rowena.png",
+    "artist": "William Harvey",
+    "license": "Public domain"
    },
    "cards": [
     {
-     "text": "Patrick Neill (25 October 1776 – 3 September 1851) was a British printer and horticulturalist, known as a naturalist. A founding member, and the first secretary, of both the Wernerian Natural History Society (1808–49) and the Caledonian Horticultural Society (1809–49), he is mainly remembered today for having endowed the Neill Medal of the Royal Society of Edinburgh.",
+     "text": "Vortigern ( or; Old Welsh: Guorthigirn, Guorthegern; Welsh: Gwrtheyrn; Old English: Wyrtgeorn; Old Breton: Gurdiern, Gurthiern; Cornish: Gourdhern; Irish: Foirtchern; Latin: Vortigernus, Vertigernus, Uuertigernus, etc.), also spelt Vortiger, Vortigan, Voertigern and Vortigen, was a 5th-century warlord in Britain, known perhaps as a king of the Britons or at least connoted as such in the writings of Bede. His existence is contested by scholars and information about him is obscure.",
      "image": null
     },
     {
-     "text": "Neill' works include A Tour Through Some of the Islands of Orkney and Shetland (1806), which caused much public debate at the time, due to its descriptions of the economic misery of the islanders. He also authored the Gardening article in the seventh edition of the Encyclopædia Britannica. This article was subsequently expanded and published as a separate book under the title of The Fruit, Flower, and Kitchen Garden, which was popular and ran through several editions.",
+     "text": "He also appears in some manuscripts of De Excidio et Conquestu Britanniae by Gildas, and it is debated whether the name Vortigern was in the authorial version.",
      "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Cannonmills_Cottage_garden_plan.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/8/81/Vortigern-Dragons.jpg",
       "width": 1280,
-      "height": 962,
-      "page": "https://commons.wikimedia.org/wiki/File:Cannonmills_Cottage_garden_plan.jpg",
-      "artist": "Unknown authorUnknown author",
+      "height": 1069,
+      "page": "https://commons.wikimedia.org/wiki/File:Vortigern-Dragons.jpg",
+      "artist": "Master of Edward IV",
       "license": "Public domain",
-      "caption": "View of Canonmills Cottage Garden, near Edinburgh, from Gardener's Magazine, July 1836."
+      "caption": "Illustration in a fifteenth-century manuscript of Geoffrey of Monmouth's Historia Regum Britanniae (c. 1136). Vortigern and Merlin watch two dragons fighting. The red dragon represents the British and the white one the Saxons.[13]"
      }
     },
     {
-     "text": "When the Nor Loch was drained in 1820, Neill was commissioned to plan the scheme of planting of 5 acres of land, which is now West Princes Street Gardens. This included the planting of 77,000 trees and shrubs. The rosaceous genus Neillia is named after Neill.",
+     "text": "Bede associates him with the proud tyrant (\"superbus tyrannus\") said in Gildas to have invited the Saxons (who Bede, but not Gildas, says were led by Hengist and Horsa) to aid him in fighting the Picts and the Scots, whereupon they revolted, killing his son in the process and forming the Kingdom of Kent. It is said that he took refuge in North Wales, and that his grave was in Dyfed or the Llŷn Peninsula.",
+     "image": null
+    },
+    {
+     "text": "Gildas later denigrated the proud tyrant for his misjudgement and also blamed him for the loss of Britain. He is cited at the beginning of the genealogy of the early Kings of Powys.",
+     "image": null
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 61
+  },
+  {
+   "id": "28251726",
+   "title": "Winchester Hoard",
+   "description": "Iron Age gold hoard",
+   "topic": "archaeology",
+   "topicLabel": "Archaeology",
+   "url": "https://en.wikipedia.org/wiki/Winchester_Hoard",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Winchester_Hoard.jpg/1280px-Winchester_Hoard.jpg",
+    "width": 1280,
+    "height": 960,
+    "page": "https://commons.wikimedia.org/wiki/File:Winchester_Hoard.jpg",
+    "artist": "Portable Antiquities Scheme from London, England",
+    "license": "CC BY 2.0"
+   },
+   "cards": [
+    {
+     "text": "The Winchester Hoard is a hoard of Iron Age gold found in a field in the Winchester area of Hampshire, England, in 2000, by a retired florist and amateur metal detectorist, Kevan Halls. It was declared treasure and valued at £350,000—the highest reward granted under the Treasure Act 1996 at that time.",
+     "image": null
+    },
+    {
+     "text": "The hoard consists of two sets of jewellery of a very high purity of gold dating from 75 to 25 BCE. Although, the items pre-date the Roman conquest of Britain in 43 CE, the manufacturing technology was Roman rather than Celtic. The total weight of the items is nearly 1,160 g (41 oz).",
+     "image": null
+    },
+    {
+     "text": "The find was described as \"the most important discovery of Iron Age gold objects\" for fifty years; and the items were probably an \"expensive\", \"diplomatic gift\". The brooches alone were \"the third discovery of its kind from Britain\". The Winchester Hoard is now housed at the British Museum in London.",
+     "image": null
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 44
+  },
+  {
+   "id": "63688810",
+   "title": "HMS Avon (K97)",
+   "description": "River-class frigate of the Royal Navy",
+   "topic": "bristol",
+   "topicLabel": "Bristol",
+   "url": "https://en.wikipedia.org/wiki/HMS_Avon_(K97)",
+   "cover": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/64/HMS_Avon_FL1275.jpg",
+    "width": 1280,
+    "height": 982,
+    "page": "https://commons.wikimedia.org/wiki/File:HMS_Avon_FL1275.jpg",
+    "artist": "Royal Navy official photographer",
+    "license": "Public domain"
+   },
+   "cards": [
+    {
+     "text": "HMS Avon, later renamed NRP Nuno Tristão, was a River-class frigate of the Royal Navy (RN). Avon was built to the RN's specifications as a Group II River-class frigate. She served in the North Atlantic during World War II. As a River-class frigate, Avon was one of 151 frigates launched between 1941 and 1944 for use as anti-submarine convoy escorts, named after rivers in the United Kingdom.",
+     "image": null
+    },
+    {
+     "text": "The ships were designed by naval engineer William Reed, of Smith's Dock Company of South Bank-on-Tees, to have the endurance and anti-submarine capabilities of the Black Swan-class sloops, while being quick and cheap to build in civil dockyards using the machinery (e.g. reciprocating steam engines instead of turbines) and construction techniques pioneered in the building of the Flower-class corvettes.",
+     "image": null
+    },
+    {
+     "text": "Their purpose was to improve on the convoy escort classes in service with the Royal Navy at the time, including the Flower class. In 1944 Avon was deployed in the Indian Ocean, where she rescued the survivors of the torpedoed Norwegian freighter Tarifa which was carrying Australian troops from North Africa back to Australia. In 1945, as part of Task Force 57, she took part in the Battle of Okinawa.",
+     "image": null
+    },
+    {
+     "text": "Postwar, Avon was paid off and placed in the Reserve Fleet, where she stayed until 1949. That year, she was sold to Portugal and renamed NRP Nuno Tristão. The Nuno Tristão was used in several notable events, such as carrying Emperor Haile Selassie of Ethiopia on a state visit from Bayonne to Portugal in July 1959 and supporting fuzileiros in Africa.",
+     "image": null
+    },
+    {
+     "text": "In 1970, after 21 years of service in the Portuguese Navy, the ship was delisted and she was scrapped in Lisbon two years later.",
+     "image": null
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 77
+  },
+  {
+   "id": "5325815",
+   "title": "Baden-Powell House",
+   "description": "Conference centre in South Kensington, London",
+   "topic": "london",
+   "topicLabel": "London",
+   "url": "https://en.wikipedia.org/wiki/Baden-Powell_House",
+   "cover": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Bphouse01.jpg",
+    "width": 1280,
+    "height": 930,
+    "page": "https://commons.wikimedia.org/wiki/File:Bphouse01.jpg",
+    "artist": "Unknown",
+    "license": "CC BY-SA 3.0"
+   },
+   "cards": [
+    {
+     "text": "Queen's Gate House, still commonly known by its previous name of Baden-Powell House, is a conference centre in South Kensington, London. It was built as a tribute to Lord Baden-Powell, the founder of Scouting, and has served as the headquarters for The Scout Association, as a hostel providing modern and affordable lodging for Scouts, Guides, their families and the general public staying in London and as a conference and event venue.",
+     "image": null
+    },
+    {
+     "text": "The building committee, chaired by Sir Harold Gillett, Lord Mayor of London, purchased the site in 1956, and assigned Ralph Tubbs to design the house in the modern architectural style. The foundation stone was laid in 1959 by World Chief Guide Olave, Lady Baden-Powell, and it was opened in 1961 by Queen Elizabeth II.",
      "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Neillia_thibetica01.jpg/1280px-Neillia_thibetica01.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/18/Bphouse02.jpg",
       "width": 1280,
-      "height": 960,
-      "page": "https://commons.wikimedia.org/wiki/File:Neillia_thibetica01.jpg",
-      "artist": "Meneerke bloem",
+      "height": 803,
+      "page": "https://commons.wikimedia.org/wiki/File:Bphouse02.jpg",
+      "artist": "Unknown",
       "license": "CC BY-SA 3.0",
-      "caption": "Neillia thibetica."
+      "caption": "Baden-Powell House, side view"
+     }
+    },
+    {
+     "text": "The largest part of the £400,000 cost was provided by the Scout Movement itself and the building previously included a number of tributes to the founder including hosting a small exhibition about Scouting, and a granite statue of Baden-Powell by Don Potter located outside the building.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Bphouse04.jpg",
+      "width": 1280,
+      "height": 880,
+      "page": "https://commons.wikimedia.org/wiki/File:Bphouse04.jpg",
+      "artist": "Unknown",
+      "license": "CC BY-SA 3.0",
+      "caption": "Baden-Powell House, front view"
+     }
+    },
+    {
+     "text": "Following the impact of the COVID-19 pandemic and a decline in numbers of Scouts using the facility, the Scout Association sold the building to Mander Portman Woodward who run it as an events and conference venue and are converting the hostel rooms into boarding accommodation for students.",
+     "image": null
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 69
+  },
+  {
+   "id": "379799",
+   "title": "Statutes of Mortmain",
+   "description": "1279 and 1290 English statutes",
+   "topic": "medieval-england",
+   "topicLabel": "Medieval England",
+   "url": "https://en.wikipedia.org/wiki/Statutes_of_Mortmain",
+   "cover": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Edward_I_-_Westminster_Abbey_Sedilia.jpg",
+    "width": 1280,
+    "height": 1706,
+    "page": "https://commons.wikimedia.org/wiki/File:Edward_I_-_Westminster_Abbey_Sedilia.jpg",
+    "artist": "Unknown authorUnknown author",
+    "license": "Public domain"
+   },
+   "cards": [
+    {
+     "text": "The Statutes of Mortmain were two enactments, in 1279 (Statutum de Viris Religiosis, 7 Edw. 1) and 1290 (Quia Emptores, 18 Edw. 1), passed in the reign of Edward I of England, aimed at preserving the kingdom's revenues by preventing land from passing into the possession of the Church. Possession of property by a corporation such as the Church was known as mortmain, literally \"dead hand\".",
+     "image": null
+    },
+    {
+     "text": "In medieval England, feudal estates generated taxes for the King (known as feudal incidents), principally on the grant or inheritance of the estate. If an estate became owned by a religious corporation — which could never die, could never attain majority, and could never be attainted for treason — these taxes never became payable. It was akin to the estates being owned by the dead, hence the term.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Buckfast.abbey.nave.arp.corrected.jpg",
+      "width": 1280,
+      "height": 1643,
+      "page": "https://commons.wikimedia.org/wiki/File:Buckfast.abbey.nave.arp.corrected.jpg",
+      "artist": "Arpingstone Modyfied by Sakurambo at en.wikipedia",
+      "license": "Public domain",
+      "caption": "Buckfast Abbey in Devon as rebuilt. It originated on land donated in by King Cnut in 1018, and became a Cistercian abbey in 1147."
+     }
+    },
+    {
+     "text": "The Statutes of Mortmain were meant to re-establish the prohibition against donating land to the Church for the purpose of avoiding feudal services, a prohibition which had originated in Magna Carta in 1215 and was specifically defined in its 1217 issue. But King John, the original signatory of Magna Carta, died the following year, and his son, Henry III, did not enforce the proscriptions and, to the contrary, showed great deference to the Church.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/BNMsFr2829Fol18Henry3LandsAquit.jpg/1280px-BNMsFr2829Fol18Henry3LandsAquit.jpg",
+      "width": 1280,
+      "height": 1194,
+      "page": "https://commons.wikimedia.org/wiki/File:BNMsFr2829Fol18Henry3LandsAquit.jpg",
+      "artist": "Unknown",
+      "license": "Public domain",
+      "caption": "Henry III of England afforded great deference to the Church, and did not enforce the proscriptions against mortmain in the Great Charters of 1215 and 1217."
+     }
+    },
+    {
+     "text": "Henry's son, Edward I, desired to re-establish the precedent set by the 1215 and 1217 issues of Magna Carta. The Statutes of Mortmain thus provided that no estate could be granted to a corporation without royal consent.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Magna_Carta_%28British_Library_Cotton_MS_Augustus_II.106%29.jpg/1280px-Magna_Carta_%28British_Library_Cotton_MS_Augustus_II.106%29.jpg",
+      "width": 1280,
+      "height": 853,
+      "page": "https://commons.wikimedia.org/wiki/File:Magna_Carta_(British_Library_Cotton_MS_Augustus_II.106).jpg",
+      "artist": "Original authors were the barons and King John of England. Uploaded by Earthsoun",
+      "license": "Public domain",
+      "caption": "Magna Carta in 1215 began the process of abolishing the alienation of land in favour of the Church for the purpose of avoiding feudal incidents. The Great Charter of 1217 forbade the practice outright."
+     }
+    },
+    {
+     "text": "However, these statutes proved ineffective in practice, and the problem of Church lands persisted, due to the development of the device of the cestui que use, which side-stepped the royal courts and began–in the ecclesiastical courts–the development of the law of trusts, which separated the legal ownership from the right of occupation or use of land.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Hailes_Abbey.jpg",
+      "width": 1280,
+      "height": 852,
+      "page": "https://commons.wikimedia.org/wiki/File:Hailes_Abbey.jpg",
+      "artist": "neil hanson",
+      "license": "CC BY-SA 2.0",
+      "caption": "The ruins of Hailes Abbey in Gloucestershire, established about 1245 by Richard, Earl of Cornwall, the younger brother of Henry III."
+     }
+    }
+   ],
+   "truncated": true,
+   "readSeconds": 99
+  },
+  {
+   "id": "35494480",
+   "title": "Economy of Scotland in the Middle Ages",
+   "description": "",
+   "topic": "medieval-scotland",
+   "topicLabel": "Medieval Scotland",
+   "url": "https://en.wikipedia.org/wiki/Economy_of_Scotland_in_the_Middle_Ages",
+   "cover": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Prestonpans_mercat_cross.JPG",
+    "width": 1280,
+    "height": 1603,
+    "page": "https://commons.wikimedia.org/wiki/File:Prestonpans_mercat_cross.JPG",
+    "artist": "Kim Traynor",
+    "license": "CC BY-SA 3.0"
+   },
+   "cards": [
+    {
+     "text": "The economy of Scotland in the Middle Ages covers all forms of economic activity in the modern boundaries of Scotland, between the End of Roman rule in Britain in the early fifth century, until the advent of the Renaissance in the early sixteenth century, including agriculture, crafts and trade.",
+     "image": null
+    },
+    {
+     "text": "Having between a fifth or sixth (15-20%) of the arable or good pastoral land and roughly the same amount of coastline as England and Wales, marginal pastoral agriculture and fishing were two of the most important aspects of the Medieval Scottish economy. With poor communications, in the early Middle Ages most settlements needed to achieve a degree of self-sufficiency in agriculture.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Early_Medieval_Economy.jpg",
+      "width": 1280,
+      "height": 1422,
+      "page": "https://commons.wikimedia.org/wiki/File:Early_Medieval_Economy.jpg",
+      "artist": "Sabrebd",
+      "license": "CC BY-SA 3.0",
+      "caption": "Map of available land in early medieval Scotland.[1]"
+     }
+    },
+    {
+     "text": "Most farms were operated by a family unit and used an infield and outfield system. Arable farming grew in the High Middle Ages and agriculture entered a period of relative boom between the thirteenth century and late fifteenth century. Unlike England, Scotland had no towns dating from times of Roman Britain. From the twelfth century there are records of burghs, chartered towns, which became major centre of crafts and trade.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Buchansrigs.jpg",
+      "width": 1280,
+      "height": 604,
+      "page": "https://commons.wikimedia.org/wiki/File:Buchansrigs.jpg",
+      "artist": "Rosser1954 at English Wikipedia",
+      "license": "Public domain",
+      "caption": "Rig and furrow marks at Buchans Field, Wester Kittochside."
+     }
+    },
+    {
+     "text": "There are also Scottish coins, although English coinage probably remained more significant in trade, and until the end of the period barter was probably the most common form of exchange.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Chapel_Stone_-_geograph.org.uk_-_1627527.jpg",
+      "width": 1280,
+      "height": 718,
+      "page": "https://commons.wikimedia.org/wiki/File:Chapel_Stone_-_geograph.org.uk_-_1627527.jpg",
+      "artist": "Richard Webb",
+      "license": "CC BY-SA 2.0",
+      "caption": "The ruins of Penshiel Tower, East Lothian, a sheep grange of Melrose Abbey"
+     }
+    },
+    {
+     "text": "Craft and industry remained relatively undeveloped before the end of the Middle Ages and, although there were extensive trading networks based in Scotland, while the Scots exported largely raw materials, they imported increasing quantities of luxury goods, resulting in a bullion shortage and perhaps helping to create a financial crisis in the fifteenth century.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Burghs_of_Dab%C3%ADd_mac_Ma%C3%ADl_Choluim.JPG",
+      "width": 1280,
+      "height": 2374,
+      "page": "https://commons.wikimedia.org/wiki/File:Burghs_of_Dab%C3%ADd_mac_Ma%C3%ADl_Choluim.JPG",
+      "artist": "Deacon of Pndapetzim at English Wikipedia",
+      "license": "Public domain",
+      "caption": "Burghs established before 1153"
      }
     }
    ],
    "truncated": false,
-   "readSeconds": 59
+   "readSeconds": 89
+  },
+  {
+   "id": "20276050",
+   "title": "Economic history of Scotland",
+   "description": "",
+   "topic": "scotland",
+   "topicLabel": "Scotland",
+   "url": "https://en.wikipedia.org/wiki/Economic_history_of_Scotland",
+   "cover": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Glasgow_Shipyard-_Shipbuilding_in_Wartime%2C_Glasgow%2C_Lanarkshire%2C_Scotland%2C_UK%2C_1944_D20847.jpg",
+    "width": 1280,
+    "height": 1321,
+    "page": "https://commons.wikimedia.org/wiki/File:Glasgow_Shipyard-_Shipbuilding_in_Wartime,_Glasgow,_Lanarkshire,_Scotland,_UK,_1944_D20847.jpg",
+    "artist": "Ministry of Information Photo Division Photographer",
+    "license": "Public domain"
+   },
+   "cards": [
+    {
+     "text": "The economic history of Scotland charts economic development in the history of Scotland from earliest times, through seven centuries as an independent state and following Union with England, three centuries as a country of the United Kingdom.  Before 1700 Scotland was a poor rural area, with few natural resources or advantages, remotely located on the periphery of the European world.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Atlas_Van_der_Hagen-KW1049B11_038-SCOTIA_REGNUM_cum_insulis_adjacentibus.jpeg/1280px-Atlas_Van_der_Hagen-KW1049B11_038-SCOTIA_REGNUM_cum_insulis_adjacentibus.jpeg",
+      "width": 1280,
+      "height": 995,
+      "page": "https://commons.wikimedia.org/wiki/File:Atlas_Van_der_Hagen-KW1049B11_038-SCOTIA_REGNUM_cum_insulis_adjacentibus.jpeg",
+      "artist": "Joan Blaeu",
+      "license": "Public domain",
+      "caption": ""
+     }
+    },
+    {
+     "text": "Outward migration to England, and to North America, was heavy from 1700 well into the 20th century. After 1800 the economy took off, and industrialized rapidly, with textile, coal, iron, railroads, and most famously shipbuilding and banking. Glasgow was the centre of the Scottish economy. ",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Knapofhowarinsun.jpg/1280px-Knapofhowarinsun.jpg",
+      "width": 1280,
+      "height": 960,
+      "page": "https://commons.wikimedia.org/wiki/File:Knapofhowarinsun.jpg",
+      "artist": "Me677 (talk)",
+      "license": "Public domain",
+      "caption": "The houses at Knap of Howar, demonstrating the beginning of settled agriculture in Scotland"
+     }
+    },
+    {
+     "text": "After the end of the First World War in 1918, Scotland went into a steady economic decline, shedding thousands of high-paying engineering jobs, and having very high rates of unemployment especially in the 1930s. Wartime demand in the Second World War temporarily reversed the decline, but conditions were difficult in the 1950s and 1960s.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Burghs_of_Dab%C3%ADd_mac_Ma%C3%ADl_Choluim.JPG",
+      "width": 1280,
+      "height": 2374,
+      "page": "https://commons.wikimedia.org/wiki/File:Burghs_of_Dab%C3%ADd_mac_Ma%C3%ADl_Choluim.JPG",
+      "artist": "Deacon of Pndapetzim at English Wikipedia",
+      "license": "Public domain",
+      "caption": "Burghs established in Scotland before the accession of Máel Coluim; these were essentially Scotland-proper's first towns."
+     }
+    },
+    {
+     "text": "The discovery of North Sea oil in the 1970s brought new wealth, and a new cycle of boom and bust, even as the old industrial base had decayed. Since the end of World War II, Scotland has shrunk as a share of the British economy, falling from 9.3% of the UK total in 1948 to 7.5% in 2018.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/f/fb/14thC_Scottish_Economy.jpg",
+      "width": 1280,
+      "height": 1422,
+      "page": "https://commons.wikimedia.org/wiki/File:14thC_Scottish_Economy.jpg",
+      "artist": "Sabrebd",
+      "license": "CC BY-SA 3.0",
+      "caption": "The economy of Scotland in the 14th century"
+     }
+    },
+    {
+     "text": "For most of the period after first production of North Sea oil and gas, Scotland has had higher gross value added per capita than the UK.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/72/Old_Drovers_Path_at_Cotkerse.jpg",
+      "width": 1280,
+      "height": 960,
+      "page": "https://commons.wikimedia.org/wiki/File:Old_Drovers_Path_at_Cotkerse.jpg",
+      "artist": "David Philp",
+      "license": "CC BY-SA 2.0",
+      "caption": "A section of drover's road at Cotkerse near Blairlogie, Scotland"
+     }
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 87
+  },
+  {
+   "id": "3684864",
+   "title": "Three hares",
+   "description": "Motif of three hares in threefold rotational symmetry",
+   "topic": "folklore",
+   "topicLabel": "Folklore",
+   "url": "https://en.wikipedia.org/wiki/Three_hares",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Paderborn_Dom_asv2024-05_img05.jpg/1280px-Paderborn_Dom_asv2024-05_img05.jpg",
+    "width": 1280,
+    "height": 853,
+    "page": "https://commons.wikimedia.org/wiki/File:Paderborn_Dom_asv2024-05_img05.jpg",
+    "artist": "A.Savin",
+    "license": "FAL"
+   },
+   "cards": [
+    {
+     "text": "The three hares (or three rabbits) is a circular motif appearing in sacred sites from China, the Middle East and the churches and synagogues of Europe, in particular those of Devon, England (as the \"Tinners' Rabbits\"). It is used as an architectural ornament, a religious symbol, and in other modern works of art or a logo for adornment (including tattoos), jewelry, and a coat of arms on an escutcheon.",
+     "image": null
+    },
+    {
+     "text": "It is viewed as a puzzle, a visual challenge, and has been rendered as sculpture, drawing, and painting. The symbol features three hares or rabbits chasing each other in a circle. Like the triskelion, the triquetra, and their antecedents (e.g., the triple spiral), the symbol of the three hares has a threefold rotational symmetry. Each of the ears is shared by two hares, so that only three ears are shown.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Ibbenbueren_Dreihasenstein_03.JPG/1280px-Ibbenbueren_Dreihasenstein_03.JPG",
+      "width": 1280,
+      "height": 853,
+      "page": "https://commons.wikimedia.org/wiki/File:Ibbenbueren_Dreihasenstein_03.JPG",
+      "artist": "J.-H. Janßen",
+      "license": "CC0",
+      "caption": ""
+     }
+    },
+    {
+     "text": "Although its meaning is apparently not explained in contemporary written sources from any of the medieval cultures where it is found, it is thought to have a range of symbolic or mystical associations with fertility and the lunar cycle. When used in Christian churches, it is presumed to be a symbol of the Trinity. Its origins and original significance are uncertain, as are the reasons why it appears in such diverse locations.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Mus%C3%A9e_alsacien-Triqu%C3%A8tre_aux_trois_li%C3%A8vres.jpg/1280px-Mus%C3%A9e_alsacien-Triqu%C3%A8tre_aux_trois_li%C3%A8vres.jpg",
+      "width": 1280,
+      "height": 1280,
+      "page": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_alsacien-Triqu%C3%A8tre_aux_trois_li%C3%A8vres.jpg",
+      "artist": "Ji-Elle",
+      "license": "CC BY-SA 4.0",
+      "caption": ""
+     }
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 67
+  },
+  {
+   "id": "82905150",
+   "title": "Abbey House, Whitby",
+   "description": "Historic building in North Yorkshire, England",
+   "topic": "archaeology",
+   "topicLabel": "Archaeology",
+   "url": "https://en.wikipedia.org/wiki/Abbey_House,_Whitby",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Whitby_-_Abbey_House_-_2.jpg/1280px-Whitby_-_Abbey_House_-_2.jpg",
+    "width": 1280,
+    "height": 640,
+    "page": "https://commons.wikimedia.org/wiki/File:Whitby_-_Abbey_House_-_2.jpg",
+    "artist": "Benjamin Smith",
+    "license": "CC BY-SA 4.0"
+   },
+   "cards": [
+    {
+     "text": "Abbey House is a historic building in Whitby, a town in North Yorkshire, England. The building appears to have been constructed in the medieval period, as accommodation for the abbot of Whitby Abbey. After the English Reformation, it was leased to the Cholmley family, who purchased it in 1555.",
+     "image": null
+    },
+    {
+     "text": "Some sources suggest that at the time the house was built of wood and it was not rebuilt in stone until 1626, while others hold that the bulk of the building dates to the 1580s. In 1672, what is now the north wing was added by Sir Hugh Cholmeley, including a banqueting hall, and this section has since sometimes been called Cholmeley House.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Youth_Hostel_-_panoramio.jpg/1280px-Youth_Hostel_-_panoramio.jpg",
+      "width": 1280,
+      "height": 960,
+      "page": "https://commons.wikimedia.org/wiki/File:Youth_Hostel_-_panoramio.jpg",
+      "artist": "PJMarriott",
+      "license": "CC BY 3.0",
+      "caption": "View from the southwest"
+     }
+    },
+    {
+     "text": "Most of the windows onto the courtyard thus created were altered to match the style of the new wing. A square forecourt was created in front of the new wing, now known as the Stone Garden. This contains a replica of the Borghese Gladiator, another replica of which was owned by the builder of the house.",
+     "image": null
+    },
+    {
+     "text": "In 1743 the family succeeded to the Wentworth estates and moved its main base to Howsham Hall. In 1775, the north wing was damaged during a storm, and was thereafter left roofless. The house was altered over the centuries, and the inhabited section was extended around 1900 in the neo-Tudor style.",
+     "image": null
+    },
+    {
+     "text": "In the early 20th century, the house was leased by the Co-operative Holidays Association, then in the 1930s it, along with the abbey, was acquired by the Ministry of Works. It was Grade I listed in 1954. Between 1998 and 2002, the ruined wing was re-roofed and converted into a visitor centre for the abbey, to a design by Stanton Williams.",
+     "image": null
+    }
+   ],
+   "truncated": true,
+   "readSeconds": 81
+  },
+  {
+   "id": "32917537",
+   "title": "Bristol in the English Civil War",
+   "description": "",
+   "topic": "bristol",
+   "topicLabel": "Bristol",
+   "url": "https://en.wikipedia.org/wiki/Bristol_in_the_English_Civil_War",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Sketch_of_the_outworks_of_Bristol_in_1644.jpg/1280px-Sketch_of_the_outworks_of_Bristol_in_1644.jpg",
+    "width": 1280,
+    "height": 1698,
+    "page": "https://commons.wikimedia.org/wiki/File:Sketch_of_the_outworks_of_Bristol_in_1644.jpg",
+    "artist": "The book's text by JF Nicholls (d. 1883) and John Taylor (d. 1893). Death dates ",
+    "license": "Public domain"
+   },
+   "cards": [
+    {
+     "text": "During the English Civil War (1642–1651), Bristol was a key port on the west coast of England and considered strategically important by both Royalists and Parliamentarians. Initially, the leadership of Bristol wanted to keep the city neutral in the conflict. In 1642, city officials implored Thomas Essex not to occupy the city with his Parliamentarian forces. The city was weakly defended, and Essex entered without much resistance.",
+     "image": null
+    },
+    {
+     "text": "During the conflict, Bristol was used as a receiving point for the Royalists to accept reinforcements from Ireland. The town was well fortified by the Frome and Avon rivers, as well as a medieval castle, which had been bought by the corporation when the First English Civil War broke out in 1642, and during the Parliamentary defense, earthen artillery forts.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/NathanielFiennes.jpg/1280px-NathanielFiennes.jpg",
+      "width": 1280,
+      "height": 1707,
+      "page": "https://commons.wikimedia.org/wiki/File:NathanielFiennes.jpg",
+      "artist": "Michiel Jansz. van Mierevelt",
+      "license": "Public domain",
+      "caption": "Nathaniel Fiennes."
+     }
+    },
+    {
+     "text": "In these years, Bristol failed to play the important role that might have been expected from a large and rich port. However, the populace had no relish for a civil war in which men were fighting for reasons which did not fill most citizens of Bristol with any great enthusiasm.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/6/66/Prince_Rupert_of_the_Rhine.jpg",
+      "width": 1280,
+      "height": 1503,
+      "page": "https://commons.wikimedia.org/wiki/File:Prince_Rupert_of_the_Rhine.jpg",
+      "artist": "Unknown",
+      "license": "Public domain",
+      "caption": "Prince Rupert."
+     }
+    },
+    {
+     "text": "Royal Fort House was built on the site of two bastions on the inside of the lines and three on the outside which were fought over during the English Civil War. It was the strongest part of the defenses of Bristol, designed by Dutch military engineer Sir Bernard de Gomme. It was one of the few purpose-built defensive works of the war era.",
+     "image": null
+    },
+    {
+     "text": "The fort was designed as the western headquarters of the Royalist army under Prince Rupert. It was demolished in 1655. For Bristol, the central event of the war was the Storming of Bristol by Royalist forces in 1643. The Royalist suffered heavy casualties taking the city, especially among regimental and brigade commanders. After the capture, the city became an important Royalist supply base, and center for communication, administration, and manufacture.",
+     "image": null
+    }
+   ],
+   "truncated": true,
+   "readSeconds": 93
+  },
+  {
+   "id": "13429023",
+   "title": "Buildings at Risk Register for Scotland",
+   "description": "",
+   "topic": "scotland",
+   "topicLabel": "Scotland",
+   "url": "https://en.wikipedia.org/wiki/Buildings_at_Risk_Register_for_Scotland",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/CaledoniaRoadChurch.jpg/1280px-CaledoniaRoadChurch.jpg",
+    "width": 1280,
+    "height": 1879,
+    "page": "https://commons.wikimedia.org/wiki/File:CaledoniaRoadChurch.jpg",
+    "artist": "Duncan Cumming",
+    "license": "CC BY-SA 2.5"
+   },
+   "cards": [
+    {
+     "text": "The Buildings at Risk Register for Scotland recorded buildings of national architectural or historic interest which were considered to be under threat. The register was established in 1990, with the purpose of raising awareness of the threats to Scotland's built heritage. It was maintained by the Scottish Civic Trust until 2011, then by RCAHMS until that body became part of Historic Environment Scotland (HES) in 2015.",
+     "image": null
+    },
+    {
+     "text": "It ceased to be updated in 2024. The register comprised mainly listed buildings, that is buildings of \"special architectural or historic interest\", but also included unlisted buildings which were within conservation areas. Other heritage assets, such as scheduled monuments, were not considered for inclusion on the register. Buildings were considered to be 'at risk' if they were under threat from demolition or neglect.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Cambusnethan_Priory_-_geograph.org.uk_-_392333.jpg",
+      "width": 1280,
+      "height": 854,
+      "page": "https://commons.wikimedia.org/wiki/File:Cambusnethan_Priory_-_geograph.org.uk_-_392333.jpg",
+      "artist": "Roy Tait",
+      "license": "CC BY-SA 2.0",
+      "caption": "The ruined Cambusnethan Priory, North Lanarkshire, is listed at 'critical' risk[5]"
+     }
+    },
+    {
+     "text": "The following criteria were among those used when considering buildings for inclusion: \"vacant with no identified new use suffering from neglect and/or poor maintenance suffering from structural problems fire damaged unsecured and open to the elements threatened with demolition\" The register was continuously updated: newly identified 'at risk' buildings being added; while other are removed either due to restoration or demolition.",
+     "image": null
+    },
+    {
+     "text": "The Buildings at Risk Register website maintained a list of 'success stories', showcasing examples of buildings which have been restored or brought back into use. In 2013, 8% of Scotland's category A listed buildings, i.e. those of national importance, were on the Buildings at Risk Register, down from 8.7% in 2009.",
+     "image": null
+    },
+    {
+     "text": "For each building on the register descriptive information was provided, and an assessment given of the condition of the building (from 'good' to 'ruinous') and the 'category of risk' (from 'minimal' to 'critical'). The register summarised the 'development history' of each building, detailing the progress of any restoration or other proposals.",
+     "image": null
+    }
+   ],
+   "truncated": true,
+   "readSeconds": 84
+  },
+  {
+   "id": "72542",
+   "title": "Hygelac",
+   "description": "Legendary king of Geats",
+   "topic": "folklore",
+   "topicLabel": "Folklore",
+   "url": "https://en.wikipedia.org/wiki/Hygelac",
+   "cover": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/95/Bataille_entre_Francs_et_Danois_en_515.jpg",
+    "width": 1280,
+    "height": 901,
+    "page": "https://commons.wikimedia.org/wiki/File:Bataille_entre_Francs_et_Danois_en_515.jpg",
+    "artist": "Jean Fouquet",
+    "license": "Public domain"
+   },
+   "cards": [
+    {
+     "text": "Hygelac (Old English: Hygelāc; Old Norse: Hugleikr; Proto-Germanic: *Hugilaikaz; Latin: Ch(l)ochilaicus or Hugilaicus; died c. 516 or 521) was a king of the Geats according to the poem Beowulf. It is Hygelac's presence in the poem which has allowed scholars to tentatively date the setting of the poem as well as to infer that it contains at least some points of historical fact.",
+     "image": null
+    },
+    {
+     "text": "Beowulf gives Hygelac's genealogy: according to the poem, he was the son of Hrethel and had two brothers Herebeald and Hæþcyn, as well as an unnamed sister who was married to Ecgtheow and was the mother of the hero Beowulf. Hygelac was married to Hygd, and they had a son Heardred and an unnamed daughter who married Eofor.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Hettergouw.jpg",
+      "width": 1280,
+      "height": 1240,
+      "page": "https://commons.wikimedia.org/wiki/File:Hettergouw.jpg",
+      "artist": "Sindala at Dutch Wikipedia",
+      "license": "CC BY-SA 3.0",
+      "caption": "Hettergouw at the lower Rhine, inhabited by the Attoarii or Hetware, who killed Hygelac, according to Beowulf, line 2916"
+     }
+    },
+    {
+     "text": "When Hygelac's brother Hæþcyn was fighting with the Swedes, Hygelac arrived at Hrefnesholt one day too late to save his brother Hæþcyn, but he managed to rescue the surviving Geatish warriors, who were besieged by the Swedish king Ongentheow and his three sons. The Swedes found refuge at a hill fort but were assaulted by the Geats. In the battle, the Swedish king was slain by Eofor.",
+     "image": null
+    },
+    {
+     "text": "After the death of his brother Herebeald, Hygelac ascended the Geatish throne. After he was killed during a raid on Frisia, Hygelac was succeeded by Heardred, according to Beowulf.",
+     "image": null
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 65
   }
  ]
 }
