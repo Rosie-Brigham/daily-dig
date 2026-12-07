@@ -1,518 +1,242 @@
 {
- "date": "2026-12-06",
- "generatedAt": "2026-12-06T14:36:04.027Z",
- "totalReadSeconds": 1103,
+ "date": "2026-12-07",
+ "generatedAt": "2026-12-07T17:19:15.209Z",
+ "totalReadSeconds": 1056,
  "posts": [
   {
-   "id": "250016",
-   "title": "London Necropolis Company",
-   "description": "Cemetery operator established in 1852",
-   "topic": "london",
-   "topicLabel": "London",
-   "url": "https://en.wikipedia.org/wiki/London_Necropolis_Company",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Great_Seal_of_the_London_Necropolis_Company.svg/1280px-Great_Seal_of_the_London_Necropolis_Company.svg.png",
-    "width": 1280,
-    "height": 1280,
-    "page": "https://commons.wikimedia.org/wiki/File:Great_Seal_of_the_London_Necropolis_Company.svg",
-    "artist": "Unknown authorUnknown author",
-    "license": "Public domain"
-   },
-   "cards": [
-    {
-     "text": "The London Necropolis Company (LNC), formally the London Necropolis and National Mausoleum Company until 1927, was a cemetery operator established by Act of Parliament in 1852 in reaction to the crisis caused by the closure of London's graveyards in 1851. The LNC intended to establish a single cemetery large enough to accommodate all of London's future burials in perpetuity.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/William_Hogarth_-_Industry_and_Idleness%2C_Plate_3%3B_The_Idle_%27Prentice_at_Play_in_the_Church_Yard%2C_during_Divine_Service_%28border_cropped%29.png/1280px-William_Hogarth_-_Industry_and_Idleness%2C_Plate_3%3B_The_Idle_%27Prentice_at_Play_in_the_Church_Yard%2C_during_Divine_Service_%28border_cropped%29.png",
-      "width": 1280,
-      "height": 925,
-      "page": "https://commons.wikimedia.org/wiki/File:William_Hogarth_-_Industry_and_Idleness,_Plate_3;_The_Idle_%27Prentice_at_Play_in_the_Church_Yard,_during_Divine_Service_(border_cropped).png",
-      "artist": "William Hogarth",
-      "license": "Public domain",
-      "caption": "In the eighteenth century London churchyards were squalid and overcrowded. Existing graves were regularly exhumed to free burial space, and the unearthed remains left scattered."
-     }
-    },
-    {
-     "text": "The company's founders recognised that the recently invented technology of the railway provided the ability to conduct burials far from populated areas, mitigating concerns over public health risks from living near burial sites. Accordingly, the company bought a large tract of land in Brookwood, Surrey, around 25 miles (40 km) from London, and converted a portion of it into Brookwood Cemetery.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/01/LNR_and_boundaries.png/1280px-LNR_and_boundaries.png",
-      "width": 1280,
-      "height": 818,
-      "page": "https://en.wikipedia.org/wiki/File:LNR_and_boundaries.png",
-      "artist": "– iridescent",
-      "license": "GFDL",
-      "caption": "Proposed solutions to the burial crisis, 1852. A ring of new cemeteries had opened outside the built-up area of London, but were only a temporary solution. Edwin Chadwick planned two large new cemeteries just outside the boundaries of the Metropolitan Burial District, while the promoters of the Necropolis scheme planned a single large cemetery far enough from the metropolis so as never to be affected by urban growth, to be reached by railway. (Based on a map in Clarke (2004), p. 2)"
-     }
-    },
-    {
-     "text": "A dedicated railway line, the London Necropolis Railway, linked the new cemetery to the city. Financial mismanagement and internal disputes led to delays in the project. By the time Brookwood Cemetery opened in late 1854, a number of other cemeteries had opened nearer to London or were in the process of opening. While some parishes in London did arrange for the LNC to handle the burials of their dead, many preferred to use nearer cemeteries.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/en/f/f9/Brookwood_Necropolis_proposal%2C_1852.png",
-      "width": 1280,
-      "height": 712,
-      "page": "https://en.wikipedia.org/wiki/File:Brookwood_Necropolis_proposal,_1852.png",
-      "artist": "uncredited",
-      "license": "PD-US",
-      "caption": "Broun and Sprye's original Necropolis proposal. The existing railway line was to separate the main Anglican cemetery (foreground, with large chapel) and a wedge-shaped plot of land divided into 36 small cemeteries for the use of London's parish churches (immediately behind the main Anglican cemetery, parallel to the railway line) on the southern side of the railway from a number of smaller cemeteries on the northern side of the railway, connected by a long curving road, for the use of Roman Catholics and the Nonconformist churches. The waterway meandering through the northern cemetery is the Basingstoke Canal.[33] Although this design was abandoned in favour of a single larger site south of the railway line and a new railway line to reach the more distant parts of the cemetery, the division into a northern unconsecrated and a southern Anglican cemetery was retained.[34]"
-     }
-    },
-    {
-     "text": "The LNC had anticipated handling between 10,000 and 50,000 burials per year, but the number never rose above 4,100 per year, and in its first 150 years of operations only 231,730 burials had been conducted. Buying the land for Brookwood Cemetery and building the cemetery and railway had been very expensive, and by the time the cemetery opened the LNC was already on the verge of bankruptcy.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Brookwood_Necropolis_after_opening.png",
-      "width": 1280,
-      "height": 1046,
-      "page": "https://commons.wikimedia.org/wiki/File:Brookwood_Necropolis_after_opening.png",
-      "artist": "– iridescent",
-      "license": "GFDL",
-      "caption": "Layout of Brookwood Cemetery and the railway lines serving it at the time of its opening. (Based on a map in Clarke (2006), p. 14)"
-     }
-    },
-    {
-     "text": "The LNC remained solvent by selling surplus parts of its land, but as the land had been chosen for its remoteness, sales were low. From the 1880s the LNC began a more aggressive programme to maximise its income. The process for the sale of surplus land was improved, resulting in increased income. The LNC redeveloped its lands at Hook Heath into housing and a golf course, creating a new suburb of Woking and providing a steady income from rentals.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/London_necropolis_terminus.jpg/1280px-London_necropolis_terminus.jpg",
-      "width": 1280,
-      "height": 1991,
-      "page": "https://commons.wikimedia.org/wiki/File:London_necropolis_terminus.jpg",
-      "artist": "self",
-      "license": "CC BY-SA 3.0",
-      "caption": "The Westminster Bridge Road offices of the LNC and the first class entrance to the second London terminus, opened in 1902."
-     }
-    }
-   ],
-   "truncated": true,
-   "readSeconds": 113
-  },
-  {
-   "id": "382525",
-   "title": "The Happy Prince and Other Tales",
-   "description": "1888 collection of fairytales by Oscar Wilde",
-   "topic": "folklore",
-   "topicLabel": "Folklore",
-   "url": "https://en.wikipedia.org/wiki/The_Happy_Prince_and_Other_Tales",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Plate_1_of_The_Happy_Prince_and_Other_Tales_%281888%29.png/1280px-Plate_1_of_The_Happy_Prince_and_Other_Tales_%281888%29.png",
-    "width": 1280,
-    "height": 1507,
-    "page": "https://commons.wikimedia.org/wiki/File:Plate_1_of_The_Happy_Prince_and_Other_Tales_(1888).png",
-    "artist": "Crane, Walter, 1845-1915",
-    "license": "Public domain"
-   },
-   "cards": [
-    {
-     "text": "The Happy Prince and Other Tales (or Stories) is a collection of bedtime stories for children by Oscar Wilde, first published in May 1888. It contains five stories that are highly popular among children and frequently read in schools: \"The Happy Prince,\" \"The Nightingale and the Rose,\" \"The Selfish Giant,\" \"The Devoted Friend,\" and \"The Remarkable Rocket.\" The short stories are valued for their morals, and have been made into animated films.",
-     "image": null
-    },
-    {
-     "text": "In 2003, the second through fourth stories were adapted by Lupus Films and Terraglyph Interactive Studios into the three-part series Wilde Stories for Channel 4. The stories are regarded as classics of children's literature.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Plate_2_of_The_Happy_Prince_and_Other_Tales_%281888%29.png/1280px-Plate_2_of_The_Happy_Prince_and_Other_Tales_%281888%29.png",
-      "width": 1280,
-      "height": 1498,
-      "page": "https://commons.wikimedia.org/wiki/File:Plate_2_of_The_Happy_Prince_and_Other_Tales_(1888).png",
-      "artist": "Crane, Walter, 1845-1915",
-      "license": "Public domain",
-      "caption": "Plate 2 for the first edition by Walter Crane"
-     }
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 36
-  },
-  {
-   "id": "840379",
-   "title": "Drizzlecombe",
-   "description": "Area in Dartmoor of archaeological significance",
-   "topic": "archaeology",
-   "topicLabel": "Archaeology",
-   "url": "https://en.wikipedia.org/wiki/Drizzlecombe",
-   "cover": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Drizzlecombe_large_stone.jpg",
-    "width": 1280,
-    "height": 1707,
-    "page": "https://commons.wikimedia.org/wiki/File:Drizzlecombe_large_stone.jpg",
-    "artist": "Nigel Nigel (Talk) 12:38, 20 August 2006 (UTC)",
-    "license": "CC BY 2.5"
-   },
-   "cards": [
-    {
-     "text": "Drizzlecombe or Thrushelcombe is an area of Dartmoor in the county of Devon, England, containing a number of Bronze Age stone rows, cairns and menhirs. There are three principal stone rows each with an associated barrow and terminal menhir. Most of the artifacts are on the southwest slope of Hartor Hill. The tallest menhir, which at 14 ft (4.3 m) high is the largest on Dartmoor, was re-erected by Sabine Baring-Gould, R.",
-     "image": null
-    },
-    {
-     "text": "Hansford Worth and others in 1893. Drizzlecombe is located on the western side of Dartmoor, about 4 miles (6.4 km) east of the village of Yelverton, to the west of the upper reaches of the River Plym. Nearby is the large but damaged cairn known as Giant's Basin; many of its stones were removed by warreners to build their rabbit-warrens at Ditsworthy, lower down the river.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Drizzlecombe_map02.png/1280px-Drizzlecombe_map02.png",
-      "width": 1280,
-      "height": 939,
-      "page": "https://commons.wikimedia.org/wiki/File:Drizzlecombe_map02.png",
-      "artist": "Smalljim",
-      "license": "CC BY-SA 3.0",
-      "caption": ""
-     }
-    },
-    {
-     "text": "Higher up the slope and overlooking these monuments is a village of stone hut circles, akin to the one at Grimspound. To the north-east lie the extensive remains of Eylesbarrow tin mine and north-west is the concentric Yellowmead stone circle. The area also includes the Neolithic Dartmoor kistvaens, or tombs.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Drizzlecombe_view_north_1.jpg/1280px-Drizzlecombe_view_north_1.jpg",
-      "width": 1280,
-      "height": 852,
-      "page": "https://commons.wikimedia.org/wiki/File:Drizzlecombe_view_north_1.jpg",
-      "artist": "Myself - Herby talk thyme",
-      "license": "CC BY-SA 4.0",
-      "caption": "General view towards the northeast, including Giant's Basin."
-     }
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 61
-  },
-  {
-   "id": "41449047",
-   "title": "Burns club",
-   "description": "Associations which celebrate Robert Burns and Scottish literature",
-   "topic": "scotland",
-   "topicLabel": "Scotland",
-   "url": "https://en.wikipedia.org/wiki/Burns_club",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Bachelors%27_Club%2C_Tarbolton.JPG/1280px-Bachelors%27_Club%2C_Tarbolton.JPG",
-    "width": 1280,
-    "height": 1711,
-    "page": "https://commons.wikimedia.org/wiki/File:Bachelors%27_Club,_Tarbolton.JPG",
-    "artist": "Rosser1954",
-    "license": "CC BY-SA 3.0"
-   },
-   "cards": [
-    {
-     "text": "A Burns club is a social club that exists to encourage and cherish the memory of Robert Burns, to foster a love of his writings and generally to encourage an interest in the Scots language and literature. An emphasis on encouraging the young to take an interest in Burns is found in most clubs through poetry, singing and other competitions.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Irvine_Burns_Club_-_President%27s_Chain_-_medallion_%282%29.JPG/1280px-Irvine_Burns_Club_-_President%27s_Chain_-_medallion_%282%29.JPG",
-      "width": 1280,
-      "height": 2009,
-      "page": "https://commons.wikimedia.org/wiki/File:Irvine_Burns_Club_-_President%27s_Chain_-_medallion_(2).JPG",
-      "artist": "Rosser1954",
-      "license": "CC BY-SA 3.0",
-      "caption": "Part of the Irvine Burns Club's Presidents Chain of Office."
-     }
-    },
-    {
-     "text": "Once mainly existing as 'male only' clubs in the mould of the Tarbolton 'Batchelor's Club' most now welcome women as fellow members. Ladies Burns Clubs also exist such as the 'Irvine Lasses' that was established in 1975; it has appointed several male 'Honorary Lasses'.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Burns_Cottage%2C_Alloway_428032.jpg",
-      "width": 1280,
-      "height": 846,
-      "page": "https://commons.wikimedia.org/wiki/File:Burns_Cottage,_Alloway_428032.jpg",
-      "artist": "John McLeish",
-      "license": "CC BY-SA 2.0",
-      "caption": "Burns Cottage, Alloway, Scotland."
-     }
-    },
-    {
-     "text": "A number of Burns clubs hold collections of Burns' manuscripts, artefacts or memorabilia, such as the Irvine Burns Club, which holds the only surviving holograph manuscripts from the Kilmarnock volume of \"Poems, Chiefly in the Scottish Dialect\" printed and issued by John Wilson, Kilmarnock, on 31 July 1786. Many clubs also have libraries that contain volumes from the many printed works relating to the bard and to Scottish poets, history and culture.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Irvine_Burns_Club%2C_Irvine.JPG/1280px-Irvine_Burns_Club%2C_Irvine.JPG",
-      "width": 1280,
-      "height": 958,
-      "page": "https://commons.wikimedia.org/wiki/File:Irvine_Burns_Club,_Irvine.JPG",
-      "artist": "Rosser1954 Roger Griffith",
-      "license": "CC BY-SA 3.0",
-      "caption": "The 'Wellwood' premises of the Irvine Burns Club."
-     }
-    },
-    {
-     "text": "Bridgeton Burns Club in Glasgow is the largest club by membership circa 750 and attendees at annual dinner circa 600. Annual wreath laying ceremonies are held to commemorate personal events such as the birth and death of the poet as well as other significant events in the Bard's life, such as the publication of the Kilmarnock volume.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Burns_%27Immortal_%27Memory%27_of_1805_frontispiece._Paisley_Burns_Anniversary_Society%27._J._Neilson_printers._1815.jpg/1280px-Burns_%27Immortal_%27Memory%27_of_1805_frontispiece._Paisley_Burns_Anniversary_Society%27._J._Neilson_printers._1815.jpg",
-      "width": 1280,
-      "height": 1888,
-      "page": "https://commons.wikimedia.org/wiki/File:Burns_%27Immortal_%27Memory%27_of_1805_frontispiece._Paisley_Burns_Anniversary_Society%27._J._Neilson_printers._1815.jpg",
-      "artist": "President Burns 'Immortal 'Memory' of 1805. Paisley Burns Anniversary Society'. ",
-      "license": "Public domain",
-      "caption": "1805 Immortal Memory"
-     }
-    },
-    {
-     "text": "Many clubs are affiliated to the Burns Federation now known as the Robert Burns World Federation (RBWF) that was formed in 1885 in Kilmarnock and local associations also exist such as the Ayrshire Association of Burns Clubs and the Southern Scottish Counties Burns Association. A feature of most Burns Clubs are annual celebration suppers near or on the anniversary of the poet's birthday, 25 January 1759.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/e/eb/A_memorial_to_John_Lapraik_-_geograph.org.uk_-_982157.jpg",
-      "width": 1280,
-      "height": 854,
-      "page": "https://commons.wikimedia.org/wiki/File:A_memorial_to_John_Lapraik_-_geograph.org.uk_-_982157.jpg",
-      "artist": "Walter Baxter",
-      "license": "CC BY-SA 2.0",
-      "caption": "Memorial dedicated to John Lapraik (1727-1807) poet and friend Robert Burns, who lost his money with the collapse of the Ayr Bank and had to leave his farm. The inscription on the plaque reads:[35]\n\nTHIS CAIRN WAS ERECTED AD1914\nBY THE LAPRIAK BURNS CLUB\nOF MUIRKIRK\nTO MARK THE SPOT WHERE STOOD\nTHE HOUSE OF BAULD LAPRAIK\nTHE FRIEND OF ROBERT BURNS\nTHE POET\n\nBUT IF THE BEAST AND BRANKS BE SPARD\nTILL KYE BE GUAN WITHOUT THE HERD\nAN A THE VITTEL ON THE YARD\nAN THEEKIT RIGHT\nI MEAN YOUR INGLE-SIDE TO GUARD\nAE WINTER NIGHT"
-     }
-    }
-   ],
-   "truncated": true,
-   "readSeconds": 102
-  },
-  {
-   "id": "3111229",
-   "title": "Lǫgmaðr Guðrøðarson",
-   "description": "King of the Isles",
-   "topic": "medieval-scotland",
-   "topicLabel": "Medieval Scotland",
-   "url": "https://en.wikipedia.org/wiki/L%C7%ABgma%C3%B0r_Gu%C3%B0r%C3%B8%C3%B0arson",
-   "cover": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/4/47/Cronica_regum_Mannie_et_insularum_-_De_Lagmanno_%28Latin_%26_English%29.jpg",
-    "width": 1280,
-    "height": 1517,
-    "page": "https://commons.wikimedia.org/wiki/File:Cronica_regum_Mannie_et_insularum_-_De_Lagmanno_(Latin_%26_English).jpg",
-    "artist": "Unknown authorUnknown author",
-    "license": "Public domain"
-   },
-   "cards": [
-    {
-     "text": "Lǫgmaðr Guðrøðarson, also known as Lagmadr and Lagman of the Isle of Man, was a late eleventh-century King of the Isles, whose rise, reign, and fall from power are obscure. He was the eldest son of Guðrøðr Crovan, King of Dublin and the Isles, a Norse-Gaelic dynast who conquered and ruled the kingdoms of the Isles and Dublin, before dying in 1095.",
-     "image": null
-    },
-    {
-     "text": "Three years after the latter's death, the Isles was conquered by Magnús Óláfsson, King of Norway, whose regime in the region lasted until his death in 1103. The chronology of Lǫgmaðr's reign is uncertain: he may have begun his reign either before Magnús' conquest, during his regime, or after his demise.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/6/66/L%C7%ABgma%C3%B0r_Gu%C3%B0r%C3%B8%C3%B0arson_%28British_Library_Cotton_MS_Julius_A_VII%2C_folio_33v%29.jpg",
-      "width": 1280,
-      "height": 450,
-      "page": "https://commons.wikimedia.org/wiki/File:L%C7%ABgma%C3%B0r_Gu%C3%B0r%C3%B8%C3%B0arson_(British_Library_Cotton_MS_Julius_A_VII,_folio_33v).jpg",
-      "artist": "Unknown authorUnknown author",
-      "license": "Public domain",
-      "caption": ""
-     }
-    },
-    {
-     "text": "As King of the Isles, Lǫgmaðr faced significant opposition from factions supporting his younger brothers, Haraldr and Óláfr. At some point, the Islesmen are reported to have petitioned Muirchertach Ua Briain, King of Munster to select a temporary ruler in the region. This act may have been initiated on behalf of a faction supporting Óláfr. Whatever the case, Ua Briain responded by placing an Uí Briain relative upon the throne.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/a/ab/L%C7%ABgma%C3%B0r_Gu%C3%B0r%C3%B8%C3%B0arson_%28map1%29.png",
-      "width": 1280,
-      "height": 1902,
-      "page": "https://commons.wikimedia.org/wiki/File:L%C7%ABgma%C3%B0r_Gu%C3%B0r%C3%B8%C3%B0arson_(map1).png",
-      "artist": "Brianann MacAmhlaidh",
-      "license": "CC BY-SA 4.0",
-      "caption": "Locations relating to Lǫgmaðr's career."
-     }
-    },
-    {
-     "text": "The Uí Briain interlopers, however, do not appear to have been well received; and were evidently ejected by the Islesmen, perhaps led by supporters of Lǫgmaðr himself. The chronology and circumstances surrounding the conclusion of Lǫgmaðr's reign are uncertain. According to one source, he voluntarily resigned the kingship and journeyed to Jerusalem where he died.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/2/28/Magn%C3%BAs_%C3%93l%C3%A1fsson_in_Ireland.jpg",
-      "width": 1280,
-      "height": 1376,
-      "page": "https://commons.wikimedia.org/wiki/File:Magn%C3%BAs_%C3%93l%C3%A1fsson_in_Ireland.jpg",
-      "artist": "Christian Krohg (died 1925)",
-      "license": "Public domain",
-      "caption": "Nineteenth-century depiction of Magnús Óláfsson's forces in Ireland.[79][note 6]"
-     }
-    },
-    {
-     "text": "This account could be evidence that he died on crusade: one possibility is the First Crusade, perhaps in the entourage of Robert II, Duke of Normandy; another possibility is the so-called Norwegian Crusade, in the entourage of Sigurðr Magnússon, King of Norway. Although one source claims that Lǫgmaðr's trek to the Holy Land was undertaken in remorse for the cruelty he had inflicted upon Haraldr, another possibility is that he was forced into exile instead.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Montfaucon%2C_Crusading_window%2C_Basilica_of_St_Denis.jpg",
-      "width": 1280,
-      "height": 1272,
-      "page": "https://commons.wikimedia.org/wiki/File:Montfaucon,_Crusading_window,_Basilica_of_St_Denis.jpg",
-      "artist": "Bernard de Montfaucon",
-      "license": "Public domain",
-      "caption": "Eighteenth-century illustration of a now-lost twelfth-century stained glass window of the Basilica of St Denis, Paris. The window depicted the crusader's capture of Jerusalem,[94] the climax of the First Crusade.[95]"
-     }
-    }
-   ],
-   "truncated": true,
-   "readSeconds": 102
-  },
-  {
-   "id": "1025688",
-   "title": "Hellmouth",
-   "description": "Mythological entrance to Hell",
+   "id": "1087181",
+   "title": "Blót",
+   "description": "Religious practice in Germanic paganism",
    "topic": "medieval-england",
    "topicLabel": "Medieval England",
-   "url": "https://en.wikipedia.org/wiki/Hellmouth",
+   "url": "https://en.wikipedia.org/wiki/Bl%C3%B3t",
    "cover": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Hellmouth.jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/47/Stentoftenstenen.jpg",
     "width": 1280,
-    "height": 1293,
-    "page": "https://commons.wikimedia.org/wiki/File:Hellmouth.jpg",
-    "artist": "Master of Catherine of Cleves",
-    "license": "Public domain"
-   },
-   "cards": [
-    {
-     "text": "A hellmouth is a depiction of the entrance to Hell as the gaping mouth of a huge monster. Hellmouths are first present in Anglo-Saxon art and often appear in scenes of the Last Judgment and Harrowing of Hell in the late medieval period in Europe and at times, during the Renaissance and later. Hellmouths were used in polemical popular prints after the Protestant Reformation, when figures from the opposite side would be shown disappearing into the mouth.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/N%C3%BCrnberg_Lorenzkirche_-_Westportal_4b_J%C3%BCngstes_Gericht_H%C3%B6lle.jpg/1280px-N%C3%BCrnberg_Lorenzkirche_-_Westportal_4b_J%C3%BCngstes_Gericht_H%C3%B6lle.jpg",
-      "width": 1280,
-      "height": 960,
-      "page": "https://commons.wikimedia.org/wiki/File:N%C3%BCrnberg_Lorenzkirche_-_Westportal_4b_J%C3%BCngstes_Gericht_H%C3%B6lle.jpg",
-      "artist": "Wolfgang Sauber",
-      "license": "CC BY-SA 4.0",
-      "caption": "Nuremberg, Saint Lawrence parish church: Western portal, 1340s"
-     }
-    },
-    {
-     "text": "A notable late appearance is in the two versions of a painting by El Greco of about 1578. Political cartoons showed Napoleon leading his troops into a hell mouth. Medieval and early modern theater incorporated hellmouths as props and mechanical devices like trapdoors to give the audience a dramatic, vivid vision of an entrance to Hell.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Haguenau_StGeorges24b.JPG/1280px-Haguenau_StGeorges24b.JPG",
-      "width": 1280,
-      "height": 1892,
-      "page": "https://commons.wikimedia.org/wiki/File:Haguenau_StGeorges24b.JPG",
-      "artist": "© Ralph Hammann - Wikimedia Commons",
-      "license": "CC BY-SA 4.0",
-      "caption": "St. George's Church, Haguenau, Alsace, painted wood, 1496"
-     }
-    },
-    {
-     "text": "A hellmouth was intended to remind a Christian audience of the danger of damnation. Those shown entering, or already inside, are typically shown naked, their clothing not having survived the general resurrection of the dead that is often part of the same image. Some, even if naked, wear headgear indicating their rank at the top of society, with the papal tiara, king's crown and bishop's mitre the most common.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/5/5a/KLONTZAS_GEORGIOS_End_of_16th_cent_The_Second_Coming_detail_The_Hell.png",
-      "width": 1280,
-      "height": 1087,
-      "page": "https://commons.wikimedia.org/wiki/File:KLONTZAS_GEORGIOS_End_of_16th_cent_The_Second_Coming_detail_The_Hell.png",
-      "artist": "Georgios Klontzas",
-      "license": "CC BY-SA 3.0",
-      "caption": "16th Century Hellmouth by Georgios Klontzas"
-     }
-    },
-    {
-     "text": "Far rarer are indications of people being non-Christian, such as the Jewish hat.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/1/11/Ein_Engel_versperrt_die_Pforten_der_Unterwelt_mit_einem_Schl%C3%BCsel.jpg",
-      "width": 1280,
-      "height": 1798,
-      "page": "https://commons.wikimedia.org/wiki/File:Ein_Engel_versperrt_die_Pforten_der_Unterwelt_mit_einem_Schl%C3%BCsel.jpg",
-      "artist": "Unknown British artist",
-      "license": "Public domain",
-      "caption": ""
-     }
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 76
-  },
-  {
-   "id": "192492",
-   "title": "Bristol Zoo",
-   "description": "Zoo in Bristol, United Kingdom",
-   "topic": "bristol",
-   "topicLabel": "Bristol",
-   "url": "https://en.wikipedia.org/wiki/Bristol_Zoo",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Bristol_Zoo_Gardens_Main_Entrance.jpg/1280px-Bristol_Zoo_Gardens_Main_Entrance.jpg",
-    "width": 1280,
-    "height": 803,
-    "page": "https://commons.wikimedia.org/wiki/File:Bristol_Zoo_Gardens_Main_Entrance.jpg",
-    "artist": "Rodw at English Wikipedia",
-    "license": "Public domain"
-   },
-   "cards": [
-    {
-     "text": "Bristol Zoo Gardens was a zoo in the city of Bristol in South West England. Bristol Zoo Gardens was managed by the education and conservation charity Bristol Zoological Society, which also manages Bristol Zoo Project (formerly Wild Place Project). The zoo's stated mission from 2008 to 2018 was to \"maintain and defend\" biodiversity through breeding endangered species, conserving threatened species and habitats and promoting a wider understanding of the natural world\".",
-     "image": null
-    },
-    {
-     "text": "Bristol Zoological Society's current mission is \"Saving Wildlife Together\". The mammal collection at Bristol Zoo Gardens numbered around 300, representing 50 species, including: gorillas, Asiatic lions, goodfellow's tree-kangaroo, and red pandas. Among species on view at Bristol Zoo Gardens which are rare or absent in other UK zoos were Livingstone's fruit bats, aye ayes and quolls.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Fur.seal.bristol.750pix.jpg",
-      "width": 1280,
-      "height": 915,
-      "page": "https://commons.wikimedia.org/wiki/File:Fur.seal.bristol.750pix.jpg",
-      "artist": "The original uploader was Arpingstone at English Wikipedia.",
-      "license": "Public domain",
-      "caption": "South American fur seal seen through the observation windows at Seal and Penguin Coasts, Bristol Zoo."
-     }
-    },
-    {
-     "text": "The zoo's Twilight Zone was the first of its kind when it opened, there were many other indoor exhibits including an insect and reptile house and aquarium meanwhile outside there were several aviaries and a seal and penguin enclosure. The lakes' islands were home to gorillas, golden lion tamarins, golden-headed lion tamarins, gibbons and squirrel monkeys.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/PiffPuffPenguin.jpg/1280px-PiffPuffPenguin.jpg",
-      "width": 1280,
-      "height": 960,
-      "page": "https://commons.wikimedia.org/wiki/File:PiffPuffPenguin.jpg",
-      "artist": "The original uploader was PiffPuffPickle at English Wikipedia.",
-      "license": "CC BY-SA 3.0",
-      "caption": "Penguins at Bristol Zoo"
-     }
-    },
-    {
-     "text": "The Zoo announced on 27 November 2020 that after more than 186 years its main centre in Clifton would close in 2022, with some animals moving to its Wild Place Project site close to the M5 motorway and a new conservation zoo being developed there. It closed its gates for the last time on 3 September 2022. The site is being redeveloped for housing. It was listed as an asset of community value in 2021.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Bristol_Zoo_Butterfly_Forest.JPG/1280px-Bristol_Zoo_Butterfly_Forest.JPG",
-      "width": 1280,
-      "height": 847,
-      "page": "https://commons.wikimedia.org/wiki/File:Bristol_Zoo_Butterfly_Forest.JPG",
-      "artist": "Rodw",
-      "license": "Public domain",
-      "caption": "Butterfly Forest"
-     }
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 83
-  },
-  {
-   "id": "39554735",
-   "title": "St Paul's Churchyard",
-   "description": "Marketplace around St Paul's Cathedral, London",
-   "topic": "london",
-   "topicLabel": "London",
-   "url": "https://en.wikipedia.org/wiki/St_Paul%27s_Churchyard",
-   "cover": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/5/52/Rocque_Map_of_London_1746_082.jpg",
-    "width": 1280,
-    "height": 1848,
-    "page": "https://commons.wikimedia.org/wiki/File:Rocque_Map_of_London_1746_082.jpg",
-    "artist": "John Rocque",
-    "license": "Public domain"
-   },
-   "cards": [
-    {
-     "text": "St Paul's Churchyard is an area immediately around St Paul's Cathedral in the City of London. Historically it included St Paul's Cross and Paternoster Row. It became one of the principal marketplaces in London. St Paul's Cross was an open-air pulpit from which many of the most important statements on the political and religious changes brought by the Reformation were made public during the sixteenth and seventeenth centuries.",
-     "image": null
-    },
-    {
-     "text": "Only one execution is recorded as taking place in St Paul's Churchyard; that of clergyman Henry Garnet, one of those found guilty of the 1605 Gunpowder Plot. As of 2024 the alley to the north of the cathedral grounds is named St Paul's Churchyard.",
-     "image": null
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 33
-  },
-  {
-   "id": "912006",
-   "title": "Dartmoor pony",
-   "description": "Horse breed",
-   "topic": "folklore",
-   "topicLabel": "Folklore",
-   "url": "https://en.wikipedia.org/wiki/Dartmoor_pony",
-   "cover": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/8/85/Dartmoorpony.JPG",
-    "width": 1280,
-    "height": 1195,
-    "page": "https://commons.wikimedia.org/wiki/File:Dartmoorpony.JPG",
-    "artist": "DFoidl",
+    "height": 1707,
+    "page": "https://commons.wikimedia.org/wiki/File:Stentoftenstenen.jpg",
+    "artist": "Sendelbach (talk)",
     "license": "CC BY-SA 3.0"
    },
    "cards": [
     {
-     "text": "The Dartmoor pony is a breed of pony that lives in Devon, England. The breed has been in England for centuries and is used in a variety of roles. Because of the extreme weather conditions experienced on the moors, the Dartmoor pony is a particularly hardy breed with excellent stamina. Over the centuries, it has been used as a working animal by local tin miners and quarry workers.",
+     "text": "Blót (Old Norse and Old English) or geblōt (Old English) are religious ceremonies in Germanic paganism that centred on the killing and offering of an animal to a particular being, typically followed by the communal cooking and eating of its meat. Old Norse sources present it as a central ritual in Old Nordic religion that was intimately connected with many wider aspects of life.",
      "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Poneys-dartmoor_SDA2014.JPG/1280px-Poneys-dartmoor_SDA2014.JPG",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Borg_Vestv%C3%A5g%C3%B8y_LC0165.jpg/1280px-Borg_Vestv%C3%A5g%C3%B8y_LC0165.jpg",
       "width": 1280,
-      "height": 960,
-      "page": "https://commons.wikimedia.org/wiki/File:Poneys-dartmoor_SDA2014.JPG",
-      "artist": "Eponimm",
+      "height": 877,
+      "page": "https://commons.wikimedia.org/wiki/File:Borg_Vestv%C3%A5g%C3%B8y_LC0165.jpg",
+      "artist": "Jörg Hempel",
+      "license": "CC BY-SA 2.0 de",
+      "caption": "A reconstructed Viking Age hall at the Lofotr Viking Museum in Lofoten, Norway"
+     }
+    },
+    {
+     "text": "Large blót are often described as taking place in halls, organised by the rulers of the region who were expected to carry out the practice on behalf of the people. Blót were central to the legitimacy of rulers and Christian rulers refusing to hold them were at times replaced by more willing alternatives and driven out of the land. Smaller, household blót were sometimes recorded as being led by women.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Sacrificial_scene_on_Hammars_%28II%29.png/1280px-Sacrificial_scene_on_Hammars_%28II%29.png",
+      "width": 1280,
+      "height": 459,
+      "page": "https://commons.wikimedia.org/wiki/File:Sacrificial_scene_on_Hammars_(II).png",
+      "artist": "Sacrificial_scene_on_Hammars_(I).JPG: Berig derivative work: The Man in Question",
       "license": "CC BY-SA 3.0",
+      "caption": "Detail from Stora Hammars I showing a man lying on his belly with another man using a weapon on his back. This has been proposed to depict a stallr (platform used in specific religious contexts).[17]"
+     }
+    },
+    {
+     "text": "Beyond strengthening legitimacy for the ruling elites, the performance of blót was often to ensure the fertility of the land, a good harvest and peace, although they are also recorded as being performed for divination or to achieve desired results in legal matters.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Drinking_scene_on_an_image_stone.jpg/1280px-Drinking_scene_on_an_image_stone.jpg",
+      "width": 1280,
+      "height": 1707,
+      "page": "https://commons.wikimedia.org/wiki/File:Drinking_scene_on_an_image_stone.jpg",
+      "artist": "Berig",
+      "license": "CC BY-SA 4.0",
+      "caption": "A drinking scene on an image stone from Gotland, Swedish Museum of National Antiquities, Stockholm"
+     }
+    },
+    {
+     "text": "After the establishment of Christianity, blót were routinely made punishable offences, as seen in early Germanic legal codes, with the recipients of the worship and sacrifice often equated with demons. Despite this, some aspects of the practice were likely incorporated into local Christian culture and continued into the modern period. The conscious performing of blót has also been revived in the modern period as part of the practice of modern heathens.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Offering_by_Lund.jpg",
+      "width": 1280,
+      "height": 1750,
+      "page": "https://commons.wikimedia.org/wiki/File:Offering_by_Lund.jpg",
+      "artist": "Johan Ludwig Lund",
+      "license": "Public domain",
+      "caption": "A painting of a goði leading the people in sacrificing to an idol of Thor by J. L. Lund"
+     }
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 85
+  },
+  {
+   "id": "82518310",
+   "title": "St Ambrose's Church, Bristol",
+   "description": "Anglican church in Bristol, England",
+   "topic": "bristol",
+   "topicLabel": "Bristol",
+   "url": "https://en.wikipedia.org/wiki/St_Ambrose%27s_Church,_Bristol",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Rising_above_the_parish_of_Whitehall_-_geograph.org.uk_-_7134178.jpg/1280px-Rising_above_the_parish_of_Whitehall_-_geograph.org.uk_-_7134178.jpg",
+    "width": 1280,
+    "height": 960,
+    "page": "https://commons.wikimedia.org/wiki/File:Rising_above_the_parish_of_Whitehall_-_geograph.org.uk_-_7134178.jpg",
+    "artist": "Neil Owen",
+    "license": "CC BY-SA 2.0"
+   },
+   "cards": [
+    {
+     "text": "St Ambrose's Church is a Church of England parish church in Whitehall, Bristol, overlooking St George Park. Built in 1912–13 to designs by the Bristol architects W. V. and A. R. Gough, it is a large Perpendicular Gothic Revival church of red Pennant stone with Arts and Crafts detailing, and is sometimes described as the \"Cathedral of East Bristol\".",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Interior%2C_E_-_St_Ambrose_Church%2C_Whitehall_-_DSC_0392.jpg/1280px-Interior%2C_E_-_St_Ambrose_Church%2C_Whitehall_-_DSC_0392.jpg",
+      "width": 1280,
+      "height": 853,
+      "page": "https://commons.wikimedia.org/wiki/File:Interior,_E_-_St_Ambrose_Church,_Whitehall_-_DSC_0392.jpg",
+      "artist": "Tadeusz Hare",
+      "license": "CC BY-SA 4.0",
       "caption": ""
      }
     },
     {
-     "text": "It is kept in a semiferal state on Dartmoor. Despite this, numbers living on the open moor have declined from an estimated 5,000 in 1900 to about 300 registered ponies today. Only around 800 ponies were known to be grazing the moor in the spring of 2004.",
+     "text": "The church originated as a mission district formed in 1904 from parts of neighbouring parishes, and developed around an earlier hall opened in 1905 on the site west of the present church. The church is a Grade II listed building.",
      "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/7/70/Dartmoor_ponies_sheltering_from_the_wind._-_geograph.org.uk_-_924314.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Interior%2C_W_-_St_Ambrose_Church%2C_Whitehall_-_DSC_0399.jpg/1280px-Interior%2C_W_-_St_Ambrose_Church%2C_Whitehall_-_DSC_0399.jpg",
+      "width": 1280,
+      "height": 853,
+      "page": "https://commons.wikimedia.org/wiki/File:Interior,_W_-_St_Ambrose_Church,_Whitehall_-_DSC_0399.jpg",
+      "artist": "Tadeusz Hare",
+      "license": "CC BY-SA 4.0",
+      "caption": ""
+     }
+    },
+    {
+     "text": "The former church hall was refurbished in the late 1990s and turned into the Beehive Centre, a day facility associated with a new almshouse on the site of the former vicarage, administered by the Bristol & Anchor Almshouse Charity. Since 2012 the parish has been united with that of St Leonard's, Redfield (now St Marina Coptic Church), and the parish is formally titled St Ambrose with St Leonard.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/BRISTOL%2C_St._Ambrose_-_ICBS11042a.jpg/1280px-BRISTOL%2C_St._Ambrose_-_ICBS11042a.jpg",
+      "width": 1280,
+      "height": 1096,
+      "page": "https://commons.wikimedia.org/wiki/File:BRISTOL,_St._Ambrose_-_ICBS11042a.jpg",
+      "artist": "GOUGH (WILLIAM VENN & ARTHUR REUTLINGER); BURROUGH & HANNAM; THOMAS, Percival Ha",
+      "license": "Public domain",
+      "caption": "The approved design submitted to the Incorporated Church Building Society, 1911"
+     }
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 60
+  },
+  {
+   "id": "564524",
+   "title": "St Giles' Cathedral",
+   "description": "Church in Edinburgh, Scotland",
+   "topic": "medieval-scotland",
+   "topicLabel": "Medieval Scotland",
+   "url": "https://en.wikipedia.org/wiki/St_Giles%27_Cathedral",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/St_Giles_Cathedral_-_01.jpg/1280px-St_Giles_Cathedral_-_01.jpg",
+    "width": 1280,
+    "height": 960,
+    "page": "https://commons.wikimedia.org/wiki/File:St_Giles_Cathedral_-_01.jpg",
+    "artist": "Carlos Delgado",
+    "license": "CC BY-SA 3.0"
+   },
+   "cards": [
+    {
+     "text": "St Giles' Cathedral (Scottish Gaelic: Cathair-eaglais Naomh Giles), also known as the High Kirk of Edinburgh, is one of three cathedrals in Edinburgh, Scotland. The existing building was begun in the 14th century and extended until the early 16th century; significant alterations were undertaken in the 19th and 20th centuries, including the addition of the Thistle Chapel.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/St_Giles%27_Cathedral_-_aerial_-_2025-04-19_04.jpg/1280px-St_Giles%27_Cathedral_-_aerial_-_2025-04-19_04.jpg",
+      "width": 1280,
+      "height": 720,
+      "page": "https://commons.wikimedia.org/wiki/File:St_Giles%27_Cathedral_-_aerial_-_2025-04-19_04.jpg",
+      "artist": "瑞丽江的河水",
+      "license": "CC BY-SA 4.0",
+      "caption": "Aerial view of St Giles' Cathedral"
+     }
+    },
+    {
+     "text": "St Giles' is closely associated with many events and figures in Scottish history, including John Knox, who served as the church's minister after the Scottish Reformation. The cathedral is administered by the Church of Scotland. It was probably founded in the 12th century and dedicated to Saint Giles. The church was elevated to collegiate status by Pope Paul II in 1467.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Saint_Giles%2C_Thistle_Chapel.jpg/1280px-Saint_Giles%2C_Thistle_Chapel.jpg",
+      "width": 1280,
+      "height": 1280,
+      "page": "https://commons.wikimedia.org/wiki/File:Saint_Giles,_Thistle_Chapel.jpg",
+      "artist": "CPClegg",
+      "license": "CC BY-SA 4.0",
+      "caption": "Saint Giles depicted in a boss in the ceiling of the Thistle Chapel"
+     }
+    },
+    {
+     "text": "In 1559, the church became Protestant with John Knox, the foremost figure of the Scottish Reformation, as its minister. After the Reformation, St Giles' was internally partitioned to serve multiple congregations as well as secular purposes, such as a prison and as a meeting place for the Parliament of Scotland. In 1633, Charles I made St Giles' the cathedral of the newly created Diocese of Edinburgh.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/St._Giles_and_Parliament_House_c.1647.JPG/1280px-St._Giles_and_Parliament_House_c.1647.JPG",
+      "width": 1280,
+      "height": 1654,
+      "page": "https://commons.wikimedia.org/wiki/File:St._Giles_and_Parliament_House_c.1647.JPG",
+      "artist": "James Gordon of Rothiemay",
+      "license": "Public domain",
+      "caption": "St Giles' in 1647, showing the Tolbooth and Luckenbooths on the north of the church and Parliament House in the kirkyard to its south"
+     }
+    },
+    {
+     "text": "Charles' attempt to impose doctrinal changes on the presbyterian Scottish Kirk, including a Prayer Book causing a riot in St Giles' on 23 July 1637, which precipitated the formation of the Covenanters and the beginnings of the Wars of the Three Kingdoms. St Giles' role in the Scottish Reformation and the Covenanters' Rebellion has led to its being called \"the Mother Church of World Presbyterianism\".",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/David_I_Patterson.jpg/1280px-David_I_Patterson.jpg",
+      "width": 1280,
+      "height": 3054,
+      "page": "https://commons.wikimedia.org/wiki/File:David_I_Patterson.jpg",
+      "artist": "CPClegg",
+      "license": "CC BY-SA 4.0",
+      "caption": "David I holds a speculative model of the first St Giles' in a 20th-century window."
+     }
+    },
+    {
+     "text": "St Giles' is one of Scotland's most important medieval parish church buildings. The first church of St Giles' was a small Romanesque building of which only fragments remain. In the 14th century, this was replaced by the current building which was enlarged between the late 14th and early 16th centuries. The church was altered between 1829 and 1833 by William Burn and restored between 1872 and 1883 by William Hay with the support of William Chambers.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Preston_Aisle.jpg/1280px-Preston_Aisle.jpg",
+      "width": 1280,
+      "height": 1024,
+      "page": "https://commons.wikimedia.org/wiki/File:Preston_Aisle.jpg",
+      "artist": "CPClegg",
+      "license": "CC BY-SA 4.0",
+      "caption": "Preston Aisle"
+     }
+    }
+   ],
+   "truncated": true,
+   "readSeconds": 109
+  },
+  {
+   "id": "5153767",
+   "title": "Brahan Seer",
+   "description": "Alleged Scottish prophet of the 17th century",
+   "topic": "folklore",
+   "topicLabel": "Folklore",
+   "url": "https://en.wikipedia.org/wiki/Brahan_Seer",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Brahan_Seer_Stone_in_Craig_Wood_%28geograph_5898096%29.jpg/1280px-Brahan_Seer_Stone_in_Craig_Wood_%28geograph_5898096%29.jpg",
+    "width": 1280,
+    "height": 962,
+    "page": "https://commons.wikimedia.org/wiki/File:Brahan_Seer_Stone_in_Craig_Wood_(geograph_5898096).jpg",
+    "artist": "Julian Paren",
+    "license": "CC BY-SA 2.0"
+   },
+   "cards": [
+    {
+     "text": "The Brahan Seer, known in his native Scottish Gaelic as Coinneach Odhar (\"Dark Kenneth\"), and Kenneth Mackenzie, was, according to legend, a predictor of the future who lived in the 17th century. The Brahan Seer is regarded by some to be the creation of the folklorist Alexander MacKenzie (1838–1898) whose accounts occur well after some of the events the Seer is claimed to have predicted.",
+     "image": null
+    },
+    {
+     "text": "Others have also questioned whether the Seer existed at all. Hugh Miller (1802-1856), in his Scenes and Legends of the North of Scotland (first edition 1835) gives an account of Kenneth Ore, a Highlander of Ross-shire, who could foresee events by looking through a white stone. Several of the predictions given in the book are the same as in the later book by Alexander MacKenzie.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/df/Brahan_Seer_Memorial_-_geograph.org.uk_-_486931.jpg",
       "width": 1280,
       "height": 960,
-      "page": "https://commons.wikimedia.org/wiki/File:Dartmoor_ponies_sheltering_from_the_wind._-_geograph.org.uk_-_924314.jpg",
-      "artist": "Paul Harvey",
+      "page": "https://commons.wikimedia.org/wiki/File:Brahan_Seer_Memorial_-_geograph.org.uk_-_486931.jpg",
+      "artist": "Colin Smith",
       "license": "CC BY-SA 2.0",
-      "caption": "Dartmoor ponies"
+      "caption": "Memorial stone at Chanonry Point"
      }
     }
    ],
@@ -520,43 +244,311 @@
    "readSeconds": 42
   },
   {
-   "id": "369035",
-   "title": "John Robert Mortimer",
-   "description": "English corn merchant and archaeologist",
+   "id": "6440529",
+   "title": "Postman's Park",
+   "description": "Park in central London",
+   "topic": "london",
+   "topicLabel": "London",
+   "url": "https://en.wikipedia.org/wiki/Postman%27s_Park",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Postman%27s_Park_and_the_Wall_of_Heroes.JPG/1280px-Postman%27s_Park_and_the_Wall_of_Heroes.JPG",
+    "width": 1280,
+    "height": 960,
+    "page": "https://commons.wikimedia.org/wiki/File:Postman%27s_Park_and_the_Wall_of_Heroes.JPG",
+    "artist": "Iridescent",
+    "license": "CC BY-SA 3.0"
+   },
+   "cards": [
+    {
+     "text": "Postman's Park is a public garden in central London, a short distance north of St Paul's Cathedral. Bordered by Little Britain, Aldersgate Street, St. Martin's Le Grand, King Edward Street, and the site of the former headquarters of the General Post Office (GPO), it is one of the largest open spaces in the City of London.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/St_Botolph%27s_Aldersgate.JPG/1280px-St_Botolph%27s_Aldersgate.JPG",
+      "width": 1280,
+      "height": 960,
+      "page": "https://commons.wikimedia.org/wiki/File:St_Botolph%27s_Aldersgate.JPG",
+      "artist": "Iridescent",
+      "license": "CC BY-SA 3.0",
+      "caption": "St Botolph's Aldersgate"
+     }
+    },
+    {
+     "text": "Postman's Park opened in 1880 on the site of the former churchyard and burial ground of St Botolph's Aldersgate church and expanded over the next 20 years to incorporate the adjacent burial grounds of Christ Church Greyfriars and St Leonard, Foster Lane, together with the site of housing demolished during the widening of Little Britain in 1880; the ownership of the last location became the subject of a lengthy dispute between the church authorities, the General Post Office, the Treasury, and the City Parochial Foundation.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Postman%27s_Park_Little_Britain_retaining_wall.JPG/1280px-Postman%27s_Park_Little_Britain_retaining_wall.JPG",
+      "width": 1280,
+      "height": 960,
+      "page": "https://commons.wikimedia.org/wiki/File:Postman%27s_Park_Little_Britain_retaining_wall.JPG",
+      "artist": "Iridescent",
+      "license": "CC BY-SA 3.0",
+      "caption": "Centuries of grave reuse and surface burials raised the former burial grounds well above street level."
+     }
+    },
+    {
+     "text": "A shortage of space for burials in London meant that corpses were often laid on the ground and covered over with soil, thus elevating the park above the streets which surround it. In 1900, the park became the location for George Frederic Watts's Memorial to Heroic Self-Sacrifice, a memorial to ordinary people who died while saving the lives of others and who might otherwise be forgotten, in the form of a loggia and long wall housing ceramic memorial tablets.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/St_Botolph_Aldersgate.JPG/1280px-St_Botolph_Aldersgate.JPG",
+      "width": 1280,
+      "height": 974,
+      "page": "https://commons.wikimedia.org/wiki/File:St_Botolph_Aldersgate.JPG",
+      "artist": "Iridescent",
+      "license": "CC BY-SA 3.0",
+      "caption": "St Botolph's Aldersgate and its now-cleared former churchyard"
+     }
+    },
+    {
+     "text": "Only four of the planned 120 memorial tablets were in place at the time of its opening, with a further nine tablets added during Watts's lifetime. Watts's wife, Mary Watts, took over the management of the project after Watts's death in 1904 and oversaw the installation of a further 35 memorial tablets in the following four years along with a small monument to Watts.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Graves%2C_Postman%27s_Park.JPG/1280px-Graves%2C_Postman%27s_Park.JPG",
+      "width": 1280,
+      "height": 960,
+      "page": "https://commons.wikimedia.org/wiki/File:Graves,_Postman%27s_Park.JPG",
+      "artist": "Iridescent",
+      "license": "CC BY-SA 3.0",
+      "caption": "The former burial grounds were covered over, and their gravestones used to line the new park's boundary."
+     }
+    },
+    {
+     "text": "Later she became disillusioned with the new tile manufacturer and, with her time and money increasingly occupied by the running of the Watts Gallery, she lost interest in the project, and only five further tablets were added during her lifetime.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Postman%27s_Park_original_ownership.png",
+      "width": 1280,
+      "height": 744,
+      "page": "https://commons.wikimedia.org/wiki/File:Postman%27s_Park_original_ownership.png",
+      "artist": "Iridescent",
+      "license": "CC BY-SA 3.0",
+      "caption": "Postman's Park comprises three former burial grounds, incorporated into the public park in 1880, 1887 and 1890, and the disputed site transferred to the City Parochial Foundation (CPF) in 1891 and reincorporated into the park in sections in 1898 and 1900."
+     }
+    }
+   ],
+   "truncated": true,
+   "readSeconds": 109
+  },
+  {
+   "id": "3486366",
+   "title": "Atlantic roundhouse",
+   "description": "Iron Age stone building",
+   "topic": "scotland",
+   "topicLabel": "Scotland",
+   "url": "https://en.wikipedia.org/wiki/Atlantic_roundhouse",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Atlantic_roundhouse_Feranach.JPG/1280px-Atlantic_roundhouse_Feranach.JPG",
+    "width": 1280,
+    "height": 960,
+    "page": "https://commons.wikimedia.org/wiki/File:Atlantic_roundhouse_Feranach.JPG",
+    "artist": "Lianachan",
+    "license": "CC BY-SA 3.0"
+   },
+   "cards": [
+    {
+     "text": "In archaeology, an Atlantic roundhouse is an Iron Age stone building found in the northern and western parts of mainland Scotland, the Northern Isles and the Hebrides. Circular houses were the predominant architectural style of the British landscape since the second millennium BC (Early Bronze Age). Although not many of these roundhouses have survived, it has been ascertained that they were based on wattle and daub walls with thatched conical roofs.",
+     "image": null
+    },
+    {
+     "text": "In 1970, archaeologist Chris Musson estimated that there were 200 certified roundhouses in Scotland and Britain. A United Kingdom-based archaeology group today estimates that there are over 4000 roundhouses. The oldest documented roundhouse was founded in the 3rd millennium BC in South-West Scotland. The Bronze Age people were known to adapt to the leveled upland landscapes situated in hillsides.",
+     "image": null
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 38
+  },
+  {
+   "id": "41640108",
+   "title": "Middleham Hoard",
+   "description": "Coin hoard in Britain",
    "topic": "archaeology",
    "topicLabel": "Archaeology",
-   "url": "https://en.wikipedia.org/wiki/John_Robert_Mortimer",
+   "url": "https://en.wikipedia.org/wiki/Middleham_Hoard",
    "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/MortimerArchaeologist.JPG/1280px-MortimerArchaeologist.JPG",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Middleham_hoard_pot_%27B%27_tilted_YORYM_2010_491.jpg/1280px-Middleham_hoard_pot_%27B%27_tilted_YORYM_2010_491.jpg",
     "width": 1280,
-    "height": 1887,
-    "page": "https://commons.wikimedia.org/wiki/File:MortimerArchaeologist.JPG",
+    "height": 850,
+    "page": "https://commons.wikimedia.org/wiki/File:Middleham_hoard_pot_%27B%27_tilted_YORYM_2010_491.jpg",
+    "artist": "Photographed by: York Museums Trust Staff",
+    "license": "CC BY-SA 4.0"
+   },
+   "cards": [
+    {
+     "text": "The Middleham Hoard is a coin hoard found near Middleham, North Yorkshire in England. It dates from the period of the English Civil War, and consists of 5,099 coins, all silver. It is the largest hoard of coins buried during the Civil War to have been discovered. The hoard was discovered in June 1993 by William Caygill while using a metal detector.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/England_relief_location_map.jpg/1280px-England_relief_location_map.jpg",
+      "width": 1280,
+      "height": 1554,
+      "page": "https://commons.wikimedia.org/wiki/File:England_relief_location_map.jpg",
+      "artist": "Nilfanion",
+      "license": "CC BY-SA 3.0",
+      "caption": ""
+     }
+    },
+    {
+     "text": "Though referred to as one hoard, the coins were buried in three pots in two pits. These had slightly different deposition dates; likely in the later 1640s, though the person making the deposits was probably the same. The coins are dispersed between museums and private collections, 54 of them now in the Yorkshire Museum's numismatic collection.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Cotescue_Park_-_geograph.org.uk_-_439772.jpg",
+      "width": 1280,
+      "height": 960,
+      "page": "https://commons.wikimedia.org/wiki/File:Cotescue_Park_-_geograph.org.uk_-_439772.jpg",
+      "artist": "Gordon Hatton",
+      "license": "CC BY-SA 2.0",
+      "caption": "Cotescue Park"
+     }
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 43
+  },
+  {
+   "id": "14050950",
+   "title": "Thingmen",
+   "description": "Standing army in the service of the Kings of England, 1013–1051",
+   "topic": "medieval-england",
+   "topicLabel": "Medieval England",
+   "url": "https://en.wikipedia.org/wiki/Thingmen",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Hexateuch_king.jpg/1280px-Hexateuch_king.jpg",
+    "width": 1280,
+    "height": 891,
+    "page": "https://commons.wikimedia.org/wiki/File:Hexateuch_king.jpg",
     "artist": "Unknown authorUnknown author",
     "license": "Public domain"
    },
    "cards": [
     {
-     "text": "John Robert Mortimer (15 June 1825 – 19 August 1911) was an English corn-merchant and archaeologist who lived in Driffield, East Riding of Yorkshire. He was responsible for the excavation of many of the notable barrows in the Yorkshire Wolds, including Duggleby Howe, recorded in the work Forty Years Researches in British and Saxon Burial Mounds of East Yorkshire.",
+     "text": "The Thingmen (Old English: Þingalið) was a unit (or a body of men) in the service of the Kings of England during the period 1013–1051. The unit was financed by direct taxation which had its origins in the tribute known as Danegeld. It consisted mostly of men of Scandinavian descent and it had an initial strength of 3,000 housecarls and a fleet of 40 ships, which was subsequently reduced.",
+     "image": null
+    },
+    {
+     "text": "The last remnant of a Thingmen was disbanded by Edward the Confessor in 1051. In the 11th century, three courts outside Scandinavia were particularly prominent in recruiting Scandinavian troops: Novgorod-Kiev (Kievan Rus') c. 980–1060, Constantinople (the Varangian Guard) 988–1204, and England 1018–1051. Scandinavia was however also a recruiting area for attacks against England and this is why a defence needed to be organized by the Danish king Cnut the Great.",
+     "image": null
+    },
+    {
+     "text": "The Thingmen attracted Swedish mercenaries, and probably some Norwegian as well.",
+     "image": null
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 43
+  },
+  {
+   "id": "44154255",
+   "title": "HMS Monnow",
+   "description": "River-class frigate of the Royal Navy",
+   "topic": "bristol",
+   "topicLabel": "Bristol",
+   "url": "https://en.wikipedia.org/wiki/HMS_Monnow",
+   "cover": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/c7/HMS_Monnow_1944_IWM_A_22680.jpg",
+    "width": 1280,
+    "height": 976,
+    "page": "https://commons.wikimedia.org/wiki/File:HMS_Monnow_1944_IWM_A_22680.jpg",
+    "artist": "Beadell, S J (Lt), Royal Navy official photographer",
+    "license": "Public domain"
+   },
+   "cards": [
+    {
+     "text": "HMS Monnow was a River-class frigate of the Royal Navy. The frigate served as a convoy escort in the Battle of the Atlantic during the Second World War. Named for the River Monnow in the United Kingdom, the vessel was transferred to the Royal Canadian Navy in 1944, keeping the same name, and finished the war with them. Returned to the Royal Navy following the war, it was sold to the Royal Danish Navy and renamed Holger Danske.",
+     "image": null
+    },
+    {
+     "text": "It served until 1960 when it was scrapped. The ship is significant as it is one of the few ships employed by the Royal Canadian Navy never to visit Canada.",
+     "image": null
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 32
+  },
+  {
+   "id": "488960",
+   "title": "Ancient universities of Scotland",
+   "description": "Medieval and renaissance universities",
+   "topic": "medieval-scotland",
+   "topicLabel": "Medieval Scotland",
+   "url": "https://en.wikipedia.org/wiki/Ancient_universities_of_Scotland",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/StAndrewsWedding_2013-08.jpg/1280px-StAndrewsWedding_2013-08.jpg",
+    "width": 1280,
+    "height": 855,
+    "page": "https://commons.wikimedia.org/wiki/File:StAndrewsWedding_2013-08.jpg",
+    "artist": "Mussklprozz",
+    "license": "CC BY-SA 3.0"
+   },
+   "cards": [
+    {
+     "text": "The ancient universities of Scotland (Scottish Gaelic: Oilthighean ann an Alba) are medieval and renaissance universities that continue to exist in the present day. Together, the four universities are the oldest universities in continuous operation in the English-speaking world after the universities of Oxford and Cambridge.",
      "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/MortimerMuseum.JPG/1280px-MortimerMuseum.JPG",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/University_of_Glasgow_Quadrangle.jpg/1280px-University_of_Glasgow_Quadrangle.jpg",
       "width": 1280,
-      "height": 854,
-      "page": "https://commons.wikimedia.org/wiki/File:MortimerMuseum.JPG",
-      "artist": "Notafly",
-      "license": "CC BY-SA 4.0",
-      "caption": "A Mortimer case in the Hull and East Riding Museum"
+      "height": 853,
+      "page": "https://commons.wikimedia.org/wiki/File:University_of_Glasgow_Quadrangle.jpg",
+      "artist": "Michael D Beckwith",
+      "license": "CC0",
+      "caption": ""
      }
     },
     {
-     "text": "He established a dedicated museum of archaeology at Driffield, one of the first of its kind. His excavations represent early examples of the application of scientific methods to the study of burial mounds; his written work and excavated finds remain a valuable resource in British archaeology.",
+     "text": "The majority of the ancient universities of the British Isles are located within Scotland, and have a number of distinctive features in common, being governed by a series of measures laid down in the Universities (Scotland) Acts 1858–1966. The Universities (Scotland) Act 1966 uses the term 'older universities' to refer to St Andrews, Glasgow, Aberdeen and Edinburgh. The four universities are generally regarded as the country's most selective, eminent and well-ranked universities.",
      "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/en/thumb/3/38/Masonic_lodge_Driffield.jpeg/1280px-Masonic_lodge_Driffield.jpeg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Old_College%2C_University_of_Edinburgh_%2824923171570%29.jpg/1280px-Old_College%2C_University_of_Edinburgh_%2824923171570%29.jpg",
       "width": 1280,
-      "height": 1119,
-      "page": "https://en.wikipedia.org/wiki/File:Masonic_lodge_Driffield.jpeg",
-      "artist": "Unknown",
-      "license": "PD",
-      "caption": "Masonic Hall, Lockwood Street, Driffield"
+      "height": 853,
+      "page": "https://commons.wikimedia.org/wiki/File:Old_College,_University_of_Edinburgh_(24923171570).jpg",
+      "artist": "LWYang from USA",
+      "license": "CC BY 2.0",
+      "caption": ""
+     }
+    },
+    {
+     "text": "In common with the other ancient universities of the United Kingdom, the Scottish ancients find themselves administered in a quite different fashion from the new universities (there are now fifteen universities in Scotland) and are granted a number of privileges as a result of their different status. The ancient universities are part of twenty-seven culturally significant institutions recognised by the British monarchy as privileged bodies of the United Kingdom.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/King%27s_College_Chapel%2C_University_of_Aberdeen.jpg/1280px-King%27s_College_Chapel%2C_University_of_Aberdeen.jpg",
+      "width": 1280,
+      "height": 960,
+      "page": "https://commons.wikimedia.org/wiki/File:King%27s_College_Chapel,_University_of_Aberdeen.jpg",
+      "artist": "Devinberg",
+      "license": "CC BY 4.0",
+      "caption": ""
+     }
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 65
+  },
+  {
+   "id": "22483400",
+   "title": "O Brook",
+   "description": "Stream on Dartmoor in Devon, England",
+   "topic": "folklore",
+   "topicLabel": "Folklore",
+   "url": "https://en.wikipedia.org/wiki/O_Brook",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/O_Brook.jpg/1280px-O_Brook.jpg",
+    "width": 1280,
+    "height": 960,
+    "page": "https://commons.wikimedia.org/wiki/File:O_Brook.jpg",
+    "artist": "Own Herby talk thyme",
+    "license": "CC BY-SA 4.0"
+   },
+   "cards": [
+    {
+     "text": "The O Brook is a short right-bank tributary of the West Dart River on Dartmoor in Devon, England. It lies near the village of Hexworthy, and the lower part of the stream forms the boundary between the parishes of Holne and Dartmoor Forest (formerly Lydford). An earlier form of the name was Ocbroke, and it may mean \"Oak Brook\", although oaks are rare in the area.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Devon_UK_relief_location_map.jpg/1280px-Devon_UK_relief_location_map.jpg",
+      "width": 1280,
+      "height": 1176,
+      "page": "https://commons.wikimedia.org/wiki/File:Devon_UK_relief_location_map.jpg",
+      "artist": "Nilfanion, created using Ordnance Survey data",
+      "license": "CC BY-SA 3.0",
+      "caption": ""
+     }
+    },
+    {
+     "text": "The area around the stream is notable for its historic tin mines. A rock formation on the stream bank, known as the Dragon's Den, gave rise to the legend of the Dragon of the O Brook.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/United_Kingdom_relief_location_map.jpg/1280px-United_Kingdom_relief_location_map.jpg",
+      "width": 1280,
+      "height": 1978,
+      "page": "https://commons.wikimedia.org/wiki/File:United_Kingdom_relief_location_map.jpg",
+      "artist": "Alexrk2",
+      "license": "CC BY-SA 3.0",
+      "caption": ""
      }
     }
    ],
@@ -564,119 +556,63 @@
    "readSeconds": 39
   },
   {
-   "id": "61198302",
-   "title": "Kyle Castle",
-   "description": "",
-   "topic": "scotland",
-   "topicLabel": "Scotland",
-   "url": "https://en.wikipedia.org/wiki/Kyle_Castle",
+   "id": "62459981",
+   "title": "2019 London Bridge stabbings",
+   "description": "Stabbing attack in London, England",
+   "topic": "london",
+   "topicLabel": "London",
+   "url": "https://en.wikipedia.org/wiki/2019_London_Bridge_stabbings",
    "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Kyle_Castle%2C_Dalblair%2C_East_Ayrshire._View_from_the_north-west.jpg/1280px-Kyle_Castle%2C_Dalblair%2C_East_Ayrshire._View_from_the_north-west.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Fishmongers%27_Hall_in_the_City_of_London.jpg/1280px-Fishmongers%27_Hall_in_the_City_of_London.jpg",
     "width": 1280,
-    "height": 719,
-    "page": "https://commons.wikimedia.org/wiki/File:Kyle_Castle,_Dalblair,_East_Ayrshire._View_from_the_north-west.jpg",
-    "artist": "Rosser1954",
+    "height": 843,
+    "page": "https://commons.wikimedia.org/wiki/File:Fishmongers%27_Hall_in_the_City_of_London.jpg",
+    "artist": "Ethan Doyle White",
     "license": "CC BY-SA 4.0"
    },
    "cards": [
     {
-     "text": "The ruins of the large courtyard style Kyle Castle, once also known as Cavil Castle or occasionally Dalblair Castle lie close to the hamlet of Dalblair in Auchinleck parish near Muirkirk in the East Ayrshire council area, Scotland. The castle stands at the confluence of the Guelt Water and the Glenmuir Water on a peninsula carved out by these rivers.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Scotland_relief_location_map.jpg",
-      "width": 1280,
-      "height": 1683,
-      "page": "https://commons.wikimedia.org/wiki/File:Scotland_relief_location_map.jpg",
-      "artist": "Scotland_location_map.svg: Eric Gaba, NordNordWest derivative work: Uwe Dedering",
-      "license": "CC BY-SA 3.0",
-      "caption": ""
-     }
-    },
-    {
-     "text": "Its name suggests that it was once of some significance. A drawing of the castle when still intact was apparently kept at “the church at Coylton.\" The sketch is said to have depicted a four-storied Scottish Tower House with four rooms connected by a staircase.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Covered_access_way%2C_Kyle_Castle%2C_Dalblair%2C_East_Ayrshire%2C_Scotland.jpg/1280px-Covered_access_way%2C_Kyle_Castle%2C_Dalblair%2C_East_Ayrshire%2C_Scotland.jpg",
-      "width": 1280,
-      "height": 719,
-      "page": "https://commons.wikimedia.org/wiki/File:Covered_access_way,_Kyle_Castle,_Dalblair,_East_Ayrshire,_Scotland.jpg",
-      "artist": "Rosser1954",
-      "license": "CC BY-SA 4.0",
-      "caption": "The covered walkway"
-     }
-    },
-    {
-     "text": "Significantly the castle or fortalice stands at the boundary of the old lands of Kyle Regis and Kyle Stewart, marked by the confluence of the two rivers that join to form the Glenmuir Water. Nearby on the lands of Kyle Stewart stands the large Dornal Motte, a fortification that is recorded as 'Danhell' on Timothy Pont's 16th century map.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Kyle_Castle%2C_Dalblair._The_ruins_in_1863.jpg/1280px-Kyle_Castle%2C_Dalblair._The_ruins_in_1863.jpg",
-      "width": 1280,
-      "height": 1074,
-      "page": "https://commons.wikimedia.org/wiki/File:Kyle_Castle,_Dalblair._The_ruins_in_1863.jpg",
-      "artist": "James Paterson",
-      "license": "Public domain",
-      "caption": "The castle ruins in 1863."
-     }
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 59
-  },
-  {
-   "id": "450403",
-   "title": "Monument to the Royal Stuarts",
-   "description": "Memorial in St. Peter's Basilica in the Vatican City State",
-   "topic": "medieval-scotland",
-   "topicLabel": "Medieval Scotland",
-   "url": "https://en.wikipedia.org/wiki/Monument_to_the_Royal_Stuarts",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Monument_to_the_Stuarts.JPG/1280px-Monument_to_the_Stuarts.JPG",
-    "width": 1280,
-    "height": 1735,
-    "page": "https://commons.wikimedia.org/wiki/File:Monument_to_the_Stuarts.JPG",
-    "artist": "Kim Traynor",
-    "license": "CC BY-SA 3.0"
-   },
-   "cards": [
-    {
-     "text": "The Monument to the Royal Stuarts is a memorial in St. Peter's Basilica in the Vatican City State. It commemorates the last three members of the Royal House of Stuart: James Francis Edward Stuart (\"the Old Pretender\", d. 1766), his elder son Charles Edward Stuart (\"the Young Pretender\" or \"Bonnie Prince Charlie\", d. 1788), and his younger son, Henry Benedict Stuart (\"the Cardinal Duke of York\", d. 1807).",
+     "text": "On 29 November 2019, five people were stabbed, two of them fatally, in Central London. The attacker, Usman Khan, was fatally shot by City of London Police. Since Khan was considered a \"success story\" for a Cambridge University rehabilitation programme, and was featured as a case study by the University, he was attending an offender rehabilitation conference in Fishmongers' Hall.",
      "image": null
     },
     {
-     "text": "The Jacobites recognised these three as kings of England, Scotland and Ireland. The marble monument is by Antonio Canova (1757–1822), the most celebrated Italian sculptor of his day. It was erected in 1819.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Tomb_of_Stuart_in_the_Vatican.jpg/1280px-Tomb_of_Stuart_in_the_Vatican.jpg",
-      "width": 1280,
-      "height": 941,
-      "page": "https://commons.wikimedia.org/wiki/File:Tomb_of_Stuart_in_the_Vatican.jpg",
-      "artist": "it:Utente:Riccardov",
-      "license": "Public domain",
-      "caption": "Tomb of James Francis Edward Stuart and his two sons in the crypt below St. Peter's Basilica"
-     }
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 34
-  },
-  {
-   "id": "70523296",
-   "title": "Yeoman archer",
-   "description": "English or Welsh military longbow archers (mounted or foot) of the 14th-15th centuries",
-   "topic": "medieval-england",
-   "topicLabel": "Medieval England",
-   "url": "https://en.wikipedia.org/wiki/Yeoman_archer",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Battle_of_crecy_froissart.jpg/1280px-Battle_of_crecy_froissart.jpg",
-    "width": 1280,
-    "height": 1124,
-    "page": "https://commons.wikimedia.org/wiki/File:Battle_of_crecy_froissart.jpg",
-    "artist": "Loyset Liédet",
-    "license": "Public domain"
-   },
-   "cards": [
-    {
-     "text": "The Yeoman Archer is a term applied specifically to English and Welsh military longbow archers (either mounted or on foot) of the 14th-15th centuries. Yeoman archers were commoners; free-born members of the social classes below the nobility and gentry. They were a product of the English form of feudalism in which the military duty of a knight to his lord (which was implicit in tenure feudalism) was replaced by paid, short-term service.",
+     "text": "He threatened to detonate what turned out to be a fake suicide vest and started attacking people with two knives taped to his wrists, killing two of the conference participants by stabbing them in the chest. Several people fought back, some attacking Khan with a fire extinguisher, a pike and a narwhal tusk as he fled the building and emerged on to London Bridge, where he was partially disarmed by a plain-clothes police officer.",
      "image": null
     },
     {
-     "text": "By negating the tactical advantage of large numbers of cavalry (mounted knights and men-at-arms) with their ability to rapidly fire volleys of arrows, Yeoman Archers are considered part of the Infantry Revolution of the 14th century. The Battles of Crécy and Agincourt are the best known victories of the Yeoman Archers.",
+     "text": "He was restrained by members of the public until additional police officers arrived, pulled away those restraining him, and shot him. Khan died at the scene.",
+     "image": null
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 46
+  },
+  {
+   "id": "4542100",
+   "title": "Saint Modan",
+   "description": "6th-century Irish chieftain and saint",
+   "topic": "scotland",
+   "topicLabel": "Scotland",
+   "url": "https://en.wikipedia.org/wiki/Saint_Modan",
+   "cover": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/de/GlasgowButeHallStModan.jpg",
+    "width": 1280,
+    "height": 3122,
+    "page": "https://commons.wikimedia.org/wiki/File:GlasgowButeHallStModan.jpg",
+    "artist": "Vysotsky",
+    "license": "CC BY-SA 4.0"
+   },
+   "cards": [
+    {
+     "text": "St Modan was the son of an Irish chieftain. He became a monk and built a chapel at Dryburgh, Scotland, in 522 which he used as a base for several years. This later became the site of a monastery: Dryburgh Abbey.",
+     "image": null
+    },
+    {
+     "text": "He actively proselytised on behalf of the Celtic church in the Falkirk and Stirling areas, and along the Forth, continuing until he was elected abbot, a post which he accepted reluctantly. After a number of years he resigned and became a hermit, settling in the Dumbarton area, where he would die. His relics were enshrined at Saint Modan's church, Rosneath.",
+     "image": null
+    },
+    {
+     "text": "His feast day is February 4, and he is venerated in the Roman Catholic Church as well as the Eastern Orthodox Church.",
      "image": null
     }
    ],
@@ -684,244 +620,184 @@
    "readSeconds": 36
   },
   {
-   "id": "10095423",
-   "title": "St Mark's Church, Bristol",
-   "description": "Church in Bristol, England",
-   "topic": "bristol",
-   "topicLabel": "Bristol",
-   "url": "https://en.wikipedia.org/wiki/St_Mark%27s_Church,_Bristol",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/St_Mark%27s%2C_Bristol_%28April_2011%29.jpg/1280px-St_Mark%27s%2C_Bristol_%28April_2011%29.jpg",
-    "width": 1280,
-    "height": 1613,
-    "page": "https://commons.wikimedia.org/wiki/File:St_Mark%27s,_Bristol_(April_2011).jpg",
-    "artist": "NotFromUtrecht",
-    "license": "CC BY-SA 3.0"
-   },
-   "cards": [
-    {
-     "text": "St Mark's Church is an ancient church on the north-east side of College Green, Bristol, England, built c. 1230. Better known to mediaeval and Tudor historians as the Gaunt's Chapel, it has also been known within Bristol since 1722 as the Lord Mayor's Chapel. It is one of only two churches in England privately owned and used for worship by a city corporation.",
-     "image": null
-    },
-    {
-     "text": "The other is St Lawrence Jewry, London. It stands opposite St Augustine's Abbey (after 1542 Bristol Cathedral), founded by a member of the Berkeley family of nearby Berkeley Castle, from which it was originally separated by the Abbey's burial ground, now called College Green. It was built as the chapel to the adjacent Gaunt's Hospital, now demolished, founded in 1220.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/en/thumb/5/5c/MayorsChapelBristol.jpg/1280px-MayorsChapelBristol.jpg",
-      "width": 1280,
-      "height": 1869,
-      "page": "https://en.wikipedia.org/wiki/File:MayorsChapelBristol.jpg",
-      "artist": "Unknown",
-      "license": "PD",
-      "caption": "St Mark's Church, Bristol, west front, as drawn c. 1892 following restoration"
-     }
-    },
-    {
-     "text": "Except for the west front, the church has been enclosed by later adjacent buildings, although the tower is still visible. The church contains some fine late gothic features and a collection of continental stained glass. It is designated by Historic England as a grade I listed building.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/PoyntzChapel_Gaunt%27sChapel_Bristol_England.jpg/1280px-PoyntzChapel_Gaunt%27sChapel_Bristol_England.jpg",
-      "width": 1280,
-      "height": 1937,
-      "page": "https://commons.wikimedia.org/wiki/File:PoyntzChapel_Gaunt%27sChapel_Bristol_England.jpg",
-      "artist": "Unknown authorUnknown author",
-      "license": "Public domain",
-      "caption": ""
-     }
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 56
-  },
-  {
-   "id": "16379051",
-   "title": "Murder of Martine Vik Magnussen",
-   "description": "Murder victim",
-   "topic": "london",
-   "topicLabel": "London",
-   "url": "https://en.wikipedia.org/wiki/Murder_of_Martine_Vik_Magnussen",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Great_Portland_Street.jpg/1280px-Great_Portland_Street.jpg",
-    "width": 1280,
-    "height": 1920,
-    "page": "https://commons.wikimedia.org/wiki/File:Great_Portland_Street.jpg",
-    "artist": "The Lud",
-    "license": "Public domain"
-   },
-   "cards": [
-    {
-     "text": "Martine Vik Magnussen, a 23-year-old Norwegian student, was raped and murdered in London on 14 March 2008. She had been celebrating end-of-term exams with friends at a Mayfair nightclub and left with fellow-student Farouk Abdulhak to continue partying. Her body was found two days later in the basement of the block of flats in Great Portland Street where Abdulhak lived.",
-     "image": null
-    },
-    {
-     "text": "In the meantime, Abdulhak, the son of one of Yemen's wealthiest men, had fled the country. He remains the only suspect but, since the UK does not have an extradition treaty with Yemen, has not been brought to trial.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/The_father_of_Martine_Vik_Magnussen_speaks_to_the_press_%2816174895463%29.jpg/1280px-The_father_of_Martine_Vik_Magnussen_speaks_to_the_press_%2816174895463%29.jpg",
-      "width": 1280,
-      "height": 960,
-      "page": "https://commons.wikimedia.org/wiki/File:The_father_of_Martine_Vik_Magnussen_speaks_to_the_press_(16174895463).jpg",
-      "artist": "Foreign and Commonwealth Office",
-      "license": "CC BY 2.0",
-      "caption": "The father of Martine Vik Magnussen speaking to the press"
-     }
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 34
-  },
-  {
-   "id": "42084313",
-   "title": "Huxley Hoard",
-   "description": "Hoard of viking jewellery",
+   "id": "66506207",
+   "title": "Crondall Hoard",
+   "description": "Anglo-Saxon gold coins found in England",
    "topic": "archaeology",
    "topicLabel": "Archaeology",
-   "url": "https://en.wikipedia.org/wiki/Huxley_Hoard",
+   "url": "https://en.wikipedia.org/wiki/Crondall_Hoard",
    "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Huxley_Hoard_at_the_Museum_of_Liverpool_6.jpg/1280px-Huxley_Hoard_at_the_Museum_of_Liverpool_6.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/At_Ashmolean_Museum_2026_033.jpg/1280px-At_Ashmolean_Museum_2026_033.jpg",
     "width": 1280,
-    "height": 1920,
-    "page": "https://commons.wikimedia.org/wiki/File:Huxley_Hoard_at_the_Museum_of_Liverpool_6.jpg",
+    "height": 1201,
+    "page": "https://commons.wikimedia.org/wiki/File:At_Ashmolean_Museum_2026_033.jpg",
     "artist": "Photograph by Mike Peel (www.mikepeel.net).",
     "license": "CC BY-SA 4.0"
    },
    "cards": [
     {
-     "text": "The Huxley Hoard is a hoard of Viking jewellery from around 900-910 found buried near Huxley, Cheshire, England. It consists of 21 silver bracelets, one silver ingot, and 39 lead fragments, weighing around 1.5 kilograms (3.3 lb) in total. The bracelets might have been produced by Norse settlers in Dublin and possibly buried for safekeeping by Viking refugees settling in Cheshire and the Wirral in the early 900's.",
+     "text": "The Crondall Hoard is a hoard of coins and other articles that was found in the village of Crondall in the English county of Hampshire. The hoard was discovered in 1828 and is believed to date to the seventh century. It was the largest hoard of Anglo-Saxon gold coins found prior to the 21st century. The coins are now in the collection of the Ashmolean Museum at Oxford.",
      "image": null
     },
     {
-     "text": "It was discovered by Steve Reynoldson in November 2004 after he found fragments of lead 30 centimetres (12 in) underground using a metal detector. The bracelets were folded flat, sixteen decorated by punched patterns, six with crosses stamped in their centre, and another six with centre cross and one at each end.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Huxley_Hoard_at_the_Museum_of_Liverpool_1.jpg/1280px-Huxley_Hoard_at_the_Museum_of_Liverpool_1.jpg",
-      "width": 1280,
-      "height": 518,
-      "page": "https://commons.wikimedia.org/wiki/File:Huxley_Hoard_at_the_Museum_of_Liverpool_1.jpg",
-      "artist": "Photograph by Mike Peel (www.mikepeel.net).",
-      "license": "CC BY-SA 4.0",
-      "caption": ""
-     }
-    },
-    {
-     "text": "Two have lattice patterns, one an hourglass stamp around the edge, one chevrons with central and end crosses, and one (found as a twisted bar) a zig-zag pattern; the remaining four are plain. The lead fragments suggest the hoard could have been buried either in a lead sheet or a lead-lined wood box.",
+     "text": "The hoard was accidentally discovered by Charles Lefroy on his family's estate in 1828. As discovered it comprised 97 gold coins, together with three unstruck gold planchets and one gold-plated object that could have been a coin forgery. There were also a pair of jewelled ornaments, together with small chains that Lefroy thought may have been the remains of a pouch that had once held the coins and jewellery.",
      "image": null
     },
     {
-     "text": "One of a cluster of hoards found in the Chester area, it was held by the British Museum until early 2007 before making a July 2007 debut at the Merseyside Maritime Museum. A Heritage Lottery Fund grant of £45,000 enabled its purchase by joint owners Grosvenor Museum, Cheshire Museums Service and National Museums Liverpool, who have it on display at the Museum of Liverpool. It was the subject of a book published by the National Museums Liverpool in 2010.",
+     "text": "Of the 97 coins, 73 were Anglo-Saxon thrymsa and 24 were Merovingian or Frankish tremissis. The consensus amongst historians is that hoard dates from between 635 AD and about 650 AD. It is not possible to know if the coins were hidden or lost by accident. It has been suggested by the numismatist and historian Philip Grierson that the hoard may be a wergild, compensation paid to the family of someone killed by the killer.",
+     "image": null
+    },
+    {
+     "text": "Grierson noted that under the laws of the Kingdom of Kent the wergild for killing a free Anglo-Saxon was 100 gold shillings and this matched the amount of gold in the hoard. However, there is no certainty that the 100 coins and blanks recovered by Lefroy was the whole of the hoard, and the place where the hoard was found was actually in the Kingdom of Wessex, where the wergild tariffs were different.",
+     "image": null
+    },
+    {
+     "text": "After discovery, the hoard remained in the Lefroy family until 1895 when it was sold to the 5th Lord Grantley. The fate of the three gold blanks, the possible forgery and the jewellery items is unknown, but all the coins were sold after Grantley's death in 1943 to the numismatic firm A H Baldwin & Sons. They in turn passed them on, at cost price, to the Ashmolean Museum, where they are on display.",
      "image": null
     }
    ],
-   "truncated": false,
-   "readSeconds": 74
+   "truncated": true,
+   "readSeconds": 98
   },
   {
-   "id": "7610645",
-   "title": "Beauly Priory",
-   "description": "Monastery in Highland, Scotland",
-   "topic": "scotland",
-   "topicLabel": "Scotland",
-   "url": "https://en.wikipedia.org/wiki/Beauly_Priory",
+   "id": "1916550",
+   "title": "Clan MacDougall",
+   "description": "Highland Scottish clan",
+   "topic": "medieval-scotland",
+   "topicLabel": "Medieval Scotland",
+   "url": "https://en.wikipedia.org/wiki/Clan_MacDougall",
    "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Scotlan_Beauly_Priory.jpg/1280px-Scotlan_Beauly_Priory.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Clan_member_crest_badge_-_Clan_MacDougall.svg/1280px-Clan_member_crest_badge_-_Clan_MacDougall.svg.png",
     "width": 1280,
-    "height": 960,
-    "page": "https://commons.wikimedia.org/wiki/File:Scotlan_Beauly_Priory.jpg",
-    "artist": "Wojsyl",
+    "height": 1626,
+    "page": "https://commons.wikimedia.org/wiki/File:Clan_member_crest_badge_-_Clan_MacDougall.svg",
+    "artist": "Celtus (Celtus @ english wikipedia)",
     "license": "CC BY-SA 3.0"
    },
    "cards": [
     {
-     "text": "Beauly Priory was a Valliscaulian monastic community located at \"Insula de Achenbady\", now Beauly, Inverness-shire. It was probably founded in 1230. It is not known for certain who the founder was, different sources giving Alexander II of Scotland, John Byset, and both. The French monks, along with Bisset (a nearby, recently settled landowner), had a strong enough French-speaking presence to give the location and the river the name \"beau lieu\" (\"beautiful place\") and have it pass into English.",
+     "text": "Clan MacDougall is a Highland Scottish clan, historically based in and around Argyll. The Lord Lyon King of Arms, the Scottish official with responsibility for regulating heraldry in Scotland, issuing new grants of coats of arms, and serving as the judge of the Court of the Lord Lyon, recognizes under Scottish law the Chief of Clan MacDougall.",
+     "image": null
+    },
+    {
+     "text": "The MacDougall chiefs share a common ancestry with the chiefs of Clan Donald in descent from Somerled of the 12th century (and thus further of the Viking-born Norse-Gael dynasty of House of Ivar). In the 13th century the Clan MacDougall whose chiefs were the original Lords of Argyll and later Lords of Lorne was the most powerful clan in the Western Highlands.",
      "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Scotland_Beauly_Priory_2.jpg/1280px-Scotland_Beauly_Priory_2.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/15/Dunollie_Castle_from_Pulpit_Hill_-_geograph.org.uk_-_1728324.jpg",
       "width": 1280,
       "height": 960,
-      "page": "https://commons.wikimedia.org/wiki/File:Scotland_Beauly_Priory_2.jpg",
-      "artist": "Wojsyl",
-      "license": "CC BY-SA 3.0",
-      "caption": ""
+      "page": "https://commons.wikimedia.org/wiki/File:Dunollie_Castle_from_Pulpit_Hill_-_geograph.org.uk_-_1728324.jpg",
+      "artist": "Patrick Mackie",
+      "license": "CC BY-SA 2.0",
+      "caption": "Dunollie Castle, historic seat of the MacDougalls"
      }
     },
     {
-     "text": "It is not the best documented abbey, and few of the priors of Beauly are known by name until the 14th century. It became Cistercian on 16 April 1510, after the suppression of the Valliscaulian Order by the Pope. The priory was gradually secularised, and ruled by a series of commendatory abbots. The priory's lands were given over to the bishop of Ross by royal charter on 20 October 1634.",
+     "text": "During the Wars of Scottish Independence the MacDougalls sided with the Clan Comyn whose chiefs rivaled Robert the Bruce for the Scottish Crown and this resulted in clan battles between the MacDougalls and Bruce. This marked the MacDougall's fall from power and led to the rise of their relatives, the Clan Donald, who had supported Bruce and also the rise to power of the Clan Campbell who were then the habitual enemies of the MacDougalls and later of Clan Donald.",
      "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Beauly_Priory_outside.jpg/1280px-Beauly_Priory_outside.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Dustaffnage_Castle_-_geograph.org.uk_-_1274695.jpg",
       "width": 1280,
-      "height": 922,
-      "page": "https://commons.wikimedia.org/wiki/File:Beauly_Priory_outside.jpg",
-      "artist": "Wknight94",
-      "license": "CC BY-SA 3.0",
-      "caption": ""
+      "height": 960,
+      "page": "https://commons.wikimedia.org/wiki/File:Dustaffnage_Castle_-_geograph.org.uk_-_1274695.jpg",
+      "artist": "JThomas",
+      "license": "CC BY-SA 2.0",
+      "caption": "Dunstaffnage Castle, historic seat of the MacDougalls"
      }
     },
     {
-     "text": "The ruins today are still extensive and are one of the main visitor attractions in Inverness-shire. It is protected as a scheduled monument.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Beauly_Priory_2017-05-26_-_4.jpg/1280px-Beauly_Priory_2017-05-26_-_4.jpg",
-      "width": 1280,
-      "height": 1928,
-      "page": "https://commons.wikimedia.org/wiki/File:Beauly_Priory_2017-05-26_-_4.jpg",
-      "artist": "August Schwerdfeger",
-      "license": "CC BY 4.0",
-      "caption": ""
-     }
+     "text": "The MacDougalls supported the House of Stuart during the Scottish Civil War of the 17th century and during the Jacobite risings of the 18th century.",
+     "image": null
     }
    ],
    "truncated": false,
-   "readSeconds": 61
+   "readSeconds": 70
   },
   {
-   "id": "3611340",
-   "title": "Monymusk Reliquary",
-   "description": "Eighth century Scottish house-shape reliquary",
-   "topic": "medieval-scotland",
-   "topicLabel": "Medieval Scotland",
-   "url": "https://en.wikipedia.org/wiki/Monymusk_Reliquary",
+   "id": "20703223",
+   "title": "Mortlake Crematorium",
+   "description": "Crematorium in Kew, London",
+   "topic": "london",
+   "topicLabel": "London",
+   "url": "https://en.wikipedia.org/wiki/Mortlake_Crematorium",
    "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/NMSMonymuskReliquary1.jpg/1280px-NMSMonymuskReliquary1.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Mortlake_Crematorium.jpg/1280px-Mortlake_Crematorium.jpg",
     "width": 1280,
-    "height": 1374,
-    "page": "https://commons.wikimedia.org/wiki/File:NMSMonymuskReliquary1.jpg",
-    "artist": "National Museums Scotland",
+    "height": 960,
+    "page": "https://commons.wikimedia.org/wiki/File:Mortlake_Crematorium.jpg",
+    "artist": "Robert Smith",
     "license": "CC BY-SA 4.0"
    },
    "cards": [
     {
-     "text": "The Monymusk Reliquary is an eighth century Scottish house-shape reliquary made of wood and metal characterised by an Insular fusion of Gaelic and Pictish design and Anglo-Saxon metalworking, presumably by the Celtic Church monks of Iona Abbey. It is now in the National Museum of Scotland in Edinburgh.",
+     "text": "Mortlake Crematorium is a crematorium in Kew, near its boundary with Mortlake, in the London Borough of Richmond upon Thames. It opened in 1939, next to Mortlake Cemetery. The crematorium serves the boroughs of Ealing, Hammersmith & Fulham, Hounslow and Richmond upon Thames in the west and south-west of London. It is managed by a board made up of three elected councillors from each of these four boroughs.",
+     "image": null
+    },
+    {
+     "text": "Citing it as \"a rare example\" of Art Deco design in the borough, Richmond upon Thames Council has described it as \"a building of exceptional quality and character\". Environmentalist Colin Hines describes it as \"probably the most undiscovered deco treasure in London\". Hilary Grainger, writing in Encyclopedia of Cremation, describes the architectural style as Italianate and the building as having \"beautiful cloisters with discrete brick detailing\".",
      "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/NMSMonymuskReliquary2.jpg/1280px-NMSMonymuskReliquary2.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Mortlake_Crematorium%2C_Garden_of_Remembrance%2C_Memorial_garden.jpg/1280px-Mortlake_Crematorium%2C_Garden_of_Remembrance%2C_Memorial_garden.jpg",
       "width": 1280,
-      "height": 958,
-      "page": "https://commons.wikimedia.org/wiki/File:NMSMonymuskReliquary2.jpg",
-      "artist": "National Museums Scotland",
+      "height": 854,
+      "page": "https://commons.wikimedia.org/wiki/File:Mortlake_Crematorium,_Garden_of_Remembrance,_Memorial_garden.jpg",
+      "artist": "AndyScott",
       "license": "CC BY-SA 4.0",
-      "caption": "Front view; one of two enamelled hinge plates survive that would have attached a strap so that the reliquary could be carried, possibly around the neck.[2]"
+      "caption": "Garden of Remembrance in the crematorium's grounds"
      }
     },
     {
-     "text": "It is an early example of the house-shaped shrine that became popular across Europe later in the Middle Ages, perhaps influenced by Insular styles. The Monymusk Reliquary is now empty. Its dimensions are W 112 mm (4.4 in) x D 51 mm (2.0 in) x H 89 mm (3.5 in).",
+     "text": "It has been a Grade II listed building since 2011, being assessed by Historic England as having \"a distinctive Art Deco design that survives little altered in a compact and practical composition\".",
      "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Monymusk_ReliquaryDSCF6385.jpg/1280px-Monymusk_ReliquaryDSCF6385.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Mortlake_Crematorium%2C_Garden_of_Remembrance%2C_Babies_%26_Children_Garden.jpg/1280px-Mortlake_Crematorium%2C_Garden_of_Remembrance%2C_Babies_%26_Children_Garden.jpg",
       "width": 1280,
-      "height": 2620,
-      "page": "https://commons.wikimedia.org/wiki/File:Monymusk_ReliquaryDSCF6385.jpg",
-      "artist": "Johnbod",
-      "license": "CC BY-SA 3.0",
-      "caption": ""
-     }
-    },
-    {
-     "text": "Past scholars suggested that Monymusk Reliquary was the Brecbennach of St. Columba (modern Gaelic Breac Bannoch or \"embossed peaked-thing\"), a sacred battle ensign of the Scottish army, used for saintly assistance, and mentioned in various charters associated with Arbroath Abbey. However, this identification of the Monymusk Reliquary with the Brecbennach is unlikely, and the Monymusk Reliquary is therefore not the object mentioned in historical records. Very few Insular reliquaries survive, although many are mentioned in contemporary records.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/NMSMonymuskReliquary3.jpg/1280px-NMSMonymuskReliquary3.jpg",
-      "width": 1280,
-      "height": 1710,
-      "page": "https://commons.wikimedia.org/wiki/File:NMSMonymuskReliquary3.jpg",
-      "artist": "National Museums Scotland",
+      "height": 856,
+      "page": "https://commons.wikimedia.org/wiki/File:Mortlake_Crematorium,_Garden_of_Remembrance,_Babies_%26_Children_Garden.jpg",
+      "artist": "AndyScott",
       "license": "CC BY-SA 4.0",
-      "caption": ""
+      "caption": "Garden of Remembrance, Babies & Children Garden, with a glass sculpture of flowers"
      }
     }
    ],
    "truncated": false,
-   "readSeconds": 62
+   "readSeconds": 55
+  },
+  {
+   "id": "33459837",
+   "title": "Port an Eilean Mhòir boat burial",
+   "description": "Viking boat burial site",
+   "topic": "scotland",
+   "topicLabel": "Scotland",
+   "url": "https://en.wikipedia.org/wiki/Port_an_Eilean_Mh%C3%B2ir_boat_burial",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Ardnamurchan_boat_site%2C_by_Jon_Haylett.jpg/1280px-Ardnamurchan_boat_site%2C_by_Jon_Haylett.jpg",
+    "width": 1280,
+    "height": 800,
+    "page": "https://commons.wikimedia.org/wiki/File:Ardnamurchan_boat_site,_by_Jon_Haylett.jpg",
+    "artist": "Jon Haylett",
+    "license": "CC BY 3.0"
+   },
+   "cards": [
+    {
+     "text": "The Port an Eilean Mhòir boat burial is a Viking boat burial site in Ardnamurchan, Scotland, the most westerly point on the island of Great Britain. Dated to the 10th century, the burial consists of a Viking boat about 5 metres (15 feet) long by 1.5 metres (5 ft) wide in which a man was buried with his shield, sword and spear and other grave goods.",
+     "image": null
+    },
+    {
+     "text": "In 1924 nails, rivets and other finds were discovered by T. C. Lethbridge at Cul na Croise (English: Gorten Bay) in Ardnamurchan, which were characterised at the time as having come from a ship burial; the exact location of this site is lost and so the nature of the finds cannot be determined with certainty.",
+     "image": null
+    },
+    {
+     "text": "A similar case was the mainland burial site at Huna, Caithness, discovered in 1935, although this was better documented and is accepted as a ship burial. Nine other Viking ship burials, or possible burials, have been found on Scottish islands, including six in the Hebrides and another three in the Northern Isles.",
+     "image": null
+    },
+    {
+     "text": "The discovery was announced by archaeologists from the Ardnamurchan Transitions Project, directed by the Universities of Manchester and Leicester, CFA Archaeology and Archaeology Scotland on 18 October 2011. Students and academics have for several years investigated archaeological sites on the Ardnamurchan peninsula and have previously made a number of discoveries, including an Iron Age fort and a Neolithic chambered cairn.",
+     "image": null
+    },
+    {
+     "text": "The project aims to examine social change on the peninsula from 6,000 years ago to the 18th- and 19th-century Highland Clearances. Its work has been supported by the Ardnamurchan Estate, which owns a large part of the peninsula. The site is located on the north coast of Ardnamurchan at Port an Eilean Mhòir between Achateny and Ockle. The archaeologists had initially thought that the site of the burial was merely a mound of rocks cleared from fields in recent times.",
+     "image": null
+    }
+   ],
+   "truncated": true,
+   "readSeconds": 86
   }
  ]
 }
