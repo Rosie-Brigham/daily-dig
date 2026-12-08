@@ -1,242 +1,74 @@
 {
- "date": "2026-12-07",
- "generatedAt": "2026-12-07T17:19:15.209Z",
- "totalReadSeconds": 1056,
+ "date": "2026-12-08",
+ "generatedAt": "2026-12-08T16:56:14.680Z",
+ "totalReadSeconds": 1207,
  "posts": [
   {
-   "id": "1087181",
-   "title": "Blót",
-   "description": "Religious practice in Germanic paganism",
-   "topic": "medieval-england",
-   "topicLabel": "Medieval England",
-   "url": "https://en.wikipedia.org/wiki/Bl%C3%B3t",
-   "cover": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/4/47/Stentoftenstenen.jpg",
-    "width": 1280,
-    "height": 1707,
-    "page": "https://commons.wikimedia.org/wiki/File:Stentoftenstenen.jpg",
-    "artist": "Sendelbach (talk)",
-    "license": "CC BY-SA 3.0"
-   },
-   "cards": [
-    {
-     "text": "Blót (Old Norse and Old English) or geblōt (Old English) are religious ceremonies in Germanic paganism that centred on the killing and offering of an animal to a particular being, typically followed by the communal cooking and eating of its meat. Old Norse sources present it as a central ritual in Old Nordic religion that was intimately connected with many wider aspects of life.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Borg_Vestv%C3%A5g%C3%B8y_LC0165.jpg/1280px-Borg_Vestv%C3%A5g%C3%B8y_LC0165.jpg",
-      "width": 1280,
-      "height": 877,
-      "page": "https://commons.wikimedia.org/wiki/File:Borg_Vestv%C3%A5g%C3%B8y_LC0165.jpg",
-      "artist": "Jörg Hempel",
-      "license": "CC BY-SA 2.0 de",
-      "caption": "A reconstructed Viking Age hall at the Lofotr Viking Museum in Lofoten, Norway"
-     }
-    },
-    {
-     "text": "Large blót are often described as taking place in halls, organised by the rulers of the region who were expected to carry out the practice on behalf of the people. Blót were central to the legitimacy of rulers and Christian rulers refusing to hold them were at times replaced by more willing alternatives and driven out of the land. Smaller, household blót were sometimes recorded as being led by women.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Sacrificial_scene_on_Hammars_%28II%29.png/1280px-Sacrificial_scene_on_Hammars_%28II%29.png",
-      "width": 1280,
-      "height": 459,
-      "page": "https://commons.wikimedia.org/wiki/File:Sacrificial_scene_on_Hammars_(II).png",
-      "artist": "Sacrificial_scene_on_Hammars_(I).JPG: Berig derivative work: The Man in Question",
-      "license": "CC BY-SA 3.0",
-      "caption": "Detail from Stora Hammars I showing a man lying on his belly with another man using a weapon on his back. This has been proposed to depict a stallr (platform used in specific religious contexts).[17]"
-     }
-    },
-    {
-     "text": "Beyond strengthening legitimacy for the ruling elites, the performance of blót was often to ensure the fertility of the land, a good harvest and peace, although they are also recorded as being performed for divination or to achieve desired results in legal matters.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Drinking_scene_on_an_image_stone.jpg/1280px-Drinking_scene_on_an_image_stone.jpg",
-      "width": 1280,
-      "height": 1707,
-      "page": "https://commons.wikimedia.org/wiki/File:Drinking_scene_on_an_image_stone.jpg",
-      "artist": "Berig",
-      "license": "CC BY-SA 4.0",
-      "caption": "A drinking scene on an image stone from Gotland, Swedish Museum of National Antiquities, Stockholm"
-     }
-    },
-    {
-     "text": "After the establishment of Christianity, blót were routinely made punishable offences, as seen in early Germanic legal codes, with the recipients of the worship and sacrifice often equated with demons. Despite this, some aspects of the practice were likely incorporated into local Christian culture and continued into the modern period. The conscious performing of blót has also been revived in the modern period as part of the practice of modern heathens.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Offering_by_Lund.jpg",
-      "width": 1280,
-      "height": 1750,
-      "page": "https://commons.wikimedia.org/wiki/File:Offering_by_Lund.jpg",
-      "artist": "Johan Ludwig Lund",
-      "license": "Public domain",
-      "caption": "A painting of a goði leading the people in sacrificing to an idol of Thor by J. L. Lund"
-     }
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 85
-  },
-  {
-   "id": "82518310",
-   "title": "St Ambrose's Church, Bristol",
-   "description": "Anglican church in Bristol, England",
-   "topic": "bristol",
-   "topicLabel": "Bristol",
-   "url": "https://en.wikipedia.org/wiki/St_Ambrose%27s_Church,_Bristol",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Rising_above_the_parish_of_Whitehall_-_geograph.org.uk_-_7134178.jpg/1280px-Rising_above_the_parish_of_Whitehall_-_geograph.org.uk_-_7134178.jpg",
-    "width": 1280,
-    "height": 960,
-    "page": "https://commons.wikimedia.org/wiki/File:Rising_above_the_parish_of_Whitehall_-_geograph.org.uk_-_7134178.jpg",
-    "artist": "Neil Owen",
-    "license": "CC BY-SA 2.0"
-   },
-   "cards": [
-    {
-     "text": "St Ambrose's Church is a Church of England parish church in Whitehall, Bristol, overlooking St George Park. Built in 1912–13 to designs by the Bristol architects W. V. and A. R. Gough, it is a large Perpendicular Gothic Revival church of red Pennant stone with Arts and Crafts detailing, and is sometimes described as the \"Cathedral of East Bristol\".",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Interior%2C_E_-_St_Ambrose_Church%2C_Whitehall_-_DSC_0392.jpg/1280px-Interior%2C_E_-_St_Ambrose_Church%2C_Whitehall_-_DSC_0392.jpg",
-      "width": 1280,
-      "height": 853,
-      "page": "https://commons.wikimedia.org/wiki/File:Interior,_E_-_St_Ambrose_Church,_Whitehall_-_DSC_0392.jpg",
-      "artist": "Tadeusz Hare",
-      "license": "CC BY-SA 4.0",
-      "caption": ""
-     }
-    },
-    {
-     "text": "The church originated as a mission district formed in 1904 from parts of neighbouring parishes, and developed around an earlier hall opened in 1905 on the site west of the present church. The church is a Grade II listed building.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Interior%2C_W_-_St_Ambrose_Church%2C_Whitehall_-_DSC_0399.jpg/1280px-Interior%2C_W_-_St_Ambrose_Church%2C_Whitehall_-_DSC_0399.jpg",
-      "width": 1280,
-      "height": 853,
-      "page": "https://commons.wikimedia.org/wiki/File:Interior,_W_-_St_Ambrose_Church,_Whitehall_-_DSC_0399.jpg",
-      "artist": "Tadeusz Hare",
-      "license": "CC BY-SA 4.0",
-      "caption": ""
-     }
-    },
-    {
-     "text": "The former church hall was refurbished in the late 1990s and turned into the Beehive Centre, a day facility associated with a new almshouse on the site of the former vicarage, administered by the Bristol & Anchor Almshouse Charity. Since 2012 the parish has been united with that of St Leonard's, Redfield (now St Marina Coptic Church), and the parish is formally titled St Ambrose with St Leonard.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/BRISTOL%2C_St._Ambrose_-_ICBS11042a.jpg/1280px-BRISTOL%2C_St._Ambrose_-_ICBS11042a.jpg",
-      "width": 1280,
-      "height": 1096,
-      "page": "https://commons.wikimedia.org/wiki/File:BRISTOL,_St._Ambrose_-_ICBS11042a.jpg",
-      "artist": "GOUGH (WILLIAM VENN & ARTHUR REUTLINGER); BURROUGH & HANNAM; THOMAS, Percival Ha",
-      "license": "Public domain",
-      "caption": "The approved design submitted to the Incorporated Church Building Society, 1911"
-     }
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 60
-  },
-  {
-   "id": "564524",
-   "title": "St Giles' Cathedral",
-   "description": "Church in Edinburgh, Scotland",
+   "id": "8669631",
+   "title": "Battle of Dollar",
+   "description": "Battle between Scottish and Viking forces (875 AD)",
    "topic": "medieval-scotland",
    "topicLabel": "Medieval Scotland",
-   "url": "https://en.wikipedia.org/wiki/St_Giles%27_Cathedral",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Dollar",
    "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/St_Giles_Cathedral_-_01.jpg/1280px-St_Giles_Cathedral_-_01.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Ochil_Hills.jpg/1280px-Ochil_Hills.jpg",
     "width": 1280,
-    "height": 960,
-    "page": "https://commons.wikimedia.org/wiki/File:St_Giles_Cathedral_-_01.jpg",
-    "artist": "Carlos Delgado",
+    "height": 865,
+    "page": "https://commons.wikimedia.org/wiki/File:Ochil_Hills.jpg",
+    "artist": "The original uploader was Hellinterface at English Wikipedia.",
     "license": "CC BY-SA 3.0"
    },
    "cards": [
     {
-     "text": "St Giles' Cathedral (Scottish Gaelic: Cathair-eaglais Naomh Giles), also known as the High Kirk of Edinburgh, is one of three cathedrals in Edinburgh, Scotland. The existing building was begun in the 14th century and extended until the early 16th century; significant alterations were undertaken in the 19th and 20th centuries, including the addition of the Thistle Chapel.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/St_Giles%27_Cathedral_-_aerial_-_2025-04-19_04.jpg/1280px-St_Giles%27_Cathedral_-_aerial_-_2025-04-19_04.jpg",
-      "width": 1280,
-      "height": 720,
-      "page": "https://commons.wikimedia.org/wiki/File:St_Giles%27_Cathedral_-_aerial_-_2025-04-19_04.jpg",
-      "artist": "瑞丽江的河水",
-      "license": "CC BY-SA 4.0",
-      "caption": "Aerial view of St Giles' Cathedral"
-     }
-    },
-    {
-     "text": "St Giles' is closely associated with many events and figures in Scottish history, including John Knox, who served as the church's minister after the Scottish Reformation. The cathedral is administered by the Church of Scotland. It was probably founded in the 12th century and dedicated to Saint Giles. The church was elevated to collegiate status by Pope Paul II in 1467.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Saint_Giles%2C_Thistle_Chapel.jpg/1280px-Saint_Giles%2C_Thistle_Chapel.jpg",
-      "width": 1280,
-      "height": 1280,
-      "page": "https://commons.wikimedia.org/wiki/File:Saint_Giles,_Thistle_Chapel.jpg",
-      "artist": "CPClegg",
-      "license": "CC BY-SA 4.0",
-      "caption": "Saint Giles depicted in a boss in the ceiling of the Thistle Chapel"
-     }
-    },
-    {
-     "text": "In 1559, the church became Protestant with John Knox, the foremost figure of the Scottish Reformation, as its minister. After the Reformation, St Giles' was internally partitioned to serve multiple congregations as well as secular purposes, such as a prison and as a meeting place for the Parliament of Scotland. In 1633, Charles I made St Giles' the cathedral of the newly created Diocese of Edinburgh.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/St._Giles_and_Parliament_House_c.1647.JPG/1280px-St._Giles_and_Parliament_House_c.1647.JPG",
-      "width": 1280,
-      "height": 1654,
-      "page": "https://commons.wikimedia.org/wiki/File:St._Giles_and_Parliament_House_c.1647.JPG",
-      "artist": "James Gordon of Rothiemay",
-      "license": "Public domain",
-      "caption": "St Giles' in 1647, showing the Tolbooth and Luckenbooths on the north of the church and Parliament House in the kirkyard to its south"
-     }
-    },
-    {
-     "text": "Charles' attempt to impose doctrinal changes on the presbyterian Scottish Kirk, including a Prayer Book causing a riot in St Giles' on 23 July 1637, which precipitated the formation of the Covenanters and the beginnings of the Wars of the Three Kingdoms. St Giles' role in the Scottish Reformation and the Covenanters' Rebellion has led to its being called \"the Mother Church of World Presbyterianism\".",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/David_I_Patterson.jpg/1280px-David_I_Patterson.jpg",
-      "width": 1280,
-      "height": 3054,
-      "page": "https://commons.wikimedia.org/wiki/File:David_I_Patterson.jpg",
-      "artist": "CPClegg",
-      "license": "CC BY-SA 4.0",
-      "caption": "David I holds a speculative model of the first St Giles' in a 20th-century window."
-     }
-    },
-    {
-     "text": "St Giles' is one of Scotland's most important medieval parish church buildings. The first church of St Giles' was a small Romanesque building of which only fragments remain. In the 14th century, this was replaced by the current building which was enlarged between the late 14th and early 16th centuries. The church was altered between 1829 and 1833 by William Burn and restored between 1872 and 1883 by William Hay with the support of William Chambers.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Preston_Aisle.jpg/1280px-Preston_Aisle.jpg",
-      "width": 1280,
-      "height": 1024,
-      "page": "https://commons.wikimedia.org/wiki/File:Preston_Aisle.jpg",
-      "artist": "CPClegg",
-      "license": "CC BY-SA 4.0",
-      "caption": "Preston Aisle"
-     }
-    }
-   ],
-   "truncated": true,
-   "readSeconds": 109
-  },
-  {
-   "id": "5153767",
-   "title": "Brahan Seer",
-   "description": "Alleged Scottish prophet of the 17th century",
-   "topic": "folklore",
-   "topicLabel": "Folklore",
-   "url": "https://en.wikipedia.org/wiki/Brahan_Seer",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Brahan_Seer_Stone_in_Craig_Wood_%28geograph_5898096%29.jpg/1280px-Brahan_Seer_Stone_in_Craig_Wood_%28geograph_5898096%29.jpg",
-    "width": 1280,
-    "height": 962,
-    "page": "https://commons.wikimedia.org/wiki/File:Brahan_Seer_Stone_in_Craig_Wood_(geograph_5898096).jpg",
-    "artist": "Julian Paren",
-    "license": "CC BY-SA 2.0"
-   },
-   "cards": [
-    {
-     "text": "The Brahan Seer, known in his native Scottish Gaelic as Coinneach Odhar (\"Dark Kenneth\"), and Kenneth Mackenzie, was, according to legend, a predictor of the future who lived in the 17th century. The Brahan Seer is regarded by some to be the creation of the folklorist Alexander MacKenzie (1838–1898) whose accounts occur well after some of the events the Seer is claimed to have predicted.",
+     "text": "The Battle of Dollar was fought in 875 at Dollar, Scotland, between Viking invaders under Halfdan Ragnarsson and the defenders led by King Constantine I. The Vikings had previously been part of the Great Heathen Army which had been assaulting the Anglo-Saxon kingdoms of England before moving to a base by the river Tyne to raid the lands of the Picts and Strathclyde Britons.",
      "image": null
     },
     {
-     "text": "Others have also questioned whether the Seer existed at all. Hugh Miller (1802-1856), in his Scenes and Legends of the North of Scotland (first edition 1835) gives an account of Kenneth Ore, a Highlander of Ross-shire, who could foresee events by looking through a white stone. Several of the predictions given in the book are the same as in the later book by Alexander MacKenzie.",
+     "text": "The battle ended in victory for the Vikings who occupied the east-central lowlands of Scotland for a year before settling in Northumbria. Constantine was forced back to the highlands of Atholl and would later die in a further battle with the Vikings in 876. The Picts disappear from the record after the devastation of 875–878.",
+     "image": null
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 35
+  },
+  {
+   "id": "10799600",
+   "title": "Siege of Fort William",
+   "description": "Siege in 1746",
+   "topic": "scotland",
+   "topicLabel": "Scotland",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Fort_William",
+   "cover": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Fort_William_%28old_fort_photo%29.png",
+    "width": 1280,
+    "height": 808,
+    "page": "https://commons.wikimedia.org/wiki/File:Fort_William_(old_fort_photo).png",
+    "artist": "Erskine Beveridge (d.1920)",
+    "license": "Public domain"
+   },
+   "cards": [
+    {
+     "text": "The siege of Fort William took place in the Scottish Highlands during the 1745 Jacobite Rising, from 20 March to 3 April 1746. On 1 February 1746, the Jacobites abandoned the siege of Stirling Castle and withdrew to Inverness to wait for spring. This period was used to reduce government strongpoints in the Highlands, including Blair Castle and Fort Augustus; after its surrender on 1 March, they moved onto Fort William.",
      "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/d/df/Brahan_Seer_Memorial_-_geograph.org.uk_-_486931.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Scotland_relief_location_map.jpg",
       "width": 1280,
-      "height": 960,
-      "page": "https://commons.wikimedia.org/wiki/File:Brahan_Seer_Memorial_-_geograph.org.uk_-_486931.jpg",
-      "artist": "Colin Smith",
-      "license": "CC BY-SA 2.0",
-      "caption": "Memorial stone at Chanonry Point"
+      "height": 1683,
+      "page": "https://commons.wikimedia.org/wiki/File:Scotland_relief_location_map.jpg",
+      "artist": "Scotland_location_map.svg: Eric Gaba, NordNordWest derivative work: Uwe Dedering",
+      "license": "CC BY-SA 3.0",
+      "caption": ""
+     }
+    },
+    {
+     "text": "Advance elements of the Jacobite force arrived outside the fort on 8 March; operations began on 20 March but made little progress. When the Duke of Cumberland and his army left Aberdeen in early April, the besiegers were recalled to Inverness and the siege abandoned.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Coehorn_mortar_at_Fort_King_George%2C_Darien%2C_GA%2C_US.jpg/1280px-Coehorn_mortar_at_Fort_King_George%2C_Darien%2C_GA%2C_US.jpg",
+      "width": 1280,
+      "height": 853,
+      "page": "https://commons.wikimedia.org/wiki/File:Coehorn_mortar_at_Fort_King_George,_Darien,_GA,_US.jpg",
+      "artist": "Bubba73 (Jud McCranie)",
+      "license": "CC BY-SA 4.0",
+      "caption": "Replica of Coehorn mortar; designed for use against infantry, these made little impact on Fort William"
      }
     }
    ],
@@ -244,211 +76,27 @@
    "readSeconds": 42
   },
   {
-   "id": "6440529",
-   "title": "Postman's Park",
-   "description": "Park in central London",
-   "topic": "london",
-   "topicLabel": "London",
-   "url": "https://en.wikipedia.org/wiki/Postman%27s_Park",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Postman%27s_Park_and_the_Wall_of_Heroes.JPG/1280px-Postman%27s_Park_and_the_Wall_of_Heroes.JPG",
-    "width": 1280,
-    "height": 960,
-    "page": "https://commons.wikimedia.org/wiki/File:Postman%27s_Park_and_the_Wall_of_Heroes.JPG",
-    "artist": "Iridescent",
-    "license": "CC BY-SA 3.0"
-   },
-   "cards": [
-    {
-     "text": "Postman's Park is a public garden in central London, a short distance north of St Paul's Cathedral. Bordered by Little Britain, Aldersgate Street, St. Martin's Le Grand, King Edward Street, and the site of the former headquarters of the General Post Office (GPO), it is one of the largest open spaces in the City of London.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/St_Botolph%27s_Aldersgate.JPG/1280px-St_Botolph%27s_Aldersgate.JPG",
-      "width": 1280,
-      "height": 960,
-      "page": "https://commons.wikimedia.org/wiki/File:St_Botolph%27s_Aldersgate.JPG",
-      "artist": "Iridescent",
-      "license": "CC BY-SA 3.0",
-      "caption": "St Botolph's Aldersgate"
-     }
-    },
-    {
-     "text": "Postman's Park opened in 1880 on the site of the former churchyard and burial ground of St Botolph's Aldersgate church and expanded over the next 20 years to incorporate the adjacent burial grounds of Christ Church Greyfriars and St Leonard, Foster Lane, together with the site of housing demolished during the widening of Little Britain in 1880; the ownership of the last location became the subject of a lengthy dispute between the church authorities, the General Post Office, the Treasury, and the City Parochial Foundation.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Postman%27s_Park_Little_Britain_retaining_wall.JPG/1280px-Postman%27s_Park_Little_Britain_retaining_wall.JPG",
-      "width": 1280,
-      "height": 960,
-      "page": "https://commons.wikimedia.org/wiki/File:Postman%27s_Park_Little_Britain_retaining_wall.JPG",
-      "artist": "Iridescent",
-      "license": "CC BY-SA 3.0",
-      "caption": "Centuries of grave reuse and surface burials raised the former burial grounds well above street level."
-     }
-    },
-    {
-     "text": "A shortage of space for burials in London meant that corpses were often laid on the ground and covered over with soil, thus elevating the park above the streets which surround it. In 1900, the park became the location for George Frederic Watts's Memorial to Heroic Self-Sacrifice, a memorial to ordinary people who died while saving the lives of others and who might otherwise be forgotten, in the form of a loggia and long wall housing ceramic memorial tablets.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/St_Botolph_Aldersgate.JPG/1280px-St_Botolph_Aldersgate.JPG",
-      "width": 1280,
-      "height": 974,
-      "page": "https://commons.wikimedia.org/wiki/File:St_Botolph_Aldersgate.JPG",
-      "artist": "Iridescent",
-      "license": "CC BY-SA 3.0",
-      "caption": "St Botolph's Aldersgate and its now-cleared former churchyard"
-     }
-    },
-    {
-     "text": "Only four of the planned 120 memorial tablets were in place at the time of its opening, with a further nine tablets added during Watts's lifetime. Watts's wife, Mary Watts, took over the management of the project after Watts's death in 1904 and oversaw the installation of a further 35 memorial tablets in the following four years along with a small monument to Watts.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Graves%2C_Postman%27s_Park.JPG/1280px-Graves%2C_Postman%27s_Park.JPG",
-      "width": 1280,
-      "height": 960,
-      "page": "https://commons.wikimedia.org/wiki/File:Graves,_Postman%27s_Park.JPG",
-      "artist": "Iridescent",
-      "license": "CC BY-SA 3.0",
-      "caption": "The former burial grounds were covered over, and their gravestones used to line the new park's boundary."
-     }
-    },
-    {
-     "text": "Later she became disillusioned with the new tile manufacturer and, with her time and money increasingly occupied by the running of the Watts Gallery, she lost interest in the project, and only five further tablets were added during her lifetime.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Postman%27s_Park_original_ownership.png",
-      "width": 1280,
-      "height": 744,
-      "page": "https://commons.wikimedia.org/wiki/File:Postman%27s_Park_original_ownership.png",
-      "artist": "Iridescent",
-      "license": "CC BY-SA 3.0",
-      "caption": "Postman's Park comprises three former burial grounds, incorporated into the public park in 1880, 1887 and 1890, and the disputed site transferred to the City Parochial Foundation (CPF) in 1891 and reincorporated into the park in sections in 1898 and 1900."
-     }
-    }
-   ],
-   "truncated": true,
-   "readSeconds": 109
-  },
-  {
-   "id": "3486366",
-   "title": "Atlantic roundhouse",
-   "description": "Iron Age stone building",
-   "topic": "scotland",
-   "topicLabel": "Scotland",
-   "url": "https://en.wikipedia.org/wiki/Atlantic_roundhouse",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Atlantic_roundhouse_Feranach.JPG/1280px-Atlantic_roundhouse_Feranach.JPG",
-    "width": 1280,
-    "height": 960,
-    "page": "https://commons.wikimedia.org/wiki/File:Atlantic_roundhouse_Feranach.JPG",
-    "artist": "Lianachan",
-    "license": "CC BY-SA 3.0"
-   },
-   "cards": [
-    {
-     "text": "In archaeology, an Atlantic roundhouse is an Iron Age stone building found in the northern and western parts of mainland Scotland, the Northern Isles and the Hebrides. Circular houses were the predominant architectural style of the British landscape since the second millennium BC (Early Bronze Age). Although not many of these roundhouses have survived, it has been ascertained that they were based on wattle and daub walls with thatched conical roofs.",
-     "image": null
-    },
-    {
-     "text": "In 1970, archaeologist Chris Musson estimated that there were 200 certified roundhouses in Scotland and Britain. A United Kingdom-based archaeology group today estimates that there are over 4000 roundhouses. The oldest documented roundhouse was founded in the 3rd millennium BC in South-West Scotland. The Bronze Age people were known to adapt to the leveled upland landscapes situated in hillsides.",
-     "image": null
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 38
-  },
-  {
-   "id": "41640108",
-   "title": "Middleham Hoard",
-   "description": "Coin hoard in Britain",
+   "id": "71303122",
+   "title": "Deepdale Hoard",
+   "description": "",
    "topic": "archaeology",
    "topicLabel": "Archaeology",
-   "url": "https://en.wikipedia.org/wiki/Middleham_Hoard",
+   "url": "https://en.wikipedia.org/wiki/Deepdale_Hoard",
    "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Middleham_hoard_pot_%27B%27_tilted_YORYM_2010_491.jpg/1280px-Middleham_hoard_pot_%27B%27_tilted_YORYM_2010_491.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Deepdale_hoard.jpg/1280px-Deepdale_hoard.jpg",
     "width": 1280,
-    "height": 850,
-    "page": "https://commons.wikimedia.org/wiki/File:Middleham_hoard_pot_%27B%27_tilted_YORYM_2010_491.jpg",
-    "artist": "Photographed by: York Museums Trust Staff",
+    "height": 960,
+    "page": "https://commons.wikimedia.org/wiki/File:Deepdale_hoard.jpg",
+    "artist": "Lajmmoore",
     "license": "CC BY-SA 4.0"
    },
    "cards": [
     {
-     "text": "The Middleham Hoard is a coin hoard found near Middleham, North Yorkshire in England. It dates from the period of the English Civil War, and consists of 5,099 coins, all silver. It is the largest hoard of coins buried during the Civil War to have been discovered. The hoard was discovered in June 1993 by William Caygill while using a metal detector.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/England_relief_location_map.jpg/1280px-England_relief_location_map.jpg",
-      "width": 1280,
-      "height": 1554,
-      "page": "https://commons.wikimedia.org/wiki/File:England_relief_location_map.jpg",
-      "artist": "Nilfanion",
-      "license": "CC BY-SA 3.0",
-      "caption": ""
-     }
-    },
-    {
-     "text": "Though referred to as one hoard, the coins were buried in three pots in two pits. These had slightly different deposition dates; likely in the later 1640s, though the person making the deposits was probably the same. The coins are dispersed between museums and private collections, 54 of them now in the Yorkshire Museum's numismatic collection.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Cotescue_Park_-_geograph.org.uk_-_439772.jpg",
-      "width": 1280,
-      "height": 960,
-      "page": "https://commons.wikimedia.org/wiki/File:Cotescue_Park_-_geograph.org.uk_-_439772.jpg",
-      "artist": "Gordon Hatton",
-      "license": "CC BY-SA 2.0",
-      "caption": "Cotescue Park"
-     }
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 43
-  },
-  {
-   "id": "14050950",
-   "title": "Thingmen",
-   "description": "Standing army in the service of the Kings of England, 1013–1051",
-   "topic": "medieval-england",
-   "topicLabel": "Medieval England",
-   "url": "https://en.wikipedia.org/wiki/Thingmen",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Hexateuch_king.jpg/1280px-Hexateuch_king.jpg",
-    "width": 1280,
-    "height": 891,
-    "page": "https://commons.wikimedia.org/wiki/File:Hexateuch_king.jpg",
-    "artist": "Unknown authorUnknown author",
-    "license": "Public domain"
-   },
-   "cards": [
-    {
-     "text": "The Thingmen (Old English: Þingalið) was a unit (or a body of men) in the service of the Kings of England during the period 1013–1051. The unit was financed by direct taxation which had its origins in the tribute known as Danegeld. It consisted mostly of men of Scandinavian descent and it had an initial strength of 3,000 housecarls and a fleet of 40 ships, which was subsequently reduced.",
+     "text": "The Deepdale Hoard is a Roman coin hoard found in Deepdale (near Barton-upon-Humber) in North Lincolnshire in 1979. It consisted of 260 silver siliquae and one gold solidus. The initial discovery of the hoard was on 11 May 1979, with further coins found over the next two years. The majority of the coins were found in a pot (2⁄3 of which survived) while others were found scattered nearby.",
      "image": null
     },
     {
-     "text": "The last remnant of a Thingmen was disbanded by Edward the Confessor in 1051. In the 11th century, three courts outside Scandinavia were particularly prominent in recruiting Scandinavian troops: Novgorod-Kiev (Kievan Rus') c. 980–1060, Constantinople (the Varangian Guard) 988–1204, and England 1018–1051. Scandinavia was however also a recruiting area for attacks against England and this is why a defence needed to be organized by the Danish king Cnut the Great.",
-     "image": null
-    },
-    {
-     "text": "The Thingmen attracted Swedish mercenaries, and probably some Norwegian as well.",
-     "image": null
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 43
-  },
-  {
-   "id": "44154255",
-   "title": "HMS Monnow",
-   "description": "River-class frigate of the Royal Navy",
-   "topic": "bristol",
-   "topicLabel": "Bristol",
-   "url": "https://en.wikipedia.org/wiki/HMS_Monnow",
-   "cover": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/c/c7/HMS_Monnow_1944_IWM_A_22680.jpg",
-    "width": 1280,
-    "height": 976,
-    "page": "https://commons.wikimedia.org/wiki/File:HMS_Monnow_1944_IWM_A_22680.jpg",
-    "artist": "Beadell, S J (Lt), Royal Navy official photographer",
-    "license": "Public domain"
-   },
-   "cards": [
-    {
-     "text": "HMS Monnow was a River-class frigate of the Royal Navy. The frigate served as a convoy escort in the Battle of the Atlantic during the Second World War. Named for the River Monnow in the United Kingdom, the vessel was transferred to the Royal Canadian Navy in 1944, keeping the same name, and finished the war with them. Returned to the Royal Navy following the war, it was sold to the Royal Danish Navy and renamed Holger Danske.",
-     "image": null
-    },
-    {
-     "text": "It served until 1960 when it was scrapped. The ship is significant as it is one of the few ships employed by the Royal Canadian Navy never to visit Canada.",
+     "text": "The coins were from the reigns of Constantius II to Honorius. The hoard has been split between a number of museums, including the British Museum, the North Lincolnshire Museum, and the East Riding of Yorkshire Council Museum Service.",
      "image": null
     }
    ],
@@ -456,348 +104,788 @@
    "readSeconds": 32
   },
   {
-   "id": "488960",
-   "title": "Ancient universities of Scotland",
-   "description": "Medieval and renaissance universities",
-   "topic": "medieval-scotland",
-   "topicLabel": "Medieval Scotland",
-   "url": "https://en.wikipedia.org/wiki/Ancient_universities_of_Scotland",
+   "id": "68832",
+   "title": "Norman Conquest",
+   "description": "11th-century invasion of England by William of Normandy",
+   "topic": "medieval-england",
+   "topicLabel": "Medieval England",
+   "url": "https://en.wikipedia.org/wiki/Norman_Conquest",
    "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/StAndrewsWedding_2013-08.jpg/1280px-StAndrewsWedding_2013-08.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Norman-conquest-1066.svg/1280px-Norman-conquest-1066.svg.png",
     "width": 1280,
-    "height": 855,
-    "page": "https://commons.wikimedia.org/wiki/File:StAndrewsWedding_2013-08.jpg",
-    "artist": "Mussklprozz",
+    "height": 1157,
+    "page": "https://commons.wikimedia.org/wiki/File:Norman-conquest-1066.svg",
+    "artist": "Amitchell125",
+    "license": "CC BY 3.0"
+   },
+   "cards": [
+    {
+     "text": "The Norman Conquest of England (or the Conquest) was an 11th-century invasion by an army made up of thousands of Norman, French, Flemish, and Breton troops, all led by the Duke of Normandy, later styled William the Conqueror. William's claim to the English throne derived from his familial relationship with the childless Anglo-Saxon king Edward the Confessor, who may have encouraged William's hopes for the throne.",
+     "image": null
+    },
+    {
+     "text": "Edward died in January 1066 and was succeeded by his brother-in-law Harold Godwinson. Another claimant for the throne, the Norwegian king Harald Hardrada invaded northern England in September 1066 and was victorious at the Battle of Fulford on 20 September, but Godwinson's army defeated and killed Hardrada at the Battle of Stamford Bridge on 25 September.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/BayeuxTapestry39.jpg/1280px-BayeuxTapestry39.jpg",
+      "width": 1280,
+      "height": 489,
+      "page": "https://commons.wikimedia.org/wiki/File:BayeuxTapestry39.jpg",
+      "artist": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "caption": "Scene from the Bayeux Tapestry depicting ships grounding and horses landing in England"
+     }
+    },
+    {
+     "text": "Three days later, on 28 September, William's invasion force of thousands of men and hundreds of ships landed at Pevensey in Sussex in southern England. Harold marched south to oppose him, leaving a significant portion of his army in the north. Harold's army confronted William's invaders on 14 October at the Battle of Hastings. William's force defeated Harold, who was killed in the engagement, and William became king.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Bayeuxtapestrydeathofharold.jpg/1280px-Bayeuxtapestrydeathofharold.jpg",
+      "width": 1280,
+      "height": 1370,
+      "page": "https://commons.wikimedia.org/wiki/File:Bayeuxtapestrydeathofharold.jpg",
+      "artist": "12th century",
+      "license": "Public domain",
+      "caption": "Likely depiction of Harold's death from the Bayeux Tapestry"
+     }
+    },
+    {
+     "text": "Although William's main rivals were gone, he still faced rebellions over the following years and was not secure on the English throne until after 1072. The lands of the resisting English elite were confiscated; some of the elite fled into exile. To control his new kingdom, William granted lands to his followers and built castles commanding military strong points throughout the land.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/77/Baile_Hill%2C_York.JPG",
+      "width": 1280,
+      "height": 646,
+      "page": "https://commons.wikimedia.org/wiki/File:Baile_Hill,_York.JPG",
+      "artist": "Originally uploaded by Dbam (Transferred by H4stings)",
+      "license": "Public domain",
+      "caption": "The remains of Baile Hill, the second motte-and-bailey castle built by William the Conqueror in York, on the west bank of the River Ouse"
+     }
+    },
+    {
+     "text": "Under his authority, the Domesday Book, a manuscript record of the \"Great Survey\" of much of England and parts of Wales, was completed by 1086. Other effects of the conquest included the court and government, the introduction of a dialect of French as the language of the elites, and changes in the composition of the upper classes, as William enfeoffed lands to be held directly from the king.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Coin_king_of_denmark_sven_estridsen.jpg/1280px-Coin_king_of_denmark_sven_estridsen.jpg",
+      "width": 1280,
+      "height": 1250,
+      "page": "https://commons.wikimedia.org/wiki/File:Coin_king_of_denmark_sven_estridsen.jpg",
+      "artist": "Hedning",
+      "license": "CC BY-SA 3.0",
+      "caption": "Coin of Sweyn II of Denmark"
+     }
+    }
+   ],
+   "truncated": true,
+   "readSeconds": 103
+  },
+  {
+   "id": "14440701",
+   "title": "Parnall & Sons",
+   "description": "UK business",
+   "topic": "bristol",
+   "topicLabel": "Bristol",
+   "url": "https://en.wikipedia.org/wiki/Parnall_%26_Sons",
+   "cover": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Qe2.750pix.jpg",
+    "width": 1280,
+    "height": 831,
+    "page": "https://commons.wikimedia.org/wiki/File:Qe2.750pix.jpg",
+    "artist": "Taken by Adrian Pingstone (Arpingstone) and released to the public domain.",
+    "license": "Public domain"
+   },
+   "cards": [
+    {
+     "text": "Parnall & Sons Limited was a shop and ship fitting and aircraft component manufacturer in Bristol, England. The original company was set up in 1820 by William Parnall in Narrow Wine Street, initially making weights and measures, before expanding into shop keeping equipment and shop fittings.",
+     "image": null
+    },
+    {
+     "text": "By the 1880s Parnall & Sons was the largest shop fitting company in England with showrooms in Narrow Wine Street and Fairfax Street, a scale works at Fishponds and branches in London and Swansea. The scales and weighing machines produced at the Fishponds foundry on Parnall Road included the hardy Patent Agate Hand Scales and the Patent National Balances invented by Mr Parnall, which sold 20,000 in 10 years.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Britannia.arp.750pix.jpg",
+      "width": 1280,
+      "height": 821,
+      "page": "https://commons.wikimedia.org/wiki/File:Britannia.arp.750pix.jpg",
+      "artist": "Adrian Pingstone",
+      "license": "Public domain",
+      "caption": "Parnall & Sons manufactured the interior of Bristol Britannia airliners"
+     }
+    },
+    {
+     "text": "In 1889 the company expanded into shopfronts, including glasswork and iron architecture and had over 400 employees. By the 1890s \"there is hardly a city or town in Great Britain where their productions are not known and appreciated\". Weighing machine production was phased out after W & T Avery was associated and the company concentrated on its well-known shop-front business.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/3/35/DH_82A_Tiger_Moth_-_N81DH.jpg",
+      "width": 1280,
+      "height": 859,
+      "page": "https://commons.wikimedia.org/wiki/File:DH_82A_Tiger_Moth_-_N81DH.jpg",
+      "artist": "Towpilot",
+      "license": "CC BY-SA 3.0",
+      "caption": "Tiger Moth wings were built by Parnall & Sons"
+     }
+    },
+    {
+     "text": "The foundry was later sold to George Adlam & Sons the iron founders and brewers engineers. During World War I, the company started manufacture of aeroplanes and seaplanes, producing over 600 by 1918. George Parnall left the company soon afterwards, who eventually went on to form Parnall and successfully continued aircraft design and manufacture elsewhere in Bristol.",
+     "image": null
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 73
+  },
+  {
+   "id": "352506",
+   "title": "A Journal of the Plague Year",
+   "description": "1722 novel by Daniel Defoe",
+   "topic": "london",
+   "topicLabel": "London",
+   "url": "https://en.wikipedia.org/wiki/A_Journal_of_the_Plague_Year",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Daniel_Defoe_%281660-1731%29_RMG_BHC2648.tiff/lossy-page1-1280px-Daniel_Defoe_%281660-1731%29_RMG_BHC2648.tiff.jpg",
+    "width": 1280,
+    "height": 1545,
+    "page": "https://commons.wikimedia.org/wiki/File:Daniel_Defoe_(1660-1731)_RMG_BHC2648.tiff",
+    "artist": "Godfrey Kneller",
+    "license": "Public domain"
+   },
+   "cards": [
+    {
+     "text": "A Journal of the Plague Year: Being Observations or Memorials, Of the most Remarkable Occurrences, As well Publick as Private, which happened in London During the last Great Visitation In 1665 is a novel by Daniel Defoe, first published in March 1722.",
+     "image": null
+    },
+    {
+     "text": "It is an account of one man's experiences of the year 1665, in which the bubonic plague struck the city of London in what became known as the Great Plague of London, the last epidemic of plague in that city, as part of the larger, centuries-long second plague pandemic. The book is told somewhat chronologically, though without sections or chapter headings, and with frequent digressions and repetitions.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/3/30/Defoe_Journal_of_the_Plague_Year.jpg",
+      "width": 1280,
+      "height": 2284,
+      "page": "https://commons.wikimedia.org/wiki/File:Defoe_Journal_of_the_Plague_Year.jpg",
+      "artist": "Unknown",
+      "license": "Public domain",
+      "caption": ""
+     }
+    },
+    {
+     "text": "Presented as an eyewitness account of the events at the time, it was written in the years just prior to the book's first publication in March 1722. Defoe was only five years old in 1665 when the Great Plague took place, and the book itself was published under the initials H. F. and is probably based on the journals of Defoe's uncle, Henry Foe, who, like 'H.",
+     "image": null
+    },
+    {
+     "text": "F.', was a saddler who lived in the Whitechapel district of East London. In the book, Defoe goes to great pains to achieve an effect of verisimilitude, identifying specific neighbourhoods, streets, and even houses in which events took place. Additionally, it provides tables of casualty figures and discusses the credibility of various accounts and anecdotes received by the narrator.",
+     "image": null
+    },
+    {
+     "text": "The book is often compared to the actual, contemporary accounts of the plague in the diary of Samuel Pepys. Defoe's account, which appears to include much research, is far more systematic and detailed than Pepys's first-person account.",
+     "image": null
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 79
+  },
+  {
+   "id": "25850791",
+   "title": "Tiompan",
+   "description": "Stringed instrument used by Irish and British musicians",
+   "topic": "ireland",
+   "topicLabel": "Ireland",
+   "url": "https://en.wikipedia.org/wiki/Tiompan",
+   "cover": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/99/COLLECTIE_TROPENMUSEUM_Langhalsluit_met_drie_snaren_TMnr_4728-1.jpg",
+    "width": 1280,
+    "height": 960,
+    "page": "https://commons.wikimedia.org/wiki/File:COLLECTIE_TROPENMUSEUM_Langhalsluit_met_drie_snaren_TMnr_4728-1.jpg",
+    "artist": "Unknown",
     "license": "CC BY-SA 3.0"
    },
    "cards": [
     {
-     "text": "The ancient universities of Scotland (Scottish Gaelic: Oilthighean ann an Alba) are medieval and renaissance universities that continue to exist in the present day. Together, the four universities are the oldest universities in continuous operation in the English-speaking world after the universities of Oxford and Cambridge.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/University_of_Glasgow_Quadrangle.jpg/1280px-University_of_Glasgow_Quadrangle.jpg",
-      "width": 1280,
-      "height": 853,
-      "page": "https://commons.wikimedia.org/wiki/File:University_of_Glasgow_Quadrangle.jpg",
-      "artist": "Michael D Beckwith",
-      "license": "CC0",
-      "caption": ""
-     }
+     "text": "The tiompan (Scottish Gaelic), tiompán (Irish), or timpan (Welsh) was a stringed musical instrument used in medieval Ireland and Britain. The word timpán was of both masculine and feminine gender in classical Irish. It is theorised to derive from the Latin word tympanum (tambourine or kettle drum) and timpán does appear to be used in certain ancient texts to describe a drum.",
+     "image": null
     },
     {
-     "text": "The majority of the ancient universities of the British Isles are located within Scotland, and have a number of distinctive features in common, being governed by a series of measures laid down in the Universities (Scotland) Acts 1858–1966. The Universities (Scotland) Act 1966 uses the term 'older universities' to refer to St Andrews, Glasgow, Aberdeen and Edinburgh. The four universities are generally regarded as the country's most selective, eminent and well-ranked universities.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Old_College%2C_University_of_Edinburgh_%2824923171570%29.jpg/1280px-Old_College%2C_University_of_Edinburgh_%2824923171570%29.jpg",
-      "width": 1280,
-      "height": 853,
-      "page": "https://commons.wikimedia.org/wiki/File:Old_College,_University_of_Edinburgh_(24923171570).jpg",
-      "artist": "LWYang from USA",
-      "license": "CC BY 2.0",
-      "caption": ""
-     }
+     "text": "Drum names applied to stringed instruments is not unheard of, such as tambour owing its name ultimately to the Persian tambūr. Both terms could be cognate with the Greek pandoûra. However, the tiompán is also thought to have been a kind of lyre, others contest it was a long-necked lute. Medieval writings on the tiompan have listed it as distinguished from \"nine-stringed cruits\", and that the tiompan commonly had three strings.",
+     "image": null
     },
     {
-     "text": "In common with the other ancient universities of the United Kingdom, the Scottish ancients find themselves administered in a quite different fashion from the new universities (there are now fifteen universities in Scotland) and are granted a number of privileges as a result of their different status. The ancient universities are part of twenty-seven culturally significant institutions recognised by the British monarchy as privileged bodies of the United Kingdom.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/King%27s_College_Chapel%2C_University_of_Aberdeen.jpg/1280px-King%27s_College_Chapel%2C_University_of_Aberdeen.jpg",
-      "width": 1280,
-      "height": 960,
-      "page": "https://commons.wikimedia.org/wiki/File:King%27s_College_Chapel,_University_of_Aberdeen.jpg",
-      "artist": "Devinberg",
-      "license": "CC BY 4.0",
-      "caption": ""
-     }
+     "text": "These sources also make references to the tips and sides of the fingers being used on the strings, likely to stop them to produce higher notes. Whether all strings were stopped or just the top string, as with sitar or saz playing, is unknown. Sources give reference to the strings being metal, often bronze, and given the period to which tiompans are extant, resonating the strings by plucking is more likely than by bowing them.",
+     "image": null
+    },
+    {
+     "text": "There is a high chance the name was reapplied to other instruments during the Early Modern Period. The adjective timpánach referred to a performer on the instrument but is also recorded in one instance in the Dánta Grádha as describing a cruit. The feminine noun timpánacht referred to the art or practice of playing the tiompan.",
+     "image": null
+    },
+    {
+     "text": "In modern Irish traditional music, the word tiompán was used by Derek Bell, after Francis William Galpin's theories, to refer to the hammered dulcimer. Other hypothesised reproductions resemble the Welsh crwth, and the ancient Greek and Roman pandura. Recorded players included Maol Ruanaidh Cam Ó Cearbhaill (murdered 1329). Finn Ó Haughluinn (died 1490) was the last recorded player of the instrument.",
+     "image": null
     }
    ],
    "truncated": false,
-   "readSeconds": 65
+   "readSeconds": 89
   },
   {
-   "id": "22483400",
-   "title": "O Brook",
-   "description": "Stream on Dartmoor in Devon, England",
+   "id": "53025927",
+   "title": "Richard Cabell",
+   "description": "English folkloric figure (died 1677)",
    "topic": "folklore",
    "topicLabel": "Folklore",
-   "url": "https://en.wikipedia.org/wiki/O_Brook",
+   "url": "https://en.wikipedia.org/wiki/Richard_Cabell",
    "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/O_Brook.jpg/1280px-O_Brook.jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/23/CabellArms.png",
     "width": 1280,
-    "height": 960,
-    "page": "https://commons.wikimedia.org/wiki/File:O_Brook.jpg",
-    "artist": "Own Herby talk thyme",
-    "license": "CC BY-SA 4.0"
+    "height": 1472,
+    "page": "https://commons.wikimedia.org/wiki/File:CabellArms.png",
+    "artist": "Lobsterthermidor (talk) 23:30, 29 January 2017 (UTC)",
+    "license": "CC BY-SA 3.0"
    },
    "cards": [
     {
-     "text": "The O Brook is a short right-bank tributary of the West Dart River on Dartmoor in Devon, England. It lies near the village of Hexworthy, and the lower part of the stream forms the boundary between the parishes of Holne and Dartmoor Forest (formerly Lydford). An earlier form of the name was Ocbroke, and it may mean \"Oak Brook\", although oaks are rare in the area.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Devon_UK_relief_location_map.jpg/1280px-Devon_UK_relief_location_map.jpg",
-      "width": 1280,
-      "height": 1176,
-      "page": "https://commons.wikimedia.org/wiki/File:Devon_UK_relief_location_map.jpg",
-      "artist": "Nilfanion, created using Ordnance Survey data",
-      "license": "CC BY-SA 3.0",
-      "caption": ""
-     }
-    },
-    {
-     "text": "The area around the stream is notable for its historic tin mines. A rock formation on the stream bank, known as the Dragon's Den, gave rise to the legend of the Dragon of the O Brook.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/United_Kingdom_relief_location_map.jpg/1280px-United_Kingdom_relief_location_map.jpg",
-      "width": 1280,
-      "height": 1978,
-      "page": "https://commons.wikimedia.org/wiki/File:United_Kingdom_relief_location_map.jpg",
-      "artist": "Alexrk2",
-      "license": "CC BY-SA 3.0",
-      "caption": ""
-     }
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 39
-  },
-  {
-   "id": "62459981",
-   "title": "2019 London Bridge stabbings",
-   "description": "Stabbing attack in London, England",
-   "topic": "london",
-   "topicLabel": "London",
-   "url": "https://en.wikipedia.org/wiki/2019_London_Bridge_stabbings",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Fishmongers%27_Hall_in_the_City_of_London.jpg/1280px-Fishmongers%27_Hall_in_the_City_of_London.jpg",
-    "width": 1280,
-    "height": 843,
-    "page": "https://commons.wikimedia.org/wiki/File:Fishmongers%27_Hall_in_the_City_of_London.jpg",
-    "artist": "Ethan Doyle White",
-    "license": "CC BY-SA 4.0"
-   },
-   "cards": [
-    {
-     "text": "On 29 November 2019, five people were stabbed, two of them fatally, in Central London. The attacker, Usman Khan, was fatally shot by City of London Police. Since Khan was considered a \"success story\" for a Cambridge University rehabilitation programme, and was featured as a case study by the University, he was attending an offender rehabilitation conference in Fishmongers' Hall.",
+     "text": "Richard Cabell (died 5 July 1677), of Brook Hall, was an English country squire who became a folkloric figure. Living near the parish of Buckfastleigh, Dartmoor, he is believed to be the inspiration for the wicked Hugo Baskerville in the eponymous story by Sir Arthur Conan Doyle.",
      "image": null
     },
     {
-     "text": "He threatened to detonate what turned out to be a fake suicide vest and started attacking people with two knives taped to his wrists, killing two of the conference participants by stabbing them in the chest. Several people fought back, some attacking Khan with a fire extinguisher, a pike and a narwhal tusk as he fled the building and emerged on to London Bridge, where he was partially disarmed by a plain-clothes police officer.",
-     "image": null
-    },
-    {
-     "text": "He was restrained by members of the public until additional police officers arrived, pulled away those restraining him, and shot him. Khan died at the scene.",
+     "text": "When asked in 1907 about his inspiration for this story, Sir Conan Doyle wrote in reply: \"My story was really based on nothing save a remark of my friend Fletcher Robinson's that there was a legend about a dog on the moor connected with some old family\". Cabell's tomb survives in the village of Buckfastleigh.",
      "image": null
     }
    ],
    "truncated": false,
-   "readSeconds": 46
+   "readSeconds": 31
   },
   {
-   "id": "4542100",
-   "title": "Saint Modan",
-   "description": "6th-century Irish chieftain and saint",
+   "id": "21338368",
+   "title": "George H. Steuart (militia general)",
+   "description": "American military officer",
+   "topic": "medieval-scotland",
+   "topicLabel": "Medieval Scotland",
+   "url": "https://en.wikipedia.org/wiki/George_H._Steuart_(militia_general)",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Camp_Frederick_june6_10_1843.jpg/1280px-Camp_Frederick_june6_10_1843.jpg",
+    "width": 1280,
+    "height": 803,
+    "page": "https://commons.wikimedia.org/wiki/File:Camp_Frederick_june6_10_1843.jpg",
+    "artist": "lithograph, unknown artist, mid 19th century",
+    "license": "Public domain"
+   },
+   "cards": [
+    {
+     "text": "George Hume Steuart (1790–1867) was a United States general who fought during the War of 1812, and later joined the Confederate States of America during the Civil War. His military career began in 1814 when, as a captain, he raised a company of Maryland volunteers, leading them at both the Battle of Bladensberg and the Battle of North Point, where he was wounded.",
+     "image": null
+    },
+    {
+     "text": "After the war he rose to become major general and commander-in-chief of the First Light Division, Maryland Militia. During John Brown's raid on Harpers Ferry in 1859, Steuart personally led a detachment of militia, and, as the prospect of civil war drew closer, he was among those who lobbied unsuccessfully for Maryland to secede from the Union.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Old_steuart_hall_1868.jpg/1280px-Old_steuart_hall_1868.jpg",
+      "width": 1280,
+      "height": 929,
+      "page": "https://commons.wikimedia.org/wiki/File:Old_steuart_hall_1868.jpg",
+      "artist": "Unknown authorUnknown author 19th century lithographer",
+      "license": "Public domain",
+      "caption": "Maryland Square, later known as Steuart Hall, c1868"
+     }
+    },
+    {
+     "text": "In 1861, at the start of the Civil War, Steuart left his home state of Maryland and joined the Confederacy, though at 71 years of age he was by then considered too old for active service. This did not prevent him from personally riding with Lee's army and even being captured at the First Battle of Manassas.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/2/21/Lithograph_of_painting_byThomas_Ruckle.jpg",
+      "width": 1280,
+      "height": 899,
+      "page": "https://commons.wikimedia.org/wiki/File:Lithograph_of_painting_byThomas_Ruckle.jpg",
+      "artist": "unknown artist, lithograph based on oil painting by Thomas Ruckle, painted c 181",
+      "license": "Public domain",
+      "caption": "The Battle of North Point, by Thomas Ruckle, a corporal who served in Steuart's company, the Washington Blues."
+     }
+    },
+    {
+     "text": "He is sometimes confused with his eldest son, Brigadier General George H. Steuart, who fought for the Confederacy at a number of major battles, eventually surrendering with General Robert E. Lee at Appomattox in 1865. Steuart died in 1867, his health and fortune ruined by his devotion to the Southern \"lost cause\".",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Boston_Greys_Encampment_Baltimore_July1844.jpg/1280px-Boston_Greys_Encampment_Baltimore_July1844.jpg",
+      "width": 1280,
+      "height": 976,
+      "page": "https://commons.wikimedia.org/wiki/File:Boston_Greys_Encampment_Baltimore_July1844.jpg",
+      "artist": "William Lydston Jr, Thayer & Coy, 1844",
+      "license": "Public domain",
+      "caption": "The Boston Greys encamped in Baltimore, July 1844. Steuart's residence can be seen on the right hand side."
+     }
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 76
+  },
+  {
+   "id": "12629597",
+   "title": "Battle of Tuiteam Tarbhach",
+   "description": "Scottish clan battle c. 1406",
    "topic": "scotland",
    "topicLabel": "Scotland",
-   "url": "https://en.wikipedia.org/wiki/Saint_Modan",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Tuiteam_Tarbhach",
    "cover": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/d/de/GlasgowButeHallStModan.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Strathoykel_at_Tuiteam_Tarbhach.jpg/1280px-Strathoykel_at_Tuiteam_Tarbhach.jpg",
     "width": 1280,
-    "height": 3122,
-    "page": "https://commons.wikimedia.org/wiki/File:GlasgowButeHallStModan.jpg",
-    "artist": "Vysotsky",
-    "license": "CC BY-SA 4.0"
+    "height": 958,
+    "page": "https://commons.wikimedia.org/wiki/File:Strathoykel_at_Tuiteam_Tarbhach.jpg",
+    "artist": "Le Deluge",
+    "license": "CC BY-SA 3.0"
    },
    "cards": [
     {
-     "text": "St Modan was the son of an Irish chieftain. He became a monk and built a chapel at Dryburgh, Scotland, in 522 which he used as a base for several years. This later became the site of a monastery: Dryburgh Abbey.",
+     "text": "The Battle of Tuiteam Tarbhach (Scottish Gaelic: \"plentiful slaughter\"; also known as Tuttim–Tarwach, Tuttim–Turwigh, Tuttim–Tarwigh or Tutim Tarvach) was a Scottish clan battle in which the Mackays wiped out raiders from the Clan MacLeod of Lewis who were returning from an attack on Mackay land in Strathnaver.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Mouth_of_the_Tutim_Burn.jpg/1280px-Mouth_of_the_Tutim_Burn.jpg",
+      "width": 1280,
+      "height": 958,
+      "page": "https://commons.wikimedia.org/wiki/File:Mouth_of_the_Tutim_Burn.jpg",
+      "artist": "Le Deluge",
+      "license": "CC BY-SA 3.0",
+      "caption": "Mouth of the Tutim Burn looking east towards the cemetery"
+     }
+    },
+    {
+     "text": "The Mackays caught up with the raiders on the north bank of the River Oykel some three miles (five kilometres) west of where the river joins the River Cassley at the head of the Kyle of Sutherland. The battle probably took place in 1406, but the date is uncertain from the manuscripts.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Tutim_cemetery.jpg/1280px-Tutim_cemetery.jpg",
+      "width": 1280,
+      "height": 960,
+      "page": "https://commons.wikimedia.org/wiki/File:Tutim_cemetery.jpg",
+      "artist": "Le Deluge",
+      "license": "CC BY-SA 3.0",
+      "caption": "Tutim cemetery"
+     }
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 38
+  },
+  {
+   "id": "33442398",
+   "title": "Bredon Hill Hoard",
+   "description": "Archaeological discovery in Worcestershire, England",
+   "topic": "archaeology",
+   "topicLabel": "Archaeology",
+   "url": "https://en.wikipedia.org/wiki/Bredon_Hill_Hoard",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Bredon_Hill_Hoard_coins.jpg/1280px-Bredon_Hill_Hoard_coins.jpg",
+    "width": 1280,
+    "height": 835,
+    "page": "https://commons.wikimedia.org/wiki/File:Bredon_Hill_Hoard_coins.jpg",
+    "artist": "portableantiquities",
+    "license": "CC BY 2.0"
+   },
+   "cards": [
+    {
+     "text": "The Bredon Hill Hoard (also known as the Bredon Hill Roman Coin Hoard) is a hoard of 3,784 debased silver Roman coins discovered in June 2011 by two metal detectorists on Bredon Hill in Worcestershire, approximately 400 metres north of Kemerton Camp, an Iron Age hill fort. The coins were found in a clay pot that had been buried around the middle of the 4th century in a Roman villa, identified by the subsequent archaeological excavation.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Bredon_Hill_Hoard_finders.jpg/1280px-Bredon_Hill_Hoard_finders.jpg",
+      "width": 1280,
+      "height": 853,
+      "page": "https://commons.wikimedia.org/wiki/File:Bredon_Hill_Hoard_finders.jpg",
+      "artist": "portableantiquities",
+      "license": "CC BY 2.0",
+      "caption": "Metal detectorists Jethro Carpenter and Mark Gilmour with Richard Henry, the local Finds Liaison Officer"
+     }
+    },
+    {
+     "text": "The coins include the reigns of sixteen different emperors during the mid to late 3rd century, and are the largest hoard of Roman coins to have been discovered in Worcestershire to date.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Bredon_Hill_Hoard_Probus_radiate.jpg/1280px-Bredon_Hill_Hoard_Probus_radiate.jpg",
+      "width": 1280,
+      "height": 1182,
+      "page": "https://commons.wikimedia.org/wiki/File:Bredon_Hill_Hoard_Probus_radiate.jpg",
+      "artist": "portableantiquities",
+      "license": "CC BY 2.0",
+      "caption": "A radiate coin from the reign of Emperor Probus (276–282)"
+     }
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 40
+  },
+  {
+   "id": "24060",
+   "title": "Pope Boniface VIII",
+   "description": "Head of the Catholic Church from 1294 to 1303",
+   "topic": "medieval-england",
+   "topicLabel": "Medieval England",
+   "url": "https://en.wikipedia.org/wiki/Pope_Boniface_VIII",
+   "cover": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Pope_Boniface_VIII%2C_1300AD.jpg",
+    "width": 1280,
+    "height": 1734,
+    "page": "https://commons.wikimedia.org/wiki/File:Pope_Boniface_VIII,_1300AD.jpg",
+    "artist": "Giotto",
+    "license": "Public domain"
+   },
+   "cards": [
+    {
+     "text": "Pope Boniface VIII (Latin: Bonifacius PP. VIII, Italian: Bonifacio VIII; born Benedetto Caetani; c. 1230 – 11 October 1303) was head of the Catholic Church and leader of the Papal States from 24 December 1294 until his death in 1303. The Caetani family was of baronial origin with connections to the papacy. He succeeded Pope Celestine V, who had abdicated from the papal throne.",
      "image": null
     },
     {
-     "text": "He actively proselytised on behalf of the Celtic church in the Falkirk and Stirling areas, and along the Forth, continuing until he was elected abbot, a post which he accepted reluctantly. After a number of years he resigned and became a hermit, settling in the Dumbarton area, where he would die. His relics were enshrined at Saint Modan's church, Rosneath.",
+     "text": "Boniface spent his early pontificate abroad in diplomatic roles. Boniface VIII put forward some of the strongest claims of any pope to temporal as well as spiritual power. He involved himself often with foreign affairs, including in France, Sicily, Italy, and the First War of Scottish Independence.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Medieval%2C_Reused_papal_bulla_of_Pope_Boniface_VIII_%28FindID_564384%29.jpg/1280px-Medieval%2C_Reused_papal_bulla_of_Pope_Boniface_VIII_%28FindID_564384%29.jpg",
+      "width": 1280,
+      "height": 579,
+      "page": "https://commons.wikimedia.org/wiki/File:Medieval,_Reused_papal_bulla_of_Pope_Boniface_VIII_(FindID_564384).jpg",
+      "artist": "Birmingham Museums Trust, Teresa Gilmore, 2013-06-12 09:29:39",
+      "license": "CC BY-SA 4.0",
+      "caption": "Papal bulla of Boniface VIII (pierced subsequent to original use)"
+     }
+    },
+    {
+     "text": "These views, and his chronic intervention in temporal affairs, led to many bitter quarrels with Albert I of Germany, Philip IV of France, and later Dante Alighieri, who expected the pope to soon arrive at the eighth circle of Hell in his Divine Comedy, among the simoniacs.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/0/06/Vat.lat.2463%2C_f._1r%2C_top.png",
+      "width": 1280,
+      "height": 769,
+      "page": "https://en.wikipedia.org/wiki/File:Vat.lat.2463,_f._1r,_top.png",
+      "artist": "Unknown",
+      "license": "PD",
+      "caption": "Boniface receiving some medical writings from Galvano da Levanto in the presence of his cardinals. Miniature from the actual presentation copy."
+     }
+    },
+    {
+     "text": "Boniface systematized canon law by collecting it in a new volume, the Liber Sextus (1298), which continues to be important source material for canon lawyers. He established the first Catholic jubilee year to take place in Rome. Boniface had first entered into conflict with King Philip IV in 1296 when the latter sought to reinforce the nascent nation state by imposing taxes on the clergy and barring them from administration of the law.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Hommage_d_%C3%89douard_Ier_%C3%A0_Philippe_le_Bel.jpg/1280px-Hommage_d_%C3%89douard_Ier_%C3%A0_Philippe_le_Bel.jpg",
+      "width": 1280,
+      "height": 1622,
+      "page": "https://commons.wikimedia.org/wiki/File:Hommage_d_%C3%89douard_Ier_%C3%A0_Philippe_le_Bel.jpg",
+      "artist": "Jean Fouquet",
+      "license": "Public domain",
+      "caption": "Philip IV receiving the homage of Edward I for Aquitaine"
+     }
+    },
+    {
+     "text": "Boniface excommunicated Philip and all others who prevented French clergy from traveling to the Holy See, after which the king sent his troops to attack the pope's residence in Anagni on 7 September 1303 and capture him. Boniface was held for three days. He died a month afterwards.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Saint_Peter%27s_Basilica_2020_P10_Grotte_vaticane_Grave_of_Bonifacius_VIII.jpg/1280px-Saint_Peter%27s_Basilica_2020_P10_Grotte_vaticane_Grave_of_Bonifacius_VIII.jpg",
+      "width": 1280,
+      "height": 853,
+      "page": "https://commons.wikimedia.org/wiki/File:Saint_Peter%27s_Basilica_2020_P10_Grotte_vaticane_Grave_of_Bonifacius_VIII.jpg",
+      "artist": "Fallaner",
+      "license": "CC BY-SA 4.0",
+      "caption": "The tomb of Boniface VIII in the Vatican grotto"
+     }
+    }
+   ],
+   "truncated": true,
+   "readSeconds": 93
+  },
+  {
+   "id": "37071635",
+   "title": "Stoke Park Hospital",
+   "description": "Hospital in England",
+   "topic": "bristol",
+   "topicLabel": "Bristol",
+   "url": "https://en.wikipedia.org/wiki/Stoke_Park_Hospital",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/The_Dower_House%2C_Stoke_Park%2C_Bristol%2C_England_arp.jpg/1280px-The_Dower_House%2C_Stoke_Park%2C_Bristol%2C_England_arp.jpg",
+    "width": 1280,
+    "height": 960,
+    "page": "https://commons.wikimedia.org/wiki/File:The_Dower_House,_Stoke_Park,_Bristol,_England_arp.jpg",
+    "artist": "Myself (Adrian Pingstone).",
+    "license": "Public domain"
+   },
+   "cards": [
+    {
+     "text": "Stoke Park Hospital, was a large hospital for the mentally handicapped, closed circa 1997, situated on the north-east edge of Bristol, England, just within South Gloucestershire. Most patients were long-term residents, both adults and children of all ages. A school was on-site. Prior to 1950, it was known as the Stoke Park Colony, which was founded in 1909.",
      "image": null
     },
     {
-     "text": "His feast day is February 4, and he is venerated in the Roman Catholic Church as well as the Eastern Orthodox Church.",
-     "image": null
+     "text": "The Burden Neurological Institute, opened in 1939, was co-located at the hospital, and outlasted the hospital on the site to 2000. The associated Burden Neurological Hospital was formed in 1969. The Institute later operated at Frenchay Hospital as a charity, and later as a research grant giving trust.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Stoke_Park_Hospital%2C_clock_tower%2C_from_south.jpg/1280px-Stoke_Park_Hospital%2C_clock_tower%2C_from_south.jpg",
+      "width": 1280,
+      "height": 1925,
+      "page": "https://commons.wikimedia.org/wiki/File:Stoke_Park_Hospital,_clock_tower,_from_south.jpg",
+      "artist": "Rwendland",
+      "license": "CC BY-SA 4.0",
+      "caption": "The hospital clock tower, retained in the subsequent housing development. The clock has memorial plaques for Harold Nelson Burden and Katherine Mary Burden."
+     }
     }
    ],
    "truncated": false,
    "readSeconds": 36
   },
   {
-   "id": "66506207",
-   "title": "Crondall Hoard",
-   "description": "Anglo-Saxon gold coins found in England",
-   "topic": "archaeology",
-   "topicLabel": "Archaeology",
-   "url": "https://en.wikipedia.org/wiki/Crondall_Hoard",
+   "id": "4487547",
+   "title": "Convoys Wharf",
+   "description": "",
+   "topic": "london",
+   "topicLabel": "London",
+   "url": "https://en.wikipedia.org/wiki/Convoys_Wharf",
    "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/At_Ashmolean_Museum_2026_033.jpg/1280px-At_Ashmolean_Museum_2026_033.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/View_of_Convoys_Wharf_from_the_Thames_Path.jpg/1280px-View_of_Convoys_Wharf_from_the_Thames_Path.jpg",
     "width": 1280,
-    "height": 1201,
-    "page": "https://commons.wikimedia.org/wiki/File:At_Ashmolean_Museum_2026_033.jpg",
-    "artist": "Photograph by Mike Peel (www.mikepeel.net).",
-    "license": "CC BY-SA 4.0"
+    "height": 960,
+    "page": "https://commons.wikimedia.org/wiki/File:View_of_Convoys_Wharf_from_the_Thames_Path.jpg",
+    "artist": "Robkam at English Wikipedia",
+    "license": "Public domain"
    },
    "cards": [
     {
-     "text": "The Crondall Hoard is a hoard of coins and other articles that was found in the village of Crondall in the English county of Hampshire. The hoard was discovered in 1828 and is believed to date to the seventh century. It was the largest hoard of Anglo-Saxon gold coins found prior to the 21st century. The coins are now in the collection of the Ashmolean Museum at Oxford.",
+     "text": "Convoys Wharf in Deptford is a former commercial wharf on the River Thames in London, currently awaiting redevelopment. It includes the site of Deptford Dockyard, built in the reign of King Henry VIII as one of the first Royal Dockyards. Convoys Wharf also covers most of the site of Sayes Court manor house and gardens, one-time home of the diarist John Evelyn.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/3/33/Deptford_Dockyard_-_Joseph_Farington.jpg",
+      "width": 1280,
+      "height": 875,
+      "page": "https://commons.wikimedia.org/wiki/File:Deptford_Dockyard_-_Joseph_Farington.jpg",
+      "artist": "Joseph Farington",
+      "license": "Public domain",
+      "caption": "Landscape view of Deptford Dockyard; Oil on canvas by Joseph Farington (late 18th century to early 19th century); from Collections of the National Maritime Museum."
+     }
+    },
+    {
+     "text": "The current name of the site dates from 1984, when the Ministry of Defence sold the wharf and adjoining land to Convoys Ltd (newsprint importers). Convoys Wharf was subsequently taken over by News International, which used it to import newsprint and other paper products from Finland until early 2000.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Grove_Street_gate.jpg/1280px-Grove_Street_gate.jpg",
+      "width": 1280,
+      "height": 960,
+      "page": "https://commons.wikimedia.org/wiki/File:Grove_Street_gate.jpg",
+      "artist": "Unknown",
+      "license": "CC0",
+      "caption": "Protest graffiti on the Grove Street gateway"
+     }
+    },
+    {
+     "text": "Having been sold by News International in 2008, it is now owned by Hutchison Whampoa Limited and is subject to a planning application to convert it into residential units, although a large part of the site has safeguarded wharf status.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Deptford_Convoy%27s_Wharf.jpg/1280px-Deptford_Convoy%27s_Wharf.jpg",
+      "width": 1280,
+      "height": 678,
+      "page": "https://commons.wikimedia.org/wiki/File:Deptford_Convoy%27s_Wharf.jpg",
+      "artist": "SilkTork",
+      "license": "CC BY-SA 3.0",
+      "caption": "Convoys Wharf"
+     }
+    },
+    {
+     "text": "The area to the south-east, adjoining Watergate Street, was Palmers Wharf; while to the north-west is the Pepys Estate, a 1960s housing estate built on the site of the Royal Victoria Victualling Yard.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/The_site_of_Sayes_Court_manor_house_in_2009.jpg/1280px-The_site_of_Sayes_Court_manor_house_in_2009.jpg",
+      "width": 1280,
+      "height": 960,
+      "page": "https://commons.wikimedia.org/wiki/File:The_site_of_Sayes_Court_manor_house_in_2009.jpg",
+      "artist": "Unknown",
+      "license": "Public domain",
+      "caption": "The location of Sayes Court almshouses in 2009"
+     }
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 68
+  },
+  {
+   "id": "4671190",
+   "title": "Bycocket",
+   "description": "Medieval brimmed hat",
+   "topic": "folklore",
+   "topicLabel": "Folklore",
+   "url": "https://en.wikipedia.org/wiki/Bycocket",
+   "cover": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/57/St_Helena_detail_Agnolo_Gaddi.jpg",
+    "width": 1280,
+    "height": 1073,
+    "page": "https://commons.wikimedia.org/wiki/File:St_Helena_detail_Agnolo_Gaddi.jpg",
+    "artist": "Agnolo Gaddi",
+    "license": "Public domain"
+   },
+   "cards": [
+    {
+     "text": "A bycocket or bycoket is a style of hat that was fashionable for both men and women in Western Europe from the early 13th to the 16th century. It has a wide brim that is turned up in the back and pointed in the front like a bird's beak. The use of the name bycocket is based on a misunderstanding by Planché, and was in the 15th century probably describing the armet.",
      "image": null
     },
     {
-     "text": "The hoard was accidentally discovered by Charles Lefroy on his family's estate in 1828. As discovered it comprised 97 gold coins, together with three unstruck gold planchets and one gold-plated object that could have been a coin forgery. There were also a pair of jewelled ornaments, together with small chains that Lefroy thought may have been the remains of a pouch that had once held the coins and jewellery.",
+     "text": "In French, it is called a chapeau à bec due to this resemblance. The hat was originally worn by nobles and royalty, and later by the rising merchant class. It was often decorated with feathers, jewels, or other ornaments. Today, it is commonly associated with the character Robin Hood.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Falconers_in_Bycockets.jpg",
+      "width": 1280,
+      "height": 1280,
+      "page": "https://commons.wikimedia.org/wiki/File:Falconers_in_Bycockets.jpg",
+      "artist": "Frederick II, Holy Roman Emperor",
+      "license": "Public domain",
+      "caption": "Falconers wearing bycocket caps (circa 1240)"
+     }
+    },
+    {
+     "text": "The earliest known illustration to depict this type of hat comes from the English BSB Clm 835 Psalter of 1200-1225, where David is fighting Goliath while his hat falls off. The second known is from the German Falconry book of Frederick II, Holy Roman Emperor, De arte venandi cum avibus of c. 1240, as shown above. The third known is from the French WLB Cod.",
      "image": null
     },
     {
-     "text": "Of the 97 coins, 73 were Anglo-Saxon thrymsa and 24 were Merovingian or Frankish tremissis. The consensus amongst historians is that hoard dates from between 635 AD and about 650 AD. It is not possible to know if the coins were hidden or lost by accident. It has been suggested by the numismatist and historian Philip Grierson that the hoard may be a wergild, compensation paid to the family of someone killed by the killer.",
-     "image": null
-    },
-    {
-     "text": "Grierson noted that under the laws of the Kingdom of Kent the wergild for killing a free Anglo-Saxon was 100 gold shillings and this matched the amount of gold in the hoard. However, there is no certainty that the 100 coins and blanks recovered by Lefroy was the whole of the hoard, and the place where the hoard was found was actually in the Kingdom of Wessex, where the wergild tariffs were different.",
-     "image": null
-    },
-    {
-     "text": "After discovery, the hoard remained in the Lefroy family until 1895 when it was sold to the 5th Lord Grantley. The fate of the three gold blanks, the possible forgery and the jewellery items is unknown, but all the coins were sold after Grantley's death in 1943 to the numismatic firm A H Baldwin & Sons. They in turn passed them on, at cost price, to the Ashmolean Museum, where they are on display.",
+     "text": "Don.186 Psalter of 1260-1270. With this information, we can only assume that the hat was invented in England, spread to Germany and then France.",
      "image": null
     }
    ],
-   "truncated": true,
-   "readSeconds": 98
+   "truncated": false,
+   "readSeconds": 63
   },
   {
-   "id": "1916550",
-   "title": "Clan MacDougall",
-   "description": "Highland Scottish clan",
+   "id": "27904771",
+   "title": "Ímar Ua Donnubáin",
+   "description": "Legendary Irish king",
    "topic": "medieval-scotland",
    "topicLabel": "Medieval Scotland",
-   "url": "https://en.wikipedia.org/wiki/Clan_MacDougall",
+   "url": "https://en.wikipedia.org/wiki/%C3%8Dmar_Ua_Donnub%C3%A1in",
    "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Clan_member_crest_badge_-_Clan_MacDougall.svg/1280px-Clan_member_crest_badge_-_Clan_MacDougall.svg.png",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/UnionHallFromGlandore.JPG/1280px-UnionHallFromGlandore.JPG",
     "width": 1280,
-    "height": 1626,
-    "page": "https://commons.wikimedia.org/wiki/File:Clan_member_crest_badge_-_Clan_MacDougall.svg",
-    "artist": "Celtus (Celtus @ english wikipedia)",
+    "height": 853,
+    "page": "https://commons.wikimedia.org/wiki/File:UnionHallFromGlandore.JPG",
+    "artist": "Irlchrism (talk)",
+    "license": "Public domain"
+   },
+   "cards": [
+    {
+     "text": "Ímar Ua Donnubáin or Ivor O'Donovan, and possibly nicknamed Gilla Riabach, was a legendary and celebrated petty king, navigator, trader, and reputed necromancer of 13th century Ireland belonging to the O'Donovan family. He may or may not have been the second son of Cathal, son of Crom Ua Donnubáin, from whom the modern Clancahill dynasty descend.",
+     "image": null
+    },
+    {
+     "text": "In any case Ivor is the ancestor of the historical O'Donovan sept known as the Sliocht Íomhair or \"Seed of Ivor\", who are generally considered to have been one of the four great septs of the family before being all but destroyed in the 1560s in a conflict with the Clancahill main line. Although mostly legendary, Ivor is possibly referred to in one or two near contemporary sources.",
+     "image": null
+    },
+    {
+     "text": "His name is the Gaelic for the Norse Ivar, and his associations are principally maritime.",
+     "image": null
+    },
+    {
+     "text": "The O'Donovan family of the 10th, 11th, 12th, and early 13th centuries were associated with the world of the Norse-Gaels, although they lived in a region of Ireland distant from the great centres of that culture in the Irish Sea region. Ímar was a descendant and likely namesake of Ivar of Limerick and/or Ivar of Waterford through Cathal, son of Donnubán mac Cathail, who established friendly relations with the Norse of Limerick city and distant Waterford for himself and his descendants.",
+     "image": null
+    },
+    {
+     "text": "Between the late 12th and early 13th centuries the majority of the family were forced to relocate to distant Carbery on the southern shores of Munster, and they early established themselves as absolute masters of the celebrated bay and harbour of Glandore, capturing it from the Normans. It is with this harbour and its environs that Ivor is exclusively associated.",
+     "image": null
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 77
+  },
+  {
+   "id": "28098672",
+   "title": "Wickham Market Hoard",
+   "description": "Iron Age hoard of gold coins",
+   "topic": "archaeology",
+   "topicLabel": "Archaeology",
+   "url": "https://en.wikipedia.org/wiki/Wickham_Market_Hoard",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Wickham_Market_Hoard.jpg/1280px-Wickham_Market_Hoard.jpg",
+    "width": 1280,
+    "height": 1071,
+    "page": "https://commons.wikimedia.org/wiki/File:Wickham_Market_Hoard.jpg",
+    "artist": "Portable Antiquities Scheme from London, England",
+    "license": "CC BY 2.0"
+   },
+   "cards": [
+    {
+     "text": "The Wickham Market Hoard is a hoard of 840 Iron Age gold staters found in a field at Dallinghoo near Wickham Market, Suffolk, England in March 2008 by car mechanic, Michael Darke using a metal detector. After excavation of the site, a total of 825 coins were found, and by the time the hoard was declared treasure trove, 840 coins had been discovered.",
+     "image": null
+    },
+    {
+     "text": "The coins date from 40 BC to 15 AD. The hoard was described as \"the largest hoard of British Iron Age gold coins to be studied in its entirety\", and was also significant in providing \"a lot of new information about the Iron Age, and particularly East Anglia in the late Iron Age\". It was the largest hoard of staters to be found since the Whaddon Chase Iron Age hoard in 1849.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Recording_ditches_at_Wickham_Market_hoard_site_%282%29.jpg/1280px-Recording_ditches_at_Wickham_Market_hoard_site_%282%29.jpg",
+      "width": 1280,
+      "height": 1037,
+      "page": "https://commons.wikimedia.org/wiki/File:Recording_ditches_at_Wickham_Market_hoard_site_(2).jpg",
+      "artist": "Portable Antiquities Scheme from London, England",
+      "license": "CC BY 2.0",
+      "caption": "Recording ditches at Wickham Market hoard site"
+     }
+    },
+    {
+     "text": "In June 2011, the hoard was purchased by Ipswich Museum for the sum of £316,000.",
+     "image": null
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 47
+  },
+  {
+   "id": "25083528",
+   "title": "Honour of Wallingford",
+   "description": "Feudal barony in medieval England",
+   "topic": "medieval-england",
+   "topicLabel": "Medieval England",
+   "url": "https://en.wikipedia.org/wiki/Honour_of_Wallingford",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/St_Nicholas_Wallingford_Castle.jpg/1280px-St_Nicholas_Wallingford_Castle.jpg",
+    "width": 1280,
+    "height": 960,
+    "page": "https://commons.wikimedia.org/wiki/File:St_Nicholas_Wallingford_Castle.jpg",
+    "artist": "Sciencebloke (talk)",
     "license": "CC BY-SA 3.0"
    },
    "cards": [
     {
-     "text": "Clan MacDougall is a Highland Scottish clan, historically based in and around Argyll. The Lord Lyon King of Arms, the Scottish official with responsibility for regulating heraldry in Scotland, issuing new grants of coats of arms, and serving as the judge of the Court of the Lord Lyon, recognizes under Scottish law the Chief of Clan MacDougall.",
+     "text": "The Honour of Wallingford (or feudal barony of Wallingford) was a medieval English feudal barony which existed between 1066 and 1540 with its caput at Wallingford Castle in present-day Oxfordshire. The Honour of Wallingford was established after the Norman Conquest of England in 1066. The Honour initially comprised the manors of Wallingford and Harpsden and thereafter gained numerous other manors.",
      "image": null
     },
     {
-     "text": "The MacDougall chiefs share a common ancestry with the chiefs of Clan Donald in descent from Somerled of the 12th century (and thus further of the Viking-born Norse-Gael dynasty of House of Ivar). In the 13th century the Clan MacDougall whose chiefs were the original Lords of Argyll and later Lords of Lorne was the most powerful clan in the Western Highlands.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/1/15/Dunollie_Castle_from_Pulpit_Hill_-_geograph.org.uk_-_1728324.jpg",
-      "width": 1280,
-      "height": 960,
-      "page": "https://commons.wikimedia.org/wiki/File:Dunollie_Castle_from_Pulpit_Hill_-_geograph.org.uk_-_1728324.jpg",
-      "artist": "Patrick Mackie",
-      "license": "CC BY-SA 2.0",
-      "caption": "Dunollie Castle, historic seat of the MacDougalls"
-     }
-    },
-    {
-     "text": "During the Wars of Scottish Independence the MacDougalls sided with the Clan Comyn whose chiefs rivaled Robert the Bruce for the Scottish Crown and this resulted in clan battles between the MacDougalls and Bruce. This marked the MacDougall's fall from power and led to the rise of their relatives, the Clan Donald, who had supported Bruce and also the rise to power of the Clan Campbell who were then the habitual enemies of the MacDougalls and later of Clan Donald.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Dustaffnage_Castle_-_geograph.org.uk_-_1274695.jpg",
-      "width": 1280,
-      "height": 960,
-      "page": "https://commons.wikimedia.org/wiki/File:Dustaffnage_Castle_-_geograph.org.uk_-_1274695.jpg",
-      "artist": "JThomas",
-      "license": "CC BY-SA 2.0",
-      "caption": "Dunstaffnage Castle, historic seat of the MacDougalls"
-     }
-    },
-    {
-     "text": "The MacDougalls supported the House of Stuart during the Scottish Civil War of the 17th century and during the Jacobite risings of the 18th century.",
-     "image": null
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 70
-  },
-  {
-   "id": "20703223",
-   "title": "Mortlake Crematorium",
-   "description": "Crematorium in Kew, London",
-   "topic": "london",
-   "topicLabel": "London",
-   "url": "https://en.wikipedia.org/wiki/Mortlake_Crematorium",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Mortlake_Crematorium.jpg/1280px-Mortlake_Crematorium.jpg",
-    "width": 1280,
-    "height": 960,
-    "page": "https://commons.wikimedia.org/wiki/File:Mortlake_Crematorium.jpg",
-    "artist": "Robert Smith",
-    "license": "CC BY-SA 4.0"
-   },
-   "cards": [
-    {
-     "text": "Mortlake Crematorium is a crematorium in Kew, near its boundary with Mortlake, in the London Borough of Richmond upon Thames. It opened in 1939, next to Mortlake Cemetery. The crematorium serves the boroughs of Ealing, Hammersmith & Fulham, Hounslow and Richmond upon Thames in the west and south-west of London. It is managed by a board made up of three elected councillors from each of these four boroughs.",
+     "text": "In the late 11th century Miles Crispin (d.1107) held the larger of the 2 estates contained within the manor of Alkerton in Oxfordshire, as part of the Honour of Wallingford. After Crispin's death in 1107 his widow Maud supported the Empress Matilda during the Anarchy. When King Stephen defeated Matilda, Maud entered a religious house and King Stephen gave her estate to Henry, Duke of Normandy.",
      "image": null
     },
     {
-     "text": "Citing it as \"a rare example\" of Art Deco design in the borough, Richmond upon Thames Council has described it as \"a building of exceptional quality and character\". Environmentalist Colin Hines describes it as \"probably the most undiscovered deco treasure in London\". Hilary Grainger, writing in Encyclopedia of Cremation, describes the architectural style as Italianate and the building as having \"beautiful cloisters with discrete brick detailing\".",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Mortlake_Crematorium%2C_Garden_of_Remembrance%2C_Memorial_garden.jpg/1280px-Mortlake_Crematorium%2C_Garden_of_Remembrance%2C_Memorial_garden.jpg",
-      "width": 1280,
-      "height": 854,
-      "page": "https://commons.wikimedia.org/wiki/File:Mortlake_Crematorium,_Garden_of_Remembrance,_Memorial_garden.jpg",
-      "artist": "AndyScott",
-      "license": "CC BY-SA 4.0",
-      "caption": "Garden of Remembrance in the crematorium's grounds"
-     }
-    },
-    {
-     "text": "It has been a Grade II listed building since 2011, being assessed by Historic England as having \"a distinctive Art Deco design that survives little altered in a compact and practical composition\".",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Mortlake_Crematorium%2C_Garden_of_Remembrance%2C_Babies_%26_Children_Garden.jpg/1280px-Mortlake_Crematorium%2C_Garden_of_Remembrance%2C_Babies_%26_Children_Garden.jpg",
-      "width": 1280,
-      "height": 856,
-      "page": "https://commons.wikimedia.org/wiki/File:Mortlake_Crematorium,_Garden_of_Remembrance,_Babies_%26_Children_Garden.jpg",
-      "artist": "AndyScott",
-      "license": "CC BY-SA 4.0",
-      "caption": "Garden of Remembrance, Babies & Children Garden, with a glass sculpture of flowers"
-     }
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 55
-  },
-  {
-   "id": "33459837",
-   "title": "Port an Eilean Mhòir boat burial",
-   "description": "Viking boat burial site",
-   "topic": "scotland",
-   "topicLabel": "Scotland",
-   "url": "https://en.wikipedia.org/wiki/Port_an_Eilean_Mh%C3%B2ir_boat_burial",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Ardnamurchan_boat_site%2C_by_Jon_Haylett.jpg/1280px-Ardnamurchan_boat_site%2C_by_Jon_Haylett.jpg",
-    "width": 1280,
-    "height": 800,
-    "page": "https://commons.wikimedia.org/wiki/File:Ardnamurchan_boat_site,_by_Jon_Haylett.jpg",
-    "artist": "Jon Haylett",
-    "license": "CC BY 3.0"
-   },
-   "cards": [
-    {
-     "text": "The Port an Eilean Mhòir boat burial is a Viking boat burial site in Ardnamurchan, Scotland, the most westerly point on the island of Great Britain. Dated to the 10th century, the burial consists of a Viking boat about 5 metres (15 feet) long by 1.5 metres (5 ft) wide in which a man was buried with his shield, sword and spear and other grave goods.",
+     "text": "This made Aston Rowant part of the Honour of Wallingford. The Honour of Wallingford also included Newton Purcell. The honour of Wallingford is specifically mentioned in chapter 43 of Magna Carta of 1215 as being then in the hands of King John, having escheated from its previous holder. The chapter dealt with the barons' complaints about the levels of feudal relief due on lands held from such escheated baronies.",
      "image": null
     },
     {
-     "text": "In 1924 nails, rivets and other finds were discovered by T. C. Lethbridge at Cul na Croise (English: Gorten Bay) in Ardnamurchan, which were characterised at the time as having come from a ship burial; the exact location of this site is lost and so the nature of the finds cannot be determined with certainty.",
+     "text": "Until the 13th century, Chesterton, Oxfordshire was part of the honour. In 1360 Pyrton manor was recorded as part of the honour. In the 13th century the Honour of St. Valery passed to the Earl of Cornwall, who at that time also held the Honour of Wallingford. When Edmund, 2nd Earl of Cornwall died childless in 1300, however, the Honour of St. Valery passed to the Crown.",
      "image": null
     },
     {
-     "text": "A similar case was the mainland burial site at Huna, Caithness, discovered in 1935, although this was better documented and is accepted as a ship burial. Nine other Viking ship burials, or possible burials, have been found on Scottish islands, including six in the Hebrides and another three in the Northern Isles.",
-     "image": null
-    },
-    {
-     "text": "The discovery was announced by archaeologists from the Ardnamurchan Transitions Project, directed by the Universities of Manchester and Leicester, CFA Archaeology and Archaeology Scotland on 18 October 2011. Students and academics have for several years investigated archaeological sites on the Ardnamurchan peninsula and have previously made a number of discoveries, including an Iron Age fort and a Neolithic chambered cairn.",
-     "image": null
-    },
-    {
-     "text": "The project aims to examine social change on the peninsula from 6,000 years ago to the 18th- and 19th-century Highland Clearances. Its work has been supported by the Ardnamurchan Estate, which owns a large part of the peninsula. The site is located on the north coast of Ardnamurchan at Port an Eilean Mhòir between Achateny and Ockle. The archaeologists had initially thought that the site of the burial was merely a mound of rocks cleared from fields in recent times.",
+     "text": "By 1414, the Honour of St. Valery was part of this honour. In 1540 the honour was separated from the Duchy of Cornwall by Act of Parliament (32 Hen. 8 c. 53), at which point it became part of the newly created Honour of Ewelme.",
      "image": null
     }
    ],
    "truncated": true,
-   "readSeconds": 86
+   "readSeconds": 84
+  },
+  {
+   "id": "37007642",
+   "title": "St Mary's Churchyard, Hendon",
+   "description": "Historic cemetery in the Borough of Barnet, London",
+   "topic": "london",
+   "topicLabel": "London",
+   "url": "https://en.wikipedia.org/wiki/St_Mary%27s_Churchyard,_Hendon",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/St_Mary%27s_Churchyard_Hendon.JPG/1280px-St_Mary%27s_Churchyard_Hendon.JPG",
+    "width": 1280,
+    "height": 720,
+    "page": "https://commons.wikimedia.org/wiki/File:St_Mary%27s_Churchyard_Hendon.JPG",
+    "artist": "Dudley Miles",
+    "license": "CC BY-SA 3.0"
+   },
+   "cards": [
+    {
+     "text": "St Mary's Churchyard, Hendon or Hendon Churchyard is the churchyard of St Mary's Church in Hendon in the London Borough of Barnet. It adjoins Sunny Hill Park, and it is part of the Sunny Hill Park and Hendon Churchyard Site of Local Importance for Nature Conservation. The churchyard is important archaeologically, as Roman artifacts have been found on the site and there is evidence of Anglo-Saxon settlement.",
+     "image": null
+    },
+    {
+     "text": "A church may have existed on the site as early as the ninth century, and there is an eleventh-century font still in use in the existing building. Parts of it date back to the thirteenth century, but there were successive alterations until it was extended in 1914–15. It has a memorial to Stamford Raffles, the founder of Singapore.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Herbert_Chapman_grave.jpg/1280px-Herbert_Chapman_grave.jpg",
+      "width": 1280,
+      "height": 960,
+      "page": "https://commons.wikimedia.org/wiki/File:Herbert_Chapman_grave.jpg",
+      "artist": "Qwghlm",
+      "license": "CC BY-SA 2.5",
+      "caption": "Gravestone of Arsenal Football Club manager Herbert Chapman"
+     }
+    },
+    {
+     "text": "The churchyard is well maintained, and it has many tombs and memorials in the grass, which is kept long in parts. There are fine cedar and yew trees. A line of headstones on either side of the path lead to the church door, and they form part of the best collection of eighteenth century headstones in London. Burials go back seven to eight hundred years, and as a result the soil contains fragments of bone.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Gravestone_of_Tom_Crosfield.jpg/1280px-Gravestone_of_Tom_Crosfield.jpg",
+      "width": 1280,
+      "height": 1707,
+      "page": "https://commons.wikimedia.org/wiki/File:Gravestone_of_Tom_Crosfield.jpg",
+      "artist": "RAClarke",
+      "license": "CC BY-SA 4.0",
+      "caption": "The grave of Tom Crosfield."
+     }
+    },
+    {
+     "text": "Part of it is gravelled, which is unusual in Christian graveyards. It is still open for cremation burials. According to a history of Hendon published in 1890, the earliest surviving grave is that of Thomas Marsh dated 1624. Fine monuments include the grave of the engraver Abraham Raimbach, the physician James Parsons and Emily Augusta Patmore, writer and the wife and muse of poet Coventry Patmore.",
+     "image": null
+    },
+    {
+     "text": "Edward Longmore, a famous 7 foot 6 inch giant, was buried there in 1777, but his body was stolen by grave robbers. A twentieth century grave (pictured right) is of Herbert Chapman, the pre-war manager of Arsenal Football Club. There are twenty Commonwealth service personnel buried in the churchyard, eleven from World War I and nine from World War II, most of whose graves could not be located so they are commemorated by a special memorial.",
+     "image": null
+    }
+   ],
+   "truncated": true,
+   "readSeconds": 101
   }
  ]
 }
