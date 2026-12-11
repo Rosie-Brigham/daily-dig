@@ -1,102 +1,86 @@
 {
- "date": "2026-12-10",
- "generatedAt": "2026-12-10T21:03:09.621Z",
- "totalReadSeconds": 968,
+ "date": "2026-12-11",
+ "generatedAt": "2026-12-11T22:10:30.043Z",
+ "totalReadSeconds": 949,
  "posts": [
   {
-   "id": "32145197",
-   "title": "Murder of Julia Martha Thomas",
-   "description": "Notorious murder from March 1879",
-   "topic": "london",
-   "topicLabel": "London",
-   "url": "https://en.wikipedia.org/wiki/Murder_of_Julia_Martha_Thomas",
+   "id": "1053357",
+   "title": "Manchester Cathedral",
+   "description": "Church in Manchester, England",
+   "topic": "medieval-england",
+   "topicLabel": "Medieval England",
+   "url": "https://en.wikipedia.org/wiki/Manchester_Cathedral",
    "cover": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Kate_Webster_Madame_Tussauds_wax_sculpture.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Manchester_Cathedral_-_Aerial_-_2024-06-16_02.jpg/1280px-Manchester_Cathedral_-_Aerial_-_2024-06-16_02.jpg",
     "width": 1280,
-    "height": 1899,
-    "page": "https://commons.wikimedia.org/wiki/File:Kate_Webster_Madame_Tussauds_wax_sculpture.jpg",
-    "artist": "Unknown authorUnknown author",
-    "license": "Public domain"
-   },
-   "cards": [
-    {
-     "text": "The murder of Julia Martha Thomas, dubbed the \"Barnes Mystery\" or the \"Richmond Murder\" by the contemporary press, was one of the most notorious crimes in the Victorian period of the United Kingdom. Thomas, a widow in her 50s who lived in Richmond, London, was murdered on 2 March 1879 by her maid Kate Webster, a 30-year-old Irishwoman with a history of theft.",
-     "image": null
-    },
-    {
-     "text": "Webster disposed of the body by dismembering it, boiling the flesh off the bones, and throwing most of the remains into the River Thames. It was alleged, although never proven, that Webster had offered the fat from Thomas's body to a publican, neighbours and street children as dripping and lard. Part of Thomas's remains were recovered from the river.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/8/83/Residence_of_Mrs_Thomas_at_Richmond.png",
-      "width": 1280,
-      "height": 838,
-      "page": "https://commons.wikimedia.org/wiki/File:Residence_of_Mrs_Thomas_at_Richmond.png",
-      "artist": "AnonymousUnknown author",
-      "license": "Public domain",
-      "caption": "Mayfield Cottages, Julia Martha Thomas's house in Richmond. She lived in the left-hand portion, number 2, of the semi-detached villa"
-     }
-    },
-    {
-     "text": "Her severed head remained missing until October 2010, when the skull was found during building works being carried out for Sir David Attenborough. After the murder, Webster posed as Thomas for two weeks but was exposed and fled back to Ireland at her uncle's home at Killanne near Enniscorthy, County Wexford. She was arrested there on 29 March and was returned to London, where she stood trial at the Old Bailey in July 1879.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Kate-Webster-Martha-Thomas.png",
-      "width": 1280,
-      "height": 899,
-      "page": "https://commons.wikimedia.org/wiki/File:Kate-Webster-Martha-Thomas.png",
-      "artist": "AnonymousUnknown author",
-      "license": "Public domain",
-      "caption": "Kate Webster (left) and Julia Martha Thomas (right)"
-     }
-    },
-    {
-     "text": "At the end of a six-day trial, Webster was convicted and sentenced to death after a jury of matrons rejected her last-minute attempt to avoid the death penalty by pleading pregnancy. She confessed to the murder the night before she was hanged, on 29 July at Wandsworth Prison. The case attracted huge public interest and was widely covered by the press in both Britain and Ireland.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Old_Barnes_railway_bridge_foreshore.png",
-      "width": 1280,
-      "height": 864,
-      "page": "https://commons.wikimedia.org/wiki/File:Old_Barnes_railway_bridge_foreshore.png",
-      "artist": "AnonymousUnknown author",
-      "license": "Public domain",
-      "caption": "The Thames river bank below Barnes railway bridge, where a box containing Thomas's remains was found on 5 March 1879 after being thrown into the river the previous day by Webster"
-     }
-    },
-    {
-     "text": "Webster's behaviour after the crime and during the trial further increased the notoriety of the murder.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Laundry_copper.jpg",
-      "width": 1280,
-      "height": 1631,
-      "page": "https://commons.wikimedia.org/wiki/File:Laundry_copper.jpg",
-      "artist": "Prioryman",
-      "license": "CC BY-SA 3.0",
-      "caption": "Webster boiled Thomas's dismembered body in a laundry copper such as this"
-     }
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 93
-  },
-  {
-   "id": "65804375",
-   "title": "Knaresborough Hoard",
-   "description": "Metalwork hoard from North Yorkshire, England",
-   "topic": "archaeology",
-   "topicLabel": "Archaeology",
-   "url": "https://en.wikipedia.org/wiki/Knaresborough_Hoard",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/YORYM_H144_2-2.jpg/1280px-YORYM_H144_2-2.jpg",
-    "width": 1280,
-    "height": 938,
-    "page": "https://commons.wikimedia.org/wiki/File:YORYM_H144_2-2.jpg",
-    "artist": "York Museums Trust",
+    "height": 720,
+    "page": "https://commons.wikimedia.org/wiki/File:Manchester_Cathedral_-_Aerial_-_2024-06-16_02.jpg",
+    "artist": "瑞丽江的河水",
     "license": "CC BY-SA 4.0"
    },
    "cards": [
     {
-     "text": "The Knaresborough Hoard is a hoard of Romano-British metalwork from near Knaresborough, North Yorkshire. It is the largest hoard of Romano-British copper-alloy vessels discovered to date in Britain. A partial catalogue of the hoard was published by Eggers in 1966. Between 2019 and 2021 it was studied as part of the Knaresborough and Irchester Roman Hoards Project (KNIROH) at Newcastle University.",
+     "text": "Manchester Cathedral, formally the Cathedral and Collegiate Church of St Mary, St Denys and St George, in Manchester, England, is the mother church of the Anglican Diocese of Manchester, seat of the Bishop of Manchester and the city's parish church. It is on Victoria Street in Manchester city centre and is a grade I listed building.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Manchester_Cathedral_%284%29.jpg/1280px-Manchester_Cathedral_%284%29.jpg",
+      "width": 1280,
+      "height": 960,
+      "page": "https://commons.wikimedia.org/wiki/File:Manchester_Cathedral_(4).jpg",
+      "artist": "Rept0n1x",
+      "license": "CC BY-SA 2.0",
+      "caption": "Manchester Cathedral from the front in 2015"
+     }
+    },
+    {
+     "text": "The former parish church was rebuilt in the Perpendicular Gothic style in the years following the foundation of the collegiate body in 1421. Then at the end of the 15th century, James Stanley II (warden 1485–1506 and later Bishop of Ely 1506–1515) was responsible for rebuilding the nave and collegiate choir with high clerestory windows; also commissioning the late-medieval wooden internal furnishings, including the pulpitum, choir stalls and the nave roof supported by angels with gilded instruments.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Manchester_Cathedral_ceiling.jpg/1280px-Manchester_Cathedral_ceiling.jpg",
+      "width": 1280,
+      "height": 853,
+      "page": "https://commons.wikimedia.org/wiki/File:Manchester_Cathedral_ceiling.jpg",
+      "artist": "Parrot of Doom",
+      "license": "CC BY-SA 3.0",
+      "caption": "The nave roof supported by angel minstrels viewed from the west door"
+     }
+    },
+    {
+     "text": "The collegiate church became the cathedral of the new Diocese of Manchester in 1847. It was extensively refaced, restored and extended in the Victorian period, and again following bomb damage during World War II. It is one of fifteen Grade I listed buildings in Manchester.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Manchester_Cathedral_045.JPG/1280px-Manchester_Cathedral_045.JPG",
+      "width": 1280,
+      "height": 960,
+      "page": "https://commons.wikimedia.org/wiki/File:Manchester_Cathedral_045.JPG",
+      "artist": "Charlesdrakew",
+      "license": "Public domain",
+      "caption": "The choir stalls"
+     }
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 62
+  },
+  {
+   "id": "12794439",
+   "title": "Langdon Bay (Kent)",
+   "description": "Bay in Kent, England",
+   "topic": "archaeology",
+   "topicLabel": "Archaeology",
+   "url": "https://en.wikipedia.org/wiki/Langdon_Bay_(Kent)",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/The_White_Cliffs_of_Dover.jpg/1280px-The_White_Cliffs_of_Dover.jpg",
+    "width": 1280,
+    "height": 960,
+    "page": "https://commons.wikimedia.org/wiki/File:The_White_Cliffs_of_Dover.jpg",
+    "artist": "Yovi Camera location51° 07′ 16.68″ N, 1° 21′ 20.52″ E View this and other nearby",
+    "license": "Public domain"
+   },
+   "cards": [
+    {
+     "text": "Langdon Bay is a bay in east Kent, England. It is two miles east of the town of Dover, and is named after the nearby villages of Langdon, East Langdon and West Langdon. The cliffs around it are known as the Langdon Cliffs. A prominent zig-zag path down the cliff-face is visible from the sea and connects with the National Trust path by means of a step ladder.",
      "image": null
     },
     {
-     "text": "Two important Roman roads ran through the area: Cade’s Road on the eastern side and Dere Street to the west, a major route to York and Hadrian’s Wall. There were a number of wealthy Roman villas in the area and the hoard may have come from one of these.",
+     "text": "An additional means of exit from the beach being a return on foot to St Margaret's Bay. At the far western end is a restricted area of the Port of Dover, and occasionally walkers will be escorted out by the Dover Port Police.",
      "image": null
     }
    ],
@@ -104,664 +88,652 @@
    "readSeconds": 33
   },
   {
-   "id": "10095814",
-   "title": "Colstons Almshouses",
-   "description": "Almshouse in Bristol, England",
-   "topic": "bristol",
-   "topicLabel": "Bristol",
-   "url": "https://en.wikipedia.org/wiki/Colstons_Almshouses",
+   "id": "9550379",
+   "title": "Khalid Hameed, Baron Hameed",
+   "description": "Businessperson (born 1941)",
+   "topic": "london",
+   "topicLabel": "London",
+   "url": "https://en.wikipedia.org/wiki/Khalid_Hameed,_Baron_Hameed",
    "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Colstons_Almshouses.jpg/1280px-Colstons_Almshouses.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Official_portrait_of_Lord_Hameed.jpg/1280px-Official_portrait_of_Lord_Hameed.jpg",
     "width": 1280,
-    "height": 720,
-    "page": "https://commons.wikimedia.org/wiki/File:Colstons_Almshouses.jpg",
-    "artist": "Bon courage",
-    "license": "CC0"
+    "height": 1920,
+    "page": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Lord_Hameed.jpg",
+    "artist": "Roger Harris",
+    "license": "CC BY 3.0"
    },
    "cards": [
     {
-     "text": "Colstons Almshouses is a historic building on St Michaels Hill, Bristol, England. It was built in 1691 and has been designated by Historic England as a Grade I listed building. The front wall and gates are also Grade I listed. They are named after the Bristol-born merchant, philanthropist, slave trader, and Member of Parliament Edward Colston.",
+     "text": "Khalid Hameed, Baron Hameed, CBE, DL (born 1 July 1941) is the chairman of Alpha Hospital Group, and chairman and chief executive officer of the London International Hospital. Prior to this, he was the executive director and chief executive officer of the Cromwell Hospital in London. He hails from Lucknow, India.",
      "image": null
     },
     {
-     "text": "The almshouses were founded by Edward Colston for twelve inmates. They were expected to attend the chapel twice a day for a prayer reading. The baroque chapel contains panels made from ships' timbers and has a barrel vault. On the front wall of the chapel is a plaque to Colston.",
+     "text": "He chairs the Commonwealth Youth Exchange Council. He is a board member of the British Muslim Research Centre, and also the Ethnic Minorities Foundation. He is an executive member of the Maimonides Foundation and a trustee of The Little Foundation. He received a CBE in the 2004 New Year's Honours. Hameed supports various charities and was awarded the Sternberg Award for 2005 for his contribution to further Christian - Muslim - Jewish Relations.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Khalid_Hameed%2C_Baron_Hameed-arms.png",
+      "width": 1280,
+      "height": 1481,
+      "page": "https://commons.wikimedia.org/wiki/File:Khalid_Hameed,_Baron_Hameed-arms.png",
+      "artist": "Gkivanov01",
+      "license": "CC BY-SA 4.0",
+      "caption": ""
+     }
+    },
+    {
+     "text": "He has received several national and international honours from various countries, including the United Kingdom. He is a governor of International Students House; president of The Little Foundation; chairman of The Woolf Institute of Abrahamic Faiths, and is a vice-president of the Friends of the British Library.",
      "image": null
     },
     {
-     "text": "It is a two-storey limestone building with hipped roofs with triangular canopies over the individual front doors. The building is U-shaped, arranged around a courtyard with a wall forming the front of the complex. The windows are divided by stone mullions and transoms. There is a central bell cupola.",
+     "text": "He is involved with inter-religious matters and lectures on this subject. He was appointed by Her Majesty the Queen as the first Asian high sheriff of Greater London for the year 2006–2007. The office of High sheriff is 1,000 years old and is the second oldest office in the country after the monarchy.",
      "image": null
     },
     {
-     "text": "The building was renovated in 1988. The home provides twelve one-bedroom flats, laundry and communal lounge and a garden. The Society of Merchant Venturers is the trustee for the Almshouses.",
-     "image": null
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 52
-  },
-  {
-   "id": "13881296",
-   "title": "Cunninghame Graham Memorial",
-   "description": "Memorial cairn in Scotland",
-   "topic": "scotland",
-   "topicLabel": "Scotland",
-   "url": "https://en.wikipedia.org/wiki/Cunninghame_Graham_Memorial",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/The_Cunninghame_Graham_memorial_%2828645771875%29.jpg/1280px-The_Cunninghame_Graham_memorial_%2828645771875%29.jpg",
-    "width": 1280,
-    "height": 853,
-    "page": "https://commons.wikimedia.org/wiki/File:The_Cunninghame_Graham_memorial_(28645771875).jpg",
-    "artist": "Robert Cutts from Bristol, England, UK",
-    "license": "CC BY 2.0"
-   },
-   "cards": [
-    {
-     "text": "The Cunninghame Graham Memorial is a stone monument dedicated to the memory of 'Don Roberto' Robert Bontine Cunninghame Graham (1852–1936) 15th of Gartmore and 19th of Ardoch, a Scottish author, politician, traveller and horseman. The cairn was designed by Alexander Wright and was erected in June 1937, a year after Cunninghame Graham's death, on land that he had given to the National Trust for Scotland at Castlehill, Dumbarton.",
-     "image": null
-    },
-    {
-     "text": "The monument, which is built of Scottish stone, contains stones from Argentina (top), Uruguay (left) and Paraguay (right), countries in which Don Roberto had lived in his youth and about which he had written. Between these stones is a medallion of Cunninghame Graham (in his latter years) by the Liverpool born artist Alexander Proudfoot, RSA, who taught sculpture at Glasgow School of Art.",
-     "image": null
-    },
-    {
-     "text": "Below the medallion is an epitaph, which reads: \"Robert Bontine Cunninghame Graham 1852–1936 – Famous Author – Traveller and Horseman – Patriotic Scot and Citizen of the World – As Betokened by the Stones above. Died in Argentina, interred in Inchamahome – He Was a Master of Life – A King Among Men\"",
-     "image": null
-    },
-    {
-     "text": "On the Argentinian stone, there is a portrait of his favourite horse Pampa, an Argentine mustang which he had rescued from pulling trams in Glasgow and rode for some 20 years and the inscription: \"To Pampa my black Argentine who I rode for twenty years without a fall. May the earth lie light upon him as lightly as he trod upon its face.",
-     "image": null
-    },
-    {
-     "text": "Vale...or until so long. Don Roberto.\" One of Pampa's hooves is buried beneath the monument. At the opening ceremony, which was attended by the Duke of Montrose (for Scotland), Dr Alberto Guani (for Uruguay) and Cunninghame Graham's friend and biographer, Aimé Tschiffely (for Argentina), a wreath was laid by his great-nephew, Robert Elphinstone Cunninghame Graham.",
+     "text": "In February 2007, it was announced by the House of Lords Appointments Commission that he will be made a life peer and will sit as a Crossbencher. The peerage was gazetted on 27 March 2007 as Baron Hameed, of Hampstead in the London Borough of Camden.",
      "image": null
     }
    ],
    "truncated": true,
-   "readSeconds": 83
+   "readSeconds": 78
   },
   {
-   "id": "2615263",
-   "title": "St Magnus Cathedral",
-   "description": "Church in Orkney, Scotland",
+   "id": "83452174",
+   "title": "Thomas Proctor (alderman)",
+   "description": "Nineteenth century British philanthropist",
+   "topic": "bristol",
+   "topicLabel": "Bristol",
+   "url": "https://en.wikipedia.org/wiki/Thomas_Proctor_(alderman)",
+   "cover": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/3/3b/BST_BCCO_PCF69-001.jpg",
+    "width": 1280,
+    "height": 1648,
+    "page": "https://commons.wikimedia.org/wiki/File:BST_BCCO_PCF69-001.jpg",
+    "artist": "Unknown artist, owned by Bristol City Council",
+    "license": "Public domain"
+   },
+   "cards": [
+    {
+     "text": "Thomas Proctor (1811 – 1876) was an industrialist in Victorian era Bristol, England. He was an alderman of the Bristol corporation, Justice of the Peace and High Sheriff of Bristol. Proctor was known for his philanthropy including his donation of the Mansion House to the city, the restoration of St Mary’s, Redcliffe, urban tree planting, and his gift of a gothic revival drinking fountain in Clifton Downs.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Hogarth_-_The_Altarpiece_of_St_Mary_Redcliffe_The_Ascension_%28triptych%2C_centre_panel%29%2C_1755%E2%80%931756%2C_K2429.jpg",
+      "width": 1280,
+      "height": 1430,
+      "page": "https://commons.wikimedia.org/wiki/File:Hogarth_-_The_Altarpiece_of_St_Mary_Redcliffe_The_Ascension_(triptych,_centre_panel),_1755%E2%80%931756,_K2429.jpg",
+      "artist": "William Hogarth",
+      "license": "Public domain",
+      "caption": "Centre of the Hogarth altarpiece triptych Proctor purchased and donated to keep in public ownership"
+     }
+    },
+    {
+     "text": "In 2024 Peter Malpass, emeritus professor of housing and urban studies at the University of the West of England, in reviewing a biography of Proctor, concludes: \"Proctor was an all-round good person, a model citizen who made a lot of money in business and then put it to work for the benefit of others.\"",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Alderman_Proctor%27s_drinking_fountain%2C_Clifton_Down_-_geograph.org.uk_-_5908507.jpg/1280px-Alderman_Proctor%27s_drinking_fountain%2C_Clifton_Down_-_geograph.org.uk_-_5908507.jpg",
+      "width": 1280,
+      "height": 1896,
+      "page": "https://commons.wikimedia.org/wiki/File:Alderman_Proctor%27s_drinking_fountain,_Clifton_Down_-_geograph.org.uk_-_5908507.jpg",
+      "artist": "Derek Harper",
+      "license": "CC BY-SA 2.0",
+      "caption": "Alderman Proctor's drinking fountain, Clifton Down"
+     }
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 44
+  },
+  {
+   "id": "797822",
+   "title": "Glasgow Cathedral",
+   "description": "Church in Glasgow, Scotland",
    "topic": "medieval-scotland",
    "topicLabel": "Medieval Scotland",
-   "url": "https://en.wikipedia.org/wiki/St_Magnus_Cathedral",
+   "url": "https://en.wikipedia.org/wiki/Glasgow_Cathedral",
    "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/St_Magnus_Cathedral%2C_Kirkwall%2C_viewed_from_the_Bishop%27s_Palace.jpg/1280px-St_Magnus_Cathedral%2C_Kirkwall%2C_viewed_from_the_Bishop%27s_Palace.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Glasgow-cathedral-may-2007.jpg/1280px-Glasgow-cathedral-may-2007.jpg",
     "width": 1280,
-    "height": 850,
-    "page": "https://commons.wikimedia.org/wiki/File:St_Magnus_Cathedral,_Kirkwall,_viewed_from_the_Bishop%27s_Palace.jpg",
-    "artist": "Stevekeiretsu",
-    "license": "CC BY-SA 3.0"
+    "height": 1532,
+    "page": "https://commons.wikimedia.org/wiki/File:Glasgow-cathedral-may-2007.jpg",
+    "artist": "No machine-readable author provided. Julesn84 assumed (based on copyright claims",
+    "license": "CC BY 3.0"
    },
    "cards": [
     {
-     "text": "St Magnus Cathedral is a Church of Scotland parish church in Kirkwall, the main town of Orkney, a group of islands off the north coast of mainland Scotland. Originally a Roman Catholic cathedral, it is the oldest cathedral in Scotland and the most northerly cathedral in the United Kingdom.",
+     "text": "Glasgow Cathedral (Scottish Gaelic: Cathair-eaglais Ghlaschu) is a parish church of the Church of Scotland in Glasgow, Scotland. It was the cathedral church of the Archbishop of Glasgow, and the mother church of the Archdiocese of Glasgow and the province of Glasgow, from the 12th century until the Scottish Reformation in the 16th century. It is the oldest cathedral in mainland Scotland and the oldest building in Glasgow.",
      "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/St_Magnus_Cathedral%2C_Kirkwall_-_front.jpg/1280px-St_Magnus_Cathedral%2C_Kirkwall_-_front.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Inside_Glasgow_Cathedral_%28up%29.jpg/1280px-Inside_Glasgow_Cathedral_%28up%29.jpg",
       "width": 1280,
-      "height": 853,
-      "page": "https://commons.wikimedia.org/wiki/File:St_Magnus_Cathedral,_Kirkwall_-_front.jpg",
-      "artist": "Stevekeiretsu",
-      "license": "CC BY-SA 3.0",
-      "caption": "Main entrance"
-     }
-    },
-    {
-     "text": "A large edifice that dominates the skyline of Kirkwall, it is a fine example of Romanesque architecture with later Gothic additions, built when the islands were ruled by the Norse Earls of Orkney as a semi-autonomous part of the Kingdom of Norway. The building is today owned by Orkney Islands Council as successor of the burgh of Kirkwall as a result of an act of King James III of Scotland following Orkney's annexation by the Scottish Crown in 1468.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/St_Magnus_Cathedral_Kirkwall_interior.jpg/1280px-St_Magnus_Cathedral_Kirkwall_interior.jpg",
-      "width": 1280,
-      "height": 1707,
-      "page": "https://commons.wikimedia.org/wiki/File:St_Magnus_Cathedral_Kirkwall_interior.jpg",
-      "artist": "No machine-readable author provided. Tbc assumed (based on copyright claims).",
-      "license": "Public domain",
-      "caption": "The interior of St Magnus Cathedral"
-     }
-    },
-    {
-     "text": "Construction began in 1137 and it was added to over the next 300 years. The first bishop of Orkney was William the Old and it was for Bishop William that the nearby Bishop's Palace was built. Before the Scottish Reformation, the cathedral was presided over by the Bishop of Orkney. Today, it is a parish church of the Church of Scotland (with a presbyterian system of Church governance).",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Journal_of_the_Royal_Society_of_Antiquaries_of_Ireland_%281899%29_%2814762030436%29.jpg/1280px-Journal_of_the_Royal_Society_of_Antiquaries_of_Ireland_%281899%29_%2814762030436%29.jpg",
-      "width": 1280,
-      "height": 567,
-      "page": "https://commons.wikimedia.org/wiki/File:Journal_of_the_Royal_Society_of_Antiquaries_of_Ireland_(1899)_(14762030436).jpg",
-      "artist": "Internet Archive Book Images",
-      "license": "No restrictions",
-      "caption": "Floorplan"
-     }
-    },
-    {
-     "text": "As of 2024, the congregation of St Magnus Cathedral is part of Orkney Islands Church of Scotland – a single Church of Scotland ecclesiastical parish. The cathedral is listed at Category A, the highest grade of listed building in Scotland.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Mary_Young_monument%2C_St_Magnus_Cathedral%2C_Kirkwall%2C_Orkney.jpg/1280px-Mary_Young_monument%2C_St_Magnus_Cathedral%2C_Kirkwall%2C_Orkney.jpg",
-      "width": 1280,
-      "height": 2107,
-      "page": "https://commons.wikimedia.org/wiki/File:Mary_Young_monument,_St_Magnus_Cathedral,_Kirkwall,_Orkney.jpg",
-      "artist": "MichaelMaggs",
+      "height": 1280,
+      "page": "https://commons.wikimedia.org/wiki/File:Inside_Glasgow_Cathedral_(up).jpg",
+      "artist": "SueKC",
       "license": "CC BY-SA 4.0",
-      "caption": "1750 monument to Mary Young, within the cathedral"
+      "caption": ""
      }
     },
     {
-     "text": "The cathedral has its own dungeon. People accused of witchcraft in Orkney from 1594–1708 were usually incarcerated in the cathedral, with their trials also held here.",
+     "text": "With St Magnus Cathedral in Orkney, they are the only medieval cathedrals in Scotland to have survived the Reformation virtually intact. The medieval Bishop's Castle stood to the west of the cathedral until 1789. Although notionally it lies within the Townhead area of the city, the Cathedral grounds and the neighbouring Necropolis are considered to be their own district within the city.",
      "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/4/44/OrkneyPoets.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Inside_Glasgow_Cathedral_%28back%29.jpg/1280px-Inside_Glasgow_Cathedral_%28back%29.jpg",
       "width": 1280,
-      "height": 960,
-      "page": "https://commons.wikimedia.org/wiki/File:OrkneyPoets.jpg",
-      "artist": "Melissa Highton",
-      "license": "CC0",
-      "caption": "Memorial plaques for George Mackay Brown, Edwin Muir, John Mooney, Eric Linklater, Margaret Tait, J. Storer Clouston, Hugh Marwick, Robert Rendall, Stanley Cursiter in St Magnus Cathedral, Orkney"
+      "height": 1280,
+      "page": "https://commons.wikimedia.org/wiki/File:Inside_Glasgow_Cathedral_(back).jpg",
+      "artist": "SueKC",
+      "license": "CC BY-SA 4.0",
+      "caption": ""
+     }
+    },
+    {
+     "text": "The cathedral is dedicated to Saint Mungo (also known as Kentigern), the patron saint of Glasgow, whose tomb lies at the centre of the building's Lower Church. The first stone cathedral was dedicated in 1136, in the presence of David I. Fragments of this building have been found beneath the structure of the present cathedral, which was dedicated in 1197, although much of the present cathedral dates from a major rebuilding in the 13th century.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Inside_Glasgow_Cathedral_%28left%29.jpg/1280px-Inside_Glasgow_Cathedral_%28left%29.jpg",
+      "width": 1280,
+      "height": 1280,
+      "page": "https://commons.wikimedia.org/wiki/File:Inside_Glasgow_Cathedral_(left).jpg",
+      "artist": "SueKC",
+      "license": "CC BY-SA 4.0",
+      "caption": ""
+     }
+    },
+    {
+     "text": "Following its foundation in 1451, the University of Glasgow held its first classes within the cathedral's chapter house. After the Reformation, Glasgow Cathedral was internally partitioned to serve three separate Church of Scotland congregations (Inner High, Outer High and Barony).",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Inside_Glasgow_Cathedral_%28front%29.jpg/1280px-Inside_Glasgow_Cathedral_%28front%29.jpg",
+      "width": 1280,
+      "height": 1280,
+      "page": "https://commons.wikimedia.org/wiki/File:Inside_Glasgow_Cathedral_(front).jpg",
+      "artist": "SueKC",
+      "license": "CC BY-SA 4.0",
+      "caption": ""
+     }
+    },
+    {
+     "text": "The early 19th century saw a growing appreciation of the cathedral's medieval architecture, and by 1835 both the Outer High and Barony congregations had moved elsewhere in the city, allowing the restoration of the cathedral to something approaching its former glory. ",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Inside_Glasgow_Cathedral_%28right%29.jpg/1280px-Inside_Glasgow_Cathedral_%28right%29.jpg",
+      "width": 1280,
+      "height": 1280,
+      "page": "https://commons.wikimedia.org/wiki/File:Inside_Glasgow_Cathedral_(right).jpg",
+      "artist": "SueKC",
+      "license": "CC BY-SA 4.0",
+      "caption": ""
      }
     }
    ],
-   "truncated": false,
-   "readSeconds": 92
+   "truncated": true,
+   "readSeconds": 99
   },
   {
-   "id": "194508",
-   "title": "Richard Baxter",
-   "description": "17th-century English Puritan church leader and theologian",
+   "id": "1779449",
+   "title": "Up Helly Aa",
+   "description": "Local festival celebrated in Shetland, Scotland",
    "topic": "folklore",
    "topicLabel": "Folklore",
-   "url": "https://en.wikipedia.org/wiki/Richard_Baxter",
+   "url": "https://en.wikipedia.org/wiki/Up_Helly_Aa",
    "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Richard_Baxter_by_Robert_White.jpg/1280px-Richard_Baxter_by_Robert_White.jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/df/Guisers_at_Uyeasound_Up_Helly_Aa_-_geograph.org.uk_-_1706010.jpg",
     "width": 1280,
-    "height": 1575,
-    "page": "https://commons.wikimedia.org/wiki/File:Richard_Baxter_by_Robert_White.jpg",
-    "artist": "Robert White",
-    "license": "Public domain"
+    "height": 853,
+    "page": "https://commons.wikimedia.org/wiki/File:Guisers_at_Uyeasound_Up_Helly_Aa_-_geograph.org.uk_-_1706010.jpg",
+    "artist": "Mike Pennington",
+    "license": "CC BY-SA 2.0"
    },
    "cards": [
     {
-     "text": "Richard Baxter (12 November 1615 – 8 December 1691) was an English Nonconformist church leader and theologian from Rowton, Shropshire, who has been described as \"the chief of English Protestant Schoolmen\". He made his reputation in the 1640s and 1650s by his ministry at Kidderminster in Worcestershire, when he also began a long and prolific career as a theological writer.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Richard_Baxter%27s_house_-_geograph.org.uk_-_695615.jpg",
-      "width": 1280,
-      "height": 960,
-      "page": "https://commons.wikimedia.org/wiki/File:Richard_Baxter%27s_house_-_geograph.org.uk_-_695615.jpg",
-      "artist": "Row17",
-      "license": "CC BY-SA 2.0",
-      "caption": "Baxter's house in Bridgnorth, Shropshire"
-     }
+     "text": "Up Helly Aa (Shaetlan pronunciation: [ˌɔp hɛli ˈaː] UP-hel-ee-AH; literally \"Up Holy [Day] All\") is a type of fire festival held annually from January to March in various communities in Shetland, Scotland, to mark the end of the Yule season. Each festival involves a torchlit procession by squads of costumed participants (known as guizers) that culminates in the burning of an imitation Viking galley. ",
+     "image": null
     },
     {
-     "text": "Following the Act of Uniformity 1662, Baxter refused an appointment as Bishop of Hereford and was expelled from the Church of England. He became one of the most influential leaders of the Nonconformist movement, spending time in prison. His views remain controversial within the Calvinist tradition of Predestination because he taught that Christians are placed under a type of faith-law.",
+     "text": "The largest festival is held in Lerwick, Shetland's capital, and involves a procession of up to a thousand guizers who march through the streets of Lerwick on the last Tuesday in January. The other rural festivals (known as the 'country' Up Helly Aas) see lower numbers of participants in accordance with their lower populations.",
      "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Reformed_Pastor.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/f/f5/UpHellyAa2%28AnneBurgess%2930Jan1973.jpg",
       "width": 1280,
-      "height": 2007,
-      "page": "https://commons.wikimedia.org/wiki/File:Reformed_Pastor.jpg",
-      "artist": "Richard Baxter",
-      "license": "Public domain",
-      "caption": "Title page of a 1657 edition of The Reformed Pastor."
+      "height": 852,
+      "page": "https://commons.wikimedia.org/wiki/File:UpHellyAa2(AnneBurgess)30Jan1973.jpg",
+      "artist": "Anne Burgess",
+      "license": "CC BY-SA 2.0",
+      "caption": ""
      }
     }
    ],
    "truncated": false,
-   "readSeconds": 43
+   "readSeconds": 39
   },
   {
-   "id": "26995815",
-   "title": "The dragon (Beowulf)",
-   "description": "Dragon from the Beowulf poem",
+   "id": "62208189",
+   "title": "Survey of Scottish Witchcraft",
+   "description": "",
+   "topic": "scotland",
+   "topicLabel": "Scotland",
+   "url": "https://en.wikipedia.org/wiki/Survey_of_Scottish_Witchcraft",
+   "cover": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Agnes_Sampson_and_witches_with_devil.jpg",
+    "width": 1280,
+    "height": 1105,
+    "page": "https://commons.wikimedia.org/wiki/File:Agnes_Sampson_and_witches_with_devil.jpg",
+    "artist": "Unknown authorUnknown author",
+    "license": "Public domain"
+   },
+   "cards": [
+    {
+     "text": "The Survey of Scottish Witchcraft is an online database of witch trials in early modern Scotland, containing details of 3,837 accused gathered from contemporary court documents covering the period from 1563 until the repeal of the Scottish Witchcraft Act in 1736.",
+     "image": null
+    },
+    {
+     "text": "The survey was made available online in 2003 after two years of work at the University of Edinburgh by Julian Goodare, now a professor of history at the University of Edinburgh, and Louise Yeoman, ex-curator at the National Library of Scotland, now a producer/presenter at BBC Radio Scotland, with assistance from researchers Lauren Martin and Joyce Miller, and Computing Services at the University of Edinburgh. The database is available for download from the website.",
+     "image": null
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 34
+  },
+  {
+   "id": "161580",
+   "title": "Symbel",
+   "description": "Feast in Germanic paganism",
    "topic": "medieval-england",
    "topicLabel": "Medieval England",
-   "url": "https://en.wikipedia.org/wiki/The_dragon_(Beowulf)",
+   "url": "https://en.wikipedia.org/wiki/Symbel",
    "cover": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Beowulf_and_the_dragon.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Drinking_scene_on_an_image_stone.jpg/1280px-Drinking_scene_on_an_image_stone.jpg",
     "width": 1280,
-    "height": 1646,
-    "page": "https://commons.wikimedia.org/wiki/File:Beowulf_and_the_dragon.jpg",
-    "artist": "J. R. Skelton",
-    "license": "Public domain"
+    "height": 1707,
+    "page": "https://commons.wikimedia.org/wiki/File:Drinking_scene_on_an_image_stone.jpg",
+    "artist": "Berig",
+    "license": "CC BY-SA 4.0"
    },
    "cards": [
     {
-     "text": "The final act of the Anglo-Saxon poem Beowulf includes Beowulf's fight with a dragon, the third monster he encounters in the epic. On his return from Heorot, where he killed Grendel and Grendel's mother, Beowulf becomes king of the Geats and rules wisely for fifty years until a slave awakens and angers a dragon by stealing a jeweled cup from its lair.",
+     "text": "Symbel (OE) and sumbl (ON) are Germanic terms for \"feast, banquet\". Accounts of the symbel are preserved in the Anglo-Saxon Beowulf (lines 489–675 and 1491–1500), Dream of the Rood (line 141) and Judith (line 15), Old Saxon Heliand (line 3339), and the Old Norse Lokasenna (stanza 8) as well as other Eddic and Saga texts, such as in the Heimskringla account of the funeral ale held by King Sweyn, or in the Fagrskinna.",
      "image": null
     },
     {
-     "text": "When the angry dragon mercilessly burns the Geats' homes (including Beowulf's) and lands, Beowulf decides to fight and kill the monster personally. He and his thanes climb to the dragon's lair where, upon seeing the beast, the thanes flee in terror, leaving only Wiglaf to battle at Beowulf's side. When the dragon wounds Beowulf fatally, Wiglaf attacks it with his sword, and Beowulf kills it with his dagger.",
+     "text": "Paul C. Bauschatz in 1976 suggested that the term reflects a pagan ritual which had a \"great religious significance in the culture of the early Germanic people\".",
      "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Siegfried_and_the_Twilight_of_the_Gods_p_056.jpg/1280px-Siegfried_and_the_Twilight_of_the_Gods_p_056.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Olav_Tryggvasons_saga_-_Sigvalde_jarl_-_H._Egedius.jpg",
       "width": 1280,
-      "height": 1734,
-      "page": "https://commons.wikimedia.org/wiki/File:Siegfried_and_the_Twilight_of_the_Gods_p_056.jpg",
-      "artist": "Arthur Rackham",
+      "height": 665,
+      "page": "https://commons.wikimedia.org/wiki/File:Olav_Tryggvasons_saga_-_Sigvalde_jarl_-_H._Egedius.jpg",
+      "artist": "Halfdan Egedius",
       "license": "Public domain",
-      "caption": "Sigurd and Fafnir by Arthur Rackham, from his 1911 illustrations for Richard Wagner's Siegfried and The Twilight of the Gods"
+      "caption": "At the funeral feast of Harald Bluetooth, Jarl Sigvaldi swears an oath on his father's memory to go to Norway and kill or drive away Haakon Jarl."
      }
-    },
-    {
-     "text": "This depiction indicates the growing importance and stabilization of the modern concept of the dragon within European mythology. Beowulf is the first piece of English literature to present a dragonslayer. Although the Beowulf dragon exhibits many existing motifs common to Germanic tradition, the Beowulf poet was the first to combine features and present a distinctive fire-breathing dragon. The Beowulf dragon was adapted for Middle-earth in J.",
-     "image": null
-    },
-    {
-     "text": "R. R. Tolkien's The Hobbit (1937), one of the forerunners of modern high fantasy. The dragon fight, near the end of the poem, is foreshadowed in earlier scenes. The fight with the dragon symbolizes Beowulf's stand against evil and destruction, and, as the hero, he knows that failure will bring destruction to his people after many years of peace.",
-     "image": null
-    },
-    {
-     "text": "The dragon itself acts as a mock \"goldking\"; one who sees attacking Beowulf's kingdom as suitable retribution for the theft of just a single cup. The scene is structured in thirds, ending with the deaths of the dragon and Beowulf.",
-     "image": null
     }
    ],
    "truncated": false,
-   "readSeconds": 85
+   "readSeconds": 34
   },
   {
-   "id": "1328596",
-   "title": "Kew Palace",
-   "description": "British royal palace within Kew Gardens",
+   "id": "36052209",
+   "title": "Snettisham Jeweller's Hoard",
+   "description": "",
+   "topic": "archaeology",
+   "topicLabel": "Archaeology",
+   "url": "https://en.wikipedia.org/wiki/Snettisham_Jeweller%27s_Hoard",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/British_Museum_Snettisham_Jewellers_Hoard.jpg/1280px-British_Museum_Snettisham_Jewellers_Hoard.jpg",
+    "width": 1280,
+    "height": 855,
+    "page": "https://commons.wikimedia.org/wiki/File:British_Museum_Snettisham_Jewellers_Hoard.jpg",
+    "artist": "Unknown",
+    "license": "CC0"
+   },
+   "cards": [
+    {
+     "text": "The Snettisham Jeweller's Hoard is a collection of Romano-British jewellery and raw materials, found during the construction of a house in the Norfolk village of Snettisham in 1985.",
+     "image": null
+    },
+    {
+     "text": "The hoard is thought to be the working stock of a jeweller, buried in a single clay pot around 155 AD. The finds include the working tip of a quartz burnishing tool (its handle has not survived), partially or fully completed items of jewellery, and raw materials: mainly silver coins, scrap silver items and silver ingots, but also six pieces of scrap gold, and many engraved gemstones to be set in rings.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Rings_from_the_snettisham_jewellers_hoard.JPG/1280px-Rings_from_the_snettisham_jewellers_hoard.JPG",
+      "width": 1280,
+      "height": 1020,
+      "page": "https://commons.wikimedia.org/wiki/File:Rings_from_the_snettisham_jewellers_hoard.JPG",
+      "artist": "Geni",
+      "license": "CC BY-SA 4.0",
+      "caption": "Jewel-set rings from the Snettisham Jeweller's Hoard."
+     }
+    },
+    {
+     "text": "The presence of scrap gold and silver and absence of base metals indicates that the jeweller dealt mainly with high-status customers. The 17.5 centimetres (6.9 in) high pot in which the hoard was found is local grey-ware, spherical with relatively narrow opening and base, with a capacity of around 1.6 litres (0.35 imp gal; 0.42 US gal). Some items – such as bracelets – had to be bent to fit through the opening.",
+     "image": null
+    },
+    {
+     "text": "Within the pot were found: 110 coins: 83 silver denarii and 27 bronze coins; 74 of the silver coins are from the third issue by Domitian (81–96 AD), one with a relatively high silver content. There are also some posthumous coins of the deified Empress Faustina I (dated to 154–155 AD) which give a terminus post quem for the burial of the hoard.",
+     "image": null
+    },
+    {
+     "text": "The silver coins are probably raw materials; the bronze coins may be the jeweller's own petty cash. 117 engraved carnelian gemstones, of which only 7 stones are mounted in finger rings. Most have simple wheel-cut intaglio engravings with symbols of good luck, including deities such as Fortuna, Bonus Eventus, and Ceres. Stylistic differences indicate that the gemstones were produced by at least three different engravers.",
+     "image": null
+    }
+   ],
+   "truncated": true,
+   "readSeconds": 87
+  },
+  {
+   "id": "54307617",
+   "title": "Plumstead Cemetery",
+   "description": "Cemetery in Greenwich, London",
    "topic": "london",
    "topicLabel": "London",
-   "url": "https://en.wikipedia.org/wiki/Kew_Palace",
+   "url": "https://en.wikipedia.org/wiki/Plumstead_Cemetery",
    "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/The_Dutch_House_at_Kew_Palace.jpg/1280px-The_Dutch_House_at_Kew_Palace.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/War_Memorial_in_Plumstead_Cemetery_%28I%29.jpg/1280px-War_Memorial_in_Plumstead_Cemetery_%28I%29.jpg",
     "width": 1280,
-    "height": 789,
-    "page": "https://commons.wikimedia.org/wiki/File:The_Dutch_House_at_Kew_Palace.jpg",
+    "height": 1706,
+    "page": "https://commons.wikimedia.org/wiki/File:War_Memorial_in_Plumstead_Cemetery_(I).jpg",
     "artist": "Ethan Doyle White",
     "license": "CC BY-SA 4.0"
    },
    "cards": [
     {
-     "text": "Kew Palace is a British royal palace within the grounds of Kew Gardens on the banks of the River Thames. Originally a large complex, few elements of it survive. Dating to 1631 but built atop the undercroft of an earlier building, the main survivor is known as the Dutch House. Its royal occupation lasted from around 1728 until 1818, with a final short-lived occupation in 1844.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Kew_Palace_kitchens.jpg/1280px-Kew_Palace_kitchens.jpg",
-      "width": 1280,
-      "height": 1707,
-      "page": "https://commons.wikimedia.org/wiki/File:Kew_Palace_kitchens.jpg",
-      "artist": "Robert Smith",
-      "license": "CC BY-SA 3.0",
-      "caption": "Frederick's new kitchens at Kew"
-     }
-    },
-    {
-     "text": "The Dutch House is Grade I listed, and open to visitors. It is cared for by an independent charity, Historic Royal Palaces, which receives no funding from the government or the Crown. Alongside the Dutch House is a part of its 18th-century service wing, whilst nearby are a former housekeeper's cottage, brewhouse and kitchen block – most of these buildings are private, though the kitchens are open to the public.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/f/fd/WhiteHouseAtKew.jpg",
-      "width": 1280,
-      "height": 285,
-      "page": "https://commons.wikimedia.org/wiki/File:WhiteHouseAtKew.jpg",
-      "artist": "J Rocque, 1746",
-      "license": "Public domain",
-      "caption": "The south front of the White House after Frederick's remodelling, from John Rocque's map of Richmond Gardens, 1734[12]"
-     }
-    },
-    {
-     "text": "These kitchens, the Great Pagoda and Queen Charlotte's Cottage are also run by Historic Royal Palaces.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Frederick%2C_Prince_of_Wales%2C_and_his_sisters_by_Philip_Mercier.jpg/1280px-Frederick%2C_Prince_of_Wales%2C_and_his_sisters_by_Philip_Mercier.jpg",
-      "width": 1280,
-      "height": 991,
-      "page": "https://commons.wikimedia.org/wiki/File:Frederick,_Prince_of_Wales,_and_his_sisters_by_Philip_Mercier.jpg",
-      "artist": "Philippe Mercier",
-      "license": "Public domain",
-      "caption": "The Music Party by Philippe Mercier. The National Portrait Gallery version of the musical portrait"
-     }
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 56
-  },
-  {
-   "id": "22257220",
-   "title": "Canterbury Archaeological Trust",
-   "description": "UK charity",
-   "topic": "archaeology",
-   "topicLabel": "Archaeology",
-   "url": "https://en.wikipedia.org/wiki/Canterbury_Archaeological_Trust",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Canterbury_Archaeological_Trust_001.jpg/1280px-Canterbury_Archaeological_Trust_001.jpg",
-    "width": 1280,
-    "height": 868,
-    "page": "https://commons.wikimedia.org/wiki/File:Canterbury_Archaeological_Trust_001.jpg",
-    "artist": "Storye book",
-    "license": "CC BY 3.0"
-   },
-   "cards": [
-    {
-     "text": "Canterbury Archaeological Trust (CAT) is an independent charity formed in 1975 to undertake rescue excavation, research, publication and the presentation of the results of its work for the benefit of the public. The Trust's main activities are to: carry out archaeological excavations in Canterbury, its district and the county of Kent.",
+     "text": "Plumstead Cemetery is a cemetery in Plumstead, southeast London. It is situated south-east of Woolwich, to the north of Wickham Lane, west of Lodge Hill, and south of Bostall Wood. The cemetery was opened in 1890 by Woolwich Burial Board in former parkland, to the west of Woolwich cemetery.",
      "image": null
     },
     {
-     "text": "record standing buildings. manage the Archaeology in Education Service (AES) for Kent schools and colleges. publish reports of the Trust's investigations, both popular and academic. provide planning advice for archaeology to Canterbury City Council act as the Investigating Authority for the Canterbury Area of Archaeological Importance.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Paul_Bennett.jpg/1280px-Paul_Bennett.jpg",
-      "width": 1280,
-      "height": 1434,
-      "page": "https://commons.wikimedia.org/wiki/File:Paul_Bennett.jpg",
-      "artist": "Storye book",
-      "license": "CC BY 3.0",
-      "caption": "Dr Paul Bennett, archaeologist and former director of CAT"
-     }
-    },
-    {
-     "text": "The Trust's base of operations is at 92A Broad Street, Canterbury. This is where the administrative offices are located and the finds department and post-excavation offices. The Trust's library, which includes the collection of the Canterbury Archaeological Society, is open by appointment to students and members of the public. The work of the Trust is supported by the Friends of the Canterbury Archaeological Trust (FCAT).",
+     "text": "It has a plot of graves holding civilian war dead from Woolwich, 187 Commonwealth war graves (106 from the First World War and 81 from the Second World War), the graves of two former mayors of Woolwich, and, to the north of the cemetery's chapel, a memorial to victims of two accidental explosions in 1903 at the Royal Arsenal in Woolwich.",
      "image": null
     }
    ],
    "truncated": false,
-   "readSeconds": 50
+   "readSeconds": 33
   },
   {
-   "id": "9751994",
-   "title": "Bewys Cross",
-   "description": "Monument in Avonmouth, England",
+   "id": "10401198",
+   "title": "Academy Cinema, Bristol",
+   "description": "Former cinema in Bristol, England",
    "topic": "bristol",
    "topicLabel": "Bristol",
-   "url": "https://en.wikipedia.org/wiki/Bewys_Cross",
+   "url": "https://en.wikipedia.org/wiki/Academy_Cinema,_Bristol",
    "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Bewys_Cross_in_its_present_location_at_Kingsweston.jpg/1280px-Bewys_Cross_in_its_present_location_at_Kingsweston.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Academy_Cinema_Bristol.jpg/1280px-Academy_Cinema_Bristol.jpg",
     "width": 1280,
     "height": 960,
-    "page": "https://commons.wikimedia.org/wiki/File:Bewys_Cross_in_its_present_location_at_Kingsweston.jpg",
-    "artist": "Younsmere",
-    "license": "CC BY-SA 3.0"
+    "page": "https://commons.wikimedia.org/wiki/File:Academy_Cinema_Bristol.jpg",
+    "artist": "William Avery",
+    "license": "CC BY-SA 2.5"
    },
    "cards": [
     {
-     "text": "Bewys Cross (or Bewy's Cross) is a monument consisting of the steps, plinth and truncated shaft said to be of an ancient cross of uncertain age which used to stand on the ancient seabank or seawall of the River Severn in that area of Shirehampton in Gloucestershire, United Kingdom, now known as Avonmouth. The cross is perhaps early fifteenth century; the steps may be more recent.",
+     "text": "The Academy Cinema (grid reference ST590744) is a historic building on Cheltenham Road in the Stokes Croft area of Bristol, England. Since its construction in 1914, it has been used for many purposes. It is a Grade II listed building.",
      "image": null
     },
     {
-     "text": "The site is marked as \"Bevis's Cross\" on a map of 1769 and as \"Bevis Stone\" on one of 1772, close to where the River Avon used to flow into the Severn, about halfway between the sites of the later Avonmouth and Marine Hotels (which have both since been demolished). Its position is now in the middle of the Royal Edward Dock, Avonmouth. Since the 1870s, the Avon has flowed into the Severn about half a mile further south.",
+     "text": "The cinema was built by William Watkins in 1914 in an Edwardian Baroque style (also called ‘Mock Renaissance’ style). The open plan brick building has a symmetrical front with doors in a recessed central bay approached by steps from the street. This is surmounted by a lunette and voussoir above which is an oculus as an attic window.",
+     "image": null
+    },
+    {
+     "text": "It opened as the Cheltenham Cinema, which was owned by Ralph Pringle. It was renamed as The Plaza and then became the Academy Cinema which was used as the name until its closure in 1955. In 1955, it became a Christadelphian Hall or chapel. The Wetherspoons pub chain purchased it in 1998 it was adapted for use as a bar under the name The Magic Box.",
+     "image": null
+    },
+    {
+     "text": "The name was chosen in honour of William Friese-Greene a Bristolian founder of cinematography. The pub closed in 2006 and was refurbished as a new venue for Jesters Comedy Club, which opened in 2008 with the venue known as The Metropolis. The Metropolis was used as a music venue hosting a variety of local and national bands. Jesters moved to another venue in 2012 and the building was placed on the market for £350,000.",
+     "image": null
+    },
+    {
+     "text": "In 2014, plans were approved by Bristol City Council for the building to be converted into a mosque, despite objections from the English Defence League.",
      "image": null
     }
    ],
    "truncated": false,
-   "readSeconds": 42
+   "readSeconds": 73
   },
   {
-   "id": "39650307",
-   "title": "Cuween Hill Chambered Cairn",
-   "description": "Neolithic chambered cairn on Mainland in the islands of Orkney",
-   "topic": "scotland",
-   "topicLabel": "Scotland",
-   "url": "https://en.wikipedia.org/wiki/Cuween_Hill_Chambered_Cairn",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Cuween_Hill%2C_front_external_view%2C_2012_March.jpg/1280px-Cuween_Hill%2C_front_external_view%2C_2012_March.jpg",
-    "width": 1280,
-    "height": 808,
-    "page": "https://commons.wikimedia.org/wiki/File:Cuween_Hill,_front_external_view,_2012_March.jpg",
-    "artist": "adrazahl",
-    "license": "CC BY-SA 3.0"
-   },
-   "cards": [
-    {
-     "text": "Cuween Hill Chambered Cairn (grid reference HY364127) is a Neolithic chambered cairn on Mainland, the main island of Orkney, Scotland, about 6 miles west of Kirkwall. It dates to around 3000 BC, and is similar in design to Maeshowe, but on a smaller scale. It was constructed by Neolithic farmers as a burial place.",
-     "image": null
-    },
-    {
-     "text": "The cairn was excavated in 1901 and the remains of several humans and dogs were found, including skulls. In the 1990s, excavations uncovered the remains of a small Neolithic settlement at Stonehall, at the foot of Cuween Hill, and in 2019 images of a forensic model of one of the dog skulls were published.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Cuween_Hill_Chambered_Cairn_03.jpg/1280px-Cuween_Hill_Chambered_Cairn_03.jpg",
-      "width": 1280,
-      "height": 964,
-      "page": "https://commons.wikimedia.org/wiki/File:Cuween_Hill_Chambered_Cairn_03.jpg",
-      "artist": "PaulT (Gunther Tschuch)",
-      "license": "CC BY-SA 4.0",
-      "caption": "Cairn interior"
-     }
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 36
-  },
-  {
-   "id": "131726",
-   "title": "Caerlaverock Castle",
-   "description": "Castle in Dumfries and Galloway, Scotland",
+   "id": "31702939",
+   "title": "Rubha an Dùnain",
+   "description": "Peninsula in Scotland",
    "topic": "medieval-scotland",
    "topicLabel": "Medieval Scotland",
-   "url": "https://en.wikipedia.org/wiki/Caerlaverock_Castle",
+   "url": "https://en.wikipedia.org/wiki/Rubha_an_D%C3%B9nain",
    "cover": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Caerlaverock_Castle_from_the_air.jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/90/Rubha_an_D%C3%B9nain_5.jpg",
     "width": 1280,
-    "height": 977,
-    "page": "https://commons.wikimedia.org/wiki/File:Caerlaverock_Castle_from_the_air.jpg",
-    "artist": "Simon Ledingham",
-    "license": "CC BY-SA 2.0"
+    "height": 827,
+    "page": "https://commons.wikimedia.org/wiki/File:Rubha_an_D%C3%B9nain_5.jpg",
+    "artist": "A' chachaileith",
+    "license": "Public domain"
    },
    "cards": [
     {
-     "text": "Caerlaverock Castle is a moated triangular castle first built in the 13th century. It is located on the southern coast of Scotland, eleven kilometres (seven miles) south of Dumfries, on the edge of the Caerlaverock National Nature Reserve. Caerlaverock was a stronghold of the Maxwell family from the 13th century until the 17th century, when the castle was abandoned.",
+     "text": "Rubha an Dùnain or Rubh' an Dùnain (Scottish Gaelic pronunciation: [ᵲu(.ə) ən t̪uːnən]) is an uninhabited peninsula to the south of the Cuillin hills on the Isle of Skye in Scotland. It contains unique archaeological sites which in 2017 were designated as a historic monument of national importance by Historic Environment Scotland.",
+     "image": null
+    },
+    {
+     "text": "This headland rises to over 30 metres (100 feet) above sea level. Loch na h-Àirde (Scottish Gaelic pronunciation: [ɫ̪ɔx nə haːɾʃtʲə]) is a body of water that is situated to the east of the peninsula close to the sea shore. To its north is Camas a' Mhùrain (bay of the marram grass).",
+     "image": null
+    },
+    {
+     "text": "The peninsula contains archaeological sites dating from the Mesolithic period onwards. Its name means \"point of the little fort\", referencing a prehistoric dun situated south of the loch.",
+     "image": null
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 38
+  },
+  {
+   "id": "503793",
+   "title": "Carbisdale Castle",
+   "description": "Historic site in Kyle of Sutherland, Scottish Highlands",
+   "topic": "folklore",
+   "topicLabel": "Folklore",
+   "url": "https://en.wikipedia.org/wiki/Carbisdale_Castle",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Carbisdale_Castle_drone_%2825592663297%29.jpg/1280px-Carbisdale_Castle_drone_%2825592663297%29.jpg",
+    "width": 1280,
+    "height": 720,
+    "page": "https://commons.wikimedia.org/wiki/File:Carbisdale_Castle_drone_(25592663297).jpg",
+    "artist": "Anthony Round",
+    "license": "CC BY 2.0"
+   },
+   "cards": [
+    {
+     "text": "Carbisdale Castle was built in 1907 for the Duchess of Sutherland on a hill across the Kyle of Sutherland from Invershin in the Scottish Highlands. From 1945 to 2011 it was used as a youth hostel, operated by the Scottish Youth Hostels Association. The castle is situated north of Culrain, and around 5 kilometres (3.1 mi) north-west of Bonar Bridge.",
+     "image": null
+    },
+    {
+     "text": "It lies within the civil parish of Kincardine and Community council of Ardgay and District. The castle is in the Scottish baronial style, it has 365 windows, is 41,433 square feet (3,849.3 m2) and is protected as a category B listed building. The hostel closed for repair in 2011, and was put up for sale in 2014.",
      "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Old_carlaverock_castle.jpg/1280px-Old_carlaverock_castle.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Carbisdale_castle_gallery.jpg",
       "width": 1280,
       "height": 960,
-      "page": "https://commons.wikimedia.org/wiki/File:Old_carlaverock_castle.jpg",
-      "artist": "Mperdomo",
-      "license": "CC BY 3.0",
-      "caption": "View of one of the northern towers of the old, early 13th-century castle"
+      "page": "https://commons.wikimedia.org/wiki/File:Carbisdale_castle_gallery.jpg",
+      "artist": "Deez at English Wikipedia",
+      "license": "Public domain",
+      "caption": "Lower Gallery in 2004; the sculpture collection has since been sold."
      }
     },
     {
-     "text": "It was besieged by the English during the Wars of Scottish Independence, and underwent several partial demolitions and reconstructions over the 14th and 15th centuries. In the 17th century, the Maxwells were created Earls of Nithsdale, and built a new lodging within the walls, described as among \"the most ambitious early classical domestic architecture in Scotland\". In 1640 the castle was besieged for the last time by the Protestant Covenanters army, and was subsequently abandoned.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Jacobite_broadside_-_Caerlaverock_Castle.jpg/1280px-Jacobite_broadside_-_Caerlaverock_Castle.jpg",
-      "width": 1280,
-      "height": 886,
-      "page": "https://commons.wikimedia.org/wiki/File:Jacobite_broadside_-_Caerlaverock_Castle.jpg",
-      "artist": "Steel engraving by J. H. Kernot after a drawing by H. Melville",
-      "license": "Public domain",
-      "caption": "Historic view of Caerlaverock Castle"
-     }
-    },
-    {
-     "text": "Although demolished and rebuilt several times, the castle retains the distinctive triangular plan first laid out in the 13th century. Caerlaverock Castle was built to control trade in early times. The castle, which is protected as a scheduled monument, is in the care of Historic Environment Scotland, and is a popular tourist attraction.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/6/61/Caerlaverock_Castle_by_Joseph_Mallord_William_Turner_-_Joseph_Mallord_William_Turner_-_ABDAG000623.jpg",
-      "width": 1280,
-      "height": 740,
-      "page": "https://commons.wikimedia.org/wiki/File:Caerlaverock_Castle_by_Joseph_Mallord_William_Turner_-_Joseph_Mallord_William_Turner_-_ABDAG000623.jpg",
-      "artist": "Joseph Mallord William Turner",
-      "license": "Public domain",
-      "caption": "Caerlaverock Castle by J. M. W. Turner, c.1832"
-     }
+     "text": "Until its closure, the castle had a large collection of art, with some pieces dating back to 1680, as well as Italian marble statues. It was purchased in 2016 but offered for sale again in 2021; in 2022 it was again sold and is now a private residence. As of June 2025 it is again on the market.",
+     "image": null
     }
    ],
    "truncated": false,
-   "readSeconds": 65
+   "readSeconds": 54
   },
   {
-   "id": "1173948",
-   "title": "Wishing well",
-   "description": "Well where wishes are thought to be granted",
-   "topic": "folklore",
-   "topicLabel": "Folklore",
-   "url": "https://en.wikipedia.org/wiki/Wishing_well",
+   "id": "17423592",
+   "title": "Treaty of Berwick (1560)",
+   "description": "Treaty between Scottish nobles and England",
+   "topic": "scotland",
+   "topicLabel": "Scotland",
+   "url": "https://en.wikipedia.org/wiki/Treaty_of_Berwick_(1560)",
    "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Fleetwood_round_table_wishing_well_-_DSC06564.JPG/1280px-Fleetwood_round_table_wishing_well_-_DSC06564.JPG",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Atlas_Van_der_Hagen-KW1049B11_038-SCOTIA_REGNUM_cum_insulis_adjacentibus.jpeg/1280px-Atlas_Van_der_Hagen-KW1049B11_038-SCOTIA_REGNUM_cum_insulis_adjacentibus.jpeg",
     "width": 1280,
-    "height": 1707,
-    "page": "https://commons.wikimedia.org/wiki/File:Fleetwood_round_table_wishing_well_-_DSC06564.JPG",
-    "artist": "Rept0n1x",
-    "license": "CC BY-SA 3.0"
+    "height": 995,
+    "page": "https://commons.wikimedia.org/wiki/File:Atlas_Van_der_Hagen-KW1049B11_038-SCOTIA_REGNUM_cum_insulis_adjacentibus.jpeg",
+    "artist": "Joan Blaeu",
+    "license": "Public domain"
    },
    "cards": [
     {
-     "text": "A wishing well is a well, or other water feature such as a fountain or spring, into which people throw coins or small objects and make a wish. In Europe, versions of the practice date back at least to Roman times, when it was common practice to place coins in springs and wells as offerings. According to the folklorist Robert Charles Hope, wishing wells can thus be considered \"a curious survival\" from \"remote antiquity\".",
-     "image": null
-    },
-    {
-     "text": "The Oxford English Dictionary reports that the earliest recorded use of the term wishing well dates to 1791. Although coins are in modern times the most common item placed into wishing wells, this was not always the case. Historically, other items were used, such as stones, shells, beads, buttons, food, rags, needles, and nails. In Britain and Ireland, pins were an especially popular object for the purpose, and they were often bent before being tossed. ",
+     "text": "The Treaty of Berwick was negotiated on 27 February 1560 at Berwick-upon-Tweed. It was an agreement made by the representative of Queen Elizabeth I of England, the Duke of Norfolk, and a group of Scottish nobles, the Lords of the Congregation. The treaty set the terms under which an English fleet and army would come to Scotland to expel the French troops who were defending the Regency of Mary of Guise.",
      "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Woodenwishingwell.jpg/1280px-Woodenwishingwell.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Hans_Eworth_Thomas_Howard%2C_4th_Duke_of_Norfolk.jpg/1280px-Hans_Eworth_Thomas_Howard%2C_4th_Duke_of_Norfolk.jpg",
       "width": 1280,
-      "height": 1707,
-      "page": "https://commons.wikimedia.org/wiki/File:Woodenwishingwell.jpg",
-      "artist": "Temerarius",
-      "license": "CC BY-SA 4.0",
-      "caption": "Wooden wishing well"
+      "height": 1706,
+      "page": "https://commons.wikimedia.org/wiki/File:Hans_Eworth_Thomas_Howard,_4th_Duke_of_Norfolk.jpg",
+      "artist": "Hans Eworth",
+      "license": "Public domain",
+      "caption": "Thomas Howard, Duke of Norfolk, England's representative at Berwick"
      }
     },
     {
-     "text": "Wishing wells have been reported around the world, including in some non-Western cultures. They are related to other superstitious and religious objects, such as holy wells, healing wells, and oracular wells (i.e. wells used for divination). Nowadays, coins from wishing wells and pools are often collected as a means of fundraising for charities. The practice has sometimes been criticized for the damage large numbers of coins can cause to historic or natural sites.",
+     "text": "The Lords were trying both to expel the French and to effect the Scottish Reformation, and this led to rioting and armed conflict.",
      "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Wishing_Well.JPG/1280px-Wishing_Well.JPG",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/3/3e/James_Hamilton_%28Earl_of_Arran%29.jpg",
       "width": 1280,
-      "height": 1707,
-      "page": "https://commons.wikimedia.org/wiki/File:Wishing_Well.JPG",
-      "artist": "SimonTrew",
-      "license": "CC BY-SA 3.0",
-      "caption": "A small ornamental garden wishing well, with wishing coins"
-     }
-    },
-    {
-     "text": "Consequently, some sites have discouraged or banned coin-tossing.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Fontaine_Trevi_-_Rome.jpg/1280px-Fontaine_Trevi_-_Rome.jpg",
-      "width": 1280,
-      "height": 777,
-      "page": "https://commons.wikimedia.org/wiki/File:Fontaine_Trevi_-_Rome.jpg",
-      "artist": "Wilfredo Rodríguez (Wilfredor)",
-      "license": "CC0",
-      "caption": "The Trevi Fountain in Rome, an exceptionally popular wishing fountain"
+      "height": 1641,
+      "page": "https://commons.wikimedia.org/wiki/File:James_Hamilton_(Earl_of_Arran).jpg",
+      "artist": "Hildon",
+      "license": "Public domain",
+      "caption": "Duke of Châtellerault, Scotland's representative at Berwick"
      }
     }
    ],
    "truncated": false,
-   "readSeconds": 76
+   "readSeconds": 37
   },
   {
-   "id": "58407299",
-   "title": "Stone crosses in Cornwall",
-   "description": "",
+   "id": "25970299",
+   "title": "Book of Fees",
+   "description": "English medieval manuscript listing feudal landholdings",
    "topic": "medieval-england",
    "topicLabel": "Medieval England",
-   "url": "https://en.wikipedia.org/wiki/Stone_crosses_in_Cornwall",
+   "url": "https://en.wikipedia.org/wiki/Book_of_Fees",
    "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/The_Victoria_history_of_the_county_of_Cornwall_%281906%29_%2814777375892%29.jpg/1280px-The_Victoria_history_of_the_county_of_Cornwall_%281906%29_%2814777375892%29.jpg",
-    "width": 1280,
-    "height": 1746,
-    "page": "https://commons.wikimedia.org/wiki/File:The_Victoria_history_of_the_county_of_Cornwall_(1906)_(14777375892).jpg",
-    "artist": "Page, William, 1861-1934",
-    "license": "No restrictions"
-   },
-   "cards": [
-    {
-     "text": "Wayside crosses and Celtic inscribed stones are found in Cornwall in large numbers; the inscribed stones (about 40 in number) are thought to be earlier in date than the crosses and are a product of Celtic Christian society. It is likely that the crosses represent a development from the inscribed stones but nothing is certain about the dating of them.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/The_Victoria_history_of_the_county_of_Cornwall_%281906%29_%2814777326862%29.jpg/1280px-The_Victoria_history_of_the_county_of_Cornwall_%281906%29_%2814777326862%29.jpg",
-      "width": 1280,
-      "height": 2089,
-      "page": "https://commons.wikimedia.org/wiki/File:The_Victoria_history_of_the_county_of_Cornwall_(1906)_(14777326862).jpg",
-      "artist": "Page, William, 1861-1934",
-      "license": "No restrictions",
-      "caption": "Fig. 2: some more stone crosses"
-     }
-    },
-    {
-     "text": "In the late Middle Ages it is likely that their erection was very common and they occur in locations of various types, e.g. by the wayside, in churchyards, and in moorlands. Those by roadsides and on moorlands were doubtless intended as route markings. A few may have served as boundary stones, and others like the wayside shrines found in Catholic European countries.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/6/62/Kernow_Hundreds.png",
-      "width": 1280,
-      "height": 829,
-      "page": "https://commons.wikimedia.org/wiki/File:Kernow_Hundreds.png",
-      "artist": "Unknown",
-      "license": "CC BY-SA 3.0",
-      "caption": "The hundreds of Cornwall"
-     }
-    },
-    {
-     "text": "Crosses to which inscriptions have been added must have been memorial stones. According to W. G. V. Balchin \"The crosses are either plain or ornamented, invariably carved in granite, and the great majority are of the wheel-headed Celtic type.\" Their distribution shows a greater concentration in west Cornwall and a gradual diminution further east and further north. In the extreme northeast none are found because it had been settled by West Saxons.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/The_Victoria_history_of_the_county_of_Cornwall_BHL22111541.jpg/1280px-The_Victoria_history_of_the_county_of_Cornwall_BHL22111541.jpg",
-      "width": 1280,
-      "height": 2092,
-      "page": "https://commons.wikimedia.org/wiki/File:The_Victoria_history_of_the_county_of_Cornwall_BHL22111541.jpg",
-      "artist": "Page, William",
-      "license": "Public domain",
-      "caption": ""
-     }
-    },
-    {
-     "text": "The cross in Perran Sands has been dated by Charles Henderson as before 960 AD; that in Morrab Gardens, Penzance, has been dated by R. A. S. Macalister as before 924 AD; and the Doniert Stone is thought to be a memorial to King Dumgarth (died 878).",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/The_Victoria_history_of_the_county_of_Cornwall_BHL22111538.jpg/1280px-The_Victoria_history_of_the_county_of_Cornwall_BHL22111538.jpg",
-      "width": 1280,
-      "height": 2092,
-      "page": "https://commons.wikimedia.org/wiki/File:The_Victoria_history_of_the_county_of_Cornwall_BHL22111538.jpg",
-      "artist": "Page, William",
-      "license": "Public domain",
-      "caption": ""
-     }
-    },
-    {
-     "text": "Celtic art is found in Cornwall, often in the form of stone crosses of various types. Cornwall boasts the highest density of traditional 'Celtic crosses' of any nation (some 400). Charles Henderson reported in 1930 that there were 390 ancient crosses and in the next forty years a number of others have come to light. In the 1890s Arthur G.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/The_Victoria_history_of_the_county_of_Cornwall_BHL22111546.jpg/1280px-The_Victoria_history_of_the_county_of_Cornwall_BHL22111546.jpg",
-      "width": 1280,
-      "height": 2092,
-      "page": "https://commons.wikimedia.org/wiki/File:The_Victoria_history_of_the_county_of_Cornwall_BHL22111546.jpg",
-      "artist": "Page, William",
-      "license": "Public domain",
-      "caption": ""
-     }
-    }
-   ],
-   "truncated": true,
-   "readSeconds": 103
-  },
-  {
-   "id": "839061",
-   "title": "Saint Mirin",
-   "description": "Irish monk and missionary",
-   "topic": "medieval-scotland",
-   "topicLabel": "Medieval Scotland",
-   "url": "https://en.wikipedia.org/wiki/Saint_Mirin",
-   "cover": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Paisley_Abbey_20120410_door_with_St_Mirin_and_St_Columba.jpg",
-    "width": 1280,
-    "height": 1122,
-    "page": "https://commons.wikimedia.org/wiki/File:Paisley_Abbey_20120410_door_with_St_Mirin_and_St_Columba.jpg",
-    "artist": "Otter",
-    "license": "CC BY-SA 3.0"
-   },
-   "cards": [
-    {
-     "text": "Saint Mirin (c. 565 – c. 620), also known as Mirren of Benchor (now called Bangor), Merinus, Merryn and Meadhrán, is the patron saint of Paisley, Renfrewshire in Scotland and of the Roman Catholic diocese of Paisley, he was the founder of a religious community which grew to become Paisley Abbey. The shrine of the saint in the abbey became a centre of pilgrimage.",
-     "image": null
-    },
-    {
-     "text": "A contemporary of the better known Columba of Iona and disciple of Comgall, he was prior of Bangor Abbey in County Down, Ireland before making his missionary voyage to Scotland.",
-     "image": null
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 29
-  },
-  {
-   "id": "31326511",
-   "title": "The Spider Bite",
-   "description": "Urban legend",
-   "topic": "folklore",
-   "topicLabel": "Folklore",
-   "url": "https://en.wikipedia.org/wiki/The_Spider_Bite",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Aranhas._ninho._Vilarromaris._Galiza.jpg/1280px-Aranhas._ninho._Vilarromaris._Galiza.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/TestaDeNevill_rotated.jpg/1280px-TestaDeNevill_rotated.jpg",
     "width": 1280,
     "height": 960,
-    "page": "https://commons.wikimedia.org/wiki/File:Aranhas._ninho._Vilarromaris._Galiza.jpg",
-    "artist": "Lmbuga",
+    "page": "https://commons.wikimedia.org/wiki/File:TestaDeNevill_rotated.jpg",
+    "artist": "G3n3r41ch3",
     "license": "CC BY-SA 4.0"
    },
    "cards": [
     {
-     "text": "The Spider Bite or The Red Spot is a modern urban legend that emerged in England during the 1970s. The legend features a young woman from a frigid, northern location (England, New York City, etc.), who is on vacation abroad in a warm southern location (Mexico, etc.). While sunbathing on the beach, she is bitten on the cheek by a spider.",
+     "text": "The Book of Fees is the colloquial title of a modern edition, transcript, rearrangement and enhancement of the medieval Liber Feodorum (Latin: 'Book of Fiefs') which is a listing of feudal landholdings or fief (Middle English fees), compiled in about 1302, but from earlier records, for the use of the English Exchequer.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/LiberFeodorum1807%261920Editions.jpg/1280px-LiberFeodorum1807%261920Editions.jpg",
+      "width": 1280,
+      "height": 960,
+      "page": "https://commons.wikimedia.org/wiki/File:LiberFeodorum1807%261920Editions.jpg",
+      "artist": "Lobsterthermidor at en.wikipedia",
+      "license": "CC0",
+      "caption": "Two modern transcript editions of the Testa de Nevill/Liber Feodorum/Book of Fees, the 1920 edition (vol 1 of 3) atop the 1807 folio edition"
+     }
+    },
+    {
+     "text": "Originally in two volumes of parchment, the Liber Feodorum is a collection of about 500 written brief notes made between 1198 and 1292 concerning fiefs held in capite or in-chief, that is to say directly from the Crown.  From an early date, the book comprising these volumes has been known informally as the Testa de Nevill (meaning 'Head of Nevill'), supposedly after an image on the cover of the volume of one of its two major source collections.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/21/LiberFeodorum1807TitlePage.jpg/1280px-LiberFeodorum1807TitlePage.jpg",
+      "width": 1280,
+      "height": 1707,
+      "page": "https://en.wikipedia.org/wiki/File:LiberFeodorum1807TitlePage.jpg",
+      "artist": "Unknown",
+      "license": "PD",
+      "caption": "Title page of 1807 edition"
+     }
+    },
+    {
+     "text": "The modern standard edition, known colloquially as \"The Book of Fees\" whose three volumes were published between 1920 and 1931, improves on two earlier 19th-century efforts at publishing a comprehensive and reliable modern edition of all these mediaeval records of fees. The nomenclature Book of Fees is that generally used in academic citations by modern scholars to refer to this 20th-century modern published edition of the ancient collected documents.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/BookOfFeesVol1%281920%29TitlePage.jpg/1280px-BookOfFeesVol1%281920%29TitlePage.jpg",
+      "width": 1280,
+      "height": 1707,
+      "page": "https://commons.wikimedia.org/wiki/File:BookOfFeesVol1(1920)TitlePage.jpg",
+      "artist": "Lobsterthermidor (talk) (Uploads)",
+      "license": "CC0",
+      "caption": "Title page of 1920 edition, vol. 1 (\"part 1\") (of 3) 1920-1931"
+     }
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 68
+  },
+  {
+   "id": "28906801",
+   "title": "James Johnson (English artist)",
+   "description": "English painter (1803–1834)",
+   "topic": "bristol",
+   "topicLabel": "Bristol",
+   "url": "https://en.wikipedia.org/wiki/James_Johnson_(English_artist)",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Redcliffe_street_1825.jpg/1280px-Redcliffe_street_1825.jpg",
+    "width": 1280,
+    "height": 1394,
+    "page": "https://commons.wikimedia.org/wiki/File:Redcliffe_street_1825.jpg",
+    "artist": "James Johnson",
+    "license": "Public domain"
+   },
+   "cards": [
+    {
+     "text": "James Johnson (1803–1834) was an English architectural draughtsman, watercolourist and oil painter who was a member of the Bristol School of artists. He contributed nearly 50 drawings of scenes from Bristol, England to the topographical collection of George Weare Braikenridge. The Braikenridge Collection makes Bristol's early 19th century appearance one of the best documented of any English city. Johnson was also a painter of poetic landscapes in oil.",
      "image": null
     },
     {
-     "text": "The bite swells into a large boil and she rushes home to seek medical treatment. She finds a doctor to lance the boil, causing hundreds of tiny spiders to emerge. She is driven insane by the shock.",
+     "text": "Johnson was born in 1803 at Downend near Bristol. His father was a publican. By 1819 he was producing drawings, and he exhibited a landscape at the Royal Academy in 1822. In Bristol he participated in the evening sketching meetings of the Bristol School, and in 1823 he collaborated with Francis Danby and Samuel Jackson in a lithography project.",
+     "image": null
+    },
+    {
+     "text": "In 1824 Johnson was one of the organisers of the exhibition of local artists at the new Bristol Institution. However finding it difficult to sell his work he moved to London in 1825 - \"starved out\" of Bristol, according to John Eagles, a fellow member of the Bristol School. He exhibited landscapes at the Royal Academy again in 1825 and 1826.",
+     "image": null
+    },
+    {
+     "text": "In 1826 he returned to Bristol and then moved to Bath, Somerset, where he became a teacher of drawing. However he continued to produce Bristol drawings for Braikenridge, including some very fine watercolours of church interiors in 1828. He died in Bath in 1834 after throwing himself from a window.",
+     "image": null
+    },
+    {
+     "text": "The Braikenridge Collection is in the Bristol City Museum and Art Gallery. The Tate Gallery has one of his romantic landscape oil paintings, The Tranquil Lake: Sunset Seen through a Ruined Abbey, which has been called one of the finest landscapes of the Bristol School",
      "image": null
     }
    ],
    "truncated": false,
-   "readSeconds": 30
+   "readSeconds": 78
+  },
+  {
+   "id": "11448037",
+   "title": "Battle of Bealach nam Broig",
+   "description": "Battle in Highland, Scotland",
+   "topic": "scotland",
+   "topicLabel": "Scotland",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Bealach_nam_Broig",
+   "cover": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Ben_wyvis.jpg",
+    "width": 1280,
+    "height": 708,
+    "page": "https://commons.wikimedia.org/wiki/File:Ben_wyvis.jpg",
+    "artist": "Grinner at English Wikipedia",
+    "license": "CC BY-SA 3.0"
+   },
+   "cards": [
+    {
+     "text": "The Battle of Bealach nam Broig (Scottish Gaelic: Pass of the Brogue; also known as the Great Battle of Bealach nam Broig, Bealach nam Brog, Beallighne-Broig, and Bealach na Broige) was fought between Scottish clans from the lands of north-west Ross, against north-eastern clans of Ross who supported the Earl of Ross. The actual date of the battle is debated, it probably occurred in 1452 but the Conflicts of the Clans suggests a date as early as 1299.",
+     "image": null
+    },
+    {
+     "text": "Bealach nam Brog lies about 20 miles northwest of Inverness in the parish of Fodderty, overlooking the A835 road that goes west past Loch Glascarnoch to Ullapool. The pass separates the high ridge of Ben Wyvis from the lower summit of Carn Mòr, overlooking Loch Bealach Cùlaidh to the east. Thomas describes it as 2 miles north west of Garbat, at the watershed between the Strathrannock River and Garbat River, and also as being between Ferrin-Donald and Lochbroom.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/19/Clan_Mackenzie_tartan_in_Clan_Munro_exhibition.jpg",
+      "width": 1280,
+      "height": 960,
+      "page": "https://commons.wikimedia.org/wiki/File:Clan_Mackenzie_tartan_in_Clan_Munro_exhibition.jpg",
+      "artist": "QuintusPetillius",
+      "license": "CC BY-SA 4.0",
+      "caption": ""
+     }
+    },
+    {
+     "text": "The Garbat and Strathrannock both run into the Blackwater, a tributary of the River Conon that flows east from Loch Glascarnoch.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/76/Clan_Ross_tartan_in_Clan_Munro_exhibition.jpg",
+      "width": 1280,
+      "height": 960,
+      "page": "https://commons.wikimedia.org/wiki/File:Clan_Ross_tartan_in_Clan_Munro_exhibition.jpg",
+      "artist": "QuintusPetillius",
+      "license": "CC BY-SA 4.0",
+      "caption": ""
+     }
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 58
   }
  ]
 }
