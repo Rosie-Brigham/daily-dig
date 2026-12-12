@@ -1,590 +1,682 @@
 {
- "date": "2026-12-11",
- "generatedAt": "2026-12-11T22:10:30.043Z",
- "totalReadSeconds": 949,
+ "date": "2026-12-12",
+ "generatedAt": "2026-12-12T20:55:32.397Z",
+ "totalReadSeconds": 1012,
  "posts": [
   {
-   "id": "1053357",
-   "title": "Manchester Cathedral",
-   "description": "Church in Manchester, England",
-   "topic": "medieval-england",
-   "topicLabel": "Medieval England",
-   "url": "https://en.wikipedia.org/wiki/Manchester_Cathedral",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Manchester_Cathedral_-_Aerial_-_2024-06-16_02.jpg/1280px-Manchester_Cathedral_-_Aerial_-_2024-06-16_02.jpg",
-    "width": 1280,
-    "height": 720,
-    "page": "https://commons.wikimedia.org/wiki/File:Manchester_Cathedral_-_Aerial_-_2024-06-16_02.jpg",
-    "artist": "瑞丽江的河水",
-    "license": "CC BY-SA 4.0"
-   },
-   "cards": [
-    {
-     "text": "Manchester Cathedral, formally the Cathedral and Collegiate Church of St Mary, St Denys and St George, in Manchester, England, is the mother church of the Anglican Diocese of Manchester, seat of the Bishop of Manchester and the city's parish church. It is on Victoria Street in Manchester city centre and is a grade I listed building.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Manchester_Cathedral_%284%29.jpg/1280px-Manchester_Cathedral_%284%29.jpg",
-      "width": 1280,
-      "height": 960,
-      "page": "https://commons.wikimedia.org/wiki/File:Manchester_Cathedral_(4).jpg",
-      "artist": "Rept0n1x",
-      "license": "CC BY-SA 2.0",
-      "caption": "Manchester Cathedral from the front in 2015"
-     }
-    },
-    {
-     "text": "The former parish church was rebuilt in the Perpendicular Gothic style in the years following the foundation of the collegiate body in 1421. Then at the end of the 15th century, James Stanley II (warden 1485–1506 and later Bishop of Ely 1506–1515) was responsible for rebuilding the nave and collegiate choir with high clerestory windows; also commissioning the late-medieval wooden internal furnishings, including the pulpitum, choir stalls and the nave roof supported by angels with gilded instruments.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Manchester_Cathedral_ceiling.jpg/1280px-Manchester_Cathedral_ceiling.jpg",
-      "width": 1280,
-      "height": 853,
-      "page": "https://commons.wikimedia.org/wiki/File:Manchester_Cathedral_ceiling.jpg",
-      "artist": "Parrot of Doom",
-      "license": "CC BY-SA 3.0",
-      "caption": "The nave roof supported by angel minstrels viewed from the west door"
-     }
-    },
-    {
-     "text": "The collegiate church became the cathedral of the new Diocese of Manchester in 1847. It was extensively refaced, restored and extended in the Victorian period, and again following bomb damage during World War II. It is one of fifteen Grade I listed buildings in Manchester.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Manchester_Cathedral_045.JPG/1280px-Manchester_Cathedral_045.JPG",
-      "width": 1280,
-      "height": 960,
-      "page": "https://commons.wikimedia.org/wiki/File:Manchester_Cathedral_045.JPG",
-      "artist": "Charlesdrakew",
-      "license": "Public domain",
-      "caption": "The choir stalls"
-     }
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 62
-  },
-  {
-   "id": "12794439",
-   "title": "Langdon Bay (Kent)",
-   "description": "Bay in Kent, England",
+   "id": "29639152",
+   "title": "Mark Roberts (archaeologist)",
+   "description": "English archaeologist (born 1961)",
    "topic": "archaeology",
    "topicLabel": "Archaeology",
-   "url": "https://en.wikipedia.org/wiki/Langdon_Bay_(Kent)",
+   "url": "https://en.wikipedia.org/wiki/Mark_Roberts_(archaeologist)",
    "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/The_White_Cliffs_of_Dover.jpg/1280px-The_White_Cliffs_of_Dover.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Mark_B._Roberts_at_Boxgrove_%282%29.jpg/1280px-Mark_B._Roberts_at_Boxgrove_%282%29.jpg",
     "width": 1280,
-    "height": 960,
-    "page": "https://commons.wikimedia.org/wiki/File:The_White_Cliffs_of_Dover.jpg",
-    "artist": "Yovi Camera location51° 07′ 16.68″ N, 1° 21′ 20.52″ E View this and other nearby",
-    "license": "Public domain"
+    "height": 1787,
+    "page": "https://commons.wikimedia.org/wiki/File:Mark_B._Roberts_at_Boxgrove_(2).jpg",
+    "artist": "Midnightblueowl",
+    "license": "CC BY-SA 3.0"
    },
    "cards": [
     {
-     "text": "Langdon Bay is a bay in east Kent, England. It is two miles east of the town of Dover, and is named after the nearby villages of Langdon, East Langdon and West Langdon. The cliffs around it are known as the Langdon Cliffs. A prominent zig-zag path down the cliff-face is visible from the sea and connects with the National Trust path by means of a step ladder.",
+     "text": "Mark Brian Roberts (born 20 May 1961) is an English archaeologist specialising in the study of the Palaeolithic. He is best known for his discovery of, and subsequent excavations at, the Lower Palaeolithic site of Boxgrove Quarry in southern England. Roberts was a principal research fellow at the UCL Institute of Archaeology.",
      "image": null
     },
     {
-     "text": "An additional means of exit from the beach being a return on foot to St Margaret's Bay. At the far western end is a restricted area of the Port of Dover, and occasionally walkers will be escorted out by the Dover Port Police.",
+     "text": "He has twice been awarded the Stopes Medal for his contribution to the study of Palaeolithic humans and Pleistocene geology, and in 2021 was made an Honorary Fellow of West Dean College of Arts and Conservation. Born in Chichester, West Sussex, Roberts developed an interest in geology and archaeology at an early age, working at a series of local excavations before studying at the then-independent Institute of Archaeology in Bloomsbury, London (1980–83).",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Mark_Roberts%2C_Richard_Morris_and_Alan_Garner.jpg/1280px-Mark_Roberts%2C_Richard_Morris_and_Alan_Garner.jpg",
+      "width": 1280,
+      "height": 946,
+      "page": "https://commons.wikimedia.org/wiki/File:Mark_Roberts,_Richard_Morris_and_Alan_Garner.jpg",
+      "artist": "MaoMaoBowman, student excavator.",
+      "license": "CC BY-SA 3.0",
+      "caption": "Mark Roberts with fellow archaeologist Richard Morris (centre) and novelist Alan Garner (right) at Blackden, Cheshire, in 2011."
+     }
+    },
+    {
+     "text": "His Boxgrove excavations, which ran from 1983 to 1996, revealed the best preserved Middle Palaeolithic site then known to archaeologists. In 1993, the project unearthed remains belonging to a Homo heidelbergensis, the earliest known hominin in Europe at that time. The results of these excavations were published in numerous articles and two English Heritage-funded monographs (1999 and 2020), and Roberts' experience of the excavations explored in the innovative archaeological (auto)biography Fairweather Eden (1998), co-written with fellow Sussex archaeologist Mike Pitts.",
+     "image": null
+    },
+    {
+     "text": "Other work by Roberts includes several excavations on the West Sussex downs, notably at Goosehill Camp on Bow Hill, an Iron Age enclosure previously excavated by the Sussex antiquary J.R. Boyden, and Downley, the location of Iron Age and Roman settlements and a Tudor hunting lodge. Both these latter projects were UCL Institute of Archaeology training excavations.",
      "image": null
     }
    ],
    "truncated": false,
-   "readSeconds": 33
+   "readSeconds": 76
   },
   {
-   "id": "9550379",
-   "title": "Khalid Hameed, Baron Hameed",
-   "description": "Businessperson (born 1941)",
+   "id": "44016667",
+   "title": "Chingford Mount Cemetery",
+   "description": "Cemetery in Waltham Forest, Greater London",
    "topic": "london",
    "topicLabel": "London",
-   "url": "https://en.wikipedia.org/wiki/Khalid_Hameed,_Baron_Hameed",
+   "url": "https://en.wikipedia.org/wiki/Chingford_Mount_Cemetery",
    "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Official_portrait_of_Lord_Hameed.jpg/1280px-Official_portrait_of_Lord_Hameed.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Chingford_Mount_Cemetery_Chingford_Mount_Cemetery_%2832768925637%29.jpg/1280px-Chingford_Mount_Cemetery_Chingford_Mount_Cemetery_%2832768925637%29.jpg",
     "width": 1280,
-    "height": 1920,
-    "page": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Lord_Hameed.jpg",
-    "artist": "Roger Harris",
-    "license": "CC BY 3.0"
-   },
-   "cards": [
-    {
-     "text": "Khalid Hameed, Baron Hameed, CBE, DL (born 1 July 1941) is the chairman of Alpha Hospital Group, and chairman and chief executive officer of the London International Hospital. Prior to this, he was the executive director and chief executive officer of the Cromwell Hospital in London. He hails from Lucknow, India.",
-     "image": null
-    },
-    {
-     "text": "He chairs the Commonwealth Youth Exchange Council. He is a board member of the British Muslim Research Centre, and also the Ethnic Minorities Foundation. He is an executive member of the Maimonides Foundation and a trustee of The Little Foundation. He received a CBE in the 2004 New Year's Honours. Hameed supports various charities and was awarded the Sternberg Award for 2005 for his contribution to further Christian - Muslim - Jewish Relations.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Khalid_Hameed%2C_Baron_Hameed-arms.png",
-      "width": 1280,
-      "height": 1481,
-      "page": "https://commons.wikimedia.org/wiki/File:Khalid_Hameed,_Baron_Hameed-arms.png",
-      "artist": "Gkivanov01",
-      "license": "CC BY-SA 4.0",
-      "caption": ""
-     }
-    },
-    {
-     "text": "He has received several national and international honours from various countries, including the United Kingdom. He is a governor of International Students House; president of The Little Foundation; chairman of The Woolf Institute of Abrahamic Faiths, and is a vice-president of the Friends of the British Library.",
-     "image": null
-    },
-    {
-     "text": "He is involved with inter-religious matters and lectures on this subject. He was appointed by Her Majesty the Queen as the first Asian high sheriff of Greater London for the year 2006–2007. The office of High sheriff is 1,000 years old and is the second oldest office in the country after the monarchy.",
-     "image": null
-    },
-    {
-     "text": "In February 2007, it was announced by the House of Lords Appointments Commission that he will be made a life peer and will sit as a Crossbencher. The peerage was gazetted on 27 March 2007 as Baron Hameed, of Hampstead in the London Borough of Camden.",
-     "image": null
-    }
-   ],
-   "truncated": true,
-   "readSeconds": 78
-  },
-  {
-   "id": "83452174",
-   "title": "Thomas Proctor (alderman)",
-   "description": "Nineteenth century British philanthropist",
-   "topic": "bristol",
-   "topicLabel": "Bristol",
-   "url": "https://en.wikipedia.org/wiki/Thomas_Proctor_(alderman)",
-   "cover": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/3/3b/BST_BCCO_PCF69-001.jpg",
-    "width": 1280,
-    "height": 1648,
-    "page": "https://commons.wikimedia.org/wiki/File:BST_BCCO_PCF69-001.jpg",
-    "artist": "Unknown artist, owned by Bristol City Council",
-    "license": "Public domain"
-   },
-   "cards": [
-    {
-     "text": "Thomas Proctor (1811 – 1876) was an industrialist in Victorian era Bristol, England. He was an alderman of the Bristol corporation, Justice of the Peace and High Sheriff of Bristol. Proctor was known for his philanthropy including his donation of the Mansion House to the city, the restoration of St Mary’s, Redcliffe, urban tree planting, and his gift of a gothic revival drinking fountain in Clifton Downs.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Hogarth_-_The_Altarpiece_of_St_Mary_Redcliffe_The_Ascension_%28triptych%2C_centre_panel%29%2C_1755%E2%80%931756%2C_K2429.jpg",
-      "width": 1280,
-      "height": 1430,
-      "page": "https://commons.wikimedia.org/wiki/File:Hogarth_-_The_Altarpiece_of_St_Mary_Redcliffe_The_Ascension_(triptych,_centre_panel),_1755%E2%80%931756,_K2429.jpg",
-      "artist": "William Hogarth",
-      "license": "Public domain",
-      "caption": "Centre of the Hogarth altarpiece triptych Proctor purchased and donated to keep in public ownership"
-     }
-    },
-    {
-     "text": "In 2024 Peter Malpass, emeritus professor of housing and urban studies at the University of the West of England, in reviewing a biography of Proctor, concludes: \"Proctor was an all-round good person, a model citizen who made a lot of money in business and then put it to work for the benefit of others.\"",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Alderman_Proctor%27s_drinking_fountain%2C_Clifton_Down_-_geograph.org.uk_-_5908507.jpg/1280px-Alderman_Proctor%27s_drinking_fountain%2C_Clifton_Down_-_geograph.org.uk_-_5908507.jpg",
-      "width": 1280,
-      "height": 1896,
-      "page": "https://commons.wikimedia.org/wiki/File:Alderman_Proctor%27s_drinking_fountain,_Clifton_Down_-_geograph.org.uk_-_5908507.jpg",
-      "artist": "Derek Harper",
-      "license": "CC BY-SA 2.0",
-      "caption": "Alderman Proctor's drinking fountain, Clifton Down"
-     }
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 44
-  },
-  {
-   "id": "797822",
-   "title": "Glasgow Cathedral",
-   "description": "Church in Glasgow, Scotland",
-   "topic": "medieval-scotland",
-   "topicLabel": "Medieval Scotland",
-   "url": "https://en.wikipedia.org/wiki/Glasgow_Cathedral",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Glasgow-cathedral-may-2007.jpg/1280px-Glasgow-cathedral-may-2007.jpg",
-    "width": 1280,
-    "height": 1532,
-    "page": "https://commons.wikimedia.org/wiki/File:Glasgow-cathedral-may-2007.jpg",
-    "artist": "No machine-readable author provided. Julesn84 assumed (based on copyright claims",
-    "license": "CC BY 3.0"
-   },
-   "cards": [
-    {
-     "text": "Glasgow Cathedral (Scottish Gaelic: Cathair-eaglais Ghlaschu) is a parish church of the Church of Scotland in Glasgow, Scotland. It was the cathedral church of the Archbishop of Glasgow, and the mother church of the Archdiocese of Glasgow and the province of Glasgow, from the 12th century until the Scottish Reformation in the 16th century. It is the oldest cathedral in mainland Scotland and the oldest building in Glasgow.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Inside_Glasgow_Cathedral_%28up%29.jpg/1280px-Inside_Glasgow_Cathedral_%28up%29.jpg",
-      "width": 1280,
-      "height": 1280,
-      "page": "https://commons.wikimedia.org/wiki/File:Inside_Glasgow_Cathedral_(up).jpg",
-      "artist": "SueKC",
-      "license": "CC BY-SA 4.0",
-      "caption": ""
-     }
-    },
-    {
-     "text": "With St Magnus Cathedral in Orkney, they are the only medieval cathedrals in Scotland to have survived the Reformation virtually intact. The medieval Bishop's Castle stood to the west of the cathedral until 1789. Although notionally it lies within the Townhead area of the city, the Cathedral grounds and the neighbouring Necropolis are considered to be their own district within the city.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Inside_Glasgow_Cathedral_%28back%29.jpg/1280px-Inside_Glasgow_Cathedral_%28back%29.jpg",
-      "width": 1280,
-      "height": 1280,
-      "page": "https://commons.wikimedia.org/wiki/File:Inside_Glasgow_Cathedral_(back).jpg",
-      "artist": "SueKC",
-      "license": "CC BY-SA 4.0",
-      "caption": ""
-     }
-    },
-    {
-     "text": "The cathedral is dedicated to Saint Mungo (also known as Kentigern), the patron saint of Glasgow, whose tomb lies at the centre of the building's Lower Church. The first stone cathedral was dedicated in 1136, in the presence of David I. Fragments of this building have been found beneath the structure of the present cathedral, which was dedicated in 1197, although much of the present cathedral dates from a major rebuilding in the 13th century.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Inside_Glasgow_Cathedral_%28left%29.jpg/1280px-Inside_Glasgow_Cathedral_%28left%29.jpg",
-      "width": 1280,
-      "height": 1280,
-      "page": "https://commons.wikimedia.org/wiki/File:Inside_Glasgow_Cathedral_(left).jpg",
-      "artist": "SueKC",
-      "license": "CC BY-SA 4.0",
-      "caption": ""
-     }
-    },
-    {
-     "text": "Following its foundation in 1451, the University of Glasgow held its first classes within the cathedral's chapter house. After the Reformation, Glasgow Cathedral was internally partitioned to serve three separate Church of Scotland congregations (Inner High, Outer High and Barony).",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Inside_Glasgow_Cathedral_%28front%29.jpg/1280px-Inside_Glasgow_Cathedral_%28front%29.jpg",
-      "width": 1280,
-      "height": 1280,
-      "page": "https://commons.wikimedia.org/wiki/File:Inside_Glasgow_Cathedral_(front).jpg",
-      "artist": "SueKC",
-      "license": "CC BY-SA 4.0",
-      "caption": ""
-     }
-    },
-    {
-     "text": "The early 19th century saw a growing appreciation of the cathedral's medieval architecture, and by 1835 both the Outer High and Barony congregations had moved elsewhere in the city, allowing the restoration of the cathedral to something approaching its former glory. ",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Inside_Glasgow_Cathedral_%28right%29.jpg/1280px-Inside_Glasgow_Cathedral_%28right%29.jpg",
-      "width": 1280,
-      "height": 1280,
-      "page": "https://commons.wikimedia.org/wiki/File:Inside_Glasgow_Cathedral_(right).jpg",
-      "artist": "SueKC",
-      "license": "CC BY-SA 4.0",
-      "caption": ""
-     }
-    }
-   ],
-   "truncated": true,
-   "readSeconds": 99
-  },
-  {
-   "id": "1779449",
-   "title": "Up Helly Aa",
-   "description": "Local festival celebrated in Shetland, Scotland",
-   "topic": "folklore",
-   "topicLabel": "Folklore",
-   "url": "https://en.wikipedia.org/wiki/Up_Helly_Aa",
-   "cover": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/d/df/Guisers_at_Uyeasound_Up_Helly_Aa_-_geograph.org.uk_-_1706010.jpg",
-    "width": 1280,
-    "height": 853,
-    "page": "https://commons.wikimedia.org/wiki/File:Guisers_at_Uyeasound_Up_Helly_Aa_-_geograph.org.uk_-_1706010.jpg",
-    "artist": "Mike Pennington",
+    "height": 960,
+    "page": "https://commons.wikimedia.org/wiki/File:Chingford_Mount_Cemetery_Chingford_Mount_Cemetery_(32768925637).jpg",
+    "artist": "Irid Escent",
     "license": "CC BY-SA 2.0"
    },
    "cards": [
     {
-     "text": "Up Helly Aa (Shaetlan pronunciation: [ˌɔp hɛli ˈaː] UP-hel-ee-AH; literally \"Up Holy [Day] All\") is a type of fire festival held annually from January to March in various communities in Shetland, Scotland, to mark the end of the Yule season. Each festival involves a torchlit procession by squads of costumed participants (known as guizers) that culminates in the burning of an imitation Viking galley. ",
+     "text": "Chingford Mount Cemetery is a non-denominational cemetery in Chingford Mount, in the London Borough of Waltham Forest. The main entrance is opposite Chingford Old Church. Opened in May 1884, 41+1⁄2 acres (16.8 hectares) in size, it was laid out on the site of the house and grounds of Caroline Mount. Chingford Mount Cemetery was opened as a sister-site to the already established Abney Park Cemetery, which had opened in 1840 as part of the Magnificent Seven Cemeteries which circled London.",
      "image": null
     },
     {
-     "text": "The largest festival is held in Lerwick, Shetland's capital, and involves a procession of up to a thousand guizers who march through the streets of Lerwick on the last Tuesday in January. The other rural festivals (known as the 'country' Up Helly Aas) see lower numbers of participants in accordance with their lower populations.",
+     "text": "The cemetery includes a crematorium. Abney Park opened in response to the burial conditions of cemeteries in the inner city. Originally a joint-stock company and inheriting the mantle of Bunhill Fields, the company was made over in 1884 and run as a commercial venture. Chingford Mount was the first new site to open under this regime, followed by Hendon Park and Greenford.",
      "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/f/f5/UpHellyAa2%28AnneBurgess%2930Jan1973.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Chingford_Mount_Cemetery_05.JPG/1280px-Chingford_Mount_Cemetery_05.JPG",
       "width": 1280,
-      "height": 852,
-      "page": "https://commons.wikimedia.org/wiki/File:UpHellyAa2(AnneBurgess)30Jan1973.jpg",
-      "artist": "Anne Burgess",
+      "height": 960,
+      "page": "https://commons.wikimedia.org/wiki/File:Chingford_Mount_Cemetery_05.JPG",
+      "artist": "Edwardx",
+      "license": "CC BY-SA 4.0",
+      "caption": "Kray family graves"
+     }
+    },
+    {
+     "text": "Following the collapse of the managing company in the 1970s, plans were submitted to turn over unused parts of the burial ground for redevelopment as housing. Objections from local residents halted this plan and the cemetery is now under the care of the London Borough of Waltham Forest.",
+     "image": null
+    },
+    {
+     "text": "Among those buried in the cemetery are sculptor John Bacon, the Kray twins and other members of their crime family,  the meteorologist John William Tripe, Benjamin Pollock, founder of Pollock's Toy Museum and Benjamin Pollock's Toy Shop, and the stage and film actor Leslie Phillips.",
+     "image": null
+    },
+    {
+     "text": "The cemetery contains the war graves of 139 Commonwealth service personnel of World War I and 182 of World War II, with the names of those whose graves have no headstones being listed on a low screen wall surrounding the War Graves Plot in Section F13. The cemetery is home to a variety of trees and wildlife.",
+     "image": null
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 84
+  },
+  {
+   "id": "17360991",
+   "title": "Burns Monument, Kilmarnock",
+   "description": "Monument in Kilmarnock, East Ayrshire, Scotland",
+   "topic": "scotland",
+   "topicLabel": "Scotland",
+   "url": "https://en.wikipedia.org/wiki/Burns_Monument,_Kilmarnock",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Burns_Monument_Centre%2C_Kilmarnock_%28geograph_5067727%29.jpg/1280px-Burns_Monument_Centre%2C_Kilmarnock_%28geograph_5067727%29.jpg",
+    "width": 1280,
+    "height": 839,
+    "page": "https://commons.wikimedia.org/wiki/File:Burns_Monument_Centre,_Kilmarnock_(geograph_5067727).jpg",
+    "artist": "Billy McCrorie",
+    "license": "CC BY-SA 2.0"
+   },
+   "cards": [
+    {
+     "text": "The Burns Monument in Kay Park, Kilmarnock, Scotland, commemorates the poet Robert Burns (1759–1796). It is located at an elevated position within Kay Park, to the east of Kilmarnock Town Centre. The monument was opened in 1879, and is a category B listed building. In 2004, following years of neglect by the local council, fire destroyed most of the building.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Burns_Monument%2C_Kilmarnock%2C_Scotland-LCCN2002695005.jpg/1280px-Burns_Monument%2C_Kilmarnock%2C_Scotland-LCCN2002695005.jpg",
+      "width": 1280,
+      "height": 958,
+      "page": "https://commons.wikimedia.org/wiki/File:Burns_Monument,_Kilmarnock,_Scotland-LCCN2002695005.jpg",
+      "artist": "Photochrom Print Collection",
+      "license": "Public domain",
+      "caption": "The original monument, circa 1900"
+     }
+    },
+    {
+     "text": "What was left of the monument was incorporated into the new Burns Monument Centre which opened in 2009. In 2010 the centre was shortlisted for the Carbuncle Cup award run by Building Design.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Burns_Monument_Centre%2C_Kilmarnock_%28geograph_5067784%29.jpg/1280px-Burns_Monument_Centre%2C_Kilmarnock_%28geograph_5067784%29.jpg",
+      "width": 1280,
+      "height": 853,
+      "page": "https://commons.wikimedia.org/wiki/File:Burns_Monument_Centre,_Kilmarnock_(geograph_5067784).jpg",
+      "artist": "Billy McCrorie",
       "license": "CC BY-SA 2.0",
-      "caption": ""
+      "caption": "The redeveloped extension"
      }
     }
    ],
    "truncated": false,
-   "readSeconds": 39
+   "readSeconds": 36
   },
   {
-   "id": "62208189",
-   "title": "Survey of Scottish Witchcraft",
-   "description": "",
+   "id": "14067536",
+   "title": "Macaulay family of Lewis",
+   "description": "Scottish clan",
+   "topic": "medieval-scotland",
+   "topicLabel": "Medieval Scotland",
+   "url": "https://en.wikipedia.org/wiki/Macaulay_family_of_Lewis",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Macaulay_of_Lewis_map.png/1280px-Macaulay_of_Lewis_map.png",
+    "width": 1280,
+    "height": 794,
+    "page": "https://commons.wikimedia.org/wiki/File:Macaulay_of_Lewis_map.png",
+    "artist": "Celtus (Celtus @ English-speaking Wikipedia)",
+    "license": "CC BY-SA 3.0"
+   },
+   "cards": [
+    {
+     "text": "The Macaulay family of Uig in Lewis, known in Scottish Gaelic as Clann mhic Amhlaigh, were a small family located around Uig on the Isle of Lewis in the Outer Hebrides of Scotland. There is no connection between the Macaulays of Lewis and Clan MacAulay which was centred in the Loch Lomond area, bordering the Scottish Highlands and Scottish Lowlands.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/de/UigChessKing_rightfront_%28rotated%2C_cropped%29.jpg",
+      "width": 1280,
+      "height": 2448,
+      "page": "https://commons.wikimedia.org/wiki/File:UigChessKing_rightfront_(rotated,_cropped).jpg",
+      "artist": "UigChessKing_rightfront.jpg: Andrew Dunn (Solipsist) derivative work: Brianann M",
+      "license": "CC BY-SA 2.0",
+      "caption": "The Lewis Chessmen were discovered in the parish of Uig, on Lewis, in 1831. They are thought to have been made in Scandinavia, in the late 12th century, when the Outer Hebrides were a part of the Kingdom of Norway.[3]"
+     }
+    },
+    {
+     "text": "The Macaulays of Lewis are generally said to be of Norse origin because of the etymology of their surname and also because of the islands' Viking Age past. However, a recent analysis of the Y-DNA of men with Scottish surnames has shown that a large number of Hebridean Macaulays are of Irish origin. In the 17th century, however, tradition gave the Macaulays an Irish (or Gaelic) origin.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/98/Photo_of_Kneep_and_Valtos_on_Lewis.jpg",
+      "width": 1280,
+      "height": 960,
+      "page": "https://commons.wikimedia.org/wiki/File:Photo_of_Kneep_and_Valtos_on_Lewis.jpg",
+      "artist": "Sarah Egan",
+      "license": "CC BY-SA 2.0",
+      "caption": "The villages of Kneep and Valtos, in Uig. These lands were once held by the Macaulays of Uig.[26]"
+     }
+    },
+    {
+     "text": "By the end of the 16th century the dominant clan on Lewis was Clan Macleod of The Lewes. Other notable Lewis clans were the somewhat smaller Morrisons of Ness and the even less numerous Macaulays of Uig. The Macaulays were centred in the area surrounding Uig on the western coast of Lewis, and had a deadly, long-standing feud with the Morrisons, whose lands were located on the northern coast around Ness.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Clach_An_Trushal_%28photo%29.jpg",
+      "width": 1280,
+      "height": 1925,
+      "page": "https://commons.wikimedia.org/wiki/File:Clach_An_Trushal_(photo).jpg",
+      "artist": "Kristi Herbert",
+      "license": "CC BY 2.0",
+      "caption": "According to tradition, Clach an Trushal was erected by the Morrisons to mark a victorious battle over the Macaulays.[30]"
+     }
+    },
+    {
+     "text": "Today the Lewis surname Macaulay is considered to be a sept name of the Macleods of Lewis. There are two other nearby clans of Macaulays who may, or may not, be connected to the Lewis clan—the Wester Ross Macaulays, and the Uist MacAulays.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Dun_Carloway.jpg",
+      "width": 1280,
+      "height": 960,
+      "page": "https://commons.wikimedia.org/wiki/File:Dun_Carloway.jpg",
+      "artist": "Unknown",
+      "license": "Public domain",
+      "caption": "Dun Carloway, a ruinous Iron Age broch."
+     }
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 83
+  },
+  {
+   "id": "56157223",
+   "title": "Hundred of Pucklechurch",
+   "description": "Former administrative subdivision of Gloucestershire, England",
+   "topic": "bristol",
+   "topicLabel": "Bristol",
+   "url": "https://en.wikipedia.org/wiki/Hundred_of_Pucklechurch",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Gloucestershire_1832_Map.png/1280px-Gloucestershire_1832_Map.png",
+    "width": 1280,
+    "height": 1329,
+    "page": "https://commons.wikimedia.org/wiki/File:Gloucestershire_1832_Map.png",
+    "artist": "XrysD",
+    "license": "CC BY-SA 3.0"
+   },
+   "cards": [
+    {
+     "text": "Pucklechurch was an ancient hundred of Gloucestershire, England. Hundreds originated in the late Saxon period as a subdivision of a county and lasted as administrative divisions until the 19th century. The hundred comprised the ancient parishes of Pucklechurch, Syston, Cold Ashton, Westerleigh and Abson.",
+     "image": null
+    },
+    {
+     "text": "At the time of the Domesday Book, the hundred contained Pucklechurch, Syston and Cold Ashton, plus Codrington and part of Wapley (the two now joined into the parish of Wapley-cum-Codrington) and Doynton, which was later moved to Swineshead Hundred. Neither Westerleigh nor Abson was specifically recorded in the survey.",
+     "image": null
+    },
+    {
+     "text": "The name Pucklechurch comes from the parish and manor of the same name, which is derived from either Pucela's church, from a person's name, or from fair church.",
+     "image": null
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 36
+  },
+  {
+   "id": "26738520",
+   "title": "Battle of the Trent",
+   "description": "7th century battle in the Kingdom of Lindsey",
+   "topic": "medieval-england",
+   "topicLabel": "Medieval England",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_the_Trent",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Northumbria.rise.600.700.jpg/1280px-Northumbria.rise.600.700.jpg",
+    "width": 1280,
+    "height": 1330,
+    "page": "https://commons.wikimedia.org/wiki/File:Northumbria.rise.600.700.jpg",
+    "artist": "myself",
+    "license": "CC BY-SA 3.0"
+   },
+   "cards": [
+    {
+     "text": "The Battle of the Trent was fought at an unspecified site near the River Trent within the Kingdom of Lindsey (today part of England), in 679. The battle was fought between the Northumbrian army of King Ecgfrith and the Mercian army of King Æthelred. The Mercians were victorious, ending Northumbrian domination of the area. Lindsey would from then on become a client state of Mercia. ",
+     "image": null
+    },
+    {
+     "text": "Bede notes in Ecclesiastical History of the English People that the 18-year-old subking, Ælfwine of Deira, was killed in the battle, and that this almost led to further conflict between the two kingdoms, needing the intervention of Theodore, the Archbishop of Canterbury.",
+     "image": null
+    },
+    {
+     "text": "In his account of the battle, Bede recounts the tale of a Northumbrian thegn called Imm or Imma, who may have been the founder of the settlement of Immingham. Imma was captured by the Mercians and, proving troublesome, was sold into slavery to a Frisian merchant who, when his identity was discovered, then ransomed him to one of the kings of Kent.",
+     "image": null
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 48
+  },
+  {
+   "id": "4912235",
+   "title": "Iona and Peter Opie",
+   "description": "British husband-and-wife folklorists",
+   "topic": "folklore",
+   "topicLabel": "Folklore",
+   "url": "https://en.wikipedia.org/wiki/Iona_and_Peter_Opie",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Peter_and_Iona_Opie_blue_plaque.jpg/1280px-Peter_and_Iona_Opie_blue_plaque.jpg",
+    "width": 1280,
+    "height": 1157,
+    "page": "https://commons.wikimedia.org/wiki/File:Peter_and_Iona_Opie_blue_plaque.jpg",
+    "artist": "Dcs57",
+    "license": "CC BY-SA 4.0"
+   },
+   "cards": [
+    {
+     "text": "Iona Margaret Balfour Opie, (13 October 1923 – 23 October 2017) and Peter Mason Opie (25 November 1918 – 5 February 1982) were an English married team of folklorists who applied modern techniques to understanding children's literature and play, in studies such as The Oxford Dictionary of Nursery Rhymes (1951) and The Lore and Language of Schoolchildren (1959).",
+     "image": null
+    },
+    {
+     "text": "They were also noted anthologists, assembled large collections of children's literature, toys, and games and were regarded as world-famous authorities on children's lore and customs. Their research had a considerable impact on a number of research fields, including folklore and childhood studies, and altered perceptions of children's street culture and notions of play by emphasising the agency of children.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/The_Lore_and_Language_of_Schoolchildren.pdf/page1-500px-The_Lore_and_Language_of_Schoolchildren.pdf.jpg",
+      "width": 1280,
+      "height": 2058,
+      "page": "https://commons.wikimedia.org/wiki/File:The_Lore_and_Language_of_Schoolchildren.pdf",
+      "artist": "Iona Opie / Peter Opie",
+      "license": "Public domain",
+      "caption": "The Lore and Language of Schoolchildren"
+     }
+    },
+    {
+     "text": "Working outside of academia, the couple worked together closely, from their home (firstly near Farnham, Surrey, later in Alton, Hampshire) conducting primary fieldwork, library research, and interviews with thousands of children. In pursuing the folklore of contemporary childhood they directly recorded rhymes and games in real time as they were being sung, chanted, or played. They collaborated on several celebrated books and produced over 30 works.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/The_Lore_and_Language_of_Schoolchildren_%28map%29.jpg/1280px-The_Lore_and_Language_of_Schoolchildren_%28map%29.jpg",
+      "width": 1280,
+      "height": 2065,
+      "page": "https://commons.wikimedia.org/wiki/File:The_Lore_and_Language_of_Schoolchildren_(map).jpg",
+      "artist": "Iona Opie / Peter Opie",
+      "license": "Public domain",
+      "caption": "Map of contributing schools from The Lore and Language of Schoolchildren, 1959"
+     }
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 60
+  },
+  {
+   "id": "167361",
+   "title": "Bunhill Fields",
+   "description": "Former burial ground in London",
+   "topic": "london",
+   "topicLabel": "London",
+   "url": "https://en.wikipedia.org/wiki/Bunhill_Fields",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Bunhill_Fields_2020.jpg/1280px-Bunhill_Fields_2020.jpg",
+    "width": 1280,
+    "height": 853,
+    "page": "https://commons.wikimedia.org/wiki/File:Bunhill_Fields_2020.jpg",
+    "artist": "GrindtXX",
+    "license": "CC BY-SA 4.0"
+   },
+   "cards": [
+    {
+     "text": "Bunhill Fields is a former burial ground in central London, in the London Borough of Islington, just north of the City of London. What remains is about 1.6 hectares (4.0 acres) in extent and the bulk of the site is a public garden maintained by the City of London Corporation.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/3/36/Map_of_Bunhill_Fields_City_Road_London.jpg",
+      "width": 1280,
+      "height": 1683,
+      "page": "https://en.wikipedia.org/wiki/File:Map_of_Bunhill_Fields_City_Road_London.jpg",
+      "artist": "Unknown",
+      "license": "Cc-by-sa-3.0",
+      "caption": "Plan of the present Bunhill Fields public gardens (east at the top). Areas in green are fenced, and contain most of the surviving monuments. Areas in yellow and white have been largely cleared of monuments, and are fully accessible to the public."
+     }
+    },
+    {
+     "text": "It was first in devoted use as a burial ground from 1665 until 1854, in which period approximately 123,000 interments were estimated to have taken place. Over 2,000 monuments remain, for the most part in concentrated blocks. It was a prototype of land-use protected, nondenominational grounds, and was particularly favoured by nonconformists who passed their final years in the region.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Mary_Page_monument_2.JPG/1280px-Mary_Page_monument_2.JPG",
+      "width": 1280,
+      "height": 904,
+      "page": "https://commons.wikimedia.org/wiki/File:Mary_Page_monument_2.JPG",
+      "artist": "GrindtXX",
+      "license": "CC BY-SA 3.0",
+      "caption": "Monument of Dame Mary Page (died 1729). The inscription reads in part: \"In 67 months she was tap'd [tapped] 66 times, Had taken away 240 gallons of water without ever repining at her case or ever fearing the operation.\""
+     }
+    },
+    {
+     "text": "It contains the graves of many notable people, including John Bunyan (died 1688), author of The Pilgrim's Progress; Daniel Defoe (died 1731), author of Robinson Crusoe; William Blake (died 1827), artist, poet, and mystic; Susanna Wesley (died 1742), known as the \"Mother of Methodism\" through her education of sons John and Charles; Thomas Bayes (died 1761), statistician and philosopher; Isaac Watts (died 1748), the \"Father of English Hymnody\"; and Thomas Newcomen (died 1729), steam engine pioneer.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Monument_To_Theophilus_Gale%2C_South_Enclosure.jpg/1280px-Monument_To_Theophilus_Gale%2C_South_Enclosure.jpg",
+      "width": 1280,
+      "height": 720,
+      "page": "https://commons.wikimedia.org/wiki/File:Monument_To_Theophilus_Gale,_South_Enclosure.jpg",
+      "artist": "Jwslubbock",
+      "license": "CC BY-SA 4.0",
+      "caption": "Monument to Theophilus Gale, South Enclosure."
+     }
+    },
+    {
+     "text": "Bunhill Fields Burial Ground is listed Grade I on the Register of Historic Parks and Gardens. It is now maintained by the Friends of City Gardens. Nearby, on the west side of Bunhill Row and behind the residential tower Braithwaite House, is a former Quaker burial ground, in use from 1661 to 1855, at times also known as Bunhill Fields.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Bunhill_Fields_-_geograph.org.uk_-_805763.jpg",
+      "width": 1280,
+      "height": 960,
+      "page": "https://commons.wikimedia.org/wiki/File:Bunhill_Fields_-_geograph.org.uk_-_805763.jpg",
+      "artist": "Mike Quinn",
+      "license": "CC BY-SA 2.0",
+      "caption": "Monuments in Bunhill Fields"
+     }
+    },
+    {
+     "text": "George Fox (died 1691), one of the founders of the movement, is among those buried there. Its remains are also a public garden, Quaker Gardens, managed by the London Borough of Islington.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Bunhill_Fields_Act.jpg",
+      "width": 1280,
+      "height": 2246,
+      "page": "https://commons.wikimedia.org/wiki/File:Bunhill_Fields_Act.jpg",
+      "artist": "Unknown",
+      "license": "Public domain",
+      "caption": "Act of Parliament of 1867 for the Preservation of Bunhill fields as an Open Space"
+     }
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 97
+  },
+  {
+   "id": "21668323",
+   "title": "Dùn Anlaimh",
+   "description": "Crannog (artificial island) on the Inner Hebridean island of Coll",
    "topic": "scotland",
    "topicLabel": "Scotland",
-   "url": "https://en.wikipedia.org/wiki/Survey_of_Scottish_Witchcraft",
+   "url": "https://en.wikipedia.org/wiki/D%C3%B9n_Anlaimh",
    "cover": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Agnes_Sampson_and_witches_with_devil.jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/45/D%C3%B9n_Anlaimh_and_Loch_Nan_Cinneachan_%28photo%2C_c.1905%29.jpeg",
     "width": 1280,
-    "height": 1105,
-    "page": "https://commons.wikimedia.org/wiki/File:Agnes_Sampson_and_witches_with_devil.jpg",
+    "height": 837,
+    "page": "https://commons.wikimedia.org/wiki/File:D%C3%B9n_Anlaimh_and_Loch_Nan_Cinneachan_(photo,_c.1905).jpeg",
+    "artist": "Erskine Beveridge (1851–1920)",
+    "license": "Public domain"
+   },
+   "cards": [
+    {
+     "text": "Dùn Anlaimh, also known as Dùn Amhlaidh, and Eilean nan Cinneachan, is a crannog (an artificial island), located within Loch nan Cinneachan on the Inner Hebridean island of Coll. Upon the crannog there are the remains of walls and several buildings. These remains are not unlike those of other fortified islands found throughout the Outer Hebrides, and it is likely that Dùn Anlaimh dates from the late Middle Ages.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Loch_nan_Cinneachan_and_Loch_Anlaimh_on_Coll_%28OS_map%29.png",
+      "width": 1280,
+      "height": 2499,
+      "page": "https://commons.wikimedia.org/wiki/File:Loch_nan_Cinneachan_and_Loch_Anlaimh_on_Coll_(OS_map).png",
+      "artist": "Ordnance Survey.",
+      "license": "Public domain",
+      "caption": "Loch nan Cinneachan and Loch Anlaimh on an 1881 Ordnance Survey map. On this map, Dùn Anlaimh appears as \"Eilean nan Cinneachan\"."
+     }
+    },
+    {
+     "text": "According to local tradition on Coll, the fort was once the home of a Norse chieftain who was defeated in battle somewhere nearby. The early 20th century antiquary Erskine Beveridge considered it as one of the four most interesting fortifications, on Coll (along with Dùn an Achaidh, Dùn Dubh, and Dùn Morbhaidh). The site of Dùn Anlaimh is located at grid reference NM18845684. The RCAHMS classifies the site as a 'crannog' and an 'island dwelling'.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/c/cc/Coll_map_%28duns%2C_hillforts%2C_and_crannogs%29.png",
+      "width": 1280,
+      "height": 1153,
+      "page": "https://en.wikipedia.org/wiki/File:Coll_map_(duns,_hillforts,_and_crannogs).png",
+      "artist": "Brianann MacAmhlaidh (talk)",
+      "license": "CC-BY-SA-3.0",
+      "caption": "Location of duns, hillforts, and crannogs, on Coll."
+     }
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 50
+  },
+  {
+   "id": "31988744",
+   "title": "Christina of the Isles",
+   "description": "14th-century Scottish noblewoman",
+   "topic": "medieval-scotland",
+   "topicLabel": "Medieval Scotland",
+   "url": "https://en.wikipedia.org/wiki/Christina_of_the_Isles",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Ecosse2009198.JPG/1280px-Ecosse2009198.JPG",
+    "width": 1280,
+    "height": 853,
+    "page": "https://commons.wikimedia.org/wiki/File:Ecosse2009198.JPG",
+    "artist": "LeCardinal",
+    "license": "CC BY-SA 3.0"
+   },
+   "cards": [
+    {
+     "text": "Christina of the Isles (fl. 1290–1318) was a fourteenth-century Scottish noblewoman. She was the daughter of Ailéan mac Ruaidhrí and a leading member of Clann Ruaidhrí. Although Ailéan had two sons, Lachlann and Ruaidhrí, both appear to have been illegitimate, whereas Christina was legitimate, and possibly a daughter of Ailéan's wife, Isabella.",
+     "image": null
+    },
+    {
+     "text": "A fourteenth-century source states that Christina assisted Robert I, King of Scotland during the First War of Scottish Independence, when he was a fugitive and hunted by the forces of Edward I, King of England. Another fourteenth-century source declares that, when Robert mounted a counteroffensive following Edward II's demise, the Scottish king received critical assistance from an unnamed kinswoman, a woman who may have been Christina herself.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Robert_I%2C_King_of_Scotland_%28seal%29.png",
+      "width": 1280,
+      "height": 1285,
+      "page": "https://commons.wikimedia.org/wiki/File:Robert_I,_King_of_Scotland_(seal).png",
+      "artist": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "caption": "The seal of Robert I.[54]"
+     }
+    },
+    {
+     "text": "Christina's support of the Bruce cause may have stemmed from her marriage to Donnchadh, who was a member of the comital kindred of Mar, a family closely related to the Bruces. It is also possible that Christina was influenced by her maternal ancestry, since there is reason to suspect that her mother was a sister of Robert's mother.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Battle_of_the_Pass_of_Brander.jpg",
+      "width": 1280,
+      "height": 1909,
+      "page": "https://commons.wikimedia.org/wiki/File:Battle_of_the_Pass_of_Brander.jpg",
+      "artist": "Morris Meredith Williams (died 1973)",
+      "license": "Public domain",
+      "caption": "An early twentieth-century depiction of the Battle of the Pass of Brander,[108] a conflict in which Robert I defeated Clann Dubhghaill in about 1308, probably with the aid of Clann Ruaidhrí and Clann Domhnaill.[109] Warriors from the Clann Ruaidhrí lordship may have also played a major part in Robert I's victory at Loudoun Hill.[110]"
+     }
+    },
+    {
+     "text": "Although Christina was the canonically legitimate heir of her father, it is likely that her brothers possessed control of their family's wide-ranging territories. According to an undated charter, Christina resigned her rights to Ruaidhrí on the condition that her son possessed a stake in the inheritance.",
+     "image": null
+    },
+    {
+     "text": "At some point following Ruaidhrí's apparent demise in 1318, Christina attempted to transfer most of the Clann Ruaidhrí lordship into the hands of Artúr Caimbéal, in what may have been a marriage alliance with the Caimbéalaigh (the Campbells). Despite this contract with Artúr, which may have had royal approval, it is apparent that Christina's nephew, Ruaidhrí's son Raghnall Mac Ruaidhrí, was able to succeed as chief of Clann Ruaidhrí.",
+     "image": null
+    }
+   ],
+   "truncated": true,
+   "readSeconds": 88
+  },
+  {
+   "id": "82215117",
+   "title": "Parkway Methodist Church, Bristol",
+   "description": "Methodist church in Bristol, England",
+   "topic": "bristol",
+   "topicLabel": "Bristol",
+   "url": "https://en.wikipedia.org/wiki/Parkway_Methodist_Church,_Bristol",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Parkway_Methodist_Church_-_PXL_20250730_154350713.jpg/1280px-Parkway_Methodist_Church_-_PXL_20250730_154350713.jpg",
+    "width": 1280,
+    "height": 963,
+    "page": "https://commons.wikimedia.org/wiki/File:Parkway_Methodist_Church_-_PXL_20250730_154350713.jpg",
+    "artist": "Tadeusz Hare",
+    "license": "CC BY-SA 4.0"
+   },
+   "cards": [
+    {
+     "text": "Parkway Methodist Church is a Methodist church located in Conduit Place in the St Werburghs area of Bristol, England. Constructed between 1970 and 1971, the building is architecturally distinct for its octagonal plan. It was established to replace two earlier chapels, Wesley and Brookland, that were demolished to accommodate the construction of the M32 motorway.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/11/Wesley_Chapel%2C_Lower_Ashley_Road%2C_Baptist_Mills%2C_5_Oct_1913%2C_BRO_4320-29-21-17_-_HC4960.jpg",
+      "width": 1280,
+      "height": 785,
+      "page": "https://commons.wikimedia.org/wiki/File:Wesley_Chapel,_Lower_Ashley_Road,_Baptist_Mills,_5_Oct_1913,_BRO_4320-29-21-17_-_HC4960.jpg",
+      "artist": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "caption": "The Wesley Chapel on Lower Ashley Road, one of the predecessors of Parkway Methodist Church that was demolished for the motorway"
+     }
+    },
+    {
+     "text": "Historically, the building has served as a civic and religious hub for the St Paul's and St Werburgh's districts, and is part of the local Afro-Caribbean community. It has facilitated ecumenical worship by hosting displaced Anglican congregations and has been a venue for significant social activism, including parliamentary inquiries into racial justice following the 1980 St Pauls riot.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Interior%2C_SE_-_Parkway_Methodist_Church_-_DSC_0306.jpg/1280px-Interior%2C_SE_-_Parkway_Methodist_Church_-_DSC_0306.jpg",
+      "width": 1280,
+      "height": 853,
+      "page": "https://commons.wikimedia.org/wiki/File:Interior,_SE_-_Parkway_Methodist_Church_-_DSC_0306.jpg",
+      "artist": "Tadeusz Hare",
+      "license": "CC BY-SA 4.0",
+      "caption": "Interior of the church, looking southeast toward the sanctuary"
+     }
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 41
+  },
+  {
+   "id": "2331642",
+   "title": "Battle of Englefield",
+   "description": "Part of the Viking invasions of England (870)",
+   "topic": "medieval-england",
+   "topicLabel": "Medieval England",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Englefield",
+   "cover": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Anglo-Saxon_Chronicle_-_C_-_871.jpg",
+    "width": 1280,
+    "height": 1872,
+    "page": "https://commons.wikimedia.org/wiki/File:Anglo-Saxon_Chronicle_-_C_-_871.jpg",
     "artist": "Unknown authorUnknown author",
     "license": "Public domain"
    },
    "cards": [
     {
-     "text": "The Survey of Scottish Witchcraft is an online database of witch trials in early modern Scotland, containing details of 3,837 accused gathered from contemporary court documents covering the period from 1563 until the repeal of the Scottish Witchcraft Act in 1736.",
+     "text": "The Battle of Englefield was a West Saxon victory against a Danish Viking army on about 31 December 870 at Englefield, near Reading in Berkshire. It was the first of a series of battles that took place following an invasion of Wessex by the Danish army in December 870.",
      "image": null
     },
     {
-     "text": "The survey was made available online in 2003 after two years of work at the University of Edinburgh by Julian Goodare, now a professor of history at the University of Edinburgh, and Louise Yeoman, ex-curator at the National Library of Scotland, now a producer/presenter at BBC Radio Scotland, with assistance from researchers Lauren Martin and Joyce Miller, and Computing Services at the University of Edinburgh. The database is available for download from the website.",
-     "image": null
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 34
-  },
-  {
-   "id": "161580",
-   "title": "Symbel",
-   "description": "Feast in Germanic paganism",
-   "topic": "medieval-england",
-   "topicLabel": "Medieval England",
-   "url": "https://en.wikipedia.org/wiki/Symbel",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Drinking_scene_on_an_image_stone.jpg/1280px-Drinking_scene_on_an_image_stone.jpg",
-    "width": 1280,
-    "height": 1707,
-    "page": "https://commons.wikimedia.org/wiki/File:Drinking_scene_on_an_image_stone.jpg",
-    "artist": "Berig",
-    "license": "CC BY-SA 4.0"
-   },
-   "cards": [
-    {
-     "text": "Symbel (OE) and sumbl (ON) are Germanic terms for \"feast, banquet\". Accounts of the symbel are preserved in the Anglo-Saxon Beowulf (lines 489–675 and 1491–1500), Dream of the Rood (line 141) and Judith (line 15), Old Saxon Heliand (line 3339), and the Old Norse Lokasenna (stanza 8) as well as other Eddic and Saga texts, such as in the Heimskringla account of the funeral ale held by King Sweyn, or in the Fagrskinna.",
+     "text": "By 870, the Vikings had conquered two of the four Anglo-Saxon kingdoms, Northumbria and East Anglia. At the end of 870 they launched an attempt to conquer Wessex and marched from East Anglia to Reading, arriving on about 28 December. Three days later they sent out a large party under two earls to forage and reconnoitre, and it was met at Englefield by an army of local levies under the command of Æthelwulf, Ealdorman of Berkshire.",
      "image": null
     },
     {
-     "text": "Paul C. Bauschatz in 1976 suggested that the term reflects a pagan ritual which had a \"great religious significance in the culture of the early Germanic people\".",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Olav_Tryggvasons_saga_-_Sigvalde_jarl_-_H._Egedius.jpg",
-      "width": 1280,
-      "height": 665,
-      "page": "https://commons.wikimedia.org/wiki/File:Olav_Tryggvasons_saga_-_Sigvalde_jarl_-_H._Egedius.jpg",
-      "artist": "Halfdan Egedius",
-      "license": "Public domain",
-      "caption": "At the funeral feast of Harald Bluetooth, Jarl Sigvaldi swears an oath on his father's memory to go to Norway and kill or drive away Haakon Jarl."
-     }
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 34
-  },
-  {
-   "id": "36052209",
-   "title": "Snettisham Jeweller's Hoard",
-   "description": "",
-   "topic": "archaeology",
-   "topicLabel": "Archaeology",
-   "url": "https://en.wikipedia.org/wiki/Snettisham_Jeweller%27s_Hoard",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/British_Museum_Snettisham_Jewellers_Hoard.jpg/1280px-British_Museum_Snettisham_Jewellers_Hoard.jpg",
-    "width": 1280,
-    "height": 855,
-    "page": "https://commons.wikimedia.org/wiki/File:British_Museum_Snettisham_Jewellers_Hoard.jpg",
-    "artist": "Unknown",
-    "license": "CC0"
-   },
-   "cards": [
-    {
-     "text": "The Snettisham Jeweller's Hoard is a collection of Romano-British jewellery and raw materials, found during the construction of a house in the Norfolk village of Snettisham in 1985.",
+     "text": "After one of the earls was killed and a large part of the Danish army was overthrown, the Viking force broke and ran. The victory was short-lived. Four days later, the main West Saxon army, led by King Ethelred and his brother, the future King Alfred the Great, attacked the main Danish encampment at Reading and were bloodily repulsed in the Battle of Reading.",
      "image": null
     },
     {
-     "text": "The hoard is thought to be the working stock of a jeweller, buried in a single clay pot around 155 AD. The finds include the working tip of a quartz burnishing tool (its handle has not survived), partially or fully completed items of jewellery, and raw materials: mainly silver coins, scrap silver items and silver ingots, but also six pieces of scrap gold, and many engraved gemstones to be set in rings.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Rings_from_the_snettisham_jewellers_hoard.JPG/1280px-Rings_from_the_snettisham_jewellers_hoard.JPG",
-      "width": 1280,
-      "height": 1020,
-      "page": "https://commons.wikimedia.org/wiki/File:Rings_from_the_snettisham_jewellers_hoard.JPG",
-      "artist": "Geni",
-      "license": "CC BY-SA 4.0",
-      "caption": "Jewel-set rings from the Snettisham Jeweller's Hoard."
-     }
-    },
-    {
-     "text": "The presence of scrap gold and silver and absence of base metals indicates that the jeweller dealt mainly with high-status customers. The 17.5 centimetres (6.9 in) high pot in which the hoard was found is local grey-ware, spherical with relatively narrow opening and base, with a capacity of around 1.6 litres (0.35 imp gal; 0.42 US gal). Some items – such as bracelets – had to be bent to fit through the opening.",
+     "text": "Among the many dead of both sides was Æthelwulf. Further battles followed, including the Battle of Ashdown, a West Saxon victory, and the Battle of Meretun, when the Danes prevailed. Soon after Easter, which fell on 15 April in that year, Æthelred died and was succeeded by Alfred.",
      "image": null
     },
     {
-     "text": "Within the pot were found: 110 coins: 83 silver denarii and 27 bronze coins; 74 of the silver coins are from the third issue by Domitian (81–96 AD), one with a relatively high silver content. There are also some posthumous coins of the deified Empress Faustina I (dated to 154–155 AD) which give a terminus post quem for the burial of the hoard.",
-     "image": null
-    },
-    {
-     "text": "The silver coins are probably raw materials; the bronze coins may be the jeweller's own petty cash. 117 engraved carnelian gemstones, of which only 7 stones are mounted in finger rings. Most have simple wheel-cut intaglio engravings with symbols of good luck, including deities such as Fortuna, Bonus Eventus, and Ceres. Stylistic differences indicate that the gemstones were produced by at least three different engravers.",
+     "text": "The Battle of Englefield can be dated because Bishop Heahmund of Sherborne died in the Battle of Meretun, and it is known that he died on 22 March 871.",
      "image": null
     }
    ],
    "truncated": true,
-   "readSeconds": 87
+   "readSeconds": 73
   },
   {
-   "id": "54307617",
-   "title": "Plumstead Cemetery",
-   "description": "Cemetery in Greenwich, London",
-   "topic": "london",
-   "topicLabel": "London",
-   "url": "https://en.wikipedia.org/wiki/Plumstead_Cemetery",
+   "id": "177947",
+   "title": "Molly dance",
+   "description": "English folk dance tradition",
+   "topic": "folklore",
+   "topicLabel": "Folklore",
+   "url": "https://en.wikipedia.org/wiki/Molly_dance",
    "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/War_Memorial_in_Plumstead_Cemetery_%28I%29.jpg/1280px-War_Memorial_in_Plumstead_Cemetery_%28I%29.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Morris_dancers_at_Sweeps_Festival_%282024%29-5.jpg/1280px-Morris_dancers_at_Sweeps_Festival_%282024%29-5.jpg",
     "width": 1280,
-    "height": 1706,
-    "page": "https://commons.wikimedia.org/wiki/File:War_Memorial_in_Plumstead_Cemetery_(I).jpg",
-    "artist": "Ethan Doyle White",
+    "height": 914,
+    "page": "https://commons.wikimedia.org/wiki/File:Morris_dancers_at_Sweeps_Festival_(2024)-5.jpg",
+    "artist": "Ninja of the Eagles",
     "license": "CC BY-SA 4.0"
    },
    "cards": [
     {
-     "text": "Plumstead Cemetery is a cemetery in Plumstead, southeast London. It is situated south-east of Woolwich, to the north of Wickham Lane, west of Lodge Hill, and south of Bostall Wood. The cemetery was opened in 1890 by Woolwich Burial Board in former parkland, to the west of Woolwich cemetery.",
-     "image": null
-    },
-    {
-     "text": "It has a plot of graves holding civilian war dead from Woolwich, 187 Commonwealth war graves (106 from the First World War and 81 from the Second World War), the graves of two former mayors of Woolwich, and, to the north of the cemetery's chapel, a memorial to victims of two accidental explosions in 1903 at the Royal Arsenal in Woolwich.",
-     "image": null
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 33
-  },
-  {
-   "id": "10401198",
-   "title": "Academy Cinema, Bristol",
-   "description": "Former cinema in Bristol, England",
-   "topic": "bristol",
-   "topicLabel": "Bristol",
-   "url": "https://en.wikipedia.org/wiki/Academy_Cinema,_Bristol",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Academy_Cinema_Bristol.jpg/1280px-Academy_Cinema_Bristol.jpg",
-    "width": 1280,
-    "height": 960,
-    "page": "https://commons.wikimedia.org/wiki/File:Academy_Cinema_Bristol.jpg",
-    "artist": "William Avery",
-    "license": "CC BY-SA 2.5"
-   },
-   "cards": [
-    {
-     "text": "The Academy Cinema (grid reference ST590744) is a historic building on Cheltenham Road in the Stokes Croft area of Bristol, England. Since its construction in 1914, it has been used for many purposes. It is a Grade II listed building.",
-     "image": null
-    },
-    {
-     "text": "The cinema was built by William Watkins in 1914 in an Edwardian Baroque style (also called ‘Mock Renaissance’ style). The open plan brick building has a symmetrical front with doors in a recessed central bay approached by steps from the street. This is surmounted by a lunette and voussoir above which is an oculus as an attic window.",
-     "image": null
-    },
-    {
-     "text": "It opened as the Cheltenham Cinema, which was owned by Ralph Pringle. It was renamed as The Plaza and then became the Academy Cinema which was used as the name until its closure in 1955. In 1955, it became a Christadelphian Hall or chapel. The Wetherspoons pub chain purchased it in 1998 it was adapted for use as a bar under the name The Magic Box.",
-     "image": null
-    },
-    {
-     "text": "The name was chosen in honour of William Friese-Greene a Bristolian founder of cinematography. The pub closed in 2006 and was refurbished as a new venue for Jesters Comedy Club, which opened in 2008 with the venue known as The Metropolis. The Metropolis was used as a music venue hosting a variety of local and national bands. Jesters moved to another venue in 2012 and the building was placed on the market for £350,000.",
-     "image": null
-    },
-    {
-     "text": "In 2014, plans were approved by Bristol City Council for the building to be converted into a mosque, despite objections from the English Defence League.",
-     "image": null
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 73
-  },
-  {
-   "id": "31702939",
-   "title": "Rubha an Dùnain",
-   "description": "Peninsula in Scotland",
-   "topic": "medieval-scotland",
-   "topicLabel": "Medieval Scotland",
-   "url": "https://en.wikipedia.org/wiki/Rubha_an_D%C3%B9nain",
-   "cover": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/9/90/Rubha_an_D%C3%B9nain_5.jpg",
-    "width": 1280,
-    "height": 827,
-    "page": "https://commons.wikimedia.org/wiki/File:Rubha_an_D%C3%B9nain_5.jpg",
-    "artist": "A' chachaileith",
-    "license": "Public domain"
-   },
-   "cards": [
-    {
-     "text": "Rubha an Dùnain or Rubh' an Dùnain (Scottish Gaelic pronunciation: [ᵲu(.ə) ən t̪uːnən]) is an uninhabited peninsula to the south of the Cuillin hills on the Isle of Skye in Scotland. It contains unique archaeological sites which in 2017 were designated as a historic monument of national importance by Historic Environment Scotland.",
-     "image": null
-    },
-    {
-     "text": "This headland rises to over 30 metres (100 feet) above sea level. Loch na h-Àirde (Scottish Gaelic pronunciation: [ɫ̪ɔx nə haːɾʃtʲə]) is a body of water that is situated to the east of the peninsula close to the sea shore. To its north is Camas a' Mhùrain (bay of the marram grass).",
-     "image": null
-    },
-    {
-     "text": "The peninsula contains archaeological sites dating from the Mesolithic period onwards. Its name means \"point of the little fort\", referencing a prehistoric dun situated south of the loch.",
-     "image": null
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 38
-  },
-  {
-   "id": "503793",
-   "title": "Carbisdale Castle",
-   "description": "Historic site in Kyle of Sutherland, Scottish Highlands",
-   "topic": "folklore",
-   "topicLabel": "Folklore",
-   "url": "https://en.wikipedia.org/wiki/Carbisdale_Castle",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Carbisdale_Castle_drone_%2825592663297%29.jpg/1280px-Carbisdale_Castle_drone_%2825592663297%29.jpg",
-    "width": 1280,
-    "height": 720,
-    "page": "https://commons.wikimedia.org/wiki/File:Carbisdale_Castle_drone_(25592663297).jpg",
-    "artist": "Anthony Round",
-    "license": "CC BY 2.0"
-   },
-   "cards": [
-    {
-     "text": "Carbisdale Castle was built in 1907 for the Duchess of Sutherland on a hill across the Kyle of Sutherland from Invershin in the Scottish Highlands. From 1945 to 2011 it was used as a youth hostel, operated by the Scottish Youth Hostels Association. The castle is situated north of Culrain, and around 5 kilometres (3.1 mi) north-west of Bonar Bridge.",
-     "image": null
-    },
-    {
-     "text": "It lies within the civil parish of Kincardine and Community council of Ardgay and District. The castle is in the Scottish baronial style, it has 365 windows, is 41,433 square feet (3,849.3 m2) and is protected as a category B listed building. The hostel closed for repair in 2011, and was put up for sale in 2014.",
+     "text": "Molly dancing is a form of English Morris dance from East Anglia, traditionally performed by out-of-work ploughboys over the winter. It was especially associated with Boxing Day and Plough Monday. Cross-dressing was a characteristic feature of the dance: at least one, and in some accounts as many as half, of the men performing the dance dressed in women's clothing.",
      "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Carbisdale_castle_gallery.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Joseph_Needham_in_Cambridge_1965_04.jpg/1280px-Joseph_Needham_in_Cambridge_1965_04.jpg",
+      "width": 1280,
+      "height": 1786,
+      "page": "https://commons.wikimedia.org/wiki/File:Joseph_Needham_in_Cambridge_1965_04.jpg",
+      "artist": "Kognos",
+      "license": "CC BY-SA 4.0",
+      "caption": "Joseph Needham collected Molly dances in the early 1930s, as the tradition was dying out"
+     }
+    },
+    {
+     "text": "First attested in the 1820s, the tradition continued in a few villages into the 1930s; by 1940 it had died out entirely.  Molly dance was largely ignored by folk dance collectors, who did not consider it worthy of study; they collected only a handful of dances before the practice died out. From the 1970s, there was a revival of interest in Molly dancing.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/03/Molly_Dancers_on_Mill_Road_-_geograph.org.uk_-_2189725.jpg",
       "width": 1280,
       "height": 960,
-      "page": "https://commons.wikimedia.org/wiki/File:Carbisdale_castle_gallery.jpg",
-      "artist": "Deez at English Wikipedia",
-      "license": "Public domain",
-      "caption": "Lower Gallery in 2004; the sculpture collection has since been sold."
+      "page": "https://commons.wikimedia.org/wiki/File:Molly_Dancers_on_Mill_Road_-_geograph.org.uk_-_2189725.jpg",
+      "artist": "Keith Edkins",
+      "license": "CC BY-SA 2.0",
+      "caption": ""
      }
     },
     {
-     "text": "Until its closure, the castle had a large collection of art, with some pieces dating back to 1680, as well as Italian marble statues. It was purchased in 2016 but offered for sale again in 2021; in 2022 it was again sold and is now a private residence. As of June 2025 it is again on the market.",
-     "image": null
+     "text": "In 1977 two Cambridgeshire teams resumed dancing on Plough Monday and many other dance teams have since included Molly dance in their repertoire, of which the Kent-based Seven Champions have been particularly influential.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/1a/PigDykeMollyBroomDance.jpg",
+      "width": 1280,
+      "height": 1707,
+      "page": "https://commons.wikimedia.org/wiki/File:PigDykeMollyBroomDance.jpg",
+      "artist": "SiGarb",
+      "license": "Public domain",
+      "caption": ""
+     }
     }
    ],
    "truncated": false,
-   "readSeconds": 54
+   "readSeconds": 56
   },
   {
-   "id": "17423592",
-   "title": "Treaty of Berwick (1560)",
-   "description": "Treaty between Scottish nobles and England",
+   "id": "31313014",
+   "title": "The Lands of Pitcon",
+   "description": "",
    "topic": "scotland",
    "topicLabel": "Scotland",
-   "url": "https://en.wikipedia.org/wiki/Treaty_of_Berwick_(1560)",
+   "url": "https://en.wikipedia.org/wiki/The_Lands_of_Pitcon",
    "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Atlas_Van_der_Hagen-KW1049B11_038-SCOTIA_REGNUM_cum_insulis_adjacentibus.jpeg/1280px-Atlas_Van_der_Hagen-KW1049B11_038-SCOTIA_REGNUM_cum_insulis_adjacentibus.jpeg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Pitcon_Estate.JPG/1280px-Pitcon_Estate.JPG",
     "width": 1280,
-    "height": 995,
-    "page": "https://commons.wikimedia.org/wiki/File:Atlas_Van_der_Hagen-KW1049B11_038-SCOTIA_REGNUM_cum_insulis_adjacentibus.jpeg",
-    "artist": "Joan Blaeu",
-    "license": "Public domain"
+    "height": 958,
+    "page": "https://commons.wikimedia.org/wiki/File:Pitcon_Estate.JPG",
+    "artist": "Rosser1954 Roger Griffith",
+    "license": "CC BY-SA 3.0"
    },
    "cards": [
     {
-     "text": "The Treaty of Berwick was negotiated on 27 February 1560 at Berwick-upon-Tweed. It was an agreement made by the representative of Queen Elizabeth I of England, the Duke of Norfolk, and a group of Scottish nobles, the Lords of the Congregation. The treaty set the terms under which an English fleet and army would come to Scotland to expel the French troops who were defending the Regency of Mary of Guise.",
+     "text": "The Lands of Pitcon, previously Potconnel now form a small estate of around 100 acres in the Parish of Dalry, North Ayrshire in the old Barony of Dalry. The present category B listed Georgian mansion house (OS NS 229879, 650628) dating from 1787, replaces an older castellated dwelling. Pitcon lies on the outskirts of Drakemyres, now a suburb of Dalry, close to the confluence of the Rye Water, River Garnock, and the Mains Burn, standing on a low knoll.",
      "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Hans_Eworth_Thomas_Howard%2C_4th_Duke_of_Norfolk.jpg/1280px-Hans_Eworth_Thomas_Howard%2C_4th_Duke_of_Norfolk.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Pitcon_Burn_-_geograph.org.uk_-_607935.jpg",
       "width": 1280,
-      "height": 1706,
-      "page": "https://commons.wikimedia.org/wiki/File:Hans_Eworth_Thomas_Howard,_4th_Duke_of_Norfolk.jpg",
-      "artist": "Hans Eworth",
-      "license": "Public domain",
-      "caption": "Thomas Howard, Duke of Norfolk, England's representative at Berwick"
+      "height": 960,
+      "page": "https://commons.wikimedia.org/wiki/File:Pitcon_Burn_-_geograph.org.uk_-_607935.jpg",
+      "artist": "wfmillar",
+      "license": "CC BY-SA 2.0",
+      "caption": "The Pitcon Burn and the view towards Boag Farm"
      }
     },
     {
-     "text": "The Lords were trying both to expel the French and to effect the Scottish Reformation, and this led to rioting and armed conflict.",
+     "text": "Such a marshy area would have provided a degree of protection to the old castle.",
      "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/3/3e/James_Hamilton_%28Earl_of_Arran%29.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Scotland_relief_location_map.jpg",
       "width": 1280,
-      "height": 1641,
-      "page": "https://commons.wikimedia.org/wiki/File:James_Hamilton_(Earl_of_Arran).jpg",
-      "artist": "Hildon",
-      "license": "Public domain",
-      "caption": "Duke of Châtellerault, Scotland's representative at Berwick"
+      "height": 1683,
+      "page": "https://commons.wikimedia.org/wiki/File:Scotland_relief_location_map.jpg",
+      "artist": "Scotland_location_map.svg: Eric Gaba, NordNordWest derivative work: Uwe Dedering",
+      "license": "CC BY-SA 3.0",
+      "caption": ""
      }
     }
    ],
@@ -592,148 +684,100 @@
    "readSeconds": 37
   },
   {
-   "id": "25970299",
-   "title": "Book of Fees",
-   "description": "English medieval manuscript listing feudal landholdings",
-   "topic": "medieval-england",
-   "topicLabel": "Medieval England",
-   "url": "https://en.wikipedia.org/wiki/Book_of_Fees",
+   "id": "40671523",
+   "title": "Music in Medieval Scotland",
+   "description": "",
+   "topic": "medieval-scotland",
+   "topicLabel": "Medieval Scotland",
+   "url": "https://en.wikipedia.org/wiki/Music_in_Medieval_Scotland",
    "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/TestaDeNevill_rotated.jpg/1280px-TestaDeNevill_rotated.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Celtic_harp_dsc05425.jpg/1280px-Celtic_harp_dsc05425.jpg",
     "width": 1280,
-    "height": 960,
-    "page": "https://commons.wikimedia.org/wiki/File:TestaDeNevill_rotated.jpg",
-    "artist": "G3n3r41ch3",
-    "license": "CC BY-SA 4.0"
-   },
-   "cards": [
-    {
-     "text": "The Book of Fees is the colloquial title of a modern edition, transcript, rearrangement and enhancement of the medieval Liber Feodorum (Latin: 'Book of Fiefs') which is a listing of feudal landholdings or fief (Middle English fees), compiled in about 1302, but from earlier records, for the use of the English Exchequer.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/LiberFeodorum1807%261920Editions.jpg/1280px-LiberFeodorum1807%261920Editions.jpg",
-      "width": 1280,
-      "height": 960,
-      "page": "https://commons.wikimedia.org/wiki/File:LiberFeodorum1807%261920Editions.jpg",
-      "artist": "Lobsterthermidor at en.wikipedia",
-      "license": "CC0",
-      "caption": "Two modern transcript editions of the Testa de Nevill/Liber Feodorum/Book of Fees, the 1920 edition (vol 1 of 3) atop the 1807 folio edition"
-     }
-    },
-    {
-     "text": "Originally in two volumes of parchment, the Liber Feodorum is a collection of about 500 written brief notes made between 1198 and 1292 concerning fiefs held in capite or in-chief, that is to say directly from the Crown.  From an early date, the book comprising these volumes has been known informally as the Testa de Nevill (meaning 'Head of Nevill'), supposedly after an image on the cover of the volume of one of its two major source collections.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/21/LiberFeodorum1807TitlePage.jpg/1280px-LiberFeodorum1807TitlePage.jpg",
-      "width": 1280,
-      "height": 1707,
-      "page": "https://en.wikipedia.org/wiki/File:LiberFeodorum1807TitlePage.jpg",
-      "artist": "Unknown",
-      "license": "PD",
-      "caption": "Title page of 1807 edition"
-     }
-    },
-    {
-     "text": "The modern standard edition, known colloquially as \"The Book of Fees\" whose three volumes were published between 1920 and 1931, improves on two earlier 19th-century efforts at publishing a comprehensive and reliable modern edition of all these mediaeval records of fees. The nomenclature Book of Fees is that generally used in academic citations by modern scholars to refer to this 20th-century modern published edition of the ancient collected documents.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/BookOfFeesVol1%281920%29TitlePage.jpg/1280px-BookOfFeesVol1%281920%29TitlePage.jpg",
-      "width": 1280,
-      "height": 1707,
-      "page": "https://commons.wikimedia.org/wiki/File:BookOfFeesVol1(1920)TitlePage.jpg",
-      "artist": "Lobsterthermidor (talk) (Uploads)",
-      "license": "CC0",
-      "caption": "Title page of 1920 edition, vol. 1 (\"part 1\") (of 3) 1920-1931"
-     }
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 68
-  },
-  {
-   "id": "28906801",
-   "title": "James Johnson (English artist)",
-   "description": "English painter (1803–1834)",
-   "topic": "bristol",
-   "topicLabel": "Bristol",
-   "url": "https://en.wikipedia.org/wiki/James_Johnson_(English_artist)",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Redcliffe_street_1825.jpg/1280px-Redcliffe_street_1825.jpg",
-    "width": 1280,
-    "height": 1394,
-    "page": "https://commons.wikimedia.org/wiki/File:Redcliffe_street_1825.jpg",
-    "artist": "James Johnson",
-    "license": "Public domain"
-   },
-   "cards": [
-    {
-     "text": "James Johnson (1803–1834) was an English architectural draughtsman, watercolourist and oil painter who was a member of the Bristol School of artists. He contributed nearly 50 drawings of scenes from Bristol, England to the topographical collection of George Weare Braikenridge. The Braikenridge Collection makes Bristol's early 19th century appearance one of the best documented of any English city. Johnson was also a painter of poetic landscapes in oil.",
-     "image": null
-    },
-    {
-     "text": "Johnson was born in 1803 at Downend near Bristol. His father was a publican. By 1819 he was producing drawings, and he exhibited a landscape at the Royal Academy in 1822. In Bristol he participated in the evening sketching meetings of the Bristol School, and in 1823 he collaborated with Francis Danby and Samuel Jackson in a lithography project.",
-     "image": null
-    },
-    {
-     "text": "In 1824 Johnson was one of the organisers of the exhibition of local artists at the new Bristol Institution. However finding it difficult to sell his work he moved to London in 1825 - \"starved out\" of Bristol, according to John Eagles, a fellow member of the Bristol School. He exhibited landscapes at the Royal Academy again in 1825 and 1826.",
-     "image": null
-    },
-    {
-     "text": "In 1826 he returned to Bristol and then moved to Bath, Somerset, where he became a teacher of drawing. However he continued to produce Bristol drawings for Braikenridge, including some very fine watercolours of church interiors in 1828. He died in Bath in 1834 after throwing himself from a window.",
-     "image": null
-    },
-    {
-     "text": "The Braikenridge Collection is in the Bristol City Museum and Art Gallery. The Tate Gallery has one of his romantic landscape oil paintings, The Tranquil Lake: Sunset Seen through a Ruined Abbey, which has been called one of the finest landscapes of the Bristol School",
-     "image": null
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 78
-  },
-  {
-   "id": "11448037",
-   "title": "Battle of Bealach nam Broig",
-   "description": "Battle in Highland, Scotland",
-   "topic": "scotland",
-   "topicLabel": "Scotland",
-   "url": "https://en.wikipedia.org/wiki/Battle_of_Bealach_nam_Broig",
-   "cover": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Ben_wyvis.jpg",
-    "width": 1280,
-    "height": 708,
-    "page": "https://commons.wikimedia.org/wiki/File:Ben_wyvis.jpg",
-    "artist": "Grinner at English Wikipedia",
+    "height": 1707,
+    "page": "https://commons.wikimedia.org/wiki/File:Celtic_harp_dsc05425.jpg",
+    "artist": "David Monniaux",
     "license": "CC BY-SA 3.0"
    },
    "cards": [
     {
-     "text": "The Battle of Bealach nam Broig (Scottish Gaelic: Pass of the Brogue; also known as the Great Battle of Bealach nam Broig, Bealach nam Brog, Beallighne-Broig, and Bealach na Broige) was fought between Scottish clans from the lands of north-west Ross, against north-eastern clans of Ross who supported the Earl of Ross. The actual date of the battle is debated, it probably occurred in 1452 but the Conflicts of the Clans suggests a date as early as 1299.",
+     "text": "Music in Medieval Scotland includes all forms of musical production in what is now Scotland between the fifth century and the adoption of the Renaissance in the early sixteenth century. The sources for Scottish Medieval music are extremely limited. There are no major musical manuscripts for Scotland from before the twelfth century. There are occasional indications that there was a flourishing musical culture.",
      "image": null
     },
     {
-     "text": "Bealach nam Brog lies about 20 miles northwest of Inverness in the parish of Fodderty, overlooking the A835 road that goes west past Loch Glascarnoch to Ullapool. The pass separates the high ridge of Ben Wyvis from the lower summit of Carn Mòr, overlooking Loch Bealach Cùlaidh to the east. Thomas describes it as 2 miles north west of Garbat, at the watershed between the Strathrannock River and Garbat River, and also as being between Ferrin-Donald and Lochbroom.",
+     "text": "Instruments included the cithara, tympanum, and chorus. Visual representations and written sources demonstrate the existence of harps in the Early Middle Ages and bagpipes and pipe organs in the Late Middle Ages. As in Ireland, there were probably filidh in Scotland, who acted as poets, musicians and historians.",
      "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/1/19/Clan_Mackenzie_tartan_in_Clan_Munro_exhibition.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Stirling_Castle_Chapel_Royal_interior.jpg/1280px-Stirling_Castle_Chapel_Royal_interior.jpg",
       "width": 1280,
       "height": 960,
-      "page": "https://commons.wikimedia.org/wiki/File:Clan_Mackenzie_tartan_in_Clan_Munro_exhibition.jpg",
-      "artist": "QuintusPetillius",
-      "license": "CC BY-SA 4.0",
-      "caption": ""
+      "page": "https://commons.wikimedia.org/wiki/File:Stirling_Castle_Chapel_Royal_interior.jpg",
+      "artist": "Janfrie1988",
+      "license": "Public domain",
+      "caption": "The Chapel Royal, Stirling Castle, a major focus for liturgical music"
      }
     },
     {
-     "text": "The Garbat and Strathrannock both run into the Blackwater, a tributary of the River Conon that flows east from Loch Glascarnoch.",
+     "text": "After this \"de-gallicisation\" of the Scottish court in the twelfth century, a less highly regarded order of bards took over the functions of the filidh and they would continue to act in a similar role in the Scottish Highlands and Islands into the eighteenth century.",
+     "image": null
+    },
+    {
+     "text": "In the Early Middle Ages there was a distinct form of liturgical Celtic chant. It is thought to have been superseded from the eleventh century, as elsewhere in Europe, by the more complex Gregorian chant. The English Sarum Use was the basis for most surviving chant in Scotland. From the thirteenth century, Scottish church music was increasingly influenced by continental developments.",
+     "image": null
+    },
+    {
+     "text": "Monophony was replaced from the fourteenth century by the Ars Nova, a movement that developed in France and then Italy, replacing the restrictive styles of Gregorian plainchant with complex polyphony. Survivals of works from the first half of the sixteenth century indicate the quality and scope of music that was undertaken at the end of the medieval period.",
+     "image": null
+    }
+   ],
+   "truncated": true,
+   "readSeconds": 80
+  },
+  {
+   "id": "72451710",
+   "title": "Bedminster Bridge",
+   "description": "Bridge in Bristol",
+   "topic": "bristol",
+   "topicLabel": "Bristol",
+   "url": "https://en.wikipedia.org/wiki/Bedminster_Bridge",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Bridges_of_the_Avon_Cut_%28geograph_4718722%29.jpg/1280px-Bridges_of_the_Avon_Cut_%28geograph_4718722%29.jpg",
+    "width": 1280,
+    "height": 853,
+    "page": "https://commons.wikimedia.org/wiki/File:Bridges_of_the_Avon_Cut_(geograph_4718722).jpg",
+    "artist": "Anthony O'Neil",
+    "license": "CC BY-SA 2.0"
+   },
+   "cards": [
+    {
+     "text": "Bedminster Bridge is a road bridge in Bristol, England, that crosses the New Cut of the River Avon. There are actually two adjacent parallel bridges, the Bedminster Old Bridge downstream and the Bedminster New Bridge upstream, which form part of a gyratory system carrying the A38 road. The Old Bridge dates back to 1883, when it replaced the previous Harford's Bridge, and was grade II listed in 1994.",
+     "image": null
+    },
+    {
+     "text": "The New Bridge was added in the 1960s. The Old Bridge is built of iron and pennant stone, with a shallow, elliptical arch. The sides have an iron cross lattice with applied flower casts and vertical chain-moulded struts, and above it a balustrade of interwoven ropes beneath a heavy rope handrail. At either side are abutments, surmounted by panelled ashlar piers to the balustrades.",
      "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/7/76/Clan_Ross_tartan_in_Clan_Munro_exhibition.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Old_Bedminster_Bridge_Bristol_1908.jpg/1280px-Old_Bedminster_Bridge_Bristol_1908.jpg",
       "width": 1280,
-      "height": 960,
-      "page": "https://commons.wikimedia.org/wiki/File:Clan_Ross_tartan_in_Clan_Munro_exhibition.jpg",
-      "artist": "QuintusPetillius",
-      "license": "CC BY-SA 4.0",
-      "caption": ""
+      "height": 744,
+      "page": "https://commons.wikimedia.org/wiki/File:Old_Bedminster_Bridge_Bristol_1908.jpg",
+      "artist": "Samuel Loxton (artist)",
+      "license": "Public domain",
+      "caption": "Old Bedminster Bridge, 1908"
+     }
+    },
+    {
+     "text": "The original Harford's Bridge was a cast iron bridge built in 1809 at the time of the construction of the New Cut. During the demolition of Harford's Bridge and the construction of Bedminster Old Bridge, a temporary bridge was erected alongside. Once it had fulfilled its purpose, the temporary bridge was lifted off its base by two barges on a rising tide, and moved upstream to a new location, where it still exists as the Langton Street Bridge.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Bedminster_Bridge_Bristol_1908.jpg/1280px-Bedminster_Bridge_Bristol_1908.jpg",
+      "width": 1280,
+      "height": 822,
+      "page": "https://commons.wikimedia.org/wiki/File:Bedminster_Bridge_Bristol_1908.jpg",
+      "artist": "Samuel Loxton (artist)",
+      "license": "Public domain",
+      "caption": "Bedminster Bridge, 1908"
      }
     }
    ],
    "truncated": false,
-   "readSeconds": 58
+   "readSeconds": 67
   }
  ]
 }
