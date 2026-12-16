@@ -1,294 +1,358 @@
 {
- "date": "2026-12-14",
- "generatedAt": "2026-12-14T23:00:00.968Z",
- "totalReadSeconds": 773,
+ "date": "2026-12-16",
+ "generatedAt": "2026-12-16T01:25:48.881Z",
+ "totalReadSeconds": 906,
  "posts": [
   {
-   "id": "84248324",
-   "title": "Lawford's Gate",
-   "description": "Former defensive gate and current area of Bristol",
+   "id": "1974804",
+   "title": "Willesden Jewish Cemetery",
+   "description": "Cemetery in Willesden, London",
+   "topic": "london",
+   "topicLabel": "London",
+   "url": "https://en.wikipedia.org/wiki/Willesden_Jewish_Cemetery",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Willesden_Jewish_Cemetery_prayer_hall.jpg/1280px-Willesden_Jewish_Cemetery_prayer_hall.jpg",
+    "width": 1280,
+    "height": 640,
+    "page": "https://commons.wikimedia.org/wiki/File:Willesden_Jewish_Cemetery_prayer_hall.jpg",
+    "artist": "Robert Smith",
+    "license": "CC BY-SA 4.0"
+   },
+   "cards": [
+    {
+     "text": "The Willesden United Synagogue Cemetery, usually known as Willesden Jewish Cemetery, is a Jewish cemetery at Beaconsfield Road, Willesden, in the London Borough of Brent, England. It opened in 1873. It has been described as the \"Rolls-Royce\" of London's Jewish cemeteries and as \"The Eighth\" of London's Magnificent Seven cemeteries. It is designated Grade II on Historic England's Register of Historic Parks and Gardens. ",
+     "image": null
+    },
+    {
+     "text": "The cemetery, which has 29,800 graves, has many significant memorials and monuments. Four of them are listed at Grade II. They include the tomb of Rosalind Franklin, who was a co-discoverer of the structure of DNA. Nathan Rothschild, 1st Baron Rothschild and members of his family are also buried in the cemetery.",
+     "image": null
+    },
+    {
+     "text": "In 2015, the United Synagogue, which owns and manages the cemetery, was awarded a grant from the National Lottery Heritage Fund to restore some key features of the cemetery and to create a visitor centre, a permanent exhibition and a web-based education project.",
+     "image": null
+    },
+    {
+     "text": "The cemetery's heritage project, House of Life, officially opened up the cemetery to visitors on 7 September 2020: It has a programme of public outreach events that have included walking tours, an online literary festival (\"Life Lines\") and an exhibition at Willesden Library. In 2026, the Association of Significant Cemeteries in Europe recognised it as a \"significant cemetery\".",
+     "image": null
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 61
+  },
+  {
+   "id": "56156330",
+   "title": "Langley and Swinehead Hundred",
+   "description": "Hundred of Gloucestershire, England",
    "topic": "bristol",
    "topicLabel": "Bristol",
-   "url": "https://en.wikipedia.org/wiki/Lawford%27s_Gate",
+   "url": "https://en.wikipedia.org/wiki/Langley_and_Swinehead_Hundred",
    "cover": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Lawfordsgatejamesstewart.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Gloucestershire_1832_Map.png/1280px-Gloucestershire_1832_Map.png",
     "width": 1280,
-    "height": 1580,
-    "page": "https://commons.wikimedia.org/wiki/File:Lawfordsgatejamesstewart.jpg",
-    "artist": "James Stewart (1746)",
-    "license": "Public domain"
-   },
-   "cards": [
-    {
-     "text": "Lawford’s Gate is an area of Bristol and was the main defensive entry point, a stone arch through the town’s, then city’s boundary, towards Bristol Castle and the city from the direction of London. From 1373 or earlier Lawford’s Gate acted as a focal point for visits by English Kings and Queens, for English civil war skirmishes, plague control, reform riots, and as the boundary between castle and royal forest, then later between city and lawless “Alsatia”.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Map_of_Bristol_in_the_13th_century.jpg/1280px-Map_of_Bristol_in_the_13th_century.jpg",
-      "width": 1280,
-      "height": 945,
-      "page": "https://commons.wikimedia.org/wiki/File:Map_of_Bristol_in_the_13th_century.jpg",
-      "artist": "The book's text by JF Nicholls (d. 1883) and John Taylor (d. 1893). Death dates ",
-      "license": "Public domain",
-      "caption": "Map of Bristol in the 13th century from 1882. Lawford's Gate marked at far right"
-     }
-    },
-    {
-     "text": "The gate was demolished in 1768, by which time the name had passed to a nearby house of correction. Today the Lawford’s Gate area of Bristol includes the street named Lawford’s Gate, Lawford Gate House on Lawford Street, and Lawford’s Gate park.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Lawfords_Gate_Bristol_1673jpeg.jpg/1280px-Lawfords_Gate_Bristol_1673jpeg.jpg",
-      "width": 1280,
-      "height": 823,
-      "page": "https://commons.wikimedia.org/wiki/File:Lawfords_Gate_Bristol_1673jpeg.jpg",
-      "artist": "James Millerd",
-      "license": "Public domain",
-      "caption": "Lawford's Gate on Millerd's 1673 map of Bristol"
-     }
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 43
-  },
-  {
-   "id": "28537654",
-   "title": "Taplow Barrow",
-   "description": "Medieval barrow in England",
-   "topic": "medieval-england",
-   "topicLabel": "Medieval England",
-   "url": "https://en.wikipedia.org/wiki/Taplow_Barrow",
-   "cover": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Taeppas_Mound_in_the_old_churchyard%2C_Taplow_%28geograph_3814805%29.jpg",
-    "width": 1280,
-    "height": 960,
-    "page": "https://commons.wikimedia.org/wiki/File:Taeppas_Mound_in_the_old_churchyard,_Taplow_(geograph_3814805).jpg",
-    "artist": "Stefan Czapski",
-    "license": "CC BY-SA 2.0"
-   },
-   "cards": [
-    {
-     "text": "The Taplow Barrow is an early medieval burial mound in Taplow Court, an estate in the south-eastern English county of Buckinghamshire. Constructed in the seventh century, when the region was part of an Anglo-Saxon kingdom, it contained the remains of a deceased individual and their grave goods, now mostly in the British Museum. It is often referred to in archaeology as the Taplow burial.",
-     "image": null
-    },
-    {
-     "text": "The Taplow burial was made in what archaeologists call the \"conversion period\", during which the Anglo-Saxon kingdoms were undergoing Christianisation. This period saw the erection of \"Final Phase\" burials: a select number of inhumations featuring lavish grave goods far richer than the graves of the preceding \"migration period\" (fifth and sixth centuries).",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Taplow_burial_sketch.jpg",
-      "width": 1280,
-      "height": 2020,
-      "page": "https://commons.wikimedia.org/wiki/File:Taplow_burial_sketch.jpg",
-      "artist": "Unknown authorUnknown author",
-      "license": "Public domain",
-      "caption": "Sketch of the burial, made at the 1883 excavation"
-     }
-    },
-    {
-     "text": "The majority of these Final Phase burials were spatially separate from the new churchyard burials, although the Taplow Burial—which was likely placed next to an early church—is one of the few known exceptions. Located atop a hill, the area around it was previously an Iron Age hillfort and offers widespread views of the local landscape.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Taplow_Prince_DSCF7240.jpg/1280px-Taplow_Prince_DSCF7240.jpg",
-      "width": 1280,
-      "height": 680,
-      "page": "https://commons.wikimedia.org/wiki/File:Taplow_Prince_DSCF7240.jpg",
-      "artist": "Johnbod",
-      "license": "CC BY-SA 3.0",
-      "caption": "Belt buckle of the \"Taplow Prince\""
-     }
-    },
-    {
-     "text": "Interred beneath the mound was a single individual—interpreted by archaeologists as a local chieftain—buried with a range of grave goods. These included military gear such as a sword, three spears, and two shields, as well as other items like drinking horns and glass beakers. Such elite items likely reflected the individual's aristocratic status. Several of these items were of probable Kentish manufacture, suggesting that the individual may have had links with the Kingdom of Kent.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Taplow_drinking_horns.jpg/1280px-Taplow_drinking_horns.jpg",
-      "width": 1280,
-      "height": 960,
-      "page": "https://commons.wikimedia.org/wiki/File:Taplow_drinking_horns.jpg",
-      "artist": "unforth",
-      "license": "CC BY-SA 2.0",
-      "caption": "Pair of drinking horns, made from aurochs horns with silver-gilt mounts."
-     }
-    },
-    {
-     "text": "Little of the body survived, preventing osteoarchaeological analysis to determine their age or sex, although the content of the grave goods has led archaeologists to believe the individual was male. The mound was excavated in 1883 by three local antiquarians. At the time, it represented the most lavish Anglo-Saxon burial then known and remained so until the discovery of the ship burial at Sutton Hoo, Suffolk in the 1930s.",
-     "image": null
-    }
-   ],
-   "truncated": true,
-   "readSeconds": 98
-  },
-  {
-   "id": "50064754",
-   "title": "Sir Alexander Grant, 5th Baronet",
-   "description": "Scottish slave trader and planter",
-   "topic": "scotland",
-   "topicLabel": "Scotland",
-   "url": "https://en.wikipedia.org/wiki/Sir_Alexander_Grant,_5th_Baronet",
-   "cover": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/5/57/Bunce_Island_north-west.JPG",
-    "width": 1280,
-    "height": 518,
-    "page": "https://commons.wikimedia.org/wiki/File:Bunce_Island_north-west.JPG",
-    "artist": "Unknown authorUnknown author",
-    "license": "Public domain"
-   },
-   "cards": [
-    {
-     "text": "Sir Alexander Grant, 5th Baronet (1 July 1705 – 1 August 1772) was a Scottish slave trader and planter who was active in the City of London in the mid-18th century. Alongside fellow Scottish slaver Richard Oswald, he owned Bunce Island in Sierra Leone. Alexander was born in Dalvey, Inverness-shire, the son of Sir Patrick Grant, 4th Baronet. He took a correspondence course with the University of Aberdeen in pharmacy.",
-     "image": null
-    },
-    {
-     "text": "However, when the family finances were affected by their support for the Jacobites, he emigrated to the British colony of Jamaica in 1721, where he practiced in \"Physick and Chiurgery\". By 1730 he bought a plantation of 300 acres in Saint Elizabeth Parish. He also went into business with Peter Beckford, leasing a storehouse from which they sold supplies to their fellow plantation owners.",
-     "image": null
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 39
-  },
-  {
-   "id": "10407562",
-   "title": "DIG: An Archaeological Adventure",
-   "description": "Archaeology education centre in York, England",
-   "topic": "archaeology",
-   "topicLabel": "Archaeology",
-   "url": "https://en.wikipedia.org/wiki/DIG:_An_Archaeological_Adventure",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Church_of_St_Saviour%2C_York.jpg/1280px-Church_of_St_Saviour%2C_York.jpg",
-    "width": 1280,
-    "height": 1713,
-    "page": "https://commons.wikimedia.org/wiki/File:Church_of_St_Saviour,_York.jpg",
-    "artist": "Jhsteel",
+    "height": 1329,
+    "page": "https://commons.wikimedia.org/wiki/File:Gloucestershire_1832_Map.png",
+    "artist": "XrysD",
     "license": "CC BY-SA 3.0"
    },
    "cards": [
     {
-     "text": "DIG: An Archaeological Adventure is an educational resource in York, England. Operated by York Archaeology, the centre is housed in the former St Saviour's Church, a 15th-century building repurposed in the 1990s as an archaeological education centre. DIG offers an immersive learning environment where visitors engage in simulated excavations and artefact analysis across four historical periods: Roman, Viking, medieval and Victorian.",
+     "text": "Langley and Swinehead was an ancient hundred of Gloucestershire, England. Hundreds originated in the late Saxon period as a subdivision of a county and lasted as administrative divisions until the 19th century. Langley and Swinehead was divided into two divisions — Upper and Lower — the Upper division comprised the four ancient parishes of Bitton, Doynton, Frampton-Cotterell and Winterbourne and part of the parish of Alveston.",
      "image": null
     },
     {
-     "text": "Using excavation tools, participants explore replica and authentic artefacts, supported by multimedia displays that explain archaeological methods and historical contexts. The site lies within a deeply stratified urban area of York, where well-preserved, waterlogged deposits have provided ideal conditions for preserving organic remains. These conditions have made the city centre a significant focus of urban archaeology in the UK. Excavations in the 20th century revealed layers of human activity, forming the foundation for both research and public engagement in archaeology.",
+     "text": "The Lower division comprised the three ancient parishes of Littleton-upon-Severn, Olveston and Rockhampton, the remainder of Alveston and part of the parish of Almondsbury. At the time of the Domesday Book Langley and Swineshead were listed as two separate hundreds; Langley also included the parish of Thornbury — later a hundred of its own — and Swineshead included both the city of Bristol and what later became the Barton Regis Hundred.",
      "image": null
     },
     {
-     "text": "DIG is fully accessible and incorporates multi-sensory elements and communication aids to support visitors with diverse needs. The centre provides family-friendly and educational resources and encourages repeat visits through an annual pass system. As part of York Archaeology's public archaeology programme, DIG forms a cultural network alongside other heritage sites such as the JORVIK Viking Centre and Barley Hall.",
+     "text": "Langley Hundred, on the west, comprised places within seven parishes: Alveston Frampton Cotterell Littleton-upon-Severn Olveston Rockhampton Thornbury Almondsbury - Gaunts Earthcott and Tockington Swineshead, on the east, comprised places within Bristol (Bristol and Blacksworth), the later Barton Regis Hundred (Barton, Clifton, Mangotsfield and Ridgeway) and four other parishes:",
      "image": null
+    },
+    {
+     "text": "Bitton - Bitton, Oldland and Hanham Winterbourne - Winterbourne, Hambrook and Sturden Stoke Gifford (later in Henbury Hundred) Wapley (later in Grumbold's Ash Hundred) Doynton was part of Pucklechurch Hundred at the time of the Domesday Book. The name Langley is derived from lang lēah (long clearing), the place believed to be in Alveston parish where the hundred court met. 'Swineshead' came from swīn hēafod (pigs hill), a place near Swineford, Bitton parish where that hundred court met.",
+     "image": null
+    },
+    {
+     "text": "It's unclear when the hundreds of Langley and Swineshead were combined: the hundreds were still listed separately in 1395 and the combined hundred was reported from, at the latest, 1602.",
+     "image": null
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 80
+  },
+  {
+   "id": "27453361",
+   "title": "Statue of William Wallace, Bemersyde",
+   "description": "Monument in the Scottish Borders",
+   "topic": "scotland",
+   "topicLabel": "Scotland",
+   "url": "https://en.wikipedia.org/wiki/Statue_of_William_Wallace,_Bemersyde",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Wallace_Statue%2C_Dryburgh_-_general_view.jpg/1280px-Wallace_Statue%2C_Dryburgh_-_general_view.jpg",
+    "width": 1280,
+    "height": 1920,
+    "page": "https://commons.wikimedia.org/wiki/File:Wallace_Statue,_Dryburgh_-_general_view.jpg",
+    "artist": "Tom Parnell",
+    "license": "CC BY-SA 4.0"
+   },
+   "cards": [
+    {
+     "text": "The William Wallace Statue near the grounds of the Bemersyde estate, near Melrose in the Scottish Borders is a statue commemorating William Wallace. It was commissioned by David Steuart Erskine, 11th Earl of Buchan, and it is protected as a category B listed building.",
+     "image": null
+    },
+    {
+     "text": "The statue was made of red sandstone by John Smith of Darnick and was erected in 1814. It stands 31 feet (9.4 m) high and depicts Wallace looking over the River Tweed. In 1991, the William Wallace Trust, which owns the statue and surrounding land and car park raised funds for a renovation which was carried out by Bob Heath and Graciella Glenn Ainsworth.",
+     "image": null
+    },
+    {
+     "text": "At Wallace's feet reads the inscription:  Below the statue of Wallace, as part of the same construction by John Smith is a smaller statue of a funeral style urn inscribed as follows:  Close by are Brotherstone Hill, Dryburgh Abbey, the Leaderfoot Viaduct, Newtown St. Boswells, Scott's View, and the Smailholm Tower.",
+     "image": null
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 45
+  },
+  {
+   "id": "2495391",
+   "title": "Goldilocks and the Three Bears",
+   "description": "19th-century British fairy tale",
+   "topic": "folklore",
+   "topicLabel": "Folklore",
+   "url": "https://en.wikipedia.org/wiki/Goldilocks_and_the_Three_Bears",
+   "cover": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/ef/The_Three_Bears_-_Project_Gutenberg_eText_17034.jpg",
+    "width": 1280,
+    "height": 1461,
+    "page": "https://commons.wikimedia.org/wiki/File:The_Three_Bears_-_Project_Gutenberg_eText_17034.jpg",
+    "artist": "Arthur Rackham",
+    "license": "Public domain"
+   },
+   "cards": [
+    {
+     "text": "\"Goldilocks and the Three Bears\" is a traditional classic 19th-century British fairy tale of which three versions exist. The original version of the tale tells of an impudent and bad old woman who enters the forest home of three anthropomorphic bachelor bears while they are away. She eats some of their porridge, sits down on one of their chairs, breaks it, and sleeps in one of their beds.",
+     "image": null
+    },
+    {
+     "text": "When the bears return and discover her, they see her wake up and jump out of the window, and she is never seen again. The second version replaces the old woman with a young, naive, blonde-haired girl named Goldilocks; and the third and by far best-known version replaces the bachelor bears with a family of three: a father bear, a mother bear, and a baby bear.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/e2/The_story_of_the_three_bears_1839_pg_21.jpg",
+      "width": 1280,
+      "height": 913,
+      "page": "https://commons.wikimedia.org/wiki/File:The_story_of_the_three_bears_1839_pg_21.jpg",
+      "artist": "Robert Southey",
+      "license": "Public domain",
+      "caption": "Illustration in \"The Story of the Three Bears\" second edition, 1839, published by W. N. Wright of 60 Pall Mall, London"
+     }
+    },
+    {
+     "text": "The story has elicited various interpretations and has been adapted to film, opera, and other media. \"Goldilocks and the Three Bears\" is one of the most popular fairy tales in the English language.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Page_96_illustration_in_English_Fairy_Tales.png/1280px-Page_96_illustration_in_English_Fairy_Tales.png",
+      "width": 1280,
+      "height": 550,
+      "page": "https://commons.wikimedia.org/wiki/File:Page_96_illustration_in_English_Fairy_Tales.png",
+      "artist": "John D. Batten",
+      "license": "Public domain",
+      "caption": "Illustration by Von John D. Batten, 1890"
+     }
     }
    ],
    "truncated": false,
    "readSeconds": 56
   },
   {
-   "id": "2144166",
-   "title": "Cainnech of Aghaboe",
-   "description": "Irish abbot and saint (c. 515 – 600)",
-   "topic": "medieval-scotland",
-   "topicLabel": "Medieval Scotland",
-   "url": "https://en.wikipedia.org/wiki/Cainnech_of_Aghaboe",
+   "id": "4383229",
+   "title": "The Homecoming of Beorhtnoth Beorhthelm's Son",
+   "description": "1953 J. R. R. Tolkien poem",
+   "topic": "medieval-england",
+   "topicLabel": "Medieval England",
+   "url": "https://en.wikipedia.org/wiki/The_Homecoming_of_Beorhtnoth_Beorhthelm%27s_Son",
    "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Head_of_St_Cainneach_%28Canice%29%2C_Kilkenny.jpg/1280px-Head_of_St_Cainneach_%28Canice%29%2C_Kilkenny.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Brythnoth_statue_Maldon.jpg/1280px-Brythnoth_statue_Maldon.jpg",
     "width": 1280,
-    "height": 1707,
-    "page": "https://commons.wikimedia.org/wiki/File:Head_of_St_Cainneach_(Canice),_Kilkenny.jpg",
-    "artist": "Sheila1988",
-    "license": "CC BY-SA 4.0"
+    "height": 1785,
+    "page": "https://commons.wikimedia.org/wiki/File:Brythnoth_statue_Maldon.jpg",
+    "artist": "Oxyman",
+    "license": "CC BY 2.5"
    },
    "cards": [
     {
-     "text": "Cainnech of Aghaboe (515/16–600), also known as Saint Canice in Ireland, Saint Kenneth in Scotland, Saint Kenny and in Latin Sanctus Canicus, was an Irish abbot, monastic founder, priest and missionary during the early medieval period. Cainnech is one of the Twelve Apostles of Ireland and preached Christianity across Ireland and to the Picts in Scotland. He wrote a commentary on the Gospels, which for centuries was known as the Glas-Choinnigh or Kenneth's Lock or the Chain of Cainnech.",
+     "text": "The Homecoming of Beorhtnoth Beorhthelm's Son is a work by J. R. R. Tolkien originally published in 1953 in volume 6 of the scholarly journal Essays and Studies by Members of the English Association, and later republished in 1966 in The Tolkien Reader; it is also included in the most recent edition of Tree and Leaf. It is a work of historical fiction, inspired by the Old English poem The Battle of Maldon. ",
      "image": null
     },
     {
-     "text": "Most of what is written about Cainnech's life is based on tradition, however he was considered a man of virtue, great eloquence and learning. His feast day is commemorated on 11 October in the Roman Catholic Church and the Eastern Orthodox Church according to their respective calendars (Gregorian or Church Julian) with additional feast days on 1 or 14 August in the Eastern Orthodox Church.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/San_canizio_kilkenny.jpg/1280px-San_canizio_kilkenny.jpg",
-      "width": 1280,
-      "height": 1920,
-      "page": "https://commons.wikimedia.org/wiki/File:San_canizio_kilkenny.jpg",
-      "artist": "Kweedado2",
-      "license": "CC BY-SA 3.0",
-      "caption": "Statue at St. Canice's Catholic Church, Kilkenny"
-     }
+     "text": "It is written in the form of an alliterative poem, but is also a play, being mainly a dialogue between two characters in the aftermath of the Battle of Maldon. The work was accompanied by two essays, also by Tolkien, one before and one after the main work.",
+     "image": null
+    },
+    {
+     "text": "The work, as published, was thus presented in three parts: \"Beorhtnoth's Death\" — an introductory essay concerning the battle and the Old English fragment that inspired Tolkien. The Homecoming of Beorhtnoth Beorhthelm's Son — the alliterative poem. \"Ofermod\" — an essay following on from the main work, discussing the meaning of the Old English word ofermod \"overconfidence, foolhardiness\".",
+     "image": null
     }
    ],
    "truncated": false,
-   "readSeconds": 46
+   "readSeconds": 51
   },
   {
-   "id": "21043406",
-   "title": "City of London Cemetery and Crematorium",
-   "description": "Cemetery and crematorium in the north east of London, England",
+   "id": "57550",
+   "title": "Charles Edward Stuart",
+   "description": "Jacobite leader (1720–1788)",
+   "topic": "medieval-scotland",
+   "topicLabel": "Medieval Scotland",
+   "url": "https://en.wikipedia.org/wiki/Charles_Edward_Stuart",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Lost_Portrait_of_Charles_Edward_Stuart.jpg/1280px-Lost_Portrait_of_Charles_Edward_Stuart.jpg",
+    "width": 1280,
+    "height": 1567,
+    "page": "https://commons.wikimedia.org/wiki/File:Lost_Portrait_of_Charles_Edward_Stuart.jpg",
+    "artist": "Allan Ramsay",
+    "license": "Public domain"
+   },
+   "cards": [
+    {
+     "text": "Charles Edward Louis John Sylvester Maria Casimir Stuart (31 December 1720 – 30 January 1788) was the elder son of James Francis Edward Stuart, making him the grandson of James VII and II, and the Stuart claimant to the thrones of England, Scotland, and Ireland from 1766. He is also known as the Young Pretender, the Young Chevalier and Bonnie Prince Charlie, and to Jacobites as Charles III.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Prince_Charles_Edward_Stuart%2C_1725.jpg/1280px-Prince_Charles_Edward_Stuart%2C_1725.jpg",
+      "width": 1280,
+      "height": 1812,
+      "page": "https://commons.wikimedia.org/wiki/File:Prince_Charles_Edward_Stuart,_1725.jpg",
+      "artist": "Coldupnorth",
+      "license": "Public domain",
+      "caption": "Charles painted as a five year old in 1725 by the court painter Antonio David"
+     }
+    },
+    {
+     "text": "He led the failed Jacobite Rising of 1745 in an attempt to restore the Stuart dynasty to the thrones of England, Scotland, and Ireland.  Born in Rome to the exiled Stuart court, he spent much of his early and later life in Italy. In 1744, he travelled to France to take part in a planned invasion of England to restore the Stuart monarchy under his father.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/William_Mosman_-_Prince_Charles_Edward_Stuart%2C_1720_-_1788._Eldest_son_of_Prince_James_Francis_Edward_Stuart_-_Google_Art_Project.jpg/1280px-William_Mosman_-_Prince_Charles_Edward_Stuart%2C_1720_-_1788._Eldest_son_of_Prince_James_Francis_Edward_Stuart_-_Google_Art_Project.jpg",
+      "width": 1280,
+      "height": 1562,
+      "page": "https://commons.wikimedia.org/wiki/File:William_Mosman_-_Prince_Charles_Edward_Stuart,_1720_-_1788._Eldest_son_of_Prince_James_Francis_Edward_Stuart_-_Google_Art_Project.jpg",
+      "artist": "William Mosman",
+      "license": "Public domain",
+      "caption": "Portrait by William Mosman, painted circa 1737"
+     }
+    },
+    {
+     "text": "When storms partly wrecked the French fleet, Charles resolved to proceed to Scotland following discussion with leading Jacobites. This resulted in Charles landing by ship on the west coast of Scotland, leading to the Jacobite rising of 1745. The Jacobite forces under Charles initially achieved several victories in the field, including the Battle of Prestonpans in September 1745 and the Battle of Falkirk Muir in January 1746.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Prince_Charles_Edward_Stuart%2C_1742.jpg/1280px-Prince_Charles_Edward_Stuart%2C_1742.jpg",
+      "width": 1280,
+      "height": 1530,
+      "page": "https://commons.wikimedia.org/wiki/File:Prince_Charles_Edward_Stuart,_1742.jpg",
+      "artist": "Coldupnorth",
+      "license": "CC BY-SA 4.0",
+      "caption": "Charles, painted in 1742, by the French court painter Louis Tocqué"
+     }
+    },
+    {
+     "text": "However, by April 1746, Charles was defeated at Culloden, effectively ending the Stuart cause. Although there were subsequent attempts, such as a planned French invasion in 1759, Charles was unable to restore the Stuart monarchy. With the Jacobite cause lost, Charles spent the remainder of his life on the continent, except for one secret visit to London. On his return, Charles lived briefly in France before he was exiled in 1748 under the terms of the Treaty of Aix-la-Chapelle.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/91/Bonnie_A.jpg",
+      "width": 1280,
+      "height": 1561,
+      "page": "https://commons.wikimedia.org/wiki/File:Bonnie_A.jpg",
+      "artist": "Circle of Louis Tocqué",
+      "license": "Public domain",
+      "caption": "Charles Edward as the Jacobite leader (a painting in Traquair House, attributed to the circle of Louis Tocqué)"
+     }
+    },
+    {
+     "text": "Charles eventually returned to Italy, where he spent much of his later life living in Florence and Rome. He had a number of mistresses before marrying Princess Louise of Stolberg-Gedern in 1772. In his later life, Charles's health declined greatly, and he was said to be an alcoholic. However, his escapades during the 1745 and 1746 uprisings and his escape from Scotland led to his portrayal as a romantic figure of heroic failure.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Gentlemen_he_cried%2C_drawing_his_sword%2C_I_have_thrown_away_the_scabbard.jpg/1280px-Gentlemen_he_cried%2C_drawing_his_sword%2C_I_have_thrown_away_the_scabbard.jpg",
+      "width": 1280,
+      "height": 924,
+      "page": "https://commons.wikimedia.org/wiki/File:Gentlemen_he_cried,_drawing_his_sword,_I_have_thrown_away_the_scabbard.jpg",
+      "artist": "by Marshall, H. E. (Henrietta Elizabeth), b. 1876, d. 1941",
+      "license": "Public domain",
+      "caption": "A 1907 illustration of Prince Charles seen on the battlefield in 1746"
+     }
+    }
+   ],
+   "truncated": true,
+   "readSeconds": 116
+  },
+  {
+   "id": "7047702",
+   "title": "Wesley's Chapel",
+   "description": "Methodist church in London",
    "topic": "london",
    "topicLabel": "London",
-   "url": "https://en.wikipedia.org/wiki/City_of_London_Cemetery_and_Crematorium",
+   "url": "https://en.wikipedia.org/wiki/Wesley%27s_Chapel",
    "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/City_of_London_Cemetery_-_Entrance.jpg/1280px-City_of_London_Cemetery_-_Entrance.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Wesley%27s_Chapel%2C_Methodist_church%2C_London.jpg/1280px-Wesley%27s_Chapel%2C_Methodist_church%2C_London.jpg",
     "width": 1280,
-    "height": 745,
-    "page": "https://commons.wikimedia.org/wiki/File:City_of_London_Cemetery_-_Entrance.jpg",
-    "artist": "Acabashi",
+    "height": 853,
+    "page": "https://commons.wikimedia.org/wiki/File:Wesley%27s_Chapel,_Methodist_church,_London.jpg",
+    "artist": "Jwslubbock",
     "license": "CC BY-SA 4.0"
    },
    "cards": [
     {
-     "text": "The City of London Cemetery and Crematorium is a cemetery and crematorium in Manor Park, London. It is owned and operated by the City of London Corporation. It is designated Grade I on the National Register of Historic Parks and Gardens.",
+     "text": "Wesley's Chapel (originally the City Road Chapel) is a Methodist church situated in the St Luke's area in the south of the London Borough of Islington. Opened in 1778, it was built under the direction of John Wesley, the founder of the Methodist movement. The site is a place of worship and visitor attraction, incorporating the Museum of Methodism in its crypt and John Wesley's House next to the chapel.",
      "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/The_entrance_gateway_of_the_City_of_London_Cemetery._Wood_en_Wellcome_V0042397.jpg/1280px-The_entrance_gateway_of_the_City_of_London_Cemetery._Wood_en_Wellcome_V0042397.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Wesley%27s_Chapel%2C_London.jpg/1280px-Wesley%27s_Chapel%2C_London.jpg",
       "width": 1280,
-      "height": 823,
-      "page": "https://commons.wikimedia.org/wiki/File:The_entrance_gateway_of_the_City_of_London_Cemetery._Wood_en_Wellcome_V0042397.jpg",
-      "artist": "Unknown",
-      "license": "CC BY 4.0",
-      "caption": "19th-century wood-engraving of the cemetery gate"
+      "height": 964,
+      "page": "https://commons.wikimedia.org/wiki/File:Wesley%27s_Chapel,_London.jpg",
+      "artist": "The wub",
+      "license": "CC BY-SA 4.0",
+      "caption": "Front of the chapel"
      }
     },
     {
-     "text": "Anyone can be interred at the City of London Cemetery irrespective of city connections or religious beliefs. The cemetery reuses graves which have not been used for more than 75 years, and which are known to have depth for at least two more burials. English Heritage has listed many burial grounds and says it has no objection to the reuse of graves in principle, as long as heritage is protected.",
+     "text": "The chapel has been called \"The Mother Church of World Methodism\". Along with the associated Leysian Mission, Wesley's Chapel is a circuit of the London District of the Methodist Church. As of 2018 the chapel had an average service attendance of about 320 worshippers. As of 2023 the circuit membership is 447.",
      "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/City_of_london_cemetery_gate.jpg/1280px-City_of_london_cemetery_gate.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/John_Wesley_preaching_in_the_City_Chapel._Engraving_by_T._Bl_Wellcome_V0006869.jpg/1280px-John_Wesley_preaching_in_the_City_Chapel._Engraving_by_T._Bl_Wellcome_V0006869.jpg",
       "width": 1280,
-      "height": 960,
-      "page": "https://commons.wikimedia.org/wiki/File:City_of_london_cemetery_gate.jpg",
-      "artist": "Paul Smith",
-      "license": "CC BY-SA 3.0",
-      "caption": ""
+      "height": 929,
+      "page": "https://commons.wikimedia.org/wiki/File:John_Wesley_preaching_in_the_City_Chapel._Engraving_by_T._Bl_Wellcome_V0006869.jpg",
+      "artist": "Unknown",
+      "license": "CC BY 4.0",
+      "caption": "John Wesley preaching in the City Road Chapel. Engraving by T. Blood, 1822."
      }
     }
    ],
    "truncated": false,
-   "readSeconds": 41
+   "readSeconds": 44
   },
   {
-   "id": "16205992",
-   "title": "Dartmoor Zoological Park",
-   "description": "Zoo in Dartmoor, England",
-   "topic": "folklore",
-   "topicLabel": "Folklore",
-   "url": "https://en.wikipedia.org/wiki/Dartmoor_Zoological_Park",
+   "id": "69909279",
+   "title": "1st Wiltshire Battery, Royal Field Artillery",
+   "description": "Military unit",
+   "topic": "bristol",
+   "topicLabel": "Bristol",
+   "url": "https://en.wikipedia.org/wiki/1st_Wiltshire_Battery,_Royal_Field_Artillery",
    "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/House_at_Dartmoor_Zoological_Park_%28cropped%29.jpg/1280px-House_at_Dartmoor_Zoological_Park_%28cropped%29.jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Koning_Soldaat.%2C_item_60.jpg",
     "width": 1280,
-    "height": 912,
-    "page": "https://commons.wikimedia.org/wiki/File:House_at_Dartmoor_Zoological_Park_(cropped).jpg",
-    "artist": "Smalljim",
-    "license": "CC BY-SA 3.0"
+    "height": 1027,
+    "page": "https://commons.wikimedia.org/wiki/File:Koning_Soldaat.,_item_60.jpg",
+    "artist": "Europeana staff photographer",
+    "license": "Public domain"
    },
    "cards": [
     {
-     "text": "Dartmoor Zoological Society (originally Dartmoor Wildlife Park then Dartmoor Zoological Park) is a 33-acre (13 ha) zoo just north of the village of Sparkwell, on the south-west edge of Dartmoor, in the county of Devon in the South West of England. It was opened in 1968 by Ellis Daw who ran it until its licence was revoked and it was forced to close in 2006.",
+     "text": "The 1st Wiltshire Battery, Royal Field Artillery, and its successors, were part-time Territorial Force units of the British Army from 1908 to 1950. It carried out garrison duties in India during World War I and saw active service in the Third Afghan War. It served in various units in the interwar years, finally becoming a full regiment (as 112th (Wessex) Field Regiment) in time for World War II.",
      "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/en/a/a9/Dartmoor_Zoo_logo.png",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/df/BLC15pdrGunIWM.jpg",
       "width": 1280,
-      "height": 444,
-      "page": "https://en.wikipedia.org/wiki/File:Dartmoor_Zoo_logo.png",
-      "artist": "Unknown",
-      "license": "Fair use",
-      "caption": ""
+      "height": 637,
+      "page": "https://commons.wikimedia.org/wiki/File:BLC15pdrGunIWM.jpg",
+      "artist": "British government.",
+      "license": "Public domain",
+      "caption": "15-pounder gun, equipment of the TF's field batteries."
      }
     },
     {
-     "text": "The zoo was bought in August 2006 by Benjamin Mee, who reopened it in July 2007, later writing a book about his experiences called We Bought a Zoo (2008). A 2011 film of the same title was loosely based on the book. In September 2014 the zoo became the charity Dartmoor Zoological Society, a charity that focuses on conservation, education and research.",
+     "text": "It saw action with 43rd (Wessex) Infantry Division in the campaign in North West Europe, including Operations Epsom, Jupiter and Bluecoat in Normandy, the crossing of the Seine, the battle for Arnhem (Operation Market Garden) in the Low Countries, and then Operations Clipper, Blackcock, Veritable and Plunder across Germany. Its short-lived postwar successor unit had little or no Wiltshire connection.",
      "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/4/49/EuropeanBrownBear_0412_6369.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/5/5c/British_18-pounder_mark_II_field_gun_-_Imperial_War_Museum_1.jpg",
       "width": 1280,
-      "height": 955,
-      "page": "https://commons.wikimedia.org/wiki/File:EuropeanBrownBear_0412_6369.jpg",
-      "artist": "Ross Elliott",
-      "license": "CC BY 2.0",
-      "caption": "Brown bear"
+      "height": 960,
+      "page": "https://commons.wikimedia.org/wiki/File:British_18-pounder_mark_II_field_gun_-_Imperial_War_Museum_1.jpg",
+      "artist": "Emőke Dénes",
+      "license": "CC BY-SA 4.0",
+      "caption": "18-pounder preserved at the Imperial War Museum."
      }
     }
    ],
@@ -296,251 +360,243 @@
    "readSeconds": 45
   },
   {
-   "id": "10186434",
-   "title": "St Nicholas' Almshouses",
-   "description": "Listed building in Bristol, England",
-   "topic": "bristol",
-   "topicLabel": "Bristol",
-   "url": "https://en.wikipedia.org/wiki/St_Nicholas%27_Almshouses",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/St_Nicholas_Almshouses_June2010.jpg/1280px-St_Nicholas_Almshouses_June2010.jpg",
-    "width": 1280,
-    "height": 857,
-    "page": "https://commons.wikimedia.org/wiki/File:St_Nicholas_Almshouses_June2010.jpg",
-    "artist": "NotFromUtrecht",
-    "license": "CC BY-SA 3.0"
-   },
-   "cards": [
-    {
-     "text": "St Nicholas' Almshouses (grid reference ST587727) is a historic building on King Street in Bristol, England. It was built in 1652 to 1656, extended in the 19th century and restored in 1961 by Donald Insall. The foundations of a bastion of the city wall were revealed during restoration. It has been designated by English Heritage as a Grade II* listed building.",
-     "image": null
-    },
-    {
-     "text": "The almshouse was one of the first buildings on King Street, a new development then outside the city wall and beside the \"Back Street Gate\". The building was damaged during the Bristol Blitz and now presents only a facade to the street. It no longer serves the homeless as it did in previous centuries. It is now student accommodation.",
-     "image": null
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 35
-  },
-  {
-   "id": "14752332",
-   "title": "Rhwng Gwy a Hafren",
-   "description": "Welsh medieval region",
-   "topic": "medieval-england",
-   "topicLabel": "Medieval England",
-   "url": "https://en.wikipedia.org/wiki/Rhwng_Gwy_a_Hafren",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Rhwng.Gwy.a.Hafren.jpg/1280px-Rhwng.Gwy.a.Hafren.jpg",
-    "width": 1280,
-    "height": 1240,
-    "page": "https://commons.wikimedia.org/wiki/File:Rhwng.Gwy.a.Hafren.jpg",
-    "artist": "my work",
-    "license": "CC BY-SA 3.0"
-   },
-   "cards": [
-    {
-     "text": "Rhwng Gwy a Hafren (Welsh for 'between [the] Wye and Severn') was a region of medieval Wales, located in the Welsh Marches between Powys to the north and Brycheiniog to the south. It was bounded by the rivers Wye (Gwy) and Severn (Hafren). It covered about the same territory as Radnorshire, now part of the county of Powys.",
-     "image": null
-    },
-    {
-     "text": "The region first came into its own in the 9th or 10th centuries, when it was ruled by leaders who operated independently of the surrounding kingdoms. After the Norman invasion, it comprised the central part of the Welsh Marches and was the site of frequent struggles between Welsh and Norman forces.",
-     "image": null
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 32
-  },
-  {
-   "id": "42391782",
-   "title": "David Stewart of Garth",
-   "description": "British general (1772–1829)",
+   "id": "58245657",
+   "title": "Daniel Robertson (British Army officer)",
+   "description": "British military officer in Canada",
    "topic": "scotland",
    "topicLabel": "Scotland",
-   "url": "https://en.wikipedia.org/wiki/David_Stewart_of_Garth",
+   "url": "https://en.wikipedia.org/wiki/Daniel_Robertson_(British_Army_officer)",
    "cover": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/3/3b/David_Stewart_of_Garth%2C_by_James_Montgomery_Scrymgeour%2C_c._1820.jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Daniel_Robertson_%28Canada%29.jpg",
     "width": 1280,
-    "height": 1937,
-    "page": "https://commons.wikimedia.org/wiki/File:David_Stewart_of_Garth,_by_James_Montgomery_Scrymgeour,_c._1820.jpg",
-    "artist": "Creator:James Montgomery Scrymgeour",
+    "height": 1528,
+    "page": "https://commons.wikimedia.org/wiki/File:Daniel_Robertson_(Canada).jpg",
+    "artist": "William Berczy",
     "license": "Public domain"
    },
    "cards": [
     {
-     "text": "David Stewart of Garth (12 April 1772 – 18 December 1829) was a Scottish soldier and later author and antiquarian, whose book, Sketches of the Character, Manners, and Present State of the Highlanders of Scotland published in two volumes by Archibald Constable and Co in Edinburgh in 1822, was responsible for largely creating the modern image of the Highlander, the clans and Scottish regiments and is considered the foundation for all subsequent work on Highlanders, clans and Scottish regiments system.",
-     "image": null
-    },
-    {
-     "text": "He held commissions in several Highland regiments, notably the 42nd Royal Highland Regiment, (The ‘Black Watch’) from 1787 to 1804. Ultimately he rose to the rank of Major General. In 1819, he was elected a Fellow of the Royal Society of Edinburgh. His proposers were Lord Gray, Sir George Steuart Mackenzie and Sir David Brewster.",
+     "text": "Colonel Daniel Robertson (c. 1733 – 5 April 1810) was an officer in the British Army in North America, commandant of the British post at Michilimackinac, and a landowner in Chatham Township, Canada. Born in Scotland, he first joined the 42nd Regiment of Foot, also known as the \"Black Watch,\" and was present at the British capture of Montreal in 1760, as well as the invasion of Martinique in 1762.",
      "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/View_from_Morne_Fortune%2C_St._Lucia..._Engraved_by_J._Harris.jpg/1280px-View_from_Morne_Fortune%2C_St._Lucia..._Engraved_by_J._Harris.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Capitulation_Montreal.jpg/1280px-Capitulation_Montreal.jpg",
       "width": 1280,
-      "height": 1009,
-      "page": "https://commons.wikimedia.org/wiki/File:View_from_Morne_Fortune,_St._Lucia..._Engraved_by_J._Harris.jpg",
-      "artist": "J. Harris, after John Herbert Caddy",
+      "height": 819,
+      "page": "https://commons.wikimedia.org/wiki/File:Capitulation_Montreal.jpg",
+      "artist": "Unknown authorUnknown author",
       "license": "Public domain",
-      "caption": "Stewart's tomb at Morne Fortune, St. Lucia"
-     }
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 43
-  },
-  {
-   "id": "658798",
-   "title": "John MacEnery",
-   "description": "British archaeologist",
-   "topic": "archaeology",
-   "topicLabel": "Archaeology",
-   "url": "https://en.wikipedia.org/wiki/John_MacEnery",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Grave_of_John_MacEnery.jpg/1280px-Grave_of_John_MacEnery.jpg",
-    "width": 1280,
-    "height": 1920,
-    "page": "https://commons.wikimedia.org/wiki/File:Grave_of_John_MacEnery.jpg",
-    "artist": "Partonez",
-    "license": "CC BY-SA 4.0"
-   },
-   "cards": [
-    {
-     "text": "John MacEnery (27 November 1796 – 18 February 1841) was a Roman Catholic priest from Limerick, Ireland and early archaeologist who came to Devon as Chaplain to the Cary family at Torre Abbey in 1822. In 1825, 1826 and 1829, he investigated the prehistoric remains at Kent's Cavern in Devon, having been shown the cave by Thomas Northmore.",
-     "image": null
-    },
-    {
-     "text": "MacEnery concluded that the palaeolithic flint tools he found in the same contexts as the bones of extinct prehistoric mammals meant that early humans and the creatures such as mammoths co-existed. His contemporaries had great difficulty reconciling his findings to their pre-Darwinian view of the earth's history. 20th century commentators suggest it was the influence of the theologian William Buckland who persuaded MacEnery to doubt the evidence he saw before him, which led to MacEnery never publishing his work.",
-     "image": null
-    },
-    {
-     "text": "However, Edward Vivian stated that it was simply the expense which caused him to abandon publication. MacEnery left Torquay and his cave research in 1830 and it was left to Vivian, whose heavily edited version of his work was published in 1859, and then later to William Pengelly who publicised and explored the original manuscript of his findings in 1869, many years after MacEnery's death at age 43.",
-     "image": null
-    },
-    {
-     "text": "John MacEnery studied for the priesthood in St Munchin's College, the Limerick Diocesan College then in Palmerstown County Limerick, where he was ordained in 1819. MacEnery retired early due to ill health following an accident and lived for a time in Rome and Paris before returning to Torre Abbey in 1838. He died on 18 February 1841, and is buried in Torre Churchyard, Torquay.",
-     "image": null
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 74
-  },
-  {
-   "id": "3304527",
-   "title": "St Andrews Cathedral",
-   "description": "Ruined church in Fife, Scotland",
-   "topic": "medieval-scotland",
-   "topicLabel": "Medieval Scotland",
-   "url": "https://en.wikipedia.org/wiki/St_Andrews_Cathedral",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/St_Andrews_cathedral_and_St_Rules_Tower.jpg/1280px-St_Andrews_cathedral_and_St_Rules_Tower.jpg",
-    "width": 1280,
-    "height": 853,
-    "page": "https://commons.wikimedia.org/wiki/File:St_Andrews_cathedral_and_St_Rules_Tower.jpg",
-    "artist": "Andy Hawkins",
-    "license": "CC BY-SA 2.0"
-   },
-   "cards": [
-    {
-     "text": "The Cathedral of St Andrew (often referred to as St Andrews Cathedral) is a ruined cathedral in St Andrews, Fife, Scotland. It was built in 1158 and became the centre of the medieval Catholic Church in Scotland as the seat of the Archdiocese of St Andrews. The cathedral claimed to possess the relics of St Andrew, which made it a major pilgrimage destination.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Standrewssarcophagus.jpg",
-      "width": 1280,
-      "height": 881,
-      "page": "https://commons.wikimedia.org/wiki/File:Standrewssarcophagus.jpg",
-      "artist": "The original uploader was Deacon of Pndapetzim at English Wikipedia.",
-      "license": "CC BY-SA 2.5",
-      "caption": "The St Andrews Sarcophagus"
+      "caption": "Robertson was present at the capture of Montreal in 1760"
      }
     },
     {
-     "text": "It fell into ruin after the 16th-century Scottish Reformation. It is a monument in the custody of Historic Environment Scotland. The building was approximately 119 m (390 ft) long, and was the largest medieval church in Scotland.",
+     "text": "During the American Revolutionary War, he was an officer in the 84th Regiment of Foot, another regiment of Scots known as the Royal Highland Emigrants. In 1779, he was appointed commandant of Fort Osgewatchie and oversaw Native American raids on American settlements on the Mohawk River.",
      "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/St_Andrews_Cathedral_Reconstruction.png/1280px-St_Andrews_Cathedral_Reconstruction.png",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/1843_drawing_of_Mission_Point_beach_at_Mackinac_Island%2C_Michigan.jpg/1280px-1843_drawing_of_Mission_Point_beach_at_Mackinac_Island%2C_Michigan.jpg",
       "width": 1280,
-      "height": 800,
-      "page": "https://commons.wikimedia.org/wiki/File:St_Andrews_Cathedral_Reconstruction.png",
-      "artist": "JohnMcCaffery",
-      "license": "CC BY-SA 3.0",
-      "caption": ""
-     }
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 38
-  },
-  {
-   "id": "49301271",
-   "title": "History of King's College London",
-   "description": "",
-   "topic": "london",
-   "topicLabel": "London",
-   "url": "https://en.wikipedia.org/wiki/History_of_King%27s_College_London",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Sir_Thomas_Lawrence_-_King_George_IV_as_Prince_Regent_in_Garter_Robes_-_MV.40448_-_Pinacoteca_Vaticana.jpg/1280px-Sir_Thomas_Lawrence_-_King_George_IV_as_Prince_Regent_in_Garter_Robes_-_MV.40448_-_Pinacoteca_Vaticana.jpg",
-    "width": 1280,
-    "height": 1828,
-    "page": "https://commons.wikimedia.org/wiki/File:Sir_Thomas_Lawrence_-_King_George_IV_as_Prince_Regent_in_Garter_Robes_-_MV.40448_-_Pinacoteca_Vaticana.jpg",
-    "artist": "Thomas Lawrence",
-    "license": "Public domain"
-   },
-   "cards": [
-    {
-     "text": "The history of King's College London, on its own, spans over 190 years since it was founded as a 'university college' by royal charter in 1829. However, its formation as a full 'university' would have to wait until 1836 as a part of the University of London. The full history, however, includes the medical schools that now constitute GKT School of Medical Education.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Sir_Arthur_Wellesley%2C_1st_Duke_of_Wellington.png/1280px-Sir_Arthur_Wellesley%2C_1st_Duke_of_Wellington.png",
-      "width": 1280,
-      "height": 1749,
-      "page": "https://commons.wikimedia.org/wiki/File:Sir_Arthur_Wellesley,_1st_Duke_of_Wellington.png",
-      "artist": "Thomas Lawrence",
+      "height": 787,
+      "page": "https://commons.wikimedia.org/wiki/File:1843_drawing_of_Mission_Point_beach_at_Mackinac_Island,_Michigan.jpg",
+      "artist": "Edwin O. Wood",
       "license": "Public domain",
-      "caption": "Arthur Wellesley, 1st Duke of Wellington and then-Prime Minister of the United Kingdom, fought the Wellington–Winchilsea duel against the Earl of Winchilsea in 1829 over the Duke's support for the rights of Irish Catholics and the independence of the newly established King's College London"
+      "caption": "Mission Point beach at Mackinac Island"
      }
     },
     {
-     "text": "This incorporates St Thomas's Hospital Medical School, one of the oldest medical schools in Britain, with a history of medical teaching that can be traced back to at least 1561. St Thomas' Hospital itself dates back to 1173, and has roots in the establishment of St Mary Overie Priory in 1106.",
+     "text": "From 1782, Robertson served as commandant of Fort Michilimackinac (later known as Fort Mackinac). He freed his black slaves, Jean Bonga and Marie-Jeanne Bonga, before leaving Mackinac Island for Montreal in 1787. \"Robinson's Folly\" at Mission Point on Mackinac Island was originally called \"Robertson's Folly\" after Captain Robertson.",
      "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Kings_College_London_Share_1829.tif/lossy-page1-1280px-Kings_College_London_Share_1829.tif.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Fort_Mackinac_with_Informational_Sign_%28MHC_Site_189%29.jpg/1280px-Fort_Mackinac_with_Informational_Sign_%28MHC_Site_189%29.jpg",
       "width": 1280,
-      "height": 1041,
-      "page": "https://commons.wikimedia.org/wiki/File:Kings_College_London_Share_1829.tif",
-      "artist": "Julie Ceccaldi",
-      "license": "CC0",
-      "caption": "King's College of London subscription certificate for one share to the value of £100, issued 20 June 1829, registered to Alderman Garratt, 1824 Lord Mayor of the City of London, signed in original by William Cotton as Trustee"
+      "height": 720,
+      "page": "https://commons.wikimedia.org/wiki/File:Fort_Mackinac_with_Informational_Sign_(MHC_Site_189).jpg",
+      "artist": "Shonebrooks",
+      "license": "CC BY-SA 4.0",
+      "caption": "Fort Mackinac today"
      }
     }
    ],
    "truncated": false,
-   "readSeconds": 42
+   "readSeconds": 59
   },
   {
-   "id": "19191663",
-   "title": "Battle of Barry",
-   "description": "Legendary battle in 1010 AD",
+   "id": "4512606",
+   "title": "Lifting stone",
+   "description": "Heavy natural stone lifted by people in strength competitions",
    "topic": "folklore",
    "topicLabel": "Folklore",
-   "url": "https://en.wikipedia.org/wiki/Battle_of_Barry",
+   "url": "https://en.wikipedia.org/wiki/Lifting_stone",
    "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Carnoustiehighstreet.JPG/1280px-Carnoustiehighstreet.JPG",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Harrijasotzailea_harri_zilindrikoarekin_lanean2.jpg/1280px-Harrijasotzailea_harri_zilindrikoarekin_lanean2.jpg",
     "width": 1280,
-    "height": 915,
-    "page": "https://commons.wikimedia.org/wiki/File:Carnoustiehighstreet.JPG",
-    "artist": "Ollie Lloyd",
+    "height": 1401,
+    "page": "https://commons.wikimedia.org/wiki/File:Harrijasotzailea_harri_zilindrikoarekin_lanean2.jpg",
+    "artist": "Zaldibiako Udala",
+    "license": "CC0"
+   },
+   "cards": [
+    {
+     "text": "Lifting stones are heavy natural stones which people are challenged to lift, proving their strength. They are common throughout Northern Europe, particularly Iceland (where they are referred to as steintökin), Scotland, Ireland, Basque Country in northern Spain, Faroe Islands, Wales, north west England centred on Cumbria, Switzerland, southern Germany centred around Bavaria, Austria, Scandinavia, Greece and also in the United States and parts of Asia such as Japan.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/H%C3%BAsafell_Stone.png/1280px-H%C3%BAsafell_Stone.png",
+      "width": 1280,
+      "height": 1419,
+      "page": "https://commons.wikimedia.org/wiki/File:H%C3%BAsafell_Stone.png",
+      "artist": "Pudpon",
+      "license": "CC0",
+      "caption": "186 kg (410 lb) Húsafell Stone"
+     }
+    },
+    {
+     "text": "Recently, lifting stones have been incorporated into the World's Strongest Man and other similar strongman competitions, using various cast, found, or established challenge stones such as the Húsafell Stone, Dinnie Stones, Inver Stones and Odd Haugen Tombstone. There are also modernized versions of events derived from ancient contests, in which athletes load heavy spherical stones onto a platform, known as Atlas stones. Famous lifting stones from around the world and the greatest stone lifters in strongman are listed below.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Djupalonsandur_stones_in_Iceland.JPG/1280px-Djupalonsandur_stones_in_Iceland.JPG",
+      "width": 1280,
+      "height": 1707,
+      "page": "https://commons.wikimedia.org/wiki/File:Djupalonsandur_stones_in_Iceland.JPG",
+      "artist": "Chris 73",
+      "license": "CC BY-SA 3.0",
+      "caption": "Dritvik stones"
+     }
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 50
+  },
+  {
+   "id": "59111148",
+   "title": "Battle of Sandwich (851)",
+   "description": "",
+   "topic": "medieval-england",
+   "topicLabel": "Medieval England",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Sandwich_(851)",
+   "cover": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Am%C3%A9d%C3%A9e_Forestier_-_Britains_First_Naval_Battle_%28c._1910%29.jpg",
+    "width": 1280,
+    "height": 858,
+    "page": "https://commons.wikimedia.org/wiki/File:Am%C3%A9d%C3%A9e_Forestier_-_Britains_First_Naval_Battle_(c._1910).jpg",
+    "artist": "Amédée Forestier",
+    "license": "Public domain"
+   },
+   "cards": [
+    {
+     "text": "The Battle of Sandwich in 851 was the first known naval battle in English history. It was a Kentish victory against a Danish Viking fleet. In 851 King Æthelwulf of Wessex scored a major victory at the battle of Aclea over an army drawn from 350 Danish ships. He had appointed his eldest son Æthelstan under-king of Kent, and in the same year Æthelstan and his ealdorman Ealhhere defeated a Danish fleet off Sandwich in Kent.",
+     "image": null
+    },
+    {
+     "text": "The Anglo-Saxon Chronicle recorded under 851 that: \"King Æthelstan and Ealdorman Ealhhere fought in ships, and slew a great army at Sandwich in Kent, and captured nine ships, and put the others to flight.",
+     "image": null
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 33
+  },
+  {
+   "id": "5432404",
+   "title": "Mormaer of Caithness",
+   "description": "",
+   "topic": "medieval-scotland",
+   "topicLabel": "Medieval Scotland",
+   "url": "https://en.wikipedia.org/wiki/Mormaer_of_Caithness",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Raven_Banner.svg/1280px-Raven_Banner.svg.png",
+    "width": 1280,
+    "height": 1094,
+    "page": "https://commons.wikimedia.org/wiki/File:Raven_Banner.svg",
+    "artist": "Skydrake",
     "license": "CC BY-SA 3.0"
    },
    "cards": [
     {
-     "text": "The Battle of Barry is a legendary battle in which the Scots, purportedly led by Malcolm II, defeated a Danish invasion force in 1010 AD. Its supposed site in Carnoustie, Angus can be seen in early Ordnance Survey maps. The history of the event relies heavily on tradition and it is considered to be apocryphal.",
+     "text": "The Mormaer of Caithness was a vassal title mostly held by members of the Norwegian nobility based in Orkney from the Viking Age until 1350. The mormaerdom was held as fief of Scotland and the title was frequently held by the Norse Earls of Orkney, who were thus a vassal of both the King of Norway and the King of Scots.",
      "image": null
     },
     {
-     "text": "The battle was named for the parish of Barry, rather than the village, and was formerly thought to have taken place at the mouth of the Lochty burn, in the vicinity of the area that is now occupied by Carnoustie High Street. While the battle is not historically authentic, its romantic appeal continues to capture the popular imagination.",
+     "text": "There is no other example in the history of either Norway or of Scotland in which a dynasty of earls owed their allegiance to two different kings. The earliest reference to the title is however to that of a native Scots ruler, Donnchad, although the extent of the Scottish crown's influence so far north at the time, beyond the lands of the powerful Mormaers of Moray, is questionable.",
      "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Camus_cross.jpg/1280px-Camus_cross.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Kong-magnus-berrfott-menn.jpg",
       "width": 1280,
-      "height": 2018,
-      "page": "https://commons.wikimedia.org/wiki/File:Camus_cross.jpg",
-      "artist": "D Lloyd",
+      "height": 1390,
+      "page": "https://commons.wikimedia.org/wiki/File:Kong-magnus-berrfott-menn.jpg",
+      "artist": "Christian Krohg (died 1925).",
+      "license": "Public domain",
+      "caption": "Magnus Barefoot's army in Ireland, as imagined in Gustav Storm's 1899 edition of Heimskringla"
+     }
+    },
+    {
+     "text": "The Norse saga which mentions Donnchad does not provide a date, although the context suggests the early tenth century. Nonetheless, at least since the childhood of Thorfinn Sigurdsson in c. 1020, but possibly already several decades before, the Earls of Orkney were the controlling figures. In the Norse context the distinction between earls and kings did not become significant until the late 11th century and the Caithness mormaers therefore would have had considerable independence of action until that time.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Braal_Castle.jpg",
+      "width": 1280,
+      "height": 960,
+      "page": "https://commons.wikimedia.org/wiki/File:Braal_Castle.jpg",
+      "artist": "David Martin",
+      "license": "CC BY-SA 2.0",
+      "caption": "The ruins of Braal Castle, the caput of the Caithness mormaers which was given over to the Scottish crown in 1375 by Alexander of Ard.[1][78]"
+     }
+    },
+    {
+     "text": "The Pentland Firth, between Caithness and Orkney, was a stretch of water which divided the two earldoms but also united them, especially perhaps for the Norse, whose command of the seas was an important aspect of their culture. Indeed there are numerous incidents recorded in the Orkneyinga saga in which movement across these waters occurs as if the two polities were parts of a single political and cultural arena.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/8/89/PentlandFirthMap.png",
+      "width": 1280,
+      "height": 1110,
+      "page": "https://commons.wikimedia.org/wiki/File:PentlandFirthMap.png",
+      "artist": "Kelisi at English Wikipedia",
       "license": "CC BY-SA 3.0",
-      "caption": "The Camus Cross"
+      "caption": "The Pentland Firth, the \"waterway which divided - or united - the Earldoms of Caithness and Orkney\".[7] Caithness is to the south and some of the Orkney islands are to the north."
+     }
+    },
+    {
+     "text": "Even in the mid-12th century it appears that a king of Norway - Eystein Haraldsson - had no difficulty in capturing Harald Maddadson, an Earl of Orkney, from his base in Thurso, Caithness. Meanwhile a Scottish king, David I, exercised control of both areas through promotion of the Scottish Church and other indirect rather than military means.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/OldCastleWick.jpg/1280px-OldCastleWick.jpg",
+      "width": 1280,
+      "height": 949,
+      "page": "https://commons.wikimedia.org/wiki/File:OldCastleWick.jpg",
+      "artist": "Flaxton",
+      "license": "CC BY-SA 3.0",
+      "caption": "Ruins of the Castle of Old Wick, a twelfth- or thirteenth-century fortress, which may have been a winter residence of Harald Maddadsson.[83]"
+     }
+    }
+   ],
+   "truncated": true,
+   "readSeconds": 107
+  },
+  {
+   "id": "1417254",
+   "title": "Abney Park Cemetery",
+   "description": "One of the \"Magnificent Seven\" cemeteries in London, England",
+   "topic": "london",
+   "topicLabel": "London",
+   "url": "https://en.wikipedia.org/wiki/Abney_Park_Cemetery",
+   "cover": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Abney_park_east_gate.jpg",
+    "width": 1280,
+    "height": 961,
+    "page": "https://commons.wikimedia.org/wiki/File:Abney_park_east_gate.jpg",
+    "artist": "Tarquin Binary",
+    "license": "CC BY-SA 2.5"
+   },
+   "cards": [
+    {
+     "text": "Abney Park cemetery is one of the \"Magnificent Seven\" cemeteries in London, England. Abney Park in Stoke Newington in the London Borough of Hackney is a historic parkland originally laid out in the early 18th century by Lady Mary Abney, Dr. Isaac Watts and the neighbouring Hartopp family.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Abney_Park_Cemetery_chapel_2020.jpg/1280px-Abney_Park_Cemetery_chapel_2020.jpg",
+      "width": 1280,
+      "height": 1747,
+      "page": "https://commons.wikimedia.org/wiki/File:Abney_Park_Cemetery_chapel_2020.jpg",
+      "artist": "GrindtXX",
+      "license": "CC BY-SA 4.0",
+      "caption": "The central chapel (2020)"
+     }
+    },
+    {
+     "text": "In 1840 it became a non-denominational garden cemetery, a semi-public park arboretum, and an educational institute, which was widely celebrated as an example of its time. A total of 196,843 burials had taken place there up to the year 2000. It is a Local Nature Reserve.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Abney_park_cemetery_2.jpg",
+      "width": 1280,
+      "height": 960,
+      "page": "https://commons.wikimedia.org/wiki/File:Abney_park_cemetery_2.jpg",
+      "artist": "Tarquin Binary",
+      "license": "CC BY-SA 2.5",
+      "caption": "Every turn reveals a different landscape."
      }
     }
    ],
@@ -548,72 +604,120 @@
    "readSeconds": 37
   },
   {
-   "id": "50759452",
-   "title": "Battle of Derby",
-   "description": "July 917 battle",
-   "topic": "medieval-england",
-   "topicLabel": "Medieval England",
-   "url": "https://en.wikipedia.org/wiki/Battle_of_Derby",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Derby_UK_locator_map.svg/1280px-Derby_UK_locator_map.svg.png",
-    "width": 1280,
-    "height": 1890,
-    "page": "https://commons.wikimedia.org/wiki/File:Derby_UK_locator_map.svg",
-    "artist": "Nilfanion, created using Ordnance Survey data",
-    "license": "CC BY-SA 3.0"
-   },
-   "cards": [
-    {
-     "text": "In July 917, Æthelflæd launched her first offensive foray and selected the fortress at Derby as her target. At that time the local ruler had probably joined with the armies from Northampton and Leicester in a number of raids to attack Mercia. Æthelflæd took advantage of the weakened burh and successfully assaulted the town in July 917; the whole region subsequently being annexed into English Mercia.",
-     "image": null
-    },
-    {
-     "text": "Derby was the first of Five Danelaw Burghs to be defeated by Æthelflæd's Army in the \"liberation of the Danelaw\" along with, Leicester, Lincoln, Nottingham and Stamford. The Anglo-Saxon Chronicle says that in 917 \"Æthelflæd Lady of the Mercians, with God's help, before Lammas obtained the borough that is called Derby. With all that belonged to it. There were also killed four thegns who were dear to her inside the gates\" ",
-     "image": null
-    },
-    {
-     "text": "The Danes may well have established their military headquarters on the former Roman fort of Derventio. This 6-acre (24,000 m2) rectangular fort would have given the burh the equivalent of c. 500 hides.",
-     "image": null
-    },
-    {
-     "text": "Survey work was carried out at the Little Chester Site between 1986 and 1990 and notes \"Refurbishments to the defences in the late Saxon period may be associated with the Danish incursions of the 9th century and Little Chester could be the site of the battle of 917\"",
-     "image": null
-    },
-    {
-     "text": "The battle itself is not well attested to. Even the 4 thegnes who were lost during the battle are unknown. For the battle to have been lost \"within the Walls of the Burgh\" implies storming of the settlement - thought to have been around 1300 people at the time.",
-     "image": null
-    }
-   ],
-   "truncated": true,
-   "readSeconds": 74
-  },
-  {
-   "id": "553322",
-   "title": "Ten Tors",
-   "description": "Annual weekend hike in Dartmoor, southwest England",
+   "id": "1525391",
+   "title": "Treaty of Aix-la-Chapelle (1748)",
+   "description": "Treaty ending the War of the Austrian Succession",
    "topic": "folklore",
    "topicLabel": "Folklore",
-   "url": "https://en.wikipedia.org/wiki/Ten_Tors",
+   "url": "https://en.wikipedia.org/wiki/Treaty_of_Aix-la-Chapelle_(1748)",
    "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Team_walking_across_Dartmoor_during_Ten_Tors.jpg/1280px-Team_walking_across_Dartmoor_during_Ten_Tors.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Jacques_Dumont_-_All%C3%A9gorie_en_l%27honneur_de_la_publication_de_la_paix_d%27Aix-la-Chapelle.jpg/1280px-Jacques_Dumont_-_All%C3%A9gorie_en_l%27honneur_de_la_publication_de_la_paix_d%27Aix-la-Chapelle.jpg",
     "width": 1280,
-    "height": 857,
-    "page": "https://commons.wikimedia.org/wiki/File:Team_walking_across_Dartmoor_during_Ten_Tors.jpg",
-    "artist": "Yini3 at English Wikipedia",
-    "license": "Public domain"
+    "height": 917,
+    "page": "https://commons.wikimedia.org/wiki/File:Jacques_Dumont_-_All%C3%A9gorie_en_l%27honneur_de_la_publication_de_la_paix_d%27Aix-la-Chapelle.jpg",
+    "artist": "Jacques Dumont le Romain",
+    "license": "CC0"
    },
    "cards": [
     {
-     "text": "Ten Tors is an annual weekend hike in early May, on Dartmoor, southwest England. Organized by the British Army, starting in 1960, it brings together teams of six young people, with the 2,400 young participants hiking to checkpoints on ten specified tors. The majority of entrants are schools, colleges, Scout groups and Cadet squadrons from South West England, though groups from across the UK have regularly taken part, as have teams from Australia and New Zealand.",
+     "text": "The 1748 Treaty of Aix-la-Chapelle, sometimes called the Treaty of Aachen, ended the War of the Austrian Succession, following a congress assembled on 24 April 1748 at the Free Imperial City of Aachen. The two main antagonists in the war, Britain and France, opened peace talks in the Dutch city of Breda in 1746. Agreement was delayed by British hopes of improving their position; when this failed to occur, a draft treaty was agreed on 30 April 1748.",
      "image": null
     },
     {
-     "text": "However, starting in 2012, only teams from the South West of England are eligible to take part, due to the large numbers of entrants.",
-     "image": null
+     "text": "A final version was signed on 18 October 1748 by Britain, France, and the Dutch Republic. The terms were then presented to the other belligerents, who could either accept them or continue the war on their own.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/2/23/1stDukeOfNewcastleYoung.jpg",
+      "width": 1280,
+      "height": 1585,
+      "page": "https://commons.wikimedia.org/wiki/File:1stDukeOfNewcastleYoung.jpg",
+      "artist": "Charles Jervas",
+      "license": "Public domain",
+      "caption": "The Duke of Newcastle, who delayed negotiations, hoping to improve the British position"
+     }
+    },
+    {
+     "text": "Austria, Spain, and Sardinia had little choice but to comply, though the terms were favorable for Spain who took land from Austria in Italy, and in defeating the British invasion in South America, were able to renew a monopoly in the supply of slaves to Spanish America.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Europe_in_1748-1766.png/1280px-Europe_in_1748-1766.png",
+      "width": 1280,
+      "height": 913,
+      "page": "https://commons.wikimedia.org/wiki/File:Europe_in_1748-1766.png",
+      "artist": "Memnon335bc, P. S. Burton and Qualimac",
+      "license": "CC0",
+      "caption": "Map of Europe, year 1750."
+     }
+    },
+    {
+     "text": "The treaty largely failed to resolve the issues that caused the war, while most of the signatories were unhappy with the terms. Maria Theresa resented Austria's exclusion from the talks, and blamed Britain for forcing her to accept concessions, while British politicians felt they had received little benefit for the financial subsidies paid to her.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Felipe_duque_de_Parma.jpg/1280px-Felipe_duque_de_Parma.jpg",
+      "width": 1280,
+      "height": 1561,
+      "page": "https://commons.wikimedia.org/wiki/File:Felipe_duque_de_Parma.jpg",
+      "artist": "Louis-Michel van Loo",
+      "license": "Public domain",
+      "caption": "Philip of Spain (1720–1765); Austria ceded him the Duchies of Parma, and Guastalla"
+     }
+    },
+    {
+     "text": "These issues, combined with other factors, led to the strategic realignment known as the Diplomatic Revolution, and the outbreak of the Seven Years' War in 1756.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/4/41/Maria_Theresia11.jpg",
+      "width": 1280,
+      "height": 1778,
+      "page": "https://commons.wikimedia.org/wiki/File:Maria_Theresia11.jpg",
+      "artist": "Jean-Étienne Liotard",
+      "license": "Public domain",
+      "caption": "Maria Theresa's determination to recover Silesia was a key factor in the 1756 Diplomatic Revolution"
+     }
     }
    ],
    "truncated": false,
-   "readSeconds": 30
+   "readSeconds": 83
+  },
+  {
+   "id": "77689265",
+   "title": "Saltfleetby spindle-whorl",
+   "description": "Runic spindle-whorl",
+   "topic": "medieval-england",
+   "topicLabel": "Medieval England",
+   "url": "https://en.wikipedia.org/wiki/Saltfleetby_spindle-whorl",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Early_Medieval_lead_spindle_whorl_with_Norse_runes_%28FindID_409249-325621%29.jpg/1280px-Early_Medieval_lead_spindle_whorl_with_Norse_runes_%28FindID_409249-325621%29.jpg",
+    "width": 1280,
+    "height": 1094,
+    "page": "https://commons.wikimedia.org/wiki/File:Early_Medieval_lead_spindle_whorl_with_Norse_runes_(FindID_409249-325621).jpg",
+    "artist": "Lincolnshire County Council, Adam Daubney, 2011-04-27 11:43:56",
+    "license": "CC BY-SA 2.0"
+   },
+   "cards": [
+    {
+     "text": "The Saltfleetby spindle-whorl (Rundata: E18) is a lead spindle-whorl uncovered in Lincolnshire in England of an Anglo-Scandinavian style typical of the 10th century. It is notable for its Younger Fuþark inscription that has been interpreted as invoking help from beings including the gods Óðinn and Heimdallr. The language and rune forms used have been dated to the 11th to 12th centuries, after the Christianisation of England.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Early_Medieval_lead_spindle_whorl_with_Norse_runes_%28FindID_409249-325635%29.jpg/1280px-Early_Medieval_lead_spindle_whorl_with_Norse_runes_%28FindID_409249-325635%29.jpg",
+      "width": 1280,
+      "height": 858,
+      "page": "https://commons.wikimedia.org/wiki/File:Early_Medieval_lead_spindle_whorl_with_Norse_runes_(FindID_409249-325635).jpg",
+      "artist": "Lincolnshire County Council, Adam Daubney, 2011-04-27 11:43:56",
+      "license": "CC BY-SA 4.0",
+      "caption": "View of the inscription on the wall, showing the word ᚮᚦᛂᚿ (interpreted as Óðinn)"
+     }
+    },
+    {
+     "text": "The implications of the find are debated, with it being noted that while appealing to Germanic gods is not mutually exclusive with upholding of Christian worldviews and customs, the find may nonetheless reflect continue adherence to Old Nordic religion.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Early_Medieval_Spindle_Whorl_from_Barton_upon_Humber_%28FindID_517147%29_%28cropped%29.jpg/1280px-Early_Medieval_Spindle_Whorl_from_Barton_upon_Humber_%28FindID_517147%29_%28cropped%29.jpg",
+      "width": 1280,
+      "height": 845,
+      "page": "https://commons.wikimedia.org/wiki/File:Early_Medieval_Spindle_Whorl_from_Barton_upon_Humber_(FindID_517147)_(cropped).jpg",
+      "artist": "North Lincolnshire Museum, Martin Foreman, 2012-09-07 11:49:15",
+      "license": "CC BY-SA 2.0",
+      "caption": "A spindle-whorl from Barton-upon-Humber in Lincolnshire of the same typology (Form A1)."
+     }
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 39
   }
  ]
 }
