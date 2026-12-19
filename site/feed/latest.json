@@ -1,322 +1,46 @@
 {
- "date": "2026-12-18",
- "generatedAt": "2026-12-18T11:30:24.595Z",
- "totalReadSeconds": 668,
+ "date": "2026-12-19",
+ "generatedAt": "2026-12-19T10:56:09.600Z",
+ "totalReadSeconds": 721,
  "posts": [
   {
-   "id": "895732",
-   "title": "St Mary's Catholic Cemetery, Kensal Green",
-   "description": "Cemetery in Kensal Green, London, England",
-   "topic": "london",
-   "topicLabel": "London",
-   "url": "https://en.wikipedia.org/wiki/St_Mary%27s_Catholic_Cemetery,_Kensal_Green",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/St_Marys_RC_Cem_London.jpg/1280px-St_Marys_RC_Cem_London.jpg",
-    "width": 1280,
-    "height": 1707,
-    "page": "https://commons.wikimedia.org/wiki/File:St_Marys_RC_Cem_London.jpg",
-    "artist": "Bsd685 (talk)",
-    "license": "Public domain"
-   },
-   "cards": [
-    {
-     "text": "St Mary's Catholic Cemetery is located on Harrow Road, Kensal Green in London, England. It has its own Catholic chapel. The cemetery, founded in 1858, is the resting place of over 165,000 Roman Catholics. The 29-acre cemetery has memorials for Belgian soldiers and Commonwealth service personnel from both World Wars, along with numerous foreign nationality war graves. Notable burials include British spy Peter Ashmun Ames, conductor Sir John Barbirolli, and activist Marcus Garvey.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Kensal_Green%2C_St_Mary%27s_Roman_Catholic_Cemetery%2C_A_mortuary_chapel_-_geograph.org.uk_-_2093072.jpg",
-      "width": 1280,
-      "height": 960,
-      "page": "https://commons.wikimedia.org/wiki/File:Kensal_Green,_St_Mary%27s_Roman_Catholic_Cemetery,_A_mortuary_chapel_-_geograph.org.uk_-_2093072.jpg",
-      "artist": "Nigel Cox",
-      "license": "CC BY-SA 2.0",
-      "caption": "The Misa Mausoleum, built in 1870 for Manuel Misa y Bertemati, the Conde De Bayona and Marques De Misa"
-     }
-    },
-    {
-     "text": "The cemetery, which is open year-round, features a chapel used for funeral and memorial services. Visitors can consult computerized burial records dating back to 1858 at the cemetery office.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/1/14/Kensal_Green%2C_St_Mary%27s_Roman_Catholic_Cemetery%2C_The_Chapel_-_geograph.org.uk_-_2092926.jpg",
-      "width": 1280,
-      "height": 960,
-      "page": "https://commons.wikimedia.org/wiki/File:Kensal_Green,_St_Mary%27s_Roman_Catholic_Cemetery,_The_Chapel_-_geograph.org.uk_-_2092926.jpg",
-      "artist": "Nigel Cox",
-      "license": "CC BY-SA 2.0",
-      "caption": "The Chapel"
-     }
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 39
-  },
-  {
-   "id": "14246484",
-   "title": "Aspidochelone",
-   "description": "Fabled sea creature",
-   "topic": "folklore",
-   "topicLabel": "Folklore",
-   "url": "https://en.wikipedia.org/wiki/Aspidochelone",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Two_Fishermen_on_an_Aspidochelone%2C_c._1270_%28cropped%29.JPG/1280px-Two_Fishermen_on_an_Aspidochelone%2C_c._1270_%28cropped%29.JPG",
-    "width": 1280,
-    "height": 1671,
-    "page": "https://commons.wikimedia.org/wiki/File:Two_Fishermen_on_an_Aspidochelone,_c._1270_(cropped).JPG",
-    "artist": "Unknown French illuminator",
-    "license": "Public domain"
-   },
-   "cards": [
-    {
-     "text": "The aspidochelone is a sea monster of ancient folklore and literature, a fish, whale, sea turtle or other creature so huge that sailors often mistake its back for an island. When sailors disturb it by starting a fire to cook, it dives, dragging the ship and crew to their doom.",
-     "image": null
-    },
-    {
-     "text": "The motif is ancient and widespread, with surviving examples occurring under various names in the Greek Physiologus and Alexander Romance, the Irish Voyage of St. Brendan and the Arabic Sinbad the Sailor, among others. In the moralistic allegory of the Physiologus tradition, the aspidochelone represents Satan, who drags down those deceived by him.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/d/dc/12th-century_painters_-_On_Whales%2C_folio_from_a_Bestiary_-_WGA15746.jpg",
-      "width": 1280,
-      "height": 1747,
-      "page": "https://commons.wikimedia.org/wiki/File:12th-century_painters_-_On_Whales,_folio_from_a_Bestiary_-_WGA15746.jpg",
-      "artist": "Unknown Miniaturist, English (active 1190s)",
-      "license": "Public domain",
-      "caption": "Illumination from the Ashmole Bestiary showing the two natures of the aspidochelone featured in the Physiologus and later adaptations: size as great as an island, and the ability to draw fish into its mouth."
-     }
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 35
-  },
-  {
-   "id": "2920623",
-   "title": "Torphichen Preceptory",
-   "description": "Church in West Lothian, Scotland",
-   "topic": "medieval-scotland",
-   "topicLabel": "Medieval Scotland",
-   "url": "https://en.wikipedia.org/wiki/Torphichen_Preceptory",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Torphichen_Preceptory_5.jpg/1280px-Torphichen_Preceptory_5.jpg",
-    "width": 1280,
-    "height": 1707,
-    "page": "https://commons.wikimedia.org/wiki/File:Torphichen_Preceptory_5.jpg",
-    "artist": "LordHarris",
-    "license": "CC BY-SA 4.0"
-   },
-   "cards": [
-    {
-     "text": "Torphichen Preceptory is a church in the village of Torphichen, West Lothian, Scotland. It comprises the remains of the preceptory (headquarters) of the Knights Hospitaller of the Order of St John of Jerusalem in Scotland. The placename may be Gaelic in origin, e.g., \"Tóir Féichín\" (the boundary/sanctuary of St Féichín) or Brythonic, e.g., modern Welsh \"tref fechan\" (little town).",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/The_Preceptory%2C_Torphichen%2C_West_Lothian..jpg/1280px-The_Preceptory%2C_Torphichen%2C_West_Lothian..jpg",
-      "width": 1280,
-      "height": 960,
-      "page": "https://commons.wikimedia.org/wiki/File:The_Preceptory,_Torphichen,_West_Lothian..jpg",
-      "artist": "Dr John Wells",
-      "license": "CC BY 3.0",
-      "caption": "Kite aerial photo of the Preceptory and church."
-     }
-    },
-    {
-     "text": "The name \"Tóir Féichín\" with its Gaelic reference to the Boundary/Sanctuary stones set one mile around the village is most likely the true meaning of the village and Preceptory name rather than the modern Welsh which has no historical precedent that overrides the true meaning of those Neolithic sanctuary stones.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/8f/Sandilandslt.jpg/1280px-Sandilandslt.jpg",
-      "width": 1280,
-      "height": 1524,
-      "page": "https://en.wikipedia.org/wiki/File:Sandilandslt.jpg",
-      "artist": "Unknown",
-      "license": "PD",
-      "caption": "The 1764 coat of arms of the Sandilands, Lords Torphichen."
-     }
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 40
-  },
-  {
-   "id": "15939731",
-   "title": "Richeldis de Faverches",
-   "description": "English noblewoman",
-   "topic": "medieval-england",
-   "topicLabel": "Medieval England",
-   "url": "https://en.wikipedia.org/wiki/Richeldis_de_Faverches",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Our_Lady_of_Walsingham.JPG/1280px-Our_Lady_of_Walsingham.JPG",
-    "width": 1280,
-    "height": 1707,
-    "page": "https://commons.wikimedia.org/wiki/File:Our_Lady_of_Walsingham.JPG",
-    "artist": "Thorvaldsson",
-    "license": "CC BY 3.0"
-   },
-   "cards": [
-    {
-     "text": "Richeldis de Faverches, also known as Recholdis or Rychold, was a devout English Christian noblewoman and widow, traditionally recognised as the Lady of the Manor of Little Walsingham and credited with establishing the original shrine of Our Lady of Walsingham.",
-     "image": null
-    },
-    {
-     "text": "According to the 15th-century text The Foundation of the Chapel of Walsingham (commonly known as the Pynson Ballad), she experienced a Marian vision in 1061, in which the Blessed Virgin Mary vouchsafed to her a view of the Holy House in Nazareth and commissioned her to construct a counterpart in Walsingham, dedicated to the sacred mystery of the Annunciation.",
-     "image": null
-    },
-    {
-     "text": "This vision, recorded in the ballad published by Richard Pynson around 1485, is considered one of the earliest documented Marian visions in England.",
-     "image": null
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 36
-  },
-  {
-   "id": "52442458",
-   "title": "Macrae Monument",
-   "description": "Monument in Monkton, Scotland",
+   "id": "63038973",
+   "title": "Lands of Templehouse",
+   "description": "Human settlement in Scotland",
    "topic": "scotland",
    "topicLabel": "Scotland",
-   "url": "https://en.wikipedia.org/wiki/Macrae_Monument",
+   "url": "https://en.wikipedia.org/wiki/Lands_of_Templehouse",
    "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Macrae_Monument%2C_Monkton%2C_South_Ayrshire%2C_Scotland.jpg/1280px-Macrae_Monument%2C_Monkton%2C_South_Ayrshire%2C_Scotland.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Templehouse_Farm%2C_Dunlop%2C_East_Ayrshire.jpg/1280px-Templehouse_Farm%2C_Dunlop%2C_East_Ayrshire.jpg",
     "width": 1280,
-    "height": 1335,
-    "page": "https://commons.wikimedia.org/wiki/File:Macrae_Monument,_Monkton,_South_Ayrshire,_Scotland.jpg",
-    "artist": "Rosser1954",
-    "license": "CC BY-SA 4.0"
+    "height": 777,
+    "page": "https://commons.wikimedia.org/wiki/File:Templehouse_Farm,_Dunlop,_East_Ayrshire.jpg",
+    "artist": "R.S.McLalland. 1913.",
+    "license": "Public domain"
    },
    "cards": [
     {
-     "text": "James Macrae (1677–1746) was most likely born in the parish of Ochiltree and escaped great poverty to become a sea captain and later an administrator who served as the governor of Fort St George and in 1725 governor of the Madras Presidency, modern-day Chennai. He encountered the pirate Edward England and was noted for reforming the administration of Madras Presidency on behalf of the British East India Company.",
+     "text": "The Lands of Templehouse formed a small estate lying between Aiket Castle and the town of Dunlop, East Ayrshire, Parish of Dunlop, Scotland. The laird's house at Templeland of Dunlop Hill, to give it its formal name, stood near to the ancient road leading from Dunlop to Kirkwood and on to Kennox.",
      "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Macrae_Monument%2C_Monkton%2C_South_Ayrshire%2C_Scotland._Detail_of_west_facing_side._Fine_detail_of_carving.jpg/1280px-Macrae_Monument%2C_Monkton%2C_South_Ayrshire%2C_Scotland._Detail_of_west_facing_side._Fine_detail_of_carving.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Lane_to_Templehouse%2C_Dunlop%2C_East_Ayrshire.jpg/1280px-Lane_to_Templehouse%2C_Dunlop%2C_East_Ayrshire.jpg",
       "width": 1280,
-      "height": 635,
-      "page": "https://commons.wikimedia.org/wiki/File:Macrae_Monument,_Monkton,_South_Ayrshire,_Scotland._Detail_of_west_facing_side._Fine_detail_of_carving.jpg",
+      "height": 719,
+      "page": "https://commons.wikimedia.org/wiki/File:Lane_to_Templehouse,_Dunlop,_East_Ayrshire.jpg",
       "artist": "Rosser1954",
       "license": "CC BY-SA 4.0",
-      "caption": "Detail of the frieze carvings"
+      "caption": "Access lane to Templehouse"
      }
     },
     {
-     "text": "James returned from India with a fortune conservatively estimated at £100,000. He died unmarried at Monkton House that he had purchased circa 1739 and renamed 'Orangefield' and was buried in 1748 at Monkton Churchyard in, for reasons that are not entirely clear, an unmarked grave.",
+     "text": "The lands were held by the Knights Templar until a date prior to 1570 when the Gemmells of Templehouse were granted the property and remained there until 1962, a period of around 500 years. The spelling 'Gemmell' is used for consistency except where otherwise denoted.",
      "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Macrae_Monument%2C_Monkton%2C_South_Ayrshire%2C_Scotland._From_the_south.jpg/1280px-Macrae_Monument%2C_Monkton%2C_South_Ayrshire%2C_Scotland._From_the_south.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Gemmill_of_Templehouse_gravestone%2C_Dunlop%2C_East_Ayrshire.jpg/1280px-Gemmill_of_Templehouse_gravestone%2C_Dunlop%2C_East_Ayrshire.jpg",
       "width": 1280,
-      "height": 1194,
-      "page": "https://commons.wikimedia.org/wiki/File:Macrae_Monument,_Monkton,_South_Ayrshire,_Scotland._From_the_south.jpg",
+      "height": 1010,
+      "page": "https://commons.wikimedia.org/wiki/File:Gemmill_of_Templehouse_gravestone,_Dunlop,_East_Ayrshire.jpg",
       "artist": "Rosser1954",
       "license": "CC BY-SA 4.0",
-      "caption": "Shell, alcove, obelisk and urns with perpetual flames"
-     }
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 41
-  },
-  {
-   "id": "82256626",
-   "title": "Ivy Pentecostal Church",
-   "description": "Pentecostal church in Bristol, England",
-   "topic": "bristol",
-   "topicLabel": "Bristol",
-   "url": "https://en.wikipedia.org/wiki/Ivy_Pentecostal_Church",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Ivy_Pentecostal_Church%2C_Bristol_-_DSC_9063.jpg/1280px-Ivy_Pentecostal_Church%2C_Bristol_-_DSC_9063.jpg",
-    "width": 1280,
-    "height": 1103,
-    "page": "https://commons.wikimedia.org/wiki/File:Ivy_Pentecostal_Church,_Bristol_-_DSC_9063.jpg",
-    "artist": "Tadeusz Hare",
-    "license": "CC BY-SA 4.0"
-   },
-   "cards": [
-    {
-     "text": "Ivy Pentecostal Church, formerly the Chapel of the Asylum for Poor Orphan Girls, is a Pentecostal church located on Ashley Hill on the border of the Montpelier and St Werburgh's districts of Bristol, England. Originally established in the late 18th century as a place of worship for the Magdalen Charity and later Blue Maids' Orphanage in Ashley Manor House, the building has served as a Pentecostal church since the late 1930s.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Ashley_Hill%2C_Bristol%2C_c._1910%2C_BRO_43207-9-21-84_-_HC42713.jpg",
-      "width": 1280,
-      "height": 785,
-      "page": "https://commons.wikimedia.org/wiki/File:Ashley_Hill,_Bristol,_c._1910,_BRO_43207-9-21-84_-_HC42713.jpg",
-      "artist": "Unknown authorUnknown author",
-      "license": "Public domain",
-      "caption": "A postcard from c. 1910 showing the bottom of Ashley Hill, with the Blue Maids' Chapel visible on the right"
-     }
-    },
-    {
-     "text": "The building has been identified as a local landmark within the Montpelier Conservation Area and is on the Bristol Local List.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Blue_Maids_Schoolgirls_at_the_Ivy_Chapel%2C_Ashley_Hill%2C_BRO_43207-19-22-72_-_HC17293.jpg",
-      "width": 1280,
-      "height": 801,
-      "page": "https://commons.wikimedia.org/wiki/File:Blue_Maids_Schoolgirls_at_the_Ivy_Chapel,_Ashley_Hill,_BRO_43207-19-22-72_-_HC17293.jpg",
-      "artist": "Unknown authorUnknown author",
-      "license": "Public domain",
-      "caption": "1907 postcard showing Blue Maids inside the asylum chapel"
-     }
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 36
-  },
-  {
-   "id": "19201257",
-   "title": "Catacombs of London",
-   "description": "Historic site",
-   "topic": "london",
-   "topicLabel": "London",
-   "url": "https://en.wikipedia.org/wiki/Catacombs_of_London",
-   "cover": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Entry_to_the_Catacombs.JPG",
-    "width": 1280,
-    "height": 1707,
-    "page": "https://commons.wikimedia.org/wiki/File:Entry_to_the_Catacombs.JPG",
-    "artist": "JHvW",
-    "license": "CC BY-SA 3.0"
-   },
-   "cards": [
-    {
-     "text": "The city of London, England, has several catacomb spaces, although the high water table limits subterranean construction. There has been a long tradition of burial under the floors of churches, and during the period of new church construction in the Victorian era many were provided with vaults or crypts under the main structure.",
-     "image": null
-    },
-    {
-     "text": "In London's private Magnificent Seven cemeteries, opened between 1833 and 1841, there are several purpose-built catacombs, including those of West Norwood Cemetery, which has a collection of historic monuments on a landscaped hill. Its catacombs, opened in 1837, were built below chapels and included a group of 95 vaults with private and shared loculi with a capacity of 3,500 coffins.",
-     "image": null
-    },
-    {
-     "text": "Kensal Green and Brompton cemeteries have extensive catacombs built underground, whilst Nunhead Cemetery also has a smaller one underground. Highgate Cemetery is unique in that its \"Terrace Catacombs\" are built into the slope of a hill and accessed at ground level. Situated at the summit of the Cemetery, it houses 825 loculi under a long observation terrace on which asphalt was laid, one of the first examples of its use for this purpose in England.",
-     "image": null
-    },
-    {
-     "text": "The Camden catacombs are an extensive range of passages largely underneath what later became the Camden markets, constructed in the 19th century, which were originally used as stables for horses and pit ponies working on the railways. The catacombs also included an underground pool for canal boats.",
-     "image": null
-    },
-    {
-     "text": "The Clerkenwell Catacombs are a complex of tunnels originally situated beneath the Clerkenwell House of Detention, and once contained 286 prison cells. The prison is long gone, replaced by the Hugh Myddelton School, but the catacombs remain. Although the space was once open to the public as a minor tourist attraction, it is now only accessible to film crews and the occasional private event.",
-     "image": null
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 82
-  },
-  {
-   "id": "53346",
-   "title": "Puck (A Midsummer Night's Dream)",
-   "description": "Character in A Midsummer Night's Dream",
-   "topic": "folklore",
-   "topicLabel": "Folklore",
-   "url": "https://en.wikipedia.org/wiki/Puck_(A_Midsummer_Night%27s_Dream)",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/MidsummerPuckFlying.jpg/1280px-MidsummerPuckFlying.jpg",
-    "width": 1280,
-    "height": 1871,
-    "page": "https://commons.wikimedia.org/wiki/File:MidsummerPuckFlying.jpg",
-    "artist": "Smatprt",
-    "license": "CC BY-SA 3.0"
-   },
-   "cards": [
-    {
-     "text": "Puck, or Robin Goodfellow, is a character in William Shakespeare's play A Midsummer Night's Dream. Based on the Puck of English mythology and the púca of Celtic mythology, Puck is a mischievous fairy, sprite, or jester. He is the first of the main fairy characters to appear in the play, during which he significantly influences events.",
-     "image": null
-    },
-    {
-     "text": "He delights in such pranks as replacing Nick Bottom's head with that of an ass; hiding in a bowl of ale as a roasted crab apple, then spilling the ale on drinkers; and disguising himself as a three-legged stool to trick an old woman into sitting down before he slips away and lets her fall.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Puck_%28Fuseli%2C_1810-1820%29.jpg",
-      "width": 1280,
-      "height": 1680,
-      "page": "https://commons.wikimedia.org/wiki/File:Puck_(Fuseli,_1810-1820).jpg",
-      "artist": "Henry Fuseli",
-      "license": "CC BY-SA 4.0",
-      "caption": "Puck (c. 1810–1820), Henry Fuseli's depiction of the character"
+      "caption": "Gemmill family tomb at Dunlop Church."
      }
     }
    ],
@@ -324,224 +48,520 @@
    "readSeconds": 37
   },
   {
-   "id": "9038666",
-   "title": "Kessog",
-   "description": "Irish missionary",
-   "topic": "medieval-scotland",
-   "topicLabel": "Medieval Scotland",
-   "url": "https://en.wikipedia.org/wiki/Kessog",
+   "id": "39510560",
+   "title": "Letter-Books of the City of London",
+   "description": "13th-16th century folio volumes",
+   "topic": "medieval-england",
+   "topicLabel": "Medieval England",
+   "url": "https://en.wikipedia.org/wiki/Letter-Books_of_the_City_of_London",
    "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Luss%2C_St_Kessog%27s_Church_And_Churchyard_-_20140422130105.jpg/1280px-Luss%2C_St_Kessog%27s_Church_And_Churchyard_-_20140422130105.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Letter-Book_I_spine.jpg/1280px-Letter-Book_I_spine.jpg",
     "width": 1280,
-    "height": 960,
-    "page": "https://commons.wikimedia.org/wiki/File:Luss,_St_Kessog%27s_Church_And_Churchyard_-_20140422130105.jpg",
-    "artist": "Enric",
+    "height": 2276,
+    "page": "https://commons.wikimedia.org/wiki/File:Letter-Book_I_spine.jpg",
+    "artist": "Hex",
     "license": "CC BY-SA 4.0"
    },
    "cards": [
     {
-     "text": "Saint Kessog was an Irish missionary of the mid-sixth century active in the Lennox area and southern Perthshire. Son of the king of Cashel in Ireland, Kessog is said to have worked miracles, even as a child. He left Ireland and became a missionary bishop in Scotland. Using Monks' Island in Loch Lomond as his headquarters, he evangelized the surrounding area until he was martyred, supposedly at Bandry, where a heap of stones was known as St Kessog's Cairn.",
+     "text": "The Letter-Books of the City of London are a series of fifty folio volumes in vellum containing entries of the matters of in which the City of London was interested or concerned, beginning in 1275 and concluding in 1509. The volumes are part of the collection of the City of London Records Office, and are kept in the London Archives.",
      "image": null
     },
     {
-     "text": "He was killed in 520 AD. The St Kessog's church in Luss on the banks of Loch Lomond is named after him and the church contains an effigy of him. There is a Roman Catholic church in the nearby town of Balloch also named after him. Kessog is claimed to have brought Christianity to the area around Luss in 510 AD and 1500 years of continuous Christian presence in the area was celebrated in 2010.",
+     "text": "The volumes derive their name from being lettered from A to Z (with two odd volumes marked respectively &c. and AB) and again from AA to ZZ. Besides being known by distinctive letters, the earlier Letter-Books originally bore other titles, derived from the comparative size of each volume and the original colour of its binding.",
      "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Former_St._Kessog%27s_Church%2C_Callander%2C_Scotland.jpg/1280px-Former_St._Kessog%27s_Church%2C_Callander%2C_Scotland.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Letter-Book_I_facing_pages.jpg/1280px-Letter-Book_I_facing_pages.jpg",
       "width": 1280,
-      "height": 1824,
-      "page": "https://commons.wikimedia.org/wiki/File:Former_St._Kessog%27s_Church,_Callander,_Scotland.jpg",
-      "artist": "Kenneth C. Zirkel",
-      "license": "CC BY 4.0",
-      "caption": ""
+      "height": 858,
+      "page": "https://commons.wikimedia.org/wiki/File:Letter-Book_I_facing_pages.jpg",
+      "artist": "Hex",
+      "license": "CC BY-SA 4.0",
+      "caption": "Two pages of Book I, on display at the London Metropolitan Archives."
      }
     },
     {
-     "text": "Elsewhere in Scotland, the medieval parish churches of Auchterarder and Comrie, both in Perthshire, were dedicated to Kessog, and may have been founded by him or one of his followers. A 19th century church in Callander is named St Kessog's and a nearby circular mound by the River Teith is named in pseudo-Gaelic as \"Tom na Chessaig\", meaning \"the Hill of Kessog\".",
+     "text": "Letter-Book A is referred to as the \"Lesser Black Book\" (Parvus or Minor Liber Niger); Letter-Book B as the \"Black Book\" (Liber Niger); Letter-Book C as the \"Greater Black Book\" (Major or Maximus Liber Niger); Letter-Book D as the \"Red Book\" (Liber Rubeus); and Letter-Book E as the \"White Book\" or \"New White Book of Writs and Memoranda\" (Liber Albus or Liber Albus novus de brevibus et memorandis).",
      "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Tom_Na_Kessaig_%28Hill_of_St._Kessog%29_-_geograph.org.uk_-_250439_%28cropped%29.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Letter-Book_I_English%2C_French%2C_and_Latin.jpg/1280px-Letter-Book_I_English%2C_French%2C_and_Latin.jpg",
       "width": 1280,
-      "height": 492,
-      "page": "https://commons.wikimedia.org/wiki/File:Tom_Na_Kessaig_(Hill_of_St._Kessog)_-_geograph.org.uk_-_250439_(cropped).jpg",
-      "artist": "Kenneth Allen",
+      "height": 2038,
+      "page": "https://commons.wikimedia.org/wiki/File:Letter-Book_I_English,_French,_and_Latin.jpg",
+      "artist": "Hex",
+      "license": "CC BY-SA 4.0",
+      "caption": "A page from Book I, showing entries in English, French, and Latin."
+     }
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 60
+  },
+  {
+   "id": "8465705",
+   "title": "Fairy fort",
+   "description": "Circular dwelling remains in Ireland",
+   "topic": "folklore",
+   "topicLabel": "Folklore",
+   "url": "https://en.wikipedia.org/wiki/Fairy_fort",
+   "cover": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/99/Fort_in_Knocknagranshy.jpg",
+    "width": 1280,
+    "height": 957,
+    "page": "https://commons.wikimedia.org/wiki/File:Fort_in_Knocknagranshy.jpg",
+    "artist": "Walkergw",
+    "license": "CC BY-SA 4.0"
+   },
+   "cards": [
+    {
+     "text": "Fairy forts (also known as lios or raths from the Irish, referring to an earthen mound) are the remains of stone circles, ringforts, hillforts, or other circular prehistoric dwellings in Ireland. From possibly the late Iron Age to early Christian times, people built circular structures with earth banks or ditches. These were sometimes topped with wooden palisades and wooden framed buildings.",
+     "image": null
+    },
+    {
+     "text": "As the dwellings were not durable, only vague circular marks often remained in the landscape. The remains of these structures, in conjunction with the vegetation around them, are associated with local traditions and folklore, perhaps involving fairies or other supposed supernatural entities, who would \"defend\" the structures from destruction by builders or farmers.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Ringfort_at_Cloonmung_-_geograph.org.uk_-_505475.jpg",
+      "width": 1280,
+      "height": 960,
+      "page": "https://commons.wikimedia.org/wiki/File:Ringfort_at_Cloonmung_-_geograph.org.uk_-_505475.jpg",
+      "artist": "Pamela Norrington",
       "license": "CC BY-SA 2.0",
-      "caption": ""
+      "caption": "Ringfort at Cloonmung, County Mayo"
      }
     },
     {
-     "text": "The Kessock area of Inverness is named after the saint, as is the Kessog oil field in the North Sea. Soldiers had a special veneration for him and he's portrayed in military dress with arrows and then bended bow. As late as 1695, his bell, a sacred relic, was listed among the funeral investitures of the Earldom of Perth.",
+     "text": "As of 1991, there were between thirty and forty thousand identifiable fairy forts in Ireland's countryside, the oldest of them possibly dating back as early as 600 BCE.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Fairy_fort_near_Carrigcleena.jpg/1280px-Fairy_fort_near_Carrigcleena.jpg",
+      "width": 1280,
+      "height": 960,
+      "page": "https://commons.wikimedia.org/wiki/File:Fairy_fort_near_Carrigcleena.jpg",
+      "artist": "Tim Sheerman-Chase",
+      "license": "CC BY 2.0",
+      "caption": "Fairy fort at Carrigcleena, near Mallow, County Cork"
+     }
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 49
+  },
+  {
+   "id": "2217988",
+   "title": "Elgin Cathedral",
+   "description": "Historic ruin in Elgin, Moray, Scotland",
+   "topic": "medieval-scotland",
+   "topicLabel": "Medieval Scotland",
+   "url": "https://en.wikipedia.org/wiki/Elgin_Cathedral",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Elgin_Cathedral_from_Newmill_Road.jpg/1280px-Elgin_Cathedral_from_Newmill_Road.jpg",
+    "width": 1280,
+    "height": 853,
+    "page": "https://commons.wikimedia.org/wiki/File:Elgin_Cathedral_from_Newmill_Road.jpg",
+    "artist": "Lucas Kendall",
+    "license": "CC BY-SA 4.0"
+   },
+   "cards": [
+    {
+     "text": "Elgin Cathedral, also known as the Lantern of the North (Scots: Lantern o the North), is a historic ruin in Elgin, Moray, in northeast Scotland. Established in 1224 on land granted by King Alexander II, it was the seat of the bishops of Moray. It replaced the cathedral at Spynie, located 3 kilometres (2 mi) to the north, and was served by a small chapter of eight clerics.",
+     "image": null
+    },
+    {
+     "text": "By 1226, the expanding cathedral was staffed with 18 canons, a number that increased to 23 by 1242. Even then, the cathedral was regarded as a fine example of contemporary architecture, described as the \"ornament of the realm\" and the \"glory of the kingdom\". It was also the second-largest cathedral in Scotland, after St Andrews. It experienced major building phases.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Elgin_Cathedral_main_entrance.jpg",
+      "width": 1280,
+      "height": 2122,
+      "page": "https://commons.wikimedia.org/wiki/File:Elgin_Cathedral_main_entrance.jpg",
+      "artist": "Unknown",
+      "license": "Public domain",
+      "caption": "The main west portal before the Reformation"
+     }
+    },
+    {
+     "text": "The first followed an extensive fire in 1270 and then again after an incendiary attack in 1390 by Alexander Stewart, Earl of Buchan, later known as the \"Wolf of Badenoch\". The resulting structure featured a massive west front with twin towers and an impressive choir and presbytery, which also integrated an octagonal chapter house.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/8/87/St_Giles_Kirk_Elgin.jpg",
+      "width": 1280,
+      "height": 960,
+      "page": "https://commons.wikimedia.org/wiki/File:St_Giles_Kirk_Elgin.jpg",
+      "artist": "Billreid",
+      "license": "Public domain",
+      "caption": "St Giles Kirk"
+     }
+    },
+    {
+     "text": "By 1560, the year of the Scottish Reformation, the canonry reached its zenith with the number rising to 25. However, this also marked the beginning of the cathedral's decline when its congregation was moved to the parish church of St Giles. In 1567, the Privy Council ordered the removal of the lead that covered the roof to help fund the army.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/6/66/Destruction_of_Elgin_Cathedral_by_Thomas_Allom.JPG",
+      "width": 1280,
+      "height": 845,
+      "page": "https://commons.wikimedia.org/wiki/File:Destruction_of_Elgin_Cathedral_by_Thomas_Allom.JPG",
+      "artist": "Thomas Allom",
+      "license": "Public domain",
+      "caption": "19th-century depiction of the burning of Elgin Cathedral"
+     }
+    },
+    {
+     "text": "This exposed the interior to the elements. Significant structural failures followed, including the collapse of the choir roof in 1637 and the collapse of the central tower in 1711, destroying most of the nave. Major conservation and refurbishment work, begun in the early 19th century, continued until the late 20th century and has been followed by ongoing stabilisation work. Today, Elgin Cathedral is a scheduled monument managed by Historic Environment Scotland.",
+     "image": null
+    }
+   ],
+   "truncated": true,
+   "readSeconds": 98
+  },
+  {
+   "id": "711649",
+   "title": "Brompton Cemetery",
+   "description": "Historic cemetery in London",
+   "topic": "london",
+   "topicLabel": "London",
+   "url": "https://en.wikipedia.org/wiki/Brompton_Cemetery",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Uk_london_Brompton_Cemetery.jpg/1280px-Uk_london_Brompton_Cemetery.jpg",
+    "width": 1280,
+    "height": 958,
+    "page": "https://commons.wikimedia.org/wiki/File:Uk_london_Brompton_Cemetery.jpg",
+    "artist": "Arne Müseler",
+    "license": "CC BY-SA 4.0"
+   },
+   "cards": [
+    {
+     "text": "Brompton Cemetery (originally the West of London and Westminster Cemetery) is, since 1852, the first (and only) London cemetery to be Crown property, managed by The Royal Parks, in West Brompton in the Royal Borough of Kensington and Chelsea. It is one of the Magnificent Seven cemeteries. Established by Act of Parliament and laid out in 1839, it opened in 1840.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Charles_Booth_1889_map_-_detail_showing_Lillie_Bridge.png",
+      "width": 1280,
+      "height": 1247,
+      "page": "https://commons.wikimedia.org/wiki/File:Charles_Booth_1889_map_-_detail_showing_Lillie_Bridge.png",
+      "artist": "Charles Booth",
+      "license": "Public domain",
+      "caption": "Charles Booth 1889 map – detail showing Brompton Cemetery"
+     }
+    },
+    {
+     "text": "Consecrated by Charles James Blomfield, Bishop of London, in June 1840, it is one of Britain's oldest and most distinguished garden cemeteries.  Some 35,000 monuments, from simple headstones to substantial mausolea, mark more than 205,000 resting places. The site includes large plots for family mausolea, and common graves where coffins are piled deep into the earth. It also has a small columbarium, and a secluded Garden of Remembrance at the northern end for cremated remains.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Brompton_Cemetery_Chapel_09.JPG/1280px-Brompton_Cemetery_Chapel_09.JPG",
+      "width": 1280,
+      "height": 960,
+      "page": "https://commons.wikimedia.org/wiki/File:Brompton_Cemetery_Chapel_09.JPG",
+      "artist": "Edwardx",
+      "license": "CC BY-SA 3.0",
+      "caption": "Brompton Cemetery Chapel"
+     }
+    },
+    {
+     "text": "The cemetery continues to be open for burials. It is also known as an urban haven for nature. In 2014, it was awarded a National Lottery grant to carry out essential restoration and develop a visitor centre, among other improvements. The restoration work was completed in 2018. Although the cemetery was originally established by a private company, it is now the property of the Crown.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Tomb_of_Frederick_Richards_Leyland_03.JPG/1280px-Tomb_of_Frederick_Richards_Leyland_03.JPG",
+      "width": 1280,
+      "height": 1707,
+      "page": "https://commons.wikimedia.org/wiki/File:Tomb_of_Frederick_Richards_Leyland_03.JPG",
+      "artist": "Edwardx",
+      "license": "CC BY-SA 3.0",
+      "caption": "Tomb of Frederick Richards Leyland (the only Grade II* funerary monument in Brompton Cemetery)"
+     }
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 68
+  },
+  {
+   "id": "74439847",
+   "title": "Hilton of Cadboll Chapel",
+   "description": "Historic site",
+   "topic": "scotland",
+   "topicLabel": "Scotland",
+   "url": "https://en.wikipedia.org/wiki/Hilton_of_Cadboll_Chapel",
+   "cover": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Hilton_of_Cadboll_Chapel_20090615.jpg",
+    "width": 1280,
+    "height": 627,
+    "page": "https://commons.wikimedia.org/wiki/File:Hilton_of_Cadboll_Chapel_20090615.jpg",
+    "artist": "Otter",
+    "license": "CC BY-SA 3.0"
+   },
+   "cards": [
+    {
+     "text": "The Hilton of Cadboll Chapel is the remains of a medieval chapel dedicated to the Virgin Mary. The chapel is located in Hilton of Cadboll, a village in the Highland council area. The site overlooks the Moray Firth and is about 5 meters above sea level. The chapel would have been a prominent landmark, as it would have been visible from both water and land.",
+     "image": null
+    },
+    {
+     "text": "The site is bordered on the north and west by rising ground, which would have provided a position where it was possible to look down over the site. The chapel likely dates to some time in the 13th century and was used for worship and burial. There is also evidence of Pictish activity on the same site from sometime between 650 and 900 CE.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Hilton_of_Cadboll_StoneDSCF6259.jpg/1280px-Hilton_of_Cadboll_StoneDSCF6259.jpg",
+      "width": 1280,
+      "height": 2165,
+      "page": "https://commons.wikimedia.org/wiki/File:Hilton_of_Cadboll_StoneDSCF6259.jpg",
+      "artist": "Johnbod",
+      "license": "CC BY-SA 3.0",
+      "caption": "The Hilton of Cadboll stone on display in the National Museum of Scotland in Edinburgh"
+     }
+    },
+    {
+     "text": "An earlier chapel and burial ground may have been associated with this activity. Medieval pottery has been found on the site, which suggests that a settlement existed nearby during this period. It is possible that the chapel fell out of use during the Reformation. Eighteenth-century records indicate the chapel was in ruins by that time, and by 1856 it was being used as a shed.",
+     "image": null
+    },
+    {
+     "text": "The chapel has been in the care of the state since 1978. Today all that remains of the chapel and the burial grounds are the foundation of the chapel and a series of low, turf-covered banks. The site also consists of the famous Hilton of Cadboll Stone, burial grounds near the chapel, and a well, known as \"Oure Lady-Well.\"",
      "image": null
     }
    ],
    "truncated": false,
-   "readSeconds": 84
+   "readSeconds": 74
   },
   {
-   "id": "53230170",
-   "title": "Disc fibula",
-   "description": "Brooch in the form of a flat disk, with a pin back",
+   "id": "65350149",
+   "title": "English Gothic stained glass windows",
+   "description": "Style of stained glass design in 12th to 16th century England",
    "topic": "medieval-england",
    "topicLabel": "Medieval England",
-   "url": "https://en.wikipedia.org/wiki/Disc_fibula",
+   "url": "https://en.wikipedia.org/wiki/English_Gothic_stained_glass_windows",
    "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Frankish_-_Disk_Fibula_-_Walters_571714.jpg/1280px-Frankish_-_Disk_Fibula_-_Walters_571714.jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Canterbury_Cathedral_080_Jesse_tree.JPG",
     "width": 1280,
-    "height": 1306,
-    "page": "https://commons.wikimedia.org/wiki/File:Frankish_-_Disk_Fibula_-_Walters_571714.jpg",
-    "artist": "Anonymous (Frankish)Unknown author",
+    "height": 1563,
+    "page": "https://commons.wikimedia.org/wiki/File:Canterbury_Cathedral_080_Jesse_tree.JPG",
+    "artist": "Medieval artist",
     "license": "Public domain"
    },
    "cards": [
     {
-     "text": "A disc fibula or disc brooch is a type of fibula, that is, a brooch, clip or pin used to fasten clothing that has a disc-shaped, often richly decorated plate or disc covering the fastener. The terms are mostly used in relation to the Middle Ages of Europe, especially the Early Middle Ages. They were the most common style of Anglo-Saxon brooches.",
+     "text": "English Gothic stained glass windows were an important feature of English Gothic architecture, which appeared between the late 12th and late 16th centuries. They evolved from narrow windows filled with a mosaic of deeply-coloured pieces of glass into gigantic windows that filled entire walls, with a full range of colours and more naturalistic figures. In later windows, the figures were often coloured with silver stain, enamel paints and flashed glass.",
+     "image": null
+    },
+    {
+     "text": "Later windows used large areas of white glass, or grisaille, to bring more light into the interiors.  English Gothic windows followed roughly the same evolution of styles as English architecture: they followed windows in the Norman or Romanesque style, beginning in the late 12th century. somewhat later than in France. In the 13th century, the Decorated style appeared, which was divided into two periods: the later being the more ornate curvilinear.",
      "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Meister_des_Registrum_Gregorii_001.jpg/1280px-Meister_des_Registrum_Gregorii_001.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Thomas-becket-window.jpg",
       "width": 1280,
-      "height": 1743,
-      "page": "https://commons.wikimedia.org/wiki/File:Meister_des_Registrum_Gregorii_001.jpg",
-      "artist": "Master of the Registrum Gregorii",
-      "license": "Public domain",
-      "caption": "Otto the Great, portrayed wearing a prominent disc fibula"
+      "height": 853,
+      "page": "https://commons.wikimedia.org/wiki/File:Thomas-becket-window.jpg",
+      "artist": "Original uploader was HVH at en.wikipedia (Original text : Holly Hayes / www.sac",
+      "license": "CC BY-SA 3.0",
+      "caption": ""
      }
     },
     {
-     "text": "In Scotland, where the need for a fastening at the shoulder lasted into the Renaissance and beyond, a type of silver \"turreted\" brooch for men was still being made in the 16th century and later. The Brooch of Lorn is the best-known example.",
+     "text": "The next and last period was the Perpendicular Gothic, which lasted well into the 16th century, longer than in continental Europe. Much of the original glass was destroyed in the English Reformation and has been replaced with modern work. However, examples of original glass are found in Canterbury Cathedral, Wells Cathedral, York Minster and Lincoln Cathedral.",
      "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Z%C3%BCrich_-_Uetliberg_-_F%C3%BCrstengrabh%C3%BCgel_-_Goldscheiben.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/8/86/Canterbury_Cathedral_012_window_showing_leading_and_support.JPG",
       "width": 1280,
-      "height": 903,
-      "page": "https://commons.wikimedia.org/wiki/File:Z%C3%BCrich_-_Uetliberg_-_F%C3%BCrstengrabh%C3%BCgel_-_Goldscheiben.jpg",
-      "artist": "Kantonsarchäologie Zürich, upload by Roland zh on 3. Juni 2008",
+      "height": 1707,
+      "page": "https://commons.wikimedia.org/wiki/File:Canterbury_Cathedral_012_window_showing_leading_and_support.JPG",
+      "artist": "Unknown authorUnknown author",
       "license": "Public domain",
       "caption": ""
      }
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 39
-  },
-  {
-   "id": "5884583",
-   "title": "Hugh Marwick",
-   "description": "",
-   "topic": "scotland",
-   "topicLabel": "Scotland",
-   "url": "https://en.wikipedia.org/wiki/Hugh_Marwick",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Memorial_to_Robert_Rendall%2C_John_Mooney_and_Hugh_Marwick_in_Kirkwall_Cathedral%2C_Orkney.jpg/1280px-Memorial_to_Robert_Rendall%2C_John_Mooney_and_Hugh_Marwick_in_Kirkwall_Cathedral%2C_Orkney.jpg",
-    "width": 1280,
-    "height": 1707,
-    "page": "https://commons.wikimedia.org/wiki/File:Memorial_to_Robert_Rendall,_John_Mooney_and_Hugh_Marwick_in_Kirkwall_Cathedral,_Orkney.jpg",
-    "artist": "Tedster007",
-    "license": "CC BY-SA 4.0"
-   },
-   "cards": [
-    {
-     "text": "Hugh Marwick (30 November 1881 in Rousay, Orkney, Scotland – 21 May 1965 in Kirkwall) was a Scottish scholar noted for his research on the Orkney Norn. His MA was from the University of Edinburgh, who awarded his D.Litt. in 1926 after he had worked many years on his doctoral thesis, the basis for his book The Orkney Norn. While researching and writing, he was also headmaster of Kirkwall Grammar School (then called the Burgh School).",
-     "image": null
-    },
-    {
-     "text": "He was appointed in 1914 after some years teaching in Lancashire, and continued as headmaster until 1929, when he was made director of the Orkney Education Committee, a post he held until 1946. Dr Marwick was one of the founders of the Orkney Antiquarian Society in 1922 with fellow Orcadian and Norse enthusiast John Mooney JP, FSA (Scot) and was its secretary for 17 years, during which he contributed papers to its Proceedings.",
-     "image": null
-    },
-    {
-     "text": "He was also a Fellow of the Society of Antiquaries of Scotland. He was appointed an Officer of the Order of the British Empire in 1965. In 2011, original pages of The Orkney Norn were found while clearing out a storeroom in Kirkwall. The pages were put up for sale in 2016 with a predicted sale price of £3000. It was reported that funds from the sale of the pages would be donated to the Royal National Lifeboat Institute.",
-     "image": null
     }
    ],
    "truncated": false,
    "readSeconds": 63
   },
   {
-   "id": "56165874",
-   "title": "Henbury Hundred",
-   "description": "Former administrative subdivision of Gloucestershire, England",
-   "topic": "bristol",
-   "topicLabel": "Bristol",
-   "url": "https://en.wikipedia.org/wiki/Henbury_Hundred",
+   "id": "3085794",
+   "title": "Lutin",
+   "description": "French folkloric hobgoblin",
+   "topic": "folklore",
+   "topicLabel": "Folklore",
+   "url": "https://en.wikipedia.org/wiki/Lutin",
    "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Gloucestershire_1832_Map.png/1280px-Gloucestershire_1832_Map.png",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Lutin_by_godo.jpg/1280px-Lutin_by_godo.jpg",
     "width": 1280,
-    "height": 1329,
-    "page": "https://commons.wikimedia.org/wiki/File:Gloucestershire_1832_Map.png",
-    "artist": "XrysD",
+    "height": 1760,
+    "page": "https://commons.wikimedia.org/wiki/File:Lutin_by_godo.jpg",
+    "artist": "Godo",
     "license": "CC BY-SA 3.0"
    },
    "cards": [
     {
-     "text": "Henbury Hundred was a subdivision of the county of Gloucestershire, England. Hundreds originated in the late Saxon period and lasted as administrative divisions until the 19th century. It comprised the five ancient parishes of Henbury, Westbury-upon-Trym, Compton Greenfield, Stoke Gifford and Yate, except for the tithing of Kings Weston, in Henbury parish, which was included in the Hundred of Berkeley.",
+     "text": "A lutin (French pronunciation: [lytɛ̃]) is a type of hobgoblin (an amusing goblin) in French folklore and fairy tales. Female lutins are called lutines (French pronunciation: [lytin]). A lutin (varieties include the Nain Rouge or \"red dwarf\") plays a similar role in the folklore of Normandy to household spirits in England, Germany and Scandinavia. Lutin is generally translated into English as: brownie, elf, fairy, gnome, goblin, hobgoblin, imp, leprechaun, pixie, puck, jetin or sprite.",
      "image": null
     },
     {
-     "text": "In addition, the tithing of Itchington—part of Tytherington parish—was included in Henbury hundred, with the rest of the parish in Thornbury Hundred. The hundred was occasionally divided into Lower and Upper Divisions, the former comprising Westbury on Trym and part of Henbury and the latter the remainder of Henbury and the other parishes. The hundred was named after the tithing and parish of Henbury, which came from hēah burh, a high fortified place.",
+     "text": "It sometimes takes the form of a horse saddled ready to ride, and in this shape is called Le Cheval Bayard. Lutins sometimes tangle people's or horses' hair into elf-locks.",
      "image": null
     },
     {
-     "text": "At the time of the Domesday Book, the Hundred was known as Brentry (another settlement in Henbury parish) and had the same borders. It listed a total of 11 locations in the six parishes: Henbury - Henbury, Charlton, Aust and Redwick Greenfield Compton Tytherington - Itchington Westbury upon Trym - Westbury upon Trym, Redland, Stoke Bishop Yate Stoke Gifford",
+     "text": "A French fairy tale, \"Le Prince Lutin\", written in 1697 by Marie Catherine d'Aulnoy has a description of the \"air, water and terrestrial lutin\": \"You are invisible when you like it; you cross in one moment the vast space of the universe; you rise without having wings; you go through the ground without dying; you penetrate the abysses of the sea without drowning; you enter everywhere, though the windows and the doors are closed; and, when you decide to, you can let yourself be seen in your natural form.\"",
+     "image": null
+    },
+    {
+     "text": "In this story a red hat with two feathers makes the lutin invisible. Lutins also assist Père Noël in Lapland.",
      "image": null
     }
    ],
    "truncated": false,
-   "readSeconds": 54
+   "readSeconds": 60
   },
   {
-   "id": "35204934",
-   "title": "International Inventions Exhibition",
-   "description": "1885 world's fair in South Kensington",
+   "id": "26929346",
+   "title": "Kinneddar",
+   "description": "Castle in Scotland, United Kingdom",
+   "topic": "medieval-scotland",
+   "topicLabel": "Medieval Scotland",
+   "url": "https://en.wikipedia.org/wiki/Kinneddar",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Mercatcross.jpg/1280px-Mercatcross.jpg",
+    "width": 1280,
+    "height": 1707,
+    "page": "https://commons.wikimedia.org/wiki/File:Mercatcross.jpg",
+    "artist": "User:Billreid",
+    "license": "CC BY-SA 3.0"
+   },
+   "cards": [
+    {
+     "text": "Kinneddar is a small settlement on the outskirts of Lossiemouth in Moray, Scotland, near the main entrance to RAF Lossiemouth. Long predating the modern town of Lossiemouth, Kinneddar was a major monastic centre for the Pictish kingdom of Fortriu from the 6th or 7th centuries, and the source of the important collection of Pictish stones called the Drainie Carved Stones.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Laich_of_Moray_and_Loch_Spynie_1730.png/1280px-Laich_of_Moray_and_Loch_Spynie_1730.png",
+      "width": 1280,
+      "height": 838,
+      "page": "https://commons.wikimedia.org/wiki/File:Laich_of_Moray_and_Loch_Spynie_1730.png",
+      "artist": "Joseph Avery and George Wade",
+      "license": "Public domain",
+      "caption": "Kinneddar shown as \"Kinedward\" on a 1730 military map of Moray, also showing the remnants of the sea loch that originally cut the site off from the mainland."
+     }
+    },
+    {
+     "text": "The Kirk of Kinneddar was the cathedral of the Diocese of Moray between 1187 and 1208, and remained an important centre of diocesan administration and residence of the Bishop of Moray through the 13th and 14th centuries. Today little remains of the site except the old kirkyard, including the former parish cross.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/da/Drainie_carved_stones_1.jpg",
+      "width": 1280,
+      "height": 1625,
+      "page": "https://commons.wikimedia.org/wiki/File:Drainie_carved_stones_1.jpg",
+      "artist": "Andrew Gibb",
+      "license": "Public domain",
+      "caption": "Engraving of thirteen of the Drainie Carved Stones, discovered at Kinneddar in 1855"
+     }
+    },
+    {
+     "text": "The Bishop's Palace at Kinneddar went out of use in the 15th century when the barony of Kinneddar was combined into the larger barony of Spynie, with stone from the palace being used to build Spynie Palace. The Kirk of Kinneddar became redundant when its parish was combined with that of Ogstoun to form the new parish of Drainie in 1669.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Kineddar_Church_Location.jpg/1280px-Kineddar_Church_Location.jpg",
+      "width": 1280,
+      "height": 857,
+      "page": "https://commons.wikimedia.org/wiki/File:Kineddar_Church_Location.jpg",
+      "artist": "Billreid",
+      "license": "CC BY-SA 3.0",
+      "caption": "Kinneddar kirkyard with the raised mound giving the location of the ancient Kirk of Kinneddar"
+     }
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 61
+  },
+  {
+   "id": "2587895",
+   "title": "Otto Niemeyer",
+   "description": "British banker and civil servant",
    "topic": "london",
    "topicLabel": "London",
-   "url": "https://en.wikipedia.org/wiki/International_Inventions_Exhibition",
+   "url": "https://en.wikipedia.org/wiki/Otto_Niemeyer",
    "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/International_Inventions_Exhibition_award.jpg/1280px-International_Inventions_Exhibition_award.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Otto_Niemeyer.jpg/1280px-Otto_Niemeyer.jpg",
     "width": 1280,
-    "height": 1599,
-    "page": "https://commons.wikimedia.org/wiki/File:International_Inventions_Exhibition_award.jpg",
-    "artist": "Unknown authorUnknown author",
-    "license": "Public domain"
+    "height": 1397,
+    "page": "https://commons.wikimedia.org/wiki/File:Otto_Niemeyer.jpg",
+    "artist": "Unknown",
+    "license": "No restrictions"
    },
    "cards": [
     {
-     "text": "The International Inventions Exhibition was a world's fair held in South Kensington in 1885. As with the earlier exhibitions in a series of fairs in South Kensington following the Great Exhibition, Queen Victoria was patron and her son Albert Edward, the Prince of Wales, was president of the organising committee. It opened on 4 May and three and three-quarters of a million people had visited when it closed 6 months later.",
+     "text": "Sir Otto Ernst Niemeyer (23 November 1883 – 6 February 1971) was a British banker and civil servant. He served as a director of the Bank of England from 1938 to 1952 and a director of the Bank for International Settlements from 1931 to 1965.",
      "image": null
     },
     {
-     "text": "Countries participating included Austria-Hungary, Italy, Japan and the United States as well as the hosts, the United Kingdom. Attractions included pleasure gardens, fountains and music as well as inventions. One series of concerts including old instruments from Belgium. Other historical exhibits included five heliographs by Niépce with modern photographers such as Captain Thomas Honywood also being present.",
-     "image": null
+     "text": "An Oxford graduate, Niemeyer began working for HM Treasury in 1906 and rose rapidly through the ranks, finishing his time there as controller of finance (1922–1927). He was recruited to the Bank of England by Montagu Norman, and represented the bank at the League of Nations and on a number of missions overseas.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Otto_Niemeyer_21_July_1930_%28cropped%29.jpg/1280px-Otto_Niemeyer_21_July_1930_%28cropped%29.jpg",
+      "width": 1280,
+      "height": 1792,
+      "page": "https://commons.wikimedia.org/wiki/File:Otto_Niemeyer_21_July_1930_(cropped).jpg",
+      "artist": "Fairfax Corporation",
+      "license": "Public domain",
+      "caption": "Niemeyer in Australia in 1930"
+     }
     },
     {
-     "text": "Inventions included folding tables, the Sussex trug, lacquer covered wire from OKI, a meter from Ferranti, a 38-stop organ equipped with a new floating-lever pneumatic action, and Philip Cardew won a gold medal for his hot-wire galvanometer, or voltmeter. The Verity Brothers of Leeds won the \"highest award for building appliances\".",
+     "text": "His visit to Australia in 1930 contributed to a political crisis that resulted in the Australian Labor Party split of 1931 and the collapse of James Scullin's government.",
      "image": null
     }
    ],
    "truncated": false,
-   "readSeconds": 51
+   "readSeconds": 41
   },
   {
-   "id": "2602561",
-   "title": "Clurichaun",
-   "description": "Mischievous fairy from Irish folklore",
-   "topic": "folklore",
-   "topicLabel": "Folklore",
-   "url": "https://en.wikipedia.org/wiki/Clurichaun",
+   "id": "70885454",
+   "title": "Lazaretto Point War Memorial",
+   "description": "",
+   "topic": "scotland",
+   "topicLabel": "Scotland",
+   "url": "https://en.wikipedia.org/wiki/Lazaretto_Point_War_Memorial",
    "cover": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/4/43/Celtic_Fairy_Tales-1892-048-1.jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Lazaretto_Point_war_memorial_%28geograph_6203131%29.jpg",
     "width": 1280,
-    "height": 1242,
-    "page": "https://commons.wikimedia.org/wiki/File:Celtic_Fairy_Tales-1892-048-1.jpg",
-    "artist": "Jacobs",
-    "license": "Public domain"
+    "height": 1748,
+    "page": "https://commons.wikimedia.org/wiki/File:Lazaretto_Point_war_memorial_(geograph_6203131).jpg",
+    "artist": "Thomas Nugent",
+    "license": "CC BY-SA 2.0"
    },
    "cards": [
     {
-     "text": "The clurichaun or clúrachán (from Irish: clobhair-ceann) is a mischievous fairy in Irish folklore known for his great love of drinking and a tendency to haunt breweries, pubs and wine cellars. He is related to the leprechaun and has sometimes been conflated with him as a shoemaker and a guardian of hidden treasure.",
+     "text": "Erected in 1922, the Lazaretto Point War Memorial (known colloquially as the Lazaretto Memorial) is located in the Scottish village of Ardnadam in Argyll and Bute. It stands, at the apex of sharp bend in the A815, around the midpoint of the southern shores of the Holy Loch.",
      "image": null
     },
     {
-     "text": "This has led some folklorists to suppose that the clurichaun is merely a leprechaun on a drinking spree, while others regard them as regional variations of the same being. Like the leprechaun, the clurichaun is a solitary fairy, encountered alone rather than in groups, as distinct from the trooping fairies.",
+     "text": "It was designed by Boston, Menzies & Morton, of Greenock, and unveiled on 14 May 1922. It commemorates the local soldiers who died during service in World War I and World War II. Mrs John Brown, of nearby Sandbank, performed the unveiling. Five of her sons served in the conflicts, one of whom was killed in action. Reverend A. MacDonald M.A., also of Sandbank, officiated at the ceremony.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Sandbank_and_Ardnadam_War_Memorial_%281330529088%29.jpg",
+      "width": 1280,
+      "height": 1707,
+      "page": "https://commons.wikimedia.org/wiki/File:Sandbank_and_Ardnadam_War_Memorial_(1330529088).jpg",
+      "artist": "Tim Niblett",
+      "license": "CC BY 2.0",
+      "caption": ""
+     }
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 38
+  },
+  {
+   "id": "9876058",
+   "title": "St George's Fields, Westminster",
+   "description": "Former cemetery in Westminster, Greater London",
+   "topic": "london",
+   "topicLabel": "London",
+   "url": "https://en.wikipedia.org/wiki/St_George%27s_Fields,_Westminster",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/St_George%27s_Fields_building.jpg/1280px-St_George%27s_Fields_building.jpg",
+    "width": 1280,
+    "height": 960,
+    "page": "https://commons.wikimedia.org/wiki/File:St_George%27s_Fields_building.jpg",
+    "artist": "Charlie Dave https://www.flickr.com/photos/charliedave/",
+    "license": "CC BY 2.0"
+   },
+   "cards": [
+    {
+     "text": "St George's Fields are a former burial ground of St George's, Hanover Square, lying between Connaught Street and Bayswater Road in Tyburnia deconsecrated and sold off by the Church Commissioners in the 1970s to be built upon by The Utopian Housing Association, a housing trust.",
+     "image": null
+    },
+    {
+     "text": "The architects, Design 5, used a ziggurat style of building (similar to the Brunswick Centre by Patrick Hodgkinson), retaining much of the open space whilst creating 300 dwellings. Parts of the double walls surrounding the burial ground - reputedly designed to frustrate grave robbers - have been preserved along with a number of tombstones.",
+     "image": null
+    },
+    {
+     "text": "The burial ground was also used for years as an archery ground, hence the nearby Archery Close and one of the new buildings being called Archery Steps. The estate is now in private ownership although the grounds of St George's Fields are opened to the public once a year under the London Garden Square Scheme when one of London's oldest plane trees, with a girth of over 18 ft (5.5 m), may be seen set amongst the other trees.",
+     "image": null
+    },
+    {
+     "text": "Although the buildings on the estate are not listed they have been included within the Bayswater Road Conservation Area established by the City of Westminster to preserve the amenities of this historic area. Within ten minutes walk is London Paddington station, and the nearest London Underground stations are Marble Arch, Lancaster Gate on the Central line, and Edgware Road station on the Circle, District, and Hammersmith & City lines.",
+     "image": null
+    },
+    {
+     "text": "Post Code to look up location on either GPS or a map is W2 2YE.",
      "image": null
     }
    ],
    "truncated": false,
-   "readSeconds": 31
+   "readSeconds": 72
   }
  ]
 }
