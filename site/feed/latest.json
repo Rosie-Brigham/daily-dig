@@ -1,446 +1,58 @@
 {
- "date": "2026-12-19",
- "generatedAt": "2026-12-19T10:56:09.600Z",
- "totalReadSeconds": 721,
+ "date": "2026-12-20",
+ "generatedAt": "2026-12-20T11:01:11.644Z",
+ "totalReadSeconds": 1129,
  "posts": [
   {
-   "id": "63038973",
-   "title": "Lands of Templehouse",
-   "description": "Human settlement in Scotland",
-   "topic": "scotland",
-   "topicLabel": "Scotland",
-   "url": "https://en.wikipedia.org/wiki/Lands_of_Templehouse",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Templehouse_Farm%2C_Dunlop%2C_East_Ayrshire.jpg/1280px-Templehouse_Farm%2C_Dunlop%2C_East_Ayrshire.jpg",
-    "width": 1280,
-    "height": 777,
-    "page": "https://commons.wikimedia.org/wiki/File:Templehouse_Farm,_Dunlop,_East_Ayrshire.jpg",
-    "artist": "R.S.McLalland. 1913.",
-    "license": "Public domain"
-   },
-   "cards": [
-    {
-     "text": "The Lands of Templehouse formed a small estate lying between Aiket Castle and the town of Dunlop, East Ayrshire, Parish of Dunlop, Scotland. The laird's house at Templeland of Dunlop Hill, to give it its formal name, stood near to the ancient road leading from Dunlop to Kirkwood and on to Kennox.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Lane_to_Templehouse%2C_Dunlop%2C_East_Ayrshire.jpg/1280px-Lane_to_Templehouse%2C_Dunlop%2C_East_Ayrshire.jpg",
-      "width": 1280,
-      "height": 719,
-      "page": "https://commons.wikimedia.org/wiki/File:Lane_to_Templehouse,_Dunlop,_East_Ayrshire.jpg",
-      "artist": "Rosser1954",
-      "license": "CC BY-SA 4.0",
-      "caption": "Access lane to Templehouse"
-     }
-    },
-    {
-     "text": "The lands were held by the Knights Templar until a date prior to 1570 when the Gemmells of Templehouse were granted the property and remained there until 1962, a period of around 500 years. The spelling 'Gemmell' is used for consistency except where otherwise denoted.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Gemmill_of_Templehouse_gravestone%2C_Dunlop%2C_East_Ayrshire.jpg/1280px-Gemmill_of_Templehouse_gravestone%2C_Dunlop%2C_East_Ayrshire.jpg",
-      "width": 1280,
-      "height": 1010,
-      "page": "https://commons.wikimedia.org/wiki/File:Gemmill_of_Templehouse_gravestone,_Dunlop,_East_Ayrshire.jpg",
-      "artist": "Rosser1954",
-      "license": "CC BY-SA 4.0",
-      "caption": "Gemmill family tomb at Dunlop Church."
-     }
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 37
-  },
-  {
-   "id": "39510560",
-   "title": "Letter-Books of the City of London",
-   "description": "13th-16th century folio volumes",
-   "topic": "medieval-england",
-   "topicLabel": "Medieval England",
-   "url": "https://en.wikipedia.org/wiki/Letter-Books_of_the_City_of_London",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Letter-Book_I_spine.jpg/1280px-Letter-Book_I_spine.jpg",
-    "width": 1280,
-    "height": 2276,
-    "page": "https://commons.wikimedia.org/wiki/File:Letter-Book_I_spine.jpg",
-    "artist": "Hex",
-    "license": "CC BY-SA 4.0"
-   },
-   "cards": [
-    {
-     "text": "The Letter-Books of the City of London are a series of fifty folio volumes in vellum containing entries of the matters of in which the City of London was interested or concerned, beginning in 1275 and concluding in 1509. The volumes are part of the collection of the City of London Records Office, and are kept in the London Archives.",
-     "image": null
-    },
-    {
-     "text": "The volumes derive their name from being lettered from A to Z (with two odd volumes marked respectively &c. and AB) and again from AA to ZZ. Besides being known by distinctive letters, the earlier Letter-Books originally bore other titles, derived from the comparative size of each volume and the original colour of its binding.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Letter-Book_I_facing_pages.jpg/1280px-Letter-Book_I_facing_pages.jpg",
-      "width": 1280,
-      "height": 858,
-      "page": "https://commons.wikimedia.org/wiki/File:Letter-Book_I_facing_pages.jpg",
-      "artist": "Hex",
-      "license": "CC BY-SA 4.0",
-      "caption": "Two pages of Book I, on display at the London Metropolitan Archives."
-     }
-    },
-    {
-     "text": "Letter-Book A is referred to as the \"Lesser Black Book\" (Parvus or Minor Liber Niger); Letter-Book B as the \"Black Book\" (Liber Niger); Letter-Book C as the \"Greater Black Book\" (Major or Maximus Liber Niger); Letter-Book D as the \"Red Book\" (Liber Rubeus); and Letter-Book E as the \"White Book\" or \"New White Book of Writs and Memoranda\" (Liber Albus or Liber Albus novus de brevibus et memorandis).",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Letter-Book_I_English%2C_French%2C_and_Latin.jpg/1280px-Letter-Book_I_English%2C_French%2C_and_Latin.jpg",
-      "width": 1280,
-      "height": 2038,
-      "page": "https://commons.wikimedia.org/wiki/File:Letter-Book_I_English,_French,_and_Latin.jpg",
-      "artist": "Hex",
-      "license": "CC BY-SA 4.0",
-      "caption": "A page from Book I, showing entries in English, French, and Latin."
-     }
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 60
-  },
-  {
-   "id": "8465705",
-   "title": "Fairy fort",
-   "description": "Circular dwelling remains in Ireland",
-   "topic": "folklore",
-   "topicLabel": "Folklore",
-   "url": "https://en.wikipedia.org/wiki/Fairy_fort",
-   "cover": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/9/99/Fort_in_Knocknagranshy.jpg",
-    "width": 1280,
-    "height": 957,
-    "page": "https://commons.wikimedia.org/wiki/File:Fort_in_Knocknagranshy.jpg",
-    "artist": "Walkergw",
-    "license": "CC BY-SA 4.0"
-   },
-   "cards": [
-    {
-     "text": "Fairy forts (also known as lios or raths from the Irish, referring to an earthen mound) are the remains of stone circles, ringforts, hillforts, or other circular prehistoric dwellings in Ireland. From possibly the late Iron Age to early Christian times, people built circular structures with earth banks or ditches. These were sometimes topped with wooden palisades and wooden framed buildings.",
-     "image": null
-    },
-    {
-     "text": "As the dwellings were not durable, only vague circular marks often remained in the landscape. The remains of these structures, in conjunction with the vegetation around them, are associated with local traditions and folklore, perhaps involving fairies or other supposed supernatural entities, who would \"defend\" the structures from destruction by builders or farmers.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Ringfort_at_Cloonmung_-_geograph.org.uk_-_505475.jpg",
-      "width": 1280,
-      "height": 960,
-      "page": "https://commons.wikimedia.org/wiki/File:Ringfort_at_Cloonmung_-_geograph.org.uk_-_505475.jpg",
-      "artist": "Pamela Norrington",
-      "license": "CC BY-SA 2.0",
-      "caption": "Ringfort at Cloonmung, County Mayo"
-     }
-    },
-    {
-     "text": "As of 1991, there were between thirty and forty thousand identifiable fairy forts in Ireland's countryside, the oldest of them possibly dating back as early as 600 BCE.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Fairy_fort_near_Carrigcleena.jpg/1280px-Fairy_fort_near_Carrigcleena.jpg",
-      "width": 1280,
-      "height": 960,
-      "page": "https://commons.wikimedia.org/wiki/File:Fairy_fort_near_Carrigcleena.jpg",
-      "artist": "Tim Sheerman-Chase",
-      "license": "CC BY 2.0",
-      "caption": "Fairy fort at Carrigcleena, near Mallow, County Cork"
-     }
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 49
-  },
-  {
-   "id": "2217988",
-   "title": "Elgin Cathedral",
-   "description": "Historic ruin in Elgin, Moray, Scotland",
-   "topic": "medieval-scotland",
-   "topicLabel": "Medieval Scotland",
-   "url": "https://en.wikipedia.org/wiki/Elgin_Cathedral",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Elgin_Cathedral_from_Newmill_Road.jpg/1280px-Elgin_Cathedral_from_Newmill_Road.jpg",
-    "width": 1280,
-    "height": 853,
-    "page": "https://commons.wikimedia.org/wiki/File:Elgin_Cathedral_from_Newmill_Road.jpg",
-    "artist": "Lucas Kendall",
-    "license": "CC BY-SA 4.0"
-   },
-   "cards": [
-    {
-     "text": "Elgin Cathedral, also known as the Lantern of the North (Scots: Lantern o the North), is a historic ruin in Elgin, Moray, in northeast Scotland. Established in 1224 on land granted by King Alexander II, it was the seat of the bishops of Moray. It replaced the cathedral at Spynie, located 3 kilometres (2 mi) to the north, and was served by a small chapter of eight clerics.",
-     "image": null
-    },
-    {
-     "text": "By 1226, the expanding cathedral was staffed with 18 canons, a number that increased to 23 by 1242. Even then, the cathedral was regarded as a fine example of contemporary architecture, described as the \"ornament of the realm\" and the \"glory of the kingdom\". It was also the second-largest cathedral in Scotland, after St Andrews. It experienced major building phases.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Elgin_Cathedral_main_entrance.jpg",
-      "width": 1280,
-      "height": 2122,
-      "page": "https://commons.wikimedia.org/wiki/File:Elgin_Cathedral_main_entrance.jpg",
-      "artist": "Unknown",
-      "license": "Public domain",
-      "caption": "The main west portal before the Reformation"
-     }
-    },
-    {
-     "text": "The first followed an extensive fire in 1270 and then again after an incendiary attack in 1390 by Alexander Stewart, Earl of Buchan, later known as the \"Wolf of Badenoch\". The resulting structure featured a massive west front with twin towers and an impressive choir and presbytery, which also integrated an octagonal chapter house.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/8/87/St_Giles_Kirk_Elgin.jpg",
-      "width": 1280,
-      "height": 960,
-      "page": "https://commons.wikimedia.org/wiki/File:St_Giles_Kirk_Elgin.jpg",
-      "artist": "Billreid",
-      "license": "Public domain",
-      "caption": "St Giles Kirk"
-     }
-    },
-    {
-     "text": "By 1560, the year of the Scottish Reformation, the canonry reached its zenith with the number rising to 25. However, this also marked the beginning of the cathedral's decline when its congregation was moved to the parish church of St Giles. In 1567, the Privy Council ordered the removal of the lead that covered the roof to help fund the army.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/6/66/Destruction_of_Elgin_Cathedral_by_Thomas_Allom.JPG",
-      "width": 1280,
-      "height": 845,
-      "page": "https://commons.wikimedia.org/wiki/File:Destruction_of_Elgin_Cathedral_by_Thomas_Allom.JPG",
-      "artist": "Thomas Allom",
-      "license": "Public domain",
-      "caption": "19th-century depiction of the burning of Elgin Cathedral"
-     }
-    },
-    {
-     "text": "This exposed the interior to the elements. Significant structural failures followed, including the collapse of the choir roof in 1637 and the collapse of the central tower in 1711, destroying most of the nave. Major conservation and refurbishment work, begun in the early 19th century, continued until the late 20th century and has been followed by ongoing stabilisation work. Today, Elgin Cathedral is a scheduled monument managed by Historic Environment Scotland.",
-     "image": null
-    }
-   ],
-   "truncated": true,
-   "readSeconds": 98
-  },
-  {
-   "id": "711649",
-   "title": "Brompton Cemetery",
-   "description": "Historic cemetery in London",
+   "id": "10908566",
+   "title": "Old Royal Naval College",
+   "description": "World Heritage Site in London, England",
    "topic": "london",
    "topicLabel": "London",
-   "url": "https://en.wikipedia.org/wiki/Brompton_Cemetery",
+   "url": "https://en.wikipedia.org/wiki/Old_Royal_Naval_College",
    "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Uk_london_Brompton_Cemetery.jpg/1280px-Uk_london_Brompton_Cemetery.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Royal_Naval_College_Greenwich_view_from_the_Thames.jpg/1280px-Royal_Naval_College_Greenwich_view_from_the_Thames.jpg",
     "width": 1280,
-    "height": 958,
-    "page": "https://commons.wikimedia.org/wiki/File:Uk_london_Brompton_Cemetery.jpg",
-    "artist": "Arne Müseler",
-    "license": "CC BY-SA 4.0"
-   },
-   "cards": [
-    {
-     "text": "Brompton Cemetery (originally the West of London and Westminster Cemetery) is, since 1852, the first (and only) London cemetery to be Crown property, managed by The Royal Parks, in West Brompton in the Royal Borough of Kensington and Chelsea. It is one of the Magnificent Seven cemeteries. Established by Act of Parliament and laid out in 1839, it opened in 1840.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Charles_Booth_1889_map_-_detail_showing_Lillie_Bridge.png",
-      "width": 1280,
-      "height": 1247,
-      "page": "https://commons.wikimedia.org/wiki/File:Charles_Booth_1889_map_-_detail_showing_Lillie_Bridge.png",
-      "artist": "Charles Booth",
-      "license": "Public domain",
-      "caption": "Charles Booth 1889 map – detail showing Brompton Cemetery"
-     }
-    },
-    {
-     "text": "Consecrated by Charles James Blomfield, Bishop of London, in June 1840, it is one of Britain's oldest and most distinguished garden cemeteries.  Some 35,000 monuments, from simple headstones to substantial mausolea, mark more than 205,000 resting places. The site includes large plots for family mausolea, and common graves where coffins are piled deep into the earth. It also has a small columbarium, and a secluded Garden of Remembrance at the northern end for cremated remains.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Brompton_Cemetery_Chapel_09.JPG/1280px-Brompton_Cemetery_Chapel_09.JPG",
-      "width": 1280,
-      "height": 960,
-      "page": "https://commons.wikimedia.org/wiki/File:Brompton_Cemetery_Chapel_09.JPG",
-      "artist": "Edwardx",
-      "license": "CC BY-SA 3.0",
-      "caption": "Brompton Cemetery Chapel"
-     }
-    },
-    {
-     "text": "The cemetery continues to be open for burials. It is also known as an urban haven for nature. In 2014, it was awarded a National Lottery grant to carry out essential restoration and develop a visitor centre, among other improvements. The restoration work was completed in 2018. Although the cemetery was originally established by a private company, it is now the property of the Crown.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Tomb_of_Frederick_Richards_Leyland_03.JPG/1280px-Tomb_of_Frederick_Richards_Leyland_03.JPG",
-      "width": 1280,
-      "height": 1707,
-      "page": "https://commons.wikimedia.org/wiki/File:Tomb_of_Frederick_Richards_Leyland_03.JPG",
-      "artist": "Edwardx",
-      "license": "CC BY-SA 3.0",
-      "caption": "Tomb of Frederick Richards Leyland (the only Grade II* funerary monument in Brompton Cemetery)"
-     }
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 68
-  },
-  {
-   "id": "74439847",
-   "title": "Hilton of Cadboll Chapel",
-   "description": "Historic site",
-   "topic": "scotland",
-   "topicLabel": "Scotland",
-   "url": "https://en.wikipedia.org/wiki/Hilton_of_Cadboll_Chapel",
-   "cover": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Hilton_of_Cadboll_Chapel_20090615.jpg",
-    "width": 1280,
-    "height": 627,
-    "page": "https://commons.wikimedia.org/wiki/File:Hilton_of_Cadboll_Chapel_20090615.jpg",
-    "artist": "Otter",
+    "height": 768,
+    "page": "https://commons.wikimedia.org/wiki/File:Royal_Naval_College_Greenwich_view_from_the_Thames.jpg",
+    "artist": "Dmitry Tonkonog",
     "license": "CC BY-SA 3.0"
    },
    "cards": [
     {
-     "text": "The Hilton of Cadboll Chapel is the remains of a medieval chapel dedicated to the Virgin Mary. The chapel is located in Hilton of Cadboll, a village in the Highland council area. The site overlooks the Moray Firth and is about 5 meters above sea level. The chapel would have been a prominent landmark, as it would have been visible from both water and land.",
-     "image": null
-    },
-    {
-     "text": "The site is bordered on the north and west by rising ground, which would have provided a position where it was possible to look down over the site. The chapel likely dates to some time in the 13th century and was used for worship and burial. There is also evidence of Pictish activity on the same site from sometime between 650 and 900 CE.",
+     "text": "The Old Royal Naval College are buildings that serve as the architectural centrepiece of Maritime Greenwich, a World Heritage Site in Greenwich, London on the River Thames. Described by the United Nations Educational, Scientific and Cultural Organization (UNESCO) as being of \"outstanding universal value\", the site is considered to be the \"finest and most dramatically sited architectural and landscape ensemble in the British Isles\". ",
      "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Hilton_of_Cadboll_StoneDSCF6259.jpg/1280px-Hilton_of_Cadboll_StoneDSCF6259.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/United_Kingdom_relief_location_map.jpg/1280px-United_Kingdom_relief_location_map.jpg",
       "width": 1280,
-      "height": 2165,
-      "page": "https://commons.wikimedia.org/wiki/File:Hilton_of_Cadboll_StoneDSCF6259.jpg",
-      "artist": "Johnbod",
-      "license": "CC BY-SA 3.0",
-      "caption": "The Hilton of Cadboll stone on display in the National Museum of Scotland in Edinburgh"
-     }
-    },
-    {
-     "text": "An earlier chapel and burial ground may have been associated with this activity. Medieval pottery has been found on the site, which suggests that a settlement existed nearby during this period. It is possible that the chapel fell out of use during the Reformation. Eighteenth-century records indicate the chapel was in ruins by that time, and by 1856 it was being used as a shed.",
-     "image": null
-    },
-    {
-     "text": "The chapel has been in the care of the state since 1978. Today all that remains of the chapel and the burial grounds are the foundation of the chapel and a series of low, turf-covered banks. The site also consists of the famous Hilton of Cadboll Stone, burial grounds near the chapel, and a well, known as \"Oure Lady-Well.\"",
-     "image": null
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 74
-  },
-  {
-   "id": "65350149",
-   "title": "English Gothic stained glass windows",
-   "description": "Style of stained glass design in 12th to 16th century England",
-   "topic": "medieval-england",
-   "topicLabel": "Medieval England",
-   "url": "https://en.wikipedia.org/wiki/English_Gothic_stained_glass_windows",
-   "cover": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Canterbury_Cathedral_080_Jesse_tree.JPG",
-    "width": 1280,
-    "height": 1563,
-    "page": "https://commons.wikimedia.org/wiki/File:Canterbury_Cathedral_080_Jesse_tree.JPG",
-    "artist": "Medieval artist",
-    "license": "Public domain"
-   },
-   "cards": [
-    {
-     "text": "English Gothic stained glass windows were an important feature of English Gothic architecture, which appeared between the late 12th and late 16th centuries. They evolved from narrow windows filled with a mosaic of deeply-coloured pieces of glass into gigantic windows that filled entire walls, with a full range of colours and more naturalistic figures. In later windows, the figures were often coloured with silver stain, enamel paints and flashed glass.",
-     "image": null
-    },
-    {
-     "text": "Later windows used large areas of white glass, or grisaille, to bring more light into the interiors.  English Gothic windows followed roughly the same evolution of styles as English architecture: they followed windows in the Norman or Romanesque style, beginning in the late 12th century. somewhat later than in France. In the 13th century, the Decorated style appeared, which was divided into two periods: the later being the more ornate curvilinear.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Thomas-becket-window.jpg",
-      "width": 1280,
-      "height": 853,
-      "page": "https://commons.wikimedia.org/wiki/File:Thomas-becket-window.jpg",
-      "artist": "Original uploader was HVH at en.wikipedia (Original text : Holly Hayes / www.sac",
+      "height": 1978,
+      "page": "https://commons.wikimedia.org/wiki/File:United_Kingdom_relief_location_map.jpg",
+      "artist": "Alexrk2",
       "license": "CC BY-SA 3.0",
       "caption": ""
      }
     },
     {
-     "text": "The next and last period was the Perpendicular Gothic, which lasted well into the 16th century, longer than in continental Europe. Much of the original glass was destroyed in the English Reformation and has been replaced with modern work. However, examples of original glass are found in Canterbury Cathedral, Wells Cathedral, York Minster and Lincoln Cathedral.",
+     "text": "Formerly the site of a royal palace, the old college was originally constructed to serve as the Royal Navy's Greenwich Hospital, designed by Christopher Wren, and built between 1696 and 1712. The hospital closed in 1869 and so between 1873 and 1998 the buildings were used as a training establishment for the Royal Naval College, Greenwich. Wren incorporated the older Queen's House into the layout design, particularly in maintaining the long axial view for the House to the river.",
      "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/8/86/Canterbury_Cathedral_012_window_showing_leading_and_support.JPG",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Microcosm_of_London_Plate_097_-_Greenwich_Hospital_Microcosm_edited.jpg",
       "width": 1280,
-      "height": 1707,
-      "page": "https://commons.wikimedia.org/wiki/File:Canterbury_Cathedral_012_window_showing_leading_and_support.JPG",
-      "artist": "Unknown authorUnknown author",
+      "height": 962,
+      "page": "https://commons.wikimedia.org/wiki/File:Microcosm_of_London_Plate_097_-_Greenwich_Hospital_Microcosm_edited.jpg",
+      "artist": "Thomas Rowlandson (1756–1827) and Augustus Charles Pugin (1762–1832) (after) Joh",
       "license": "Public domain",
       "caption": ""
      }
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 63
-  },
-  {
-   "id": "3085794",
-   "title": "Lutin",
-   "description": "French folkloric hobgoblin",
-   "topic": "folklore",
-   "topicLabel": "Folklore",
-   "url": "https://en.wikipedia.org/wiki/Lutin",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Lutin_by_godo.jpg/1280px-Lutin_by_godo.jpg",
-    "width": 1280,
-    "height": 1760,
-    "page": "https://commons.wikimedia.org/wiki/File:Lutin_by_godo.jpg",
-    "artist": "Godo",
-    "license": "CC BY-SA 3.0"
-   },
-   "cards": [
-    {
-     "text": "A lutin (French pronunciation: [lytɛ̃]) is a type of hobgoblin (an amusing goblin) in French folklore and fairy tales. Female lutins are called lutines (French pronunciation: [lytin]). A lutin (varieties include the Nain Rouge or \"red dwarf\") plays a similar role in the folklore of Normandy to household spirits in England, Germany and Scandinavia. Lutin is generally translated into English as: brownie, elf, fairy, gnome, goblin, hobgoblin, imp, leprechaun, pixie, puck, jetin or sprite.",
-     "image": null
     },
     {
-     "text": "It sometimes takes the form of a horse saddled ready to ride, and in this shape is called Le Cheval Bayard. Lutins sometimes tangle people's or horses' hair into elf-locks.",
-     "image": null
-    },
-    {
-     "text": "A French fairy tale, \"Le Prince Lutin\", written in 1697 by Marie Catherine d'Aulnoy has a description of the \"air, water and terrestrial lutin\": \"You are invisible when you like it; you cross in one moment the vast space of the universe; you rise without having wings; you go through the ground without dying; you penetrate the abysses of the sea without drowning; you enter everywhere, though the windows and the doors are closed; and, when you decide to, you can let yourself be seen in your natural form.\"",
-     "image": null
-    },
-    {
-     "text": "In this story a red hat with two feathers makes the lutin invisible. Lutins also assist Père Noël in Lapland.",
-     "image": null
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 60
-  },
-  {
-   "id": "26929346",
-   "title": "Kinneddar",
-   "description": "Castle in Scotland, United Kingdom",
-   "topic": "medieval-scotland",
-   "topicLabel": "Medieval Scotland",
-   "url": "https://en.wikipedia.org/wiki/Kinneddar",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Mercatcross.jpg/1280px-Mercatcross.jpg",
-    "width": 1280,
-    "height": 1707,
-    "page": "https://commons.wikimedia.org/wiki/File:Mercatcross.jpg",
-    "artist": "User:Billreid",
-    "license": "CC BY-SA 3.0"
-   },
-   "cards": [
-    {
-     "text": "Kinneddar is a small settlement on the outskirts of Lossiemouth in Moray, Scotland, near the main entrance to RAF Lossiemouth. Long predating the modern town of Lossiemouth, Kinneddar was a major monastic centre for the Pictish kingdom of Fortriu from the 6th or 7th centuries, and the source of the important collection of Pictish stones called the Drainie Carved Stones.",
+     "text": "The site is now managed by the Greenwich Foundation for the Old Royal Naval College, established in 1997 to conserve the buildings and grounds and convert them into a cultural destination.",
      "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Laich_of_Moray_and_Loch_Spynie_1730.png/1280px-Laich_of_Moray_and_Loch_Spynie_1730.png",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Royal-naval-college-gw.jpg",
       "width": 1280,
-      "height": 838,
-      "page": "https://commons.wikimedia.org/wiki/File:Laich_of_Moray_and_Loch_Spynie_1730.png",
-      "artist": "Joseph Avery and George Wade",
-      "license": "Public domain",
-      "caption": "Kinneddar shown as \"Kinedward\" on a 1730 military map of Moray, also showing the remnants of the sea loch that originally cut the site off from the mainland."
-     }
-    },
-    {
-     "text": "The Kirk of Kinneddar was the cathedral of the Diocese of Moray between 1187 and 1208, and remained an important centre of diocesan administration and residence of the Bishop of Moray through the 13th and 14th centuries. Today little remains of the site except the old kirkyard, including the former parish cross.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/d/da/Drainie_carved_stones_1.jpg",
-      "width": 1280,
-      "height": 1625,
-      "page": "https://commons.wikimedia.org/wiki/File:Drainie_carved_stones_1.jpg",
-      "artist": "Andrew Gibb",
-      "license": "Public domain",
-      "caption": "Engraving of thirteen of the Drainie Carved Stones, discovered at Kinneddar in 1855"
-     }
-    },
-    {
-     "text": "The Bishop's Palace at Kinneddar went out of use in the 15th century when the barony of Kinneddar was combined into the larger barony of Spynie, with stone from the palace being used to build Spynie Palace. The Kirk of Kinneddar became redundant when its parish was combined with that of Ogstoun to form the new parish of Drainie in 1669.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Kineddar_Church_Location.jpg/1280px-Kineddar_Church_Location.jpg",
-      "width": 1280,
-      "height": 857,
-      "page": "https://commons.wikimedia.org/wiki/File:Kineddar_Church_Location.jpg",
-      "artist": "Billreid",
+      "height": 1600,
+      "page": "https://commons.wikimedia.org/wiki/File:Royal-naval-college-gw.jpg",
+      "artist": "The original uploader was MykReeve at English Wikipedia.",
       "license": "CC BY-SA 3.0",
-      "caption": "Kinneddar kirkyard with the raised mound giving the location of the ancient Kirk of Kinneddar"
+      "caption": ""
      }
     }
    ],
@@ -448,120 +60,848 @@
    "readSeconds": 61
   },
   {
-   "id": "2587895",
-   "title": "Otto Niemeyer",
-   "description": "British banker and civil servant",
-   "topic": "london",
-   "topicLabel": "London",
-   "url": "https://en.wikipedia.org/wiki/Otto_Niemeyer",
+   "id": "1500962",
+   "title": "Calton Hill",
+   "description": "Hill in central Edinburgh, Scotland",
+   "topic": "medieval-scotland",
+   "topicLabel": "Medieval Scotland",
+   "url": "https://en.wikipedia.org/wiki/Calton_Hill",
    "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Otto_Niemeyer.jpg/1280px-Otto_Niemeyer.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Edinburgh_Calton_Hill.jpg/1280px-Edinburgh_Calton_Hill.jpg",
     "width": 1280,
-    "height": 1397,
-    "page": "https://commons.wikimedia.org/wiki/File:Otto_Niemeyer.jpg",
-    "artist": "Unknown",
-    "license": "No restrictions"
+    "height": 802,
+    "page": "https://commons.wikimedia.org/wiki/File:Edinburgh_Calton_Hill.jpg",
+    "artist": "Saffron Blaze",
+    "license": "CC BY 3.0"
    },
    "cards": [
     {
-     "text": "Sir Otto Ernst Niemeyer (23 November 1883 – 6 February 1971) was a British banker and civil servant. He served as a director of the Bank of England from 1938 to 1952 and a director of the Bank for International Settlements from 1931 to 1965.",
-     "image": null
-    },
-    {
-     "text": "An Oxford graduate, Niemeyer began working for HM Treasury in 1906 and rose rapidly through the ranks, finishing his time there as controller of finance (1922–1927). He was recruited to the Bank of England by Montagu Norman, and represented the bank at the League of Nations and on a number of missions overseas.",
+     "text": "Calton Hill (; Scottish Gaelic: Cnoc Coilltinn) is a hill in central Edinburgh, Scotland, situated beyond the east end of Princes Street and included in the city's UNESCO World Heritage Site. Views of, and from, the hill are often used in photographs and paintings of the city.",
      "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Otto_Niemeyer_21_July_1930_%28cropped%29.jpg/1280px-Otto_Niemeyer_21_July_1930_%28cropped%29.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Edinburgh_UK_relief_location_map.jpg/1280px-Edinburgh_UK_relief_location_map.jpg",
       "width": 1280,
-      "height": 1792,
-      "page": "https://commons.wikimedia.org/wiki/File:Otto_Niemeyer_21_July_1930_(cropped).jpg",
-      "artist": "Fairfax Corporation",
-      "license": "Public domain",
-      "caption": "Niemeyer in Australia in 1930"
+      "height": 1333,
+      "page": "https://commons.wikimedia.org/wiki/File:Edinburgh_UK_relief_location_map.jpg",
+      "artist": "Nilfanion, created using Ordnance Survey data",
+      "license": "CC BY-SA 3.0",
+      "caption": ""
      }
     },
     {
-     "text": "His visit to Australia in 1930 contributed to a political crisis that resulted in the Australian Labor Party split of 1931 and the collapse of James Scullin's government.",
+     "text": "Calton Hill is the headquarters of the Scottish Government, which is based at St Andrew's House, on the steep southern slope of the hill. The Scottish Parliament Building and other prominent buildings such as Holyrood Palace lie near the foot of the hill.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Scotland_relief_location_map.jpg",
+      "width": 1280,
+      "height": 1683,
+      "page": "https://commons.wikimedia.org/wiki/File:Scotland_relief_location_map.jpg",
+      "artist": "Scotland_location_map.svg: Eric Gaba, NordNordWest derivative work: Uwe Dedering",
+      "license": "CC BY-SA 3.0",
+      "caption": ""
+     }
+    },
+    {
+     "text": "Calton Hill is also the location of several monuments and buildings: the National Monument, the Nelson Monument, the Dugald Stewart Monument, the old Royal High School, the Robert Burns Monument, the Political Martyrs' Monument and the City Observatory. The area lies between the Edinburgh districts of Greenside and Abbeyhill.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Calton_Hill_-_aerial_-_2025-04-18_02.jpg/1280px-Calton_Hill_-_aerial_-_2025-04-18_02.jpg",
+      "width": 1280,
+      "height": 720,
+      "page": "https://commons.wikimedia.org/wiki/File:Calton_Hill_-_aerial_-_2025-04-18_02.jpg",
+      "artist": "瑞丽江的河水",
+      "license": "CC BY-SA 4.0",
+      "caption": "An aerial view of Calton Hill"
+     }
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 52
+  },
+  {
+   "id": "2934451",
+   "title": "St. Martin's Day",
+   "description": "Feast day of Saint Martin of Tours",
+   "topic": "scotland",
+   "topicLabel": "Scotland",
+   "url": "https://en.wikipedia.org/wiki/St._Martin%27s_Day",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Sint_Maartenskermis._Rijksmuseum_SK-A-860.jpeg/1280px-Sint_Maartenskermis._Rijksmuseum_SK-A-860.jpeg",
+    "width": 1280,
+    "height": 940,
+    "page": "https://commons.wikimedia.org/wiki/File:Sint_Maartenskermis._Rijksmuseum_SK-A-860.jpeg",
+    "artist": "Pieter Balten",
+    "license": "Public domain"
+   },
+   "cards": [
+    {
+     "text": "Saint Martin's Day or Martinmas (obsolete: Martlemas), and historically called Old Halloween or Old All Hallows Eve, is the feast day of Saint Martin of Tours and is celebrated in the liturgical year on 11 November. In the Middle Ages and early modern period, it was an important festival in many parts of Europe, particularly Germanic-speaking regions. In these regions, it marked the end of the harvest season and beginning of winter and the \"winter revelling season\".",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/6/63/Martinigansl_mit_Rotkraut_und_Serviettenkn%C3%B6del.jpg",
+      "width": 1280,
+      "height": 960,
+      "page": "https://commons.wikimedia.org/wiki/File:Martinigansl_mit_Rotkraut_und_Serviettenkn%C3%B6del.jpg",
+      "artist": "Zyance",
+      "license": "CC BY-SA 2.5",
+      "caption": "A tradition on St Martin's Eve or Day is to share a goose for dinner."
+     }
+    },
+    {
+     "text": "Traditions include feasting on 'Martinmas goose' or 'Martinmas beef', drinking the first wine of the season, and mumming. In some German and Dutch-speaking towns, there are processions of children with lanterns (Laternelaufen), sometimes led by a horseman representing St Martin. The saint was also said to bestow gifts on children. In the Rhineland, it is also marked by lighting bonfires.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Frankfurt_am_Main_Sankt-Martins-Umzug_2.jpg/1280px-Frankfurt_am_Main_Sankt-Martins-Umzug_2.jpg",
+      "width": 1280,
+      "height": 853,
+      "page": "https://commons.wikimedia.org/wiki/File:Frankfurt_am_Main_Sankt-Martins-Umzug_2.jpg",
+      "artist": "Dr. Thomas Liptak",
+      "license": "CC BY-SA 4.0",
+      "caption": "St. Martin's procession in Frankfurt"
+     }
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 48
+  },
+  {
+   "id": "2192069",
+   "title": "Voodoo doll",
+   "description": "Effigy into which pins are inserted",
+   "topic": "folklore",
+   "topicLabel": "Folklore",
+   "url": "https://en.wikipedia.org/wiki/Voodoo_doll",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Poup%C3%A9e_vaudou.jpg/1280px-Poup%C3%A9e_vaudou.jpg",
+    "width": 1280,
+    "height": 826,
+    "page": "https://commons.wikimedia.org/wiki/File:Poup%C3%A9e_vaudou.jpg",
+    "artist": "BeatrixBelibaste",
+    "license": "CC BY-SA 3.0"
+   },
+   "cards": [
+    {
+     "text": "A voodoo doll is an effigy that is typically used for the insertion of pins. Such practices are found in various forms in the magical traditions of many cultures around the world. Despite its name, the voodoo doll is not prominent in the African diaspora religions of Haitian Vodou nor Louisiana Voodoo.",
+     "image": null
+    },
+    {
+     "text": "The association of the voodoo doll and the religion of Voodoo was established through the presentation of the latter in Western popular culture during the first half of the 20th century as part of the broader negative depictions of Black and Afro-Caribbean religious practices in the United States. In John Houston Craige's 1933 book Black Bagdad: The Arabian Nights Adventures of a Marine Captain in Haiti, a Haitian prisoner is described sticking pins into an effigy to induce illness.",
+     "image": null
+    },
+    {
+     "text": "In film, representations of Haitian Vodou in works such as Victor Halperin's 1932 White Zombie and Jacques Tourneur’s 1943 I Walked with a Zombie also involves the use of the dolls. By the early 21st century, the image of the voodoo doll had become particularly pervasive. It had become a novelty item available for purchase, with examples being provided in vending machines in British shopping centres.",
      "image": null
     }
    ],
    "truncated": false,
-   "readSeconds": 41
+   "readSeconds": 55
   },
   {
-   "id": "70885454",
-   "title": "Lazaretto Point War Memorial",
-   "description": "",
+   "id": "491923",
+   "title": "Battersea Shield",
+   "description": "Celtic archaeological discovery",
+   "topic": "archaeology",
+   "topicLabel": "Archaeology",
+   "url": "https://en.wikipedia.org/wiki/Battersea_Shield",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Battersea_Shield_2026.JPG/1280px-Battersea_Shield_2026.JPG",
+    "width": 1280,
+    "height": 2068,
+    "page": "https://commons.wikimedia.org/wiki/File:Battersea_Shield_2026.JPG",
+    "artist": "Geni",
+    "license": "CC BY-SA 4.0"
+   },
+   "cards": [
+    {
+     "text": "The Battersea Shield is the bronze facing of an Iron Age shield, decorated in Insular La Tène style and found in the River Thames at Battersea, London. It is the best-known Iron Age shield from Britain. The body of the shield, made of an organic material, likely wood or leather, has not survived. The British Museum, which acquired the shield in 1857, dates it to around 350–50 BC, though some argue for a slightly later date.",
+     "image": null
+    },
+    {
+     "text": "A replica is in the London Museum. The shield shows no sign it was ever used in battle. Its dents and breaks could have happened in the river or during its recovery, and the delicate handle-cover would not have survived rough use.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/London_-_British_Museum_-_2453.jpg/1280px-London_-_British_Museum_-_2453.jpg",
+      "width": 1280,
+      "height": 2065,
+      "page": "https://commons.wikimedia.org/wiki/File:London_-_British_Museum_-_2453.jpg",
+      "artist": "Jorge Royan",
+      "license": "CC BY-SA 3.0",
+      "caption": "Battersea Shield closeup"
+     }
+    },
+    {
+     "text": "Stead suggested that the shield may have been lost in a battle by the river or from a capsized boat, but that it was just as likely placed in the river deliberately as an offering to a Celtic god. Garrow and Gosden suggest that shields this small would provide little physical protection, and so may have been apotropaic, protecting people against harmful forces both human and otherwise.",
+     "image": null
+    },
+    {
+     "text": "Because the shield is unique, assessments of its date are subjective.",
+     "image": null
+    },
+    {
+     "text": "The British Museum dates it to around 350–50 BC. Cyril Fox proposed about 75 BC, and Christopher Hawkes argued for about 25–15 BC. Martyn Jope first placed it no later than about 150 BC, then later moved it to the late first century BC or early first century AD. Arguments for a late date point to the symmetry of the shield's design, seen as Roman influence, and to similar red roundels in British burials from around AD 1.",
+     "image": null
+    }
+   ],
+   "truncated": true,
+   "readSeconds": 79
+  },
+  {
+   "id": "69982447",
+   "title": "Corleck Head",
+   "description": "Iron Age carved stone head from Ireland",
+   "topic": "ireland",
+   "topicLabel": "Ireland",
+   "url": "https://en.wikipedia.org/wiki/Corleck_Head",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Testa_in_pietra_con_pi%C3%B9_facce%2C_da_corleck_hill%2C_co._di_cavan%2C_I-II_secolo_dc._03.jpg/1280px-Testa_in_pietra_con_pi%C3%B9_facce%2C_da_corleck_hill%2C_co._di_cavan%2C_I-II_secolo_dc._03.jpg",
+    "width": 1280,
+    "height": 1460,
+    "page": "https://commons.wikimedia.org/wiki/File:Testa_in_pietra_con_pi%C3%B9_facce,_da_corleck_hill,_co._di_cavan,_I-II_secolo_dc._03.jpg",
+    "artist": "Sailko",
+    "license": "CC BY 3.0"
+   },
+   "cards": [
+    {
+     "text": "The Corleck Head is a 1st- or 2nd-century AD three-faced Irish stone idol discovered in Drumeague in County Cavan c. 1855. Its dating to the Iron Age is based on its iconography, which is similar to that of contemporary northern European Celtic art artefacts. Most archaeologists believe that it probably depicts a Celtic god and was intended to be placed on top of a larger shrine.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/d2/The_Corleck_Gods.jpg",
+      "width": 1280,
+      "height": 1050,
+      "page": "https://commons.wikimedia.org/wiki/File:The_Corleck_Gods.jpg",
+      "artist": "Unknown",
+      "license": "Public domain",
+      "caption": "Speculative drawing showing the Corraghy heads to the left and right with the Corleck Head above and centre"
+     }
+    },
+    {
+     "text": "The head is carved from a single block of limestone into three simply described faces. They each have similar features, including protruding eyes, thin and narrow mouths and enigmatic expressions. The head's exact dating and cultural significance are difficult to establish. The faces may depict all-knowing, all-seeing gods representing the unity of the past, present and future.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Testa_in_pietra_con_pi%C3%B9_facce%2C_da_corleck_hill%2C_co._di_cavan%2C_I-II_secolo_dc._01.jpg/1280px-Testa_in_pietra_con_pi%C3%B9_facce%2C_da_corleck_hill%2C_co._di_cavan%2C_I-II_secolo_dc._01.jpg",
+      "width": 1280,
+      "height": 1520,
+      "page": "https://commons.wikimedia.org/wiki/File:Testa_in_pietra_con_pi%C3%B9_facce,_da_corleck_hill,_co._di_cavan,_I-II_secolo_dc._01.jpg",
+      "artist": "Sailko",
+      "license": "CC BY 3.0",
+      "caption": ""
+     }
+    },
+    {
+     "text": "The head is assumed to have been intended for ceremonial use on the nearby Corleck Hill, a major religious centre during the late Iron Age and a site for celebration of the Lughnasadh, a pre-Christian harvest festival. Most archaeologists assume the head was buried in the Early Middle Ages. When unearthed, the sculpture was regarded as an insignificant local curiosity and for decades was placed on a farm gatepost.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Corleck_Head_A4.jpg/1280px-Corleck_Head_A4.jpg",
+      "width": 1280,
+      "height": 1441,
+      "page": "https://commons.wikimedia.org/wiki/File:Corleck_Head_A4.jpg",
+      "artist": "Ceoil",
+      "license": "CC0",
+      "caption": ""
+     }
+    },
+    {
+     "text": "Its age was realised in 1937 by the local historian Thomas J. Barron and the Austrian archaeologist Adolf Mahr, director of the National Museum of Ireland (NMI). Since Mahr's acquisition, the head has been on permanent display at the NMI.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Corleck_head_Faces.jpg/1280px-Corleck_head_Faces.jpg",
+      "width": 1280,
+      "height": 519,
+      "page": "https://commons.wikimedia.org/wiki/File:Corleck_head_Faces.jpg",
+      "artist": "Ceoil",
+      "license": "CC0",
+      "caption": "Composite view of the three faces showing them as they would appear if the viewer walked from left to right around the head"
+     }
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 81
+  },
+  {
+   "id": "198970",
+   "title": "Thing (assembly)",
+   "description": "Governing assembly of early Germanic societies",
+   "topic": "medieval-england",
+   "topicLabel": "Medieval England",
+   "url": "https://en.wikipedia.org/wiki/Thing_(assembly)",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Germaanse_volksvergadering_%28cropped%29.jpg/1280px-Germaanse_volksvergadering_%28cropped%29.jpg",
+    "width": 1280,
+    "height": 909,
+    "page": "https://commons.wikimedia.org/wiki/File:Germaanse_volksvergadering_(cropped).jpg",
+    "artist": "Charles Rochussen",
+    "license": "Public domain"
+   },
+   "cards": [
+    {
+     "text": "A thing, also known as a folkmoot, assembly, tribal council, and by other names, was a governing assembly in early Germanic societies, made up of the free people of the community, and presided over by a lawspeaker. Things took place regularly, usually at prominent places accessible by travel. They provided legislative functions, as well as social events and trade opportunities.",
+     "image": null
+    },
+    {
+     "text": "In modern usage, the meaning of this word in English and other languages has shifted to mean not just an assemblage of some sort but also simply an object of any kind. Thingstead (Old English: þingstede) or thingstow (Old English: þingstōw) is the English term for the location where a thing was held.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Germanische-ratsversammlung_1-1250x715.jpg",
+      "width": 1280,
+      "height": 721,
+      "page": "https://commons.wikimedia.org/wiki/File:Germanische-ratsversammlung_1-1250x715.jpg",
+      "artist": "The original uploader was Wolpertinger at German Wikipedia.",
+      "license": "Public domain",
+      "caption": "Germanic thing, drawn after the depiction in a relief of the Column of Marcus Aurelius in Rome (193 CE)"
+     }
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 37
+  },
+  {
+   "id": "10095871",
+   "title": "Equestrian statue of William III, Bristol",
+   "description": "Statue in Queen Square, Bristol, England",
+   "topic": "bristol",
+   "topicLabel": "Bristol",
+   "url": "https://en.wikipedia.org/wiki/Equestrian_statue_of_William_III,_Bristol",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/King_William_III_statue_Queen_Square%2C_Bristol.jpg/1280px-King_William_III_statue_Queen_Square%2C_Bristol.jpg",
+    "width": 1280,
+    "height": 1912,
+    "page": "https://commons.wikimedia.org/wiki/File:King_William_III_statue_Queen_Square,_Bristol.jpg",
+    "artist": "NotFromUtrecht",
+    "license": "CC BY-SA 3.0"
+   },
+   "cards": [
+    {
+     "text": "The equestrian statue of William III is a historic statue in the centre of Queen Square in Bristol, England. It is a Grade I listed building. The statue of William III by John Michael Rysbrack, cast in 1733 and erected in 1736 to signify Bristol's Whig support of the Crown and Parliament Recognition Act 1689. The original plan was to have a statue of George II.",
+     "image": null
+    },
+    {
+     "text": "During World War II the statue was moved to Badminton and subsequently restored and returned to the square in 1948. The bronze statue is on a Portland ashlar pedestal with a moulded plinth and cornice. It depicts the king in Roman dress.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Equestrian_Statue_of_King_William_III_in_Queen_Square.png",
+      "width": 1280,
+      "height": 927,
+      "page": "https://commons.wikimedia.org/wiki/File:Equestrian_Statue_of_King_William_III_in_Queen_Square.png",
+      "artist": "John Chilcott",
+      "license": "Public domain",
+      "caption": "Engraving of the statue, published in Chilcott's Descriptive History of Bristol, 1846"
+     }
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 36
+  },
+  {
+   "id": "398862",
+   "title": "Royal Arsenal",
+   "description": "Public community common, and housing, formerly a Military owned site",
+   "topic": "london",
+   "topicLabel": "London",
+   "url": "https://en.wikipedia.org/wiki/Royal_Arsenal",
+   "cover": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/42/Woolwich_royal_arsenal_gatehouse_1.jpg",
+    "width": 1280,
+    "height": 852,
+    "page": "https://commons.wikimedia.org/wiki/File:Woolwich_royal_arsenal_gatehouse_1.jpg",
+    "artist": "\"Fin Fahey\"",
+    "license": "CC BY-SA 2.5"
+   },
+   "cards": [
+    {
+     "text": "The Royal Arsenal, Woolwich is an establishment on the south bank of the River Thames in Woolwich in south-east London, England, that was used for the manufacture of armaments and ammunition, proofing, and explosives research for the British armed forces. It was originally known as the Woolwich Warren, having begun on land previously used as a domestic warren in the grounds of a mid-16th century Tudor house, Tower Place.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Greenwich_Heritage_Centre%2C_Woolwich_-_RA_%26_RMA_exhibition_30_%28cropped%29.jpg/1280px-Greenwich_Heritage_Centre%2C_Woolwich_-_RA_%26_RMA_exhibition_30_%28cropped%29.jpg",
+      "width": 1280,
+      "height": 1069,
+      "page": "https://commons.wikimedia.org/wiki/File:Greenwich_Heritage_Centre,_Woolwich_-_RA_%26_RMA_exhibition_30_(cropped).jpg",
+      "artist": "Kleon3",
+      "license": "CC BY-SA 4.0",
+      "caption": "The octagonal tower of Tower Place alongside the Royal Military Academy"
+     }
+    },
+    {
+     "text": "Much of the initial history of the site is linked with that of the Office of Ordnance, which purchased the Warren in the late 17th century in order to expand an earlier base at Gun Wharf in Woolwich Dockyard. Over the next two centuries, as operations grew and innovations were pursued, the site expanded massively. At the time of the First World War the Arsenal covered 1,285 acres (520 ha) and employed close to 80,000 people.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/118_of_%27Woolwich._Guide_to_the_Royal_Arsenal._%28Reprint_of_%E2%80%9CWarlike_Woolwich.%E2%80%9D%29_Tenth_thousand%27_%2811175584073%29.jpg/1280px-118_of_%27Woolwich._Guide_to_the_Royal_Arsenal._%28Reprint_of_%E2%80%9CWarlike_Woolwich.%E2%80%9D%29_Tenth_thousand%27_%2811175584073%29.jpg",
+      "width": 1280,
+      "height": 868,
+      "page": "https://commons.wikimedia.org/wiki/File:118_of_%27Woolwich._Guide_to_the_Royal_Arsenal._(Reprint_of_%E2%80%9CWarlike_Woolwich.%E2%80%9D)_Tenth_thousand%27_(11175584073).jpg",
+      "artist": "The British Library",
+      "license": "No restrictions",
+      "caption": "A map drawn in 1701 shows a triangle of carriage sheds (built over Prince Rupert's Battery, top left), proof butts and experiment area (top right), the Laboratory quadrangle (bottom) and land in between used for storage"
+     }
+    },
+    {
+     "text": "Thereafter its operations were scaled down. It finally closed as a factory in 1967 and the Ministry of Defence moved out in 1994. Today the area, so long a secret enclave, is open to the public and is being redeveloped for housing and community use.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Greenwich_Heritage_Centre%2C_Woolwich_-_RA_%26_RMA_exhibition_28.jpg/1280px-Greenwich_Heritage_Centre%2C_Woolwich_-_RA_%26_RMA_exhibition_28.jpg",
+      "width": 1280,
+      "height": 632,
+      "page": "https://commons.wikimedia.org/wiki/File:Greenwich_Heritage_Centre,_Woolwich_-_RA_%26_RMA_exhibition_28.jpg",
+      "artist": "Kleon3",
+      "license": "CC BY-SA 4.0",
+      "caption": "Shot stacked up outside the Royal Laboratory gates and rows of guns arrayed in the background (James Cockburn, 1795)."
+     }
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 66
+  },
+  {
+   "id": "17457149",
+   "title": "Birnie Kirk",
+   "description": "Church in Moray, Scotland",
+   "topic": "medieval-scotland",
+   "topicLabel": "Medieval Scotland",
+   "url": "https://en.wikipedia.org/wiki/Birnie_Kirk",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Birnie_Kirk.jpg/1280px-Birnie_Kirk.jpg",
+    "width": 1280,
+    "height": 960,
+    "page": "https://commons.wikimedia.org/wiki/File:Birnie_Kirk.jpg",
+    "artist": "Billreid at English Wikipedia",
+    "license": "CC BY-SA 3.0"
+   },
+   "cards": [
+    {
+     "text": "Birnie Kirk is a 12th century parish church located near Elgin, in Moray, Scotland. It was the first cathedral of the Bishop of Moray and is one of the oldest in Scotland to have been in continuous use. The graveyard, symbol stone and archaeological remains under the church have been designated a scheduled monument by Historic Environment Scotland.",
+     "image": null
+    },
+    {
+     "text": "BBC News reported on 22 November 2023 that \"the 12th Century building is due to close by 2027, as the Church of Scotland undergoes what has been described as 'radical reform' amid falling congregations. The building will continue to be maintained by the Kirk Session pending its release, a Church of Scotland spokesman said in a statement.\"[1]",
+     "image": null
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 34
+  },
+  {
+   "id": "1594711",
+   "title": "PFA Scotland Players' Player of the Year",
+   "description": "Sports award in Scotland",
    "topic": "scotland",
    "topicLabel": "Scotland",
-   "url": "https://en.wikipedia.org/wiki/Lazaretto_Point_War_Memorial",
+   "url": "https://en.wikipedia.org/wiki/PFA_Scotland_Players%27_Player_of_the_Year",
    "cover": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Lazaretto_Point_war_memorial_%28geograph_6203131%29.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Henrik_larsson_snorsjoabalen_2007_1.jpg/1280px-Henrik_larsson_snorsjoabalen_2007_1.jpg",
     "width": 1280,
-    "height": 1748,
-    "page": "https://commons.wikimedia.org/wiki/File:Lazaretto_Point_war_memorial_(geograph_6203131).jpg",
-    "artist": "Thomas Nugent",
+    "height": 1866,
+    "page": "https://commons.wikimedia.org/wiki/File:Henrik_larsson_snorsjoabalen_2007_1.jpg",
+    "artist": "Anton Holmquist Soasta",
+    "license": "CC BY-SA 3.0"
+   },
+   "cards": [
+    {
+     "text": "The PFA Scotland Players' Player of the Year (often called the Players' Player of the Year, or simply the Scottish Player of the Year) is an annual award given to the player who is adjudged to have been the best of the season in Scottish football. The award has been presented since the 1977–78 season and the winner is chosen by a vote amongst the members of the players' trade union, the Professional Footballers' Association Scotland (PFA Scotland).",
+     "image": null
+    },
+    {
+     "text": "The award was formerly known as the Scottish Professional Footballers' Association Players' Player of the Year, but was renamed after the SPFA became affiliated with the (English) Professional Footballers' Association and rebranded PFA Scotland. The first winner of the award was Rangers striker Derek Johnstone, and the first non-Scottish winner was Aberdeen goalkeeper Theo Snelders eleven years later.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/1-Scott_Brown.jpg/1280px-1-Scott_Brown.jpg",
+      "width": 1280,
+      "height": 1777,
+      "page": "https://commons.wikimedia.org/wiki/File:1-Scott_Brown.jpg",
+      "artist": "Alasdair Middleton from Rothesay, Scotland (www.a-middletonphotography.com)",
+      "license": "CC BY 2.0",
+      "caption": "In 2018, Scott Brown became the second player to win the award twice."
+     }
+    },
+    {
+     "text": "Although there is a separate PFA Scotland Young Player of the Year award, young players remain eligible to win the senior award, and in the 2005–06 season Shaun Maloney became the first player to win both awards in the same season, a feat repeated by Aiden McGeady two years later.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/6/69/20170701_SK_Rapid_Wien_vs_Celtic_FC_1554.jpg",
+      "width": 1280,
+      "height": 1920,
+      "page": "https://commons.wikimedia.org/wiki/File:20170701_SK_Rapid_Wien_vs_Celtic_FC_1554.jpg",
+      "artist": "Ailura",
+      "license": "CC BY-SA 3.0 at",
+      "caption": "James Forrest won the award in 2019, the sixth consecutive Celtic player to be named Player of the Year."
+     }
+    },
+    {
+     "text": "A shortlist of nominees is published in April and the winner of the award, along with the winners of PFA Scotland's other annual awards, is announced at a gala event in Glasgow a few days later.",
+     "image": null
+    },
+    {
+     "text": "The award is regarded by the players themselves as extremely prestigious, with John Hartson commenting in 2005 that \"the award means a lot because it's voted by your fellow professionals\" and Shaun Maloney stating in 2006 that \"there is no better accolade than to be voted for by your peers and it does mean a lot to me\".",
+     "image": null
+    }
+   ],
+   "truncated": true,
+   "readSeconds": 85
+  },
+  {
+   "id": "867608",
+   "title": "Storsjöodjuret",
+   "description": "Lake monster in Swedish folklore",
+   "topic": "folklore",
+   "topicLabel": "Folklore",
+   "url": "https://en.wikipedia.org/wiki/Storsj%C3%B6odjuret",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Draak_%C3%96stersund_22jul2006.jpg/1280px-Draak_%C3%96stersund_22jul2006.jpg",
+    "width": 1280,
+    "height": 850,
+    "page": "https://commons.wikimedia.org/wiki/File:Draak_%C3%96stersund_22jul2006.jpg",
+    "artist": "Zoef de Haas at Dutch Wikipedia",
+    "license": "CC BY-SA 3.0"
+   },
+   "cards": [
+    {
+     "text": "In Swedish folklore, the Storsjöodjuret (Swedish pronunciation: [ˈstûːrɧøːʊˌjʉːrɛt], literally \"The Great-Lake Monster\") is a lake monster said to live in the 90-metre-deep (300 ft) lake Storsjön in Jämtland, Sweden. The lake monster is first attested in a 1635 manuscript, according to which the sea/lake serpent (sjöorm) was bound up magically in the lake's depths by Kettil Runske who, according to the story, carved his spell into the Frösö Runestone (Frösön being an island on the lake).",
+     "image": null
+    },
+    {
+     "text": "Later folk legends circulating locally in Jämtland claimed the monster was a product of tinkering by two trolls, and that it was a cat-headed creature with a black serpentine body. There have been numerous eyewitness accounts with varying details since the 19th century, with some claiming the alleged animal possesses a dog-like head.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Storsj%C3%B6odjuret.jpg",
+      "width": 1280,
+      "height": 960,
+      "page": "https://commons.wikimedia.org/wiki/File:Storsj%C3%B6odjuret.jpg",
+      "artist": "Andreas Eriksson",
+      "license": "CC BY-SA 3.0",
+      "caption": "\"The Great-Lake Monster\""
+     }
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 42
+  },
+  {
+   "id": "34057878",
+   "title": "Mšecké Žehrovice Head",
+   "description": "Celtic sculpture from present-day Czechia, 150–50 BCE",
+   "topic": "ireland",
+   "topicLabel": "Ireland",
+   "url": "https://en.wikipedia.org/wiki/M%C5%A1eck%C3%A9_%C5%BDehrovice_Head",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Stone_sculpture_of_celtic_hero.jpg/1280px-Stone_sculpture_of_celtic_hero.jpg",
+    "width": 1280,
+    "height": 1594,
+    "page": "https://commons.wikimedia.org/wiki/File:Stone_sculpture_of_celtic_hero.jpg",
+    "artist": "CeStu",
+    "license": "CC BY 3.0"
+   },
+   "cards": [
+    {
+     "text": "The Mšecké Žehrovice Head is a male sculpted head from c. 150–50 BC found at the double Viereckschanze site in Mšecké Žehrovice, about 65 km northwest of Prague, Czech Republic. It is one of the best known works of Celtic art from Iron Age Europe, and, along with the Glauberg \"Prince\" and the Warrior of Hirschlanden, one of the few large representations of the human figure.",
+     "image": null
+    },
+    {
+     "text": "After its discovery in 1943, the sculpture became one of the most photographed, reproduced and published La Tène (cc. 450–50 B.C.) objects ever.  The sculpture is now in the Nové Strašecí Museum. A copy of it can also be seen in the Prague National Museum.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Stone_sculpture_of_celtic_hero2.jpg/1280px-Stone_sculpture_of_celtic_hero2.jpg",
+      "width": 1280,
+      "height": 1585,
+      "page": "https://commons.wikimedia.org/wiki/File:Stone_sculpture_of_celtic_hero2.jpg",
+      "artist": "CeStu",
+      "license": "CC BY 3.0",
+      "caption": "Side view, showing the tonsure to the rear of the head"
+     }
+    },
+    {
+     "text": "With its iconic moustache, owl-like eyes, torc ornament and unique hairstyle, the marlstone head became an icon of Celtic Europe, featured on the covers of scientific as well as populist publications concentrating on Iron Age Europe related issues.",
+     "image": null
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 47
+  },
+  {
+   "id": "74261004",
+   "title": "Government in Anglo-Saxon England",
+   "description": "",
+   "topic": "medieval-england",
+   "topicLabel": "Medieval England",
+   "url": "https://en.wikipedia.org/wiki/Government_in_Anglo-Saxon_England",
+   "cover": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/26/Sutton_Hoo_helmet_reconstructed.jpg",
+    "width": 1280,
+    "height": 1701,
+    "page": "https://commons.wikimedia.org/wiki/File:Sutton_Hoo_helmet_reconstructed.jpg",
+    "artist": "Gernot Keller (Own work)- 2008-05-17-SuttonHoo.jpg - cropped & slightly brighten",
+    "license": "CC BY-SA 2.5"
+   },
+   "cards": [
+    {
+     "text": "Government in Anglo-Saxon England covers English government during the Anglo-Saxon period from the 5th century until the Norman Conquest in 1066. Until the 9th century, England was divided into multiple Anglo-Saxon kingdoms. Each kingdom had its own laws and customs, but all shared a common basis in the Germanic legal tradition. In the 9th century, the Kingdom of Wessex absorbed the other kingdoms, creating the unified Kingdom of England. ",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/e2/2008-05-17-SuttonHoo_crop.jpg",
+      "width": 1280,
+      "height": 1014,
+      "page": "https://commons.wikimedia.org/wiki/File:2008-05-17-SuttonHoo_crop.jpg",
+      "artist": "www.gernot-keller.com",
+      "license": "CC BY-SA 2.5",
+      "caption": ""
+     }
+    },
+    {
+     "text": "The king's primary responsibilities were to defend his people, dispense justice, and maintain order. Kings had extensive powers to make laws, mint coins, levy taxes, raise armies, regulate trade, and conduct diplomacy. The witan or royal council advised the king, and the royal household provided the administrative machinery of government.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Atlas_Van_der_Hagen-KW1049B11_004-A_NEW_MAP_OF_THE_KINGDOME_of_ENGLAND%2C_Representing_the_Princedome_of_WALES%2C_and_other_PROVINCES%2C_CITIES%2C_MARKET_TOWNS%2C_with_the_ROADS_from_TOWN_to_TOWN.jpeg/1280px-thumbnail.jpeg",
+      "width": 1280,
+      "height": 1475,
+      "page": "https://commons.wikimedia.org/wiki/File:Atlas_Van_der_Hagen-KW1049B11_004-A_NEW_MAP_OF_THE_KINGDOME_of_ENGLAND,_Representing_the_Princedome_of_WALES,_and_other_PROVINCES,_CITIES,_MARKET_TOWNS,_with_the_ROADS_from_TOWN_to_TOWN.jpeg",
+      "artist": "Dirk Jansz van Santen",
+      "license": "Public domain",
+      "caption": ""
+     }
+    },
+    {
+     "text": "England was divided into ealdormanries led by ealdormen (later earls) appointed by the king. An ealdormanry was divided into shires. The ealdorman enforced royal orders, presided over the shire court, and led the local fyrd (army). A sheriff administered each shire as the ealdorman's deputy. Shires were divided into administrative units called hundreds.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/72/Britain_802.jpg",
+      "width": 1280,
+      "height": 1810,
+      "page": "https://commons.wikimedia.org/wiki/File:Britain_802.jpg",
+      "artist": "Unknown",
+      "license": "Public domain",
+      "caption": "Anglo-Saxon kingdoms c. 802"
+     }
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 61
+  },
+  {
+   "id": "11571028",
+   "title": "Alderman Proctor's Drinking Fountain",
+   "description": "1872 drinking fountain in Bristol, England",
+   "topic": "bristol",
+   "topicLabel": "Bristol",
+   "url": "https://en.wikipedia.org/wiki/Alderman_Proctor%27s_Drinking_Fountain",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Alderman_Proctor%27s_drinking_fountain%2C_Clifton_Down_-_geograph.org.uk_-_5908507.jpg/1280px-Alderman_Proctor%27s_drinking_fountain%2C_Clifton_Down_-_geograph.org.uk_-_5908507.jpg",
+    "width": 1280,
+    "height": 1896,
+    "page": "https://commons.wikimedia.org/wiki/File:Alderman_Proctor%27s_drinking_fountain,_Clifton_Down_-_geograph.org.uk_-_5908507.jpg",
+    "artist": "Derek Harper",
     "license": "CC BY-SA 2.0"
    },
    "cards": [
     {
-     "text": "Erected in 1922, the Lazaretto Point War Memorial (known colloquially as the Lazaretto Memorial) is located in the Scottish village of Ardnadam in Argyll and Bute. It stands, at the apex of sharp bend in the A815, around the midpoint of the southern shores of the Holy Loch.",
+     "text": "The Alderman Proctor's Drinking Fountain (grid reference ST566738) is a historic building on Clifton Down, Bristol, England. The city of Bristol began supplying municipal drinking water in 1858. To inform the public about the new water supply, Robert Lang made a proposal through the Bristol Times that public drinking fountains be constructed. Lang began the \"Fountain Fund\" in January 1859 with a donation of one hundred pounds.",
      "image": null
     },
     {
-     "text": "It was designed by Boston, Menzies & Morton, of Greenock, and unveiled on 14 May 1922. It commemorates the local soldiers who died during service in World War I and World War II. Mrs John Brown, of nearby Sandbank, performed the unveiling. Five of her sons served in the conflicts, one of whom was killed in action. Reverend A. MacDonald M.A., also of Sandbank, officiated at the ceremony.",
+     "text": "By 1906, there were more than 40 public drinking fountains throughout the city. In 1872, Alderman Thomas Proctor commissioned the firm of George and Henry Godwin to build the fountain to commemorate the 1861 presentation of Clifton Down to the City of Bristol by the Society of Merchant Venturers.",
      "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Sandbank_and_Ardnadam_War_Memorial_%281330529088%29.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Aldermanproctersdrinkingfountainplaque.JPG/1280px-Aldermanproctersdrinkingfountainplaque.JPG",
       "width": 1280,
-      "height": 1707,
-      "page": "https://commons.wikimedia.org/wiki/File:Sandbank_and_Ardnadam_War_Memorial_(1330529088).jpg",
-      "artist": "Tim Niblett",
-      "license": "CC BY 2.0",
+      "height": 679,
+      "page": "https://commons.wikimedia.org/wiki/File:Aldermanproctersdrinkingfountainplaque.JPG",
+      "artist": "The original uploader was Rodw at English Wikipedia.",
+      "license": "Public domain",
+      "caption": "Commemorative plaque"
+     }
+    },
+    {
+     "text": "The three-sided fountain is done in Gothic Revival style. The main portion is of limestone with pink marble columns and white marble surround.",
+     "image": null
+    },
+    {
+     "text": "The commemorative plaque is of black lettering on white marble; the plaque reads, \"Erected by Alderman Thomas Proctor, of Bristol to record the liberal gift of certain rights on Clifton Down made to the citizens by the Society of Merchant Venturers under the provision of the Clifton and Drudham Downs Acts of Parliament, 1861, whereby the enjoyment of these Downs is preserved to the citizens of Bristol for ever.\"",
+     "image": null
+    },
+    {
+     "text": "The fountain bears the coat of arms for the city of Bristol, the Society of Merchant Venturers, and that of Alderman Thomas Proctor. The fountain was originally situated at the head of Bridge Valley Road. It became a sight impediment to modern auto traffic in the late 20th century. The fountain was moved to the other side of the road, closer to the Mansion House in 1987.",
+     "image": null
+    }
+   ],
+   "truncated": true,
+   "readSeconds": 80
+  },
+  {
+   "id": "15750688",
+   "title": "Middle Saxons",
+   "description": "Anglo-Saxon people",
+   "topic": "london",
+   "topicLabel": "London",
+   "url": "https://en.wikipedia.org/wiki/Middle_Saxons",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Essex_2.svg/1280px-Essex_2.svg.png",
+    "width": 1280,
+    "height": 879,
+    "page": "https://commons.wikimedia.org/wiki/File:Essex_2.svg",
+    "artist": "Hel-hama",
+    "license": "CC BY-SA 3.0"
+   },
+   "cards": [
+    {
+     "text": "The Middle Saxons or Middel Seaxe were a people whose territory later became, with somewhat contracted boundaries, the county of Middlesex, England. The first known mention of Middlesex stems from a royal charter of 704 between king Swæfred of Essex, the abdicating king Æthelred of Mercia and succeeding king Coenred of Mercia, granting some land to bishop Walhere in Tuican hom (Twickenham) in the provincia called Middleseaxan.",
+     "image": null
+    },
+    {
+     "text": "It likely included the early London settlement, Lundenwic, and probably Surrey, the \"south region\" of the Middle Saxon territory. There is also some evidence that may suggest Middle Saxon settlement in western Kent. The name reflects the situation of these people being in the middle between the South Saxons, the East Saxons and the West Saxons, and distinguishing them from the Angles in the north.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Kingdom_of_Mercia.PNG",
+      "width": 1280,
+      "height": 1375,
+      "page": "https://commons.wikimedia.org/wiki/File:Kingdom_of_Mercia.PNG",
+      "artist": "TharkunColl (talk) (Uploads)",
+      "license": "CC BY-SA 3.0",
+      "caption": "Middle Saxons (yellow) shown when their area was subject to Mercia."
+     }
+    },
+    {
+     "text": "Unlike these neighbours, the Middle Saxons did not manage to create a lasting kingdom of their own. According to G. F. Bosworth (1913), 'there is no evidence that Middlesex was originally a separate kingdom, and we may say with a considerable amount of certainty that it formed part of the kingdom of Essex (...).' However, F.M. Stenton (1971) comments that the Middle Saxon's \"original independence is at least probable\".",
+     "image": null
+    },
+    {
+     "text": "The area was part of the Kingdom of Essex at the beginning of the 7th century, but was ceded to Mercia in the 9th century (825). The Middle Saxons were originally pagans, but adopted Christianity around the middle of the 7th century. They spoke their own variant of Old English, but Latin was used in writing.",
+     "image": null
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 75
+  },
+  {
+   "id": "80315009",
+   "title": "The Udal",
+   "description": "Archaeological site on North Uist, Scotland",
+   "topic": "medieval-scotland",
+   "topicLabel": "Medieval Scotland",
+   "url": "https://en.wikipedia.org/wiki/The_Udal",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Coileagan_An_Udal_wheelhouse_and_historic_building_-_geograph.org.uk_-_6725534.jpg/1280px-Coileagan_An_Udal_wheelhouse_and_historic_building_-_geograph.org.uk_-_6725534.jpg",
+    "width": 1280,
+    "height": 720,
+    "page": "https://commons.wikimedia.org/wiki/File:Coileagan_An_Udal_wheelhouse_and_historic_building_-_geograph.org.uk_-_6725534.jpg",
+    "artist": "Sandy Gerrard",
+    "license": "CC BY-SA 2.0"
+   },
+   "cards": [
+    {
+     "text": "The Udal is an archaeological site on North Uist, Outer Hebrides, Scotland. Historic Environment Scotland lists the site as Coileagan An Udal and gives Rubha an Udail as an alternative name. It is on the western side of the now-uninhabited Ard a' Mhorrain peninsula on the north coast of North Uist, north of the township of Sollas.",
+     "image": null
+    },
+    {
+     "text": "Excavation, principally the work led by Iain Crawford between 1963 and 1994, has shown evidence of 5,000 years of use of the site, with remains preserved under drifted sand but vulnerable to marine erosion.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Traigh_Udal_-_geograph.org.uk_-_3100998.jpg/1280px-Traigh_Udal_-_geograph.org.uk_-_3100998.jpg",
+      "width": 1280,
+      "height": 641,
+      "page": "https://commons.wikimedia.org/wiki/File:Traigh_Udal_-_geograph.org.uk_-_3100998.jpg",
+      "artist": "Gordon Hatton",
+      "license": "CC BY-SA 2.0",
+      "caption": "Traigh Udal in 2012"
+     }
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 32
+  },
+  {
+   "id": "40154046",
+   "title": "Murder of Ruth Osborne",
+   "description": "1751 unofficial witch trial and murder of English woman",
+   "topic": "folklore",
+   "topicLabel": "Folklore",
+   "url": "https://en.wikipedia.org/wiki/Murder_of_Ruth_Osborne",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/T._Colley%2C_The_remarkable_confession..._Wellcome_M0013388.jpg/1280px-T._Colley%2C_The_remarkable_confession..._Wellcome_M0013388.jpg",
+    "width": 1280,
+    "height": 1710,
+    "page": "https://commons.wikimedia.org/wiki/File:T._Colley,_The_remarkable_confession..._Wellcome_M0013388.jpg",
+    "artist": "Unknown",
+    "license": "CC BY 4.0"
+   },
+   "cards": [
+    {
+     "text": "On 22 April 1751, Ruth Osborne (née Haggenson), a 69-year-old English woman who was accused of being a witch, was drowned in a pond in Long Marston, Hertfordshire when she was subject to an unofficial witch swimming alongside her husband, the 56-year-old labourer John Osborne, who survived. The murder made her the last alleged witch to be killed in England. ",
+     "image": null
+    },
+    {
+     "text": "The Osbornes, living in Gubblecote near Tring, were on poor relief. Ruth Osborne had in 1745 asked farmer John Butterfield for buttermilk; Butterfield refused and later blamed the death of his calves and his own fits on alleged witchcraft by Ruth Osborne and her husband.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Ducking_of_John_Osborn_on_a_charge_of_Witchcraft_Wellcome_L0040862.jpg/1280px-Ducking_of_John_Osborn_on_a_charge_of_Witchcraft_Wellcome_L0040862.jpg",
+      "width": 1280,
+      "height": 2071,
+      "page": "https://commons.wikimedia.org/wiki/File:Ducking_of_John_Osborn_on_a_charge_of_Witchcraft_Wellcome_L0040862.jpg",
+      "artist": "Unknown",
+      "license": "CC BY 4.0",
+      "caption": "A 1795 depiction of the ducking of John and Ruth Osborne"
+     }
+    },
+    {
+     "text": "These accusations were repeated about the local area, and from 14 April 1751 town criers were paid in Hemel Hempstead, Winslow and Leighton Buzzard, to summon a crowd to Tring for 22 April to have the couple swum as accused witches. Initially being protected at Tring's workhouse, the Osbornes were quietly moved to the vestry of Tring church in the morning of 22 April. ",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/%27The_remarkable_confession_..._of_Thomas_Colley%27_Wellcome_M0013386.jpg/1280px-%27The_remarkable_confession_..._of_Thomas_Colley%27_Wellcome_M0013386.jpg",
+      "width": 1280,
+      "height": 1814,
+      "page": "https://commons.wikimedia.org/wiki/File:%27The_remarkable_confession_..._of_Thomas_Colley%27_Wellcome_M0013386.jpg",
+      "artist": "Unknown",
+      "license": "CC BY 4.0",
+      "caption": "The title page of The Remarkable Confession and Last Dying Words of Thomas Colley (1751)"
+     }
+    },
+    {
+     "text": "A crowd of thousands gathered outside the workhouse that day; they rioted, bringing down part of the workhouse before forcing its master John Tomkins to take them to the Osbornes in the church. The pair were found and were stripped before being taken to the village pond at Long Marston.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Gubblecote_Cross_%5E_The_Last_Witch_-_geograph.org.uk_-_1954515.jpg",
+      "width": 1280,
+      "height": 960,
+      "page": "https://commons.wikimedia.org/wiki/File:Gubblecote_Cross_%5E_The_Last_Witch_-_geograph.org.uk_-_1954515.jpg",
+      "artist": "Rob Farrow",
+      "license": "CC BY-SA 2.0",
+      "caption": "Gubblecote Cross, the site of Colley's execution and gibbeting, in 2010"
+     }
+    },
+    {
+     "text": "They were tied up, brought out into the middle of the pond, and put into the water, with chimney sweep Thomas Colley playing a significant role in holding Ruth Osborne underwater. Though it was determined that she had floated, she died minutes after being brought back to the bank of the body of water. John Osborne survived. ",
+     "image": null
+    }
+   ],
+   "truncated": true,
+   "readSeconds": 88
+  },
+  {
+   "id": "20374413",
+   "title": "Royal standards of England",
+   "description": "English heraldic flags used in battles and pageantry",
+   "topic": "medieval-england",
+   "topicLabel": "Medieval England",
+   "url": "https://en.wikipedia.org/wiki/Royal_standards_of_England",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Filip_Richard_Berry1195.jpg/1280px-Filip_Richard_Berry1195.jpg",
+    "width": 1280,
+    "height": 1323,
+    "page": "https://commons.wikimedia.org/wiki/File:Filip_Richard_Berry1195.jpg",
+    "artist": "AnonymousUnknown author",
+    "license": "Public domain"
+   },
+   "cards": [
+    {
+     "text": "The royal standards of England were narrow, tapering swallow-tailed heraldic flags, of considerable length, used mainly for mustering troops in battle, in pageants and at funerals, by the monarchs of England. In high favour during the Tudor period, the Royal English Standard was a flag that was of a separate design and purpose to the Royal Banner.",
+     "image": null
+    },
+    {
+     "text": "It featured St George's Cross at its head, followed by a number of heraldic devices, a supporter, badges or crests, with a motto—but it did not bear a coat of arms. The Royal Standard changed its composition frequently from reign to reign, but retained the motto Dieu et mon droit, meaning God and my right; which was divided into two bands: Dieu et mon and Droyt.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/King_Edward_III_from_NPG.jpg/1280px-King_Edward_III_from_NPG.jpg",
+      "width": 1280,
+      "height": 1693,
+      "page": "https://commons.wikimedia.org/wiki/File:King_Edward_III_from_NPG.jpg",
+      "artist": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "caption": ""
+     }
+    },
+    {
+     "text": "The standard was equivalent to the modern headquarters flag and played a significant role in the medieval army. Beneath it was pitched the tent of the leader; behind it his retainers would follow; around it they would gather after a charge to regroup; under it they would make their last stand in battle. During the Tudor period the standing army came into being and the standard ceased to be used in war.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/King_Richard_II_from_NPG_%282%29.jpg/1280px-King_Richard_II_from_NPG_%282%29.jpg",
+      "width": 1280,
+      "height": 1687,
+      "page": "https://commons.wikimedia.org/wiki/File:King_Richard_II_from_NPG_(2).jpg",
+      "artist": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "caption": ""
+     }
+    },
+    {
+     "text": "Only to be borne by those who were entitled to fly them.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/King_Henry_V.jpg/1280px-King_Henry_V.jpg",
+      "width": 1280,
+      "height": 1779,
+      "page": "https://commons.wikimedia.org/wiki/File:King_Henry_V.jpg",
+      "artist": "anonymous",
+      "license": "Public domain",
       "caption": ""
      }
     }
    ],
    "truncated": false,
-   "readSeconds": 38
-  },
-  {
-   "id": "9876058",
-   "title": "St George's Fields, Westminster",
-   "description": "Former cemetery in Westminster, Greater London",
-   "topic": "london",
-   "topicLabel": "London",
-   "url": "https://en.wikipedia.org/wiki/St_George%27s_Fields,_Westminster",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/St_George%27s_Fields_building.jpg/1280px-St_George%27s_Fields_building.jpg",
-    "width": 1280,
-    "height": 960,
-    "page": "https://commons.wikimedia.org/wiki/File:St_George%27s_Fields_building.jpg",
-    "artist": "Charlie Dave https://www.flickr.com/photos/charliedave/",
-    "license": "CC BY 2.0"
-   },
-   "cards": [
-    {
-     "text": "St George's Fields are a former burial ground of St George's, Hanover Square, lying between Connaught Street and Bayswater Road in Tyburnia deconsecrated and sold off by the Church Commissioners in the 1970s to be built upon by The Utopian Housing Association, a housing trust.",
-     "image": null
-    },
-    {
-     "text": "The architects, Design 5, used a ziggurat style of building (similar to the Brunswick Centre by Patrick Hodgkinson), retaining much of the open space whilst creating 300 dwellings. Parts of the double walls surrounding the burial ground - reputedly designed to frustrate grave robbers - have been preserved along with a number of tombstones.",
-     "image": null
-    },
-    {
-     "text": "The burial ground was also used for years as an archery ground, hence the nearby Archery Close and one of the new buildings being called Archery Steps. The estate is now in private ownership although the grounds of St George's Fields are opened to the public once a year under the London Garden Square Scheme when one of London's oldest plane trees, with a girth of over 18 ft (5.5 m), may be seen set amongst the other trees.",
-     "image": null
-    },
-    {
-     "text": "Although the buildings on the estate are not listed they have been included within the Bayswater Road Conservation Area established by the City of Westminster to preserve the amenities of this historic area. Within ten minutes walk is London Paddington station, and the nearest London Underground stations are Marble Arch, Lancaster Gate on the Central line, and Edgware Road station on the Circle, District, and Hammersmith & City lines.",
-     "image": null
-    },
-    {
-     "text": "Post Code to look up location on either GPS or a map is W2 2YE.",
-     "image": null
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 72
+   "readSeconds": 70
   }
  ]
 }
