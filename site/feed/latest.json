@@ -1,498 +1,178 @@
 {
- "date": "2026-12-21",
- "generatedAt": "2026-12-21T13:18:42.752Z",
- "totalReadSeconds": 947,
+ "date": "2026-12-22",
+ "generatedAt": "2026-12-22T12:52:49.298Z",
+ "totalReadSeconds": 767,
  "posts": [
   {
-   "id": "4942880",
-   "title": "Cenél nGabráin",
-   "description": "Kin group in Scotland",
-   "topic": "medieval-scotland",
-   "topicLabel": "Medieval Scotland",
-   "url": "https://en.wikipedia.org/wiki/Cen%C3%A9l_nGabr%C3%A1in",
-   "cover": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Argyll_-_Knapdale.png",
-    "width": 1280,
-    "height": 1349,
-    "page": "https://commons.wikimedia.org/wiki/File:Argyll_-_Knapdale.png",
-    "artist": "User:Hogweard",
-    "license": "CC BY 3.0"
-   },
-   "cards": [
-    {
-     "text": "The Cenél nGabráin was a kin group, presumed to descend from Gabrán mac Domangairt, which dominated the kingship of Dál Riata until the late 7th century and continued to provide kings thereafter. Kings of Alba and of Scotland traced their descent through Gabrán to his grandfather Fergus Mór, who was seen as the ultimate founder of the royal house as late as the 16th and 17th centuries, long after the Gaelic origins of the kingdom.",
-     "image": null
-    },
-    {
-     "text": "The Cenél nGabráin appears to have been centred in Kintyre and Knapdale and was one of three kindreds in early Dál Riata. Cenél Loairn was based to the north in modern Lorne while Cenél nÓengusa ruled Islay. Around 700 a fourth group, the Cenél Comgaill, split from the Cenél nGabráin and controlled Cowal and Bute.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/9/91/Dunadd_Fort_20080427.jpg",
-      "width": 1280,
-      "height": 763,
-      "page": "https://commons.wikimedia.org/wiki/File:Dunadd_Fort_20080427.jpg",
-      "artist": "Otter",
-      "license": "CC BY-SA 3.0",
-      "caption": "The crag of Dunadd, the site of a royal fort of Dál Riata[23]"
-     }
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 42
-  },
-  {
-   "id": "14375",
-   "title": "Hogmanay",
-   "description": "Scottish celebration of New Year",
-   "topic": "scotland",
-   "topicLabel": "Scotland",
-   "url": "https://en.wikipedia.org/wiki/Hogmanay",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/EdinburghNYE.jpg/1280px-EdinburghNYE.jpg",
-    "width": 1280,
-    "height": 1001,
-    "page": "https://commons.wikimedia.org/wiki/File:EdinburghNYE.jpg",
-    "artist": "Robbie Shade",
-    "license": "CC BY 2.0"
-   },
-   "cards": [
-    {
-     "text": "Hogmanay ( HOG-mə-nay, -⁠NAY, Scots: [ˌhɔɡməˈneː]) is the Scots word for the last day of the old year and the celebration of the New Year in the Scottish manner. It is normally followed by further celebration on the morning of New Year's Day (1 January) and, in some cases, 2 January—a Scottish bank holiday.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Edinburgh%2C_UK_-_panoramio_%2840%29.jpg",
-      "width": 1280,
-      "height": 1707,
-      "page": "https://commons.wikimedia.org/wiki/File:Edinburgh,_UK_-_panoramio_(40).jpg",
-      "artist": "Gyula Péter",
-      "license": "CC BY 3.0",
-      "caption": "Fireworks in Scotland's capital city, Edinburgh, as part of the 2011 Hogmanay celebrations"
-     }
-    },
-    {
-     "text": "In a few contexts, Hogmanay is used more loosely to describe the entire period consisting of the last few days of the old year and the first few days of the new year. For instance, not all events held under the banner of Edinburgh's Hogmanay take place on 31 December.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Stonehave_fireballs_2003.jpg",
-      "width": 1280,
-      "height": 1707,
-      "page": "https://commons.wikimedia.org/wiki/File:Stonehave_fireballs_2003.jpg",
-      "artist": "MrPurple at English Wikipedia",
-      "license": "CC BY 3.0",
-      "caption": "Stonehaven Fireballs Ceremony 2003"
-     }
-    },
-    {
-     "text": "Customs vary throughout Scotland and usually include gift-giving and visiting the homes of friends and neighbours, with particular attention given to the first-foot, the first guest of the new year.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/John_Masey_Wright_-_John_Rogers_-_Robert_Burns_-_Auld_Lang_Syne.jpg/1280px-John_Masey_Wright_-_John_Rogers_-_Robert_Burns_-_Auld_Lang_Syne.jpg",
-      "width": 1280,
-      "height": 2038,
-      "page": "https://commons.wikimedia.org/wiki/File:John_Masey_Wright_-_John_Rogers_-_Robert_Burns_-_Auld_Lang_Syne.jpg",
-      "artist": "Adam Cuerden",
-      "license": "Public domain",
-      "caption": "John Masey Wright and John Rogers' c. 1841 illustration of Auld Lang Syne."
-     }
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 51
-  },
-  {
-   "id": "64236413",
-   "title": "Statue of Edmund Burke, Bristol",
-   "description": "Statue in Bristol, England, by James Havard Thomas",
-   "topic": "bristol",
-   "topicLabel": "Bristol",
-   "url": "https://en.wikipedia.org/wiki/Statue_of_Edmund_Burke,_Bristol",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Edmund_Burke_%287032721411%29.jpg/1280px-Edmund_Burke_%287032721411%29.jpg",
-    "width": 1280,
-    "height": 2062,
-    "page": "https://commons.wikimedia.org/wiki/File:Edmund_Burke_(7032721411).jpg",
-    "artist": "Tim Green from Bradford",
-    "license": "CC BY 2.0"
-   },
-   "cards": [
-    {
-     "text": "The statue of Edmund Burke in Bristol, England, is a commemorative bronze sculpture of Edmund Burke (1729–1797) standing in The Centre. It was created in 1894 by James Havard Thomas and is grade II listed. A second copy of the sculpture stands on Massachusetts Avenue in Washington, D.C., United States. It has been said incorrectly that the statue is a copy of an 1858 marble work in the Palace of Westminster; that marble statue is by William Theed, the younger.",
-     "image": null
-    },
-    {
-     "text": "The bronze statue stands on a red granite plinth with the inscription \"BURKE / 1774–1780 / I wish to be an MP to have my share of doing good and resisting evil / Speech at Bristol 1780\". Burke was a Member of Parliament for Bristol from 1774 to 1780.",
-     "image": null
-    },
-    {
-     "text": "The National Heritage List for England record for the statue of Edward Colston, which until June 2020 stood nearby, gives as one of its reasons for listing the \"group value with other Bristol memorials: a statue of Edmund Burke, the Cenotaph, and a drinking fountain commemorating the Industrial and Fine Art Exhibition of 1893\", referring to this statue, the Bristol Cenotaph and the 1893 Exhibition fountain.",
-     "image": null
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 55
-  },
-  {
-   "id": "797696",
-   "title": "Rhymers' Club",
-   "description": "19th century poetry club",
-   "topic": "london",
-   "topicLabel": "London",
-   "url": "https://en.wikipedia.org/wiki/Rhymers%27_Club",
-   "cover": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/3/37/Yeoldcheshirecheese.jpg",
-    "width": 1280,
-    "height": 1707,
-    "page": "https://commons.wikimedia.org/wiki/File:Yeoldcheshirecheese.jpg",
-    "artist": "Banjobacon at English Wikipedia",
-    "license": "CC BY 2.5"
-   },
-   "cards": [
-    {
-     "text": "The Rhymers' Club was a group of London-based male poets, founded in 1890 by W. B. Yeats and Ernest Rhys. Originally not much more than a dining club, it produced anthologies of poetry in 1892 and 1894. They met at the London pub ‘Ye Olde Cheshire Cheese’ just off Fleet Street and in the 'Domino Room' of the Café Royal.",
-     "image": null
-    },
-    {
-     "text": "Those who took part also included Ernest Dowson, Lionel Johnson, Francis Thompson, Richard Le Gallienne, John Gray, John Davidson, Edwin J. Ellis, Victor Plarr, Selwyn Image, Lord Alfred Douglas, Arthur Cecil Hillier, John Todhunter, G.A. Greene, Arthur Symons, Ernest Radford, and Thomas William Rolleston. Oscar Wilde attended some meetings that were held in private homes. The group as a whole matched quite closely Yeats' retrospective idea of 'the tragic generation', destined for failure and in many cases early death.",
-     "image": null
-    },
-    {
-     "text": "Along with the social element of the Rhymers' Club, they published two volumes of verse. The first, entitled The Book of the Rhymers' Club was published by Elkin Mathews in 1892. The Second Book of the Rhymers' Club appeared two years later in 1894, published by the recently merged Elkin Mathews and John Lane. They had print runs of 450 and 650 respectively.",
-     "image": null
-    },
-    {
-     "text": "Those of the group appearing in these two volumes were: T.W. Rolleston, John Todhunter, W. B. Yeats, Richard Le Gallienne, Lionel Johnson, Arthur Cecil Hillier, Ernest Dowson, Victor Plarr, Ernest Radford, Arthur Symons, G.A. Greene, Edwin J. Ellis, and Ernest Rhys.",
-     "image": null
-    },
-    {
-     "text": "The dualistic existence of the club (i.e. informal meetings and producing anthologies of verse) makes the membership indeterminate. There are certain poets who were known to have attended meetings but never had their verse appear in either of the books. Also, certain poets feature in one book without featuring in the other. What is certain is that all the members were male.",
-     "image": null
-    }
-   ],
-   "truncated": true,
-   "readSeconds": 84
-  },
-  {
-   "id": "61090007",
-   "title": "Leeds Cross",
-   "description": "Early medieval cross fragments",
+   "id": "31978656",
+   "title": "Caratacus Stone",
+   "description": "Historic site in Somerset, England",
    "topic": "medieval-england",
    "topicLabel": "Medieval England",
-   "url": "https://en.wikipedia.org/wiki/Leeds_Cross",
+   "url": "https://en.wikipedia.org/wiki/Caratacus_Stone",
    "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Leeds_Cross_faces_A_%28north%29_and_B_%28west%29.jpg/1280px-Leeds_Cross_faces_A_%28north%29_and_B_%28west%29.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Caratacus_Stone_full_view.jpg/1280px-Caratacus_Stone_full_view.jpg",
     "width": 1280,
-    "height": 1707,
-    "page": "https://commons.wikimedia.org/wiki/File:Leeds_Cross_faces_A_(north)_and_B_(west).jpg",
-    "artist": "Alarichall",
-    "license": "CC BY-SA 4.0"
+    "height": 1912,
+    "page": "https://commons.wikimedia.org/wiki/File:Caratacus_Stone_full_view.jpg",
+    "artist": "NotFromUtrecht",
+    "license": "CC BY-SA 3.0"
    },
    "cards": [
     {
-     "text": "The Leeds Cross is an assembly of fragments of a tenth-century stone sculpture that has been reassembled into a cross, now on display in Leeds Minster. The cross is located below Leeds Minister's pulpit. Made primarily out of sandstone, the cross has an older base and an artistic style consistent with Anglo-Scandinavian and Anglo Saxon sculpture.",
+     "text": "The Caratacus Stone, sometimes known as the Caractacus Stone, is an inscribed stone on Exmoor in Somerset, England. It is thought to date from the 6th century, and it has been a scheduled monument since 1925. The inscription, in Latin, appears to read CARAACI NEPVS, though experts have stated that a bar above the second A forms a ligature meaning that it should be read as CARATACI NEPVS.",
      "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Leeds_Cross_panel_Cii_%283%29.jpg/1280px-Leeds_Cross_panel_Cii_%283%29.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Caratacus_Stone_in_May_2014.jpg/1280px-Caratacus_Stone_in_May_2014.jpg",
       "width": 1280,
-      "height": 1707,
-      "page": "https://commons.wikimedia.org/wiki/File:Leeds_Cross_panel_Cii_(3).jpg",
-      "artist": "Alarichall",
-      "license": "CC BY-SA 4.0",
-      "caption": "Panel Cii (3) depicting Weland holding Beaduhild/Bǫðvildr"
-     }
-    },
-    {
-     "text": "The uppermost part of the sculpture is a brighter stone, a visual indicator of additions made in the reconstruction. The rectangular shape of the pillar allows for panel-based figural imagery on the front and floral embellishment carvings on the thinner sides. This figural imagery includes Weland and Beaduhild, two figures from Anglican folklore, as well as Christian imagery likely depicting celestial figures or a select few of the Four Evangelists. ",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Leeds_Cross%2C_panel_Aii_%28north_face%2C_second_panel_from_top%29.jpg/1280px-Leeds_Cross%2C_panel_Aii_%28north_face%2C_second_panel_from_top%29.jpg",
-      "width": 1280,
-      "height": 1707,
-      "page": "https://commons.wikimedia.org/wiki/File:Leeds_Cross,_panel_Aii_(north_face,_second_panel_from_top).jpg",
-      "artist": "Alarichall",
-      "license": "CC BY-SA 4.0",
-      "caption": "North facing panel Aii"
-     }
-    },
-    {
-     "text": "Overall, the Leeds Cross important example of Anglo-Saxon and Anglo-Scandavian sculpture and stands out as a likely hybrid of the two styles, possibly indicating a cultural shift in the region.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Panel_Ci_of_Leeds_Cross_%28south_face%2C_second_from_top%29.jpg/1280px-Panel_Ci_of_Leeds_Cross_%28south_face%2C_second_from_top%29.jpg",
-      "width": 1280,
-      "height": 1707,
-      "page": "https://commons.wikimedia.org/wiki/File:Panel_Ci_of_Leeds_Cross_(south_face,_second_from_top).jpg",
-      "artist": "Alarichall",
-      "license": "CC BY-SA 4.0",
-      "caption": "South facing Panel CiFace A of Leeds cross fragment 2c, depicting the lower half of Weland/Vǫlundr,"
-     }
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 57
-  },
-  {
-   "id": "86186",
-   "title": "Cailleach",
-   "description": "Gaelic female old woman deity",
-   "topic": "folklore",
-   "topicLabel": "Folklore",
-   "url": "https://en.wikipedia.org/wiki/Cailleach",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Wonder_tales_from_Scottish_myth_and_legend_%281917%29_%2814566397697%29.jpg/1280px-Wonder_tales_from_Scottish_myth_and_legend_%281917%29_%2814566397697%29.jpg",
-    "width": 1280,
-    "height": 1984,
-    "page": "https://commons.wikimedia.org/wiki/File:Wonder_tales_from_Scottish_myth_and_legend_(1917)_(14566397697).jpg",
-    "artist": "Internet Archive Book Images",
-    "license": "No restrictions"
-   },
-   "cards": [
-    {
-     "text": "In Gaelic (Irish, Scottish and Manx) myth, the Cailleach (Irish: [ˈkal̠ʲəx, kəˈl̠ʲax], Scottish Gaelic: [ˈkʰaʎəx]) is a goddess, depicted as an older woman (or hag), associated with the creation of the landscape and with the weather, especially storms and winter. The word literally means 'old woman, hag', and is found with this meaning in modern Irish and Scottish Gaelic, and has been applied to numerous mythological and folkloric figures in Ireland, Scotland, and the Isle of Man.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Hags_head_rock_formation_visible_from_ocean.jpg/1280px-Hags_head_rock_formation_visible_from_ocean.jpg",
-      "width": 1280,
-      "height": 887,
-      "page": "https://commons.wikimedia.org/wiki/File:Hags_head_rock_formation_visible_from_ocean.jpg",
-      "artist": "Magdee",
-      "license": "CC BY-SA 4.0",
-      "caption": "Ceann na Caill, The Hag's Head, on the southernmost tip of the Cliffs of Moher in County Clare. One of many locations named for the Cailleach.[3]"
-     }
-    },
-    {
-     "text": "In modern Irish folklore studies, she is sometimes known as The Hag of Beara, while in Scotland she is known as Beira, Queen of Winter.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Ben_Cruachan_-_Flickr_-_Graham_Grinner_Lewis.jpg/1280px-Ben_Cruachan_-_Flickr_-_Graham_Grinner_Lewis.jpg",
-      "width": 1280,
-      "height": 960,
-      "page": "https://commons.wikimedia.org/wiki/File:Ben_Cruachan_-_Flickr_-_Graham_Grinner_Lewis.jpg",
-      "artist": "Graham Lewis",
-      "license": "CC BY 2.0",
-      "caption": "Ben Cruachan, highest point in Argyll and Bute, home of the Cailleach nan Cruachan"
-     }
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 39
-  },
-  {
-   "id": "77257499",
-   "title": "Corraghy Heads",
-   "description": "C. 1st century AD stone heads",
-   "topic": "ireland",
-   "topicLabel": "Ireland",
-   "url": "https://en.wikipedia.org/wiki/Corraghy_Heads",
-   "cover": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/d/d2/The_Corleck_Gods.jpg",
-    "width": 1280,
-    "height": 1050,
-    "page": "https://commons.wikimedia.org/wiki/File:The_Corleck_Gods.jpg",
-    "artist": "Unknown",
-    "license": "Public domain"
-   },
-   "cards": [
-    {
-     "text": "The Corraghy Heads is the name given to two c. 1st century AD stone heads uncovered c. 1855 in the townland of Drumeague, County Cavan, Ireland. The sculpture was originally a two-headed or janus sculpture of a human and ram's head linked by a long cross-piece, but was broken apart in the mid-19th century. The ram's head was lost soon after; the human head survives and is now in the National Museum of Ireland, but is rarely displayed.",
-     "image": null
-    },
-    {
-     "text": "This human head is unusually naturalistic for the time, having ears, well-defined hair strands, a beard and a large neck. The same excavation unearthed the contemporary Corleck stone idol; they are sometimes collectively referred to as \"the Corleck Gods\".",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Corleck_Head_A2.jpg/1280px-Corleck_Head_A2.jpg",
-      "width": 1280,
-      "height": 1523,
-      "page": "https://commons.wikimedia.org/wiki/File:Corleck_Head_A2.jpg",
-      "artist": "Ceoil",
-      "license": "CC0",
-      "caption": "View of the Corleck Head, 1st century AD"
-     }
-    },
-    {
-     "text": "Based on their iconography, the two objects are usually dated to the late Iron Age, probably to the 1st or 2nd century AD. Archeologists believe that they once formed part of a larger shrine on Drumeague Hill that was associated with a Celtic head cult, and were later used during the Lughnasadh harvest festivals.",
-     "image": null
-    },
-    {
-     "text": "This site, located on the Corleck Hill in the townland of Drumeague, is known in Irish as Sliabh na Trí nDée (\"Hill of the Three Gods\"), a name believed to preserve the memory of the multiple stone idols, including the Corraghy heads and Corleck head.",
-     "image": null
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 64
-  },
-  {
-   "id": "27354476",
-   "title": "Rubers Law",
-   "description": "Hill in Scotland",
-   "topic": "medieval-scotland",
-   "topicLabel": "Medieval Scotland",
-   "url": "https://en.wikipedia.org/wiki/Rubers_Law",
-   "cover": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/1/10/Rubers_Law_from_Hawick.jpg",
-    "width": 1280,
-    "height": 730,
-    "page": "https://commons.wikimedia.org/wiki/File:Rubers_Law_from_Hawick.jpg",
-    "artist": "Silence-is-infinite",
-    "license": "CC BY-SA 4.0"
-   },
-   "cards": [
-    {
-     "text": "Rubers Law (or locally probably more often Ruberslaw) is a prominent, conical hill in the Scottish Borders area of south-east Scotland. It stands on the south bank of the River Teviot, between the towns of Hawick and Jedburgh, and south of the village of Denholm. The hill is on the border between the historic parishes of Cavers and Hobkirk, and until 1975 it stood within the historic county of Roxburghshire.",
-     "image": null
-    },
-    {
-     "text": "Much of the hill is agricultural land with coniferous plantations, and with rough grazing land around the top. A number of routes to the rocky summit of the hill are possible for walkers, from which there is a wide view in all directions. The summit rocks represent the remains of a volcano, formed by a volcanic eruption during the Carboniferous Period, roughly 330 million years ago.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Scottish_Borders_UK_relief_location_map.jpg/1280px-Scottish_Borders_UK_relief_location_map.jpg",
-      "width": 1280,
-      "height": 1187,
-      "page": "https://commons.wikimedia.org/wiki/File:Scottish_Borders_UK_relief_location_map.jpg",
-      "artist": "Nilfanion, created using Ordnance Survey data",
+      "height": 2138,
+      "page": "https://commons.wikimedia.org/wiki/File:Caratacus_Stone_in_May_2014.jpg",
+      "artist": "Ethan Doyle White",
       "license": "CC BY-SA 3.0",
       "caption": ""
      }
     },
     {
-     "text": "On and around the summit are the remains of several historical structures: an Iron Age hill fort, a Roman signal station, and a \"nuclear fort\" of the Early Middle Ages. Alexander Peden may have preached to illegal conventicles of Covenanters from a place known as \"Peden's Pulpit\" among the summit rocks. The poet Dr John Leyden, who was born in Denholm, climbed the hill in his youth, and described it in a poem of 1803.",
-     "image": null
+     "text": "It is possible that there was more text on the stone that has weathered away. The inscription, which can be translated as \"grandson or immediate descendant of Caratacus\", has led to the general opinion that the stone was probably erected as a memorial to a person who claimed the first-century British chieftain Caratacus as an ancestor.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Caratacus_Stone_from_above.jpg/1280px-Caratacus_Stone_from_above.jpg",
+      "width": 1280,
+      "height": 2138,
+      "page": "https://commons.wikimedia.org/wiki/File:Caratacus_Stone_from_above.jpg",
+      "artist": "Ethan Doyle White",
+      "license": "CC BY-SA 3.0",
+      "caption": ""
+     }
+    },
+    {
+     "text": "The first mention of the stone was in 1219, when it was described in a perambulation of the Royal Forest of Exmoor as \"the Langeston\". In 1890 the letter N (which is reversed) was missing from the inscription, but by 1919 the missing piece had been found and was cemented back in place. In 1906 a shelter was erected over the stone, and an excavation in 1937 revealed that the stone was not associated with a burial site.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Latin_engraving_on_the_Caratacus_Stone.jpg/1280px-Latin_engraving_on_the_Caratacus_Stone.jpg",
+      "width": 1280,
+      "height": 2138,
+      "page": "https://commons.wikimedia.org/wiki/File:Latin_engraving_on_the_Caratacus_Stone.jpg",
+      "artist": "Ethan Doyle White",
+      "license": "CC BY-SA 3.0",
+      "caption": ""
+     }
     }
    ],
    "truncated": false,
-   "readSeconds": 63
+   "readSeconds": 69
   },
   {
-   "id": "926554",
-   "title": "Presentation of Jesus",
-   "description": "Early episode in the life of Jesus",
+   "id": "72690117",
+   "title": "Murder of Elizabeth McCabe",
+   "description": "1980 murder case in Scotland",
    "topic": "scotland",
    "topicLabel": "Scotland",
-   "url": "https://en.wikipedia.org/wiki/Presentation_of_Jesus",
+   "url": "https://en.wikipedia.org/wiki/Murder_of_Elizabeth_McCabe",
    "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Ambrogio_Lorenzetti_-_Presentazione_di_Ges%C3%B9_al_tempio_-_Google_Art_Project.jpg/1280px-Ambrogio_Lorenzetti_-_Presentazione_di_Ges%C3%B9_al_tempio_-_Google_Art_Project.jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Entrance_to_Templeton_Woods_-_geograph.org.uk_-_4102983.jpg",
     "width": 1280,
-    "height": 1832,
-    "page": "https://commons.wikimedia.org/wiki/File:Ambrogio_Lorenzetti_-_Presentazione_di_Ges%C3%B9_al_tempio_-_Google_Art_Project.jpg",
-    "artist": "Ambrogio Lorenzetti",
-    "license": "Public domain"
-   },
-   "cards": [
-    {
-     "text": "The Presentation of Jesus is an early episode in the life of Jesus Christ, describing his presentation at the Temple in Jerusalem. It is celebrated by many churches on 2 February, 40 days after Christmas, on Candlemas or the Feast of the Presentation of Christ in the temple. The episode is described in chapter 2 of the Gospel of Luke.",
-     "image": null
-    },
-    {
-     "text": "Within the account, \"Luke's narration of the Presentation in the Temple combines the purification rite with the Jewish ceremony of the redemption of the firstborn (Luke 2, Luke 2:23–24).\" In the Eastern Orthodox Church, the Presentation of Jesus at the temple is celebrated as one of the twelve Great Feasts, and is sometimes called Hypapante (Ὑπαπαντή, \"meeting\" in Greek).",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/6/67/GaudenzioFerrari_StorieCristo_Varallo2.jpg",
-      "width": 1280,
-      "height": 690,
-      "page": "https://commons.wikimedia.org/wiki/File:GaudenzioFerrari_StorieCristo_Varallo2.jpg",
-      "artist": "Gaudenzio Ferrari",
-      "license": "Public domain",
-      "caption": ""
-     }
-    },
-    {
-     "text": "The Orthodox Churches which use the Julian Calendar celebrate it on 15 February, and the Armenian Church on 14 February. In Western Christianity, the Feast of the Presentation of the Lord is also known by its earlier name as the Feast of the Purification of the Virgin or the Meeting of the Lord.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Hans_Holbein_d._%C3%84._-_Darstellung_Christi_im_Tempel_-_Hamburger_Kunsthalle.jpg/1280px-Hans_Holbein_d._%C3%84._-_Darstellung_Christi_im_Tempel_-_Hamburger_Kunsthalle.jpg",
-      "width": 1280,
-      "height": 1412,
-      "page": "https://commons.wikimedia.org/wiki/File:Hans_Holbein_d._%C3%84._-_Darstellung_Christi_im_Tempel_-_Hamburger_Kunsthalle.jpg",
-      "artist": "Hans Holbein the Elder",
-      "license": "Public domain",
-      "caption": ""
-     }
-    },
-    {
-     "text": "In some liturgical calendars, Vespers (or Compline) on the Feast of the Presentation marks the end of the Epiphany season, also (since the 2018 lectionary) in the Evangelische Kirche in Deutschland (EKD). In the Catholic Church, especially since the time of Pope Gelasius I (492–496) who in the fifth century contributed to its expansion, the Feast of the Presentation is celebrated on 2 February.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Presentation_of_Jesus_in_the_Temple%2C_stained_glass_window.jpg",
-      "width": 1280,
-      "height": 2604,
-      "page": "https://commons.wikimedia.org/wiki/File:Presentation_of_Jesus_in_the_Temple,_stained_glass_window.jpg",
-      "artist": "Francis Helminski",
-      "license": "Public domain",
-      "caption": "Presentation of Jesus, c. 1896, Church of the Good Shepherd (Rosemont, Pennsylvania)"
-     }
-    },
-    {
-     "text": "In the Church of England, the mother church of the Anglican Communion, the Presentation of Christ in the Temple is a Principal Feast celebrated either on 2 February or on the Sunday between 28 January and 3 February. In the Roman Rite of the Catholic Church, the Anglican Communion, and the Lutheran Church, the episode was also reflected in the once-prevalent custom of churching of women forty days after the birth of a child.",
-     "image": null
-    }
-   ],
-   "truncated": true,
-   "readSeconds": 97
-  },
-  {
-   "id": "48459121",
-   "title": "Shaun in the City",
-   "description": "2015 arts trail in Bristol",
-   "topic": "bristol",
-   "topicLabel": "Bristol",
-   "url": "https://en.wikipedia.org/wiki/Shaun_in_the_City",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/%27Pinky_Plum%27_at_Somerset_House_-_geograph.org.uk_-_4444099.jpg/1280px-%27Pinky_Plum%27_at_Somerset_House_-_geograph.org.uk_-_4444099.jpg",
-    "width": 1280,
-    "height": 853,
-    "page": "https://commons.wikimedia.org/wiki/File:%27Pinky_Plum%27_at_Somerset_House_-_geograph.org.uk_-_4444099.jpg",
-    "artist": "Peter Trimming",
+    "height": 850,
+    "page": "https://commons.wikimedia.org/wiki/File:Entrance_to_Templeton_Woods_-_geograph.org.uk_-_4102983.jpg",
+    "artist": "Mike Pennington",
     "license": "CC BY-SA 2.0"
    },
    "cards": [
     {
-     "text": "Shaun in the City was a public charity arts trail organised by Wallace & Gromit's Children's Foundation and Aardman Animations, in which 120 giant, artist and celebrity-decorated fibreglass sculptures of Shaun the Sheep were displayed in famous locations and green spaces around London and Bristol. The first 50 Shaun sculptures appeared in London from 28 March to 31 May 2015, with a further 70 Shaun sculptures appearing in Bristol from 6 July to 31 August 2015.",
+     "text": "The February 1980 murder of Elizabeth McCabe in Dundee, Scotland is one of Scotland's most notorious unsolved murders, and led to one of Scotland's largest manhunts. McCabe had disappeared after a night out at Teazer's Disco in Dundee city centre, and was found strangled to death two weeks later in Templeton Woods on the outskirts of the city.",
      "image": null
     },
     {
-     "text": "The charity project aims to raise funds for sick children in hospitals across the UK, with funds from the London trail supporting Wallace & Gromit’s Children’s Charity, and funds from the Bristol trail supporting Wallace & Gromit’s Grand Appeal, the Bristol Children's Hospital Charity. It follows on from Gromit Unleashed, a charity arts trail which saw 80 sculptures of Gromit placed on the streets of Bristol in 2013, raising £2.3 million at auction for The Grand Appeal.",
+     "text": "This was only 11 months after another woman, 18-year-old Carol Lannen, had been found dead only 150 yards away in the same woods, leading to the killings being labelled the Templeton Woods murders in the press and causing many to fear that there was a serial killer at large in the city at the time, although police have not linked the murders.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/72/The_Bank_Bar%2C_Dundee_%28geograph_6900126%29.jpg",
+      "width": 1280,
+      "height": 1289,
+      "page": "https://commons.wikimedia.org/wiki/File:The_Bank_Bar,_Dundee_(geograph_6900126).jpg",
+      "artist": "JThomas",
+      "license": "CC BY-SA 2.0",
+      "caption": ""
+     }
+    },
+    {
+     "text": "The case was re-opened with advances in DNA profiling in 2004, and was briefly one of seven cases officially linked to serial killer Angus Sinclair as part of an inquiry named Operation Trinity, before Sinclair was conclusively eliminated from the cases.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/03/The_Trades_House_Bar%2C_Dundee_%28geograph_6900132%29.jpg",
+      "width": 1280,
+      "height": 1019,
+      "page": "https://commons.wikimedia.org/wiki/File:The_Trades_House_Bar,_Dundee_(geograph_6900132).jpg",
+      "artist": "JThomas",
+      "license": "CC BY-SA 2.0",
+      "caption": ""
+     }
+    },
+    {
+     "text": "However, a taxi driver and criminal who had been a suspect in the original McCabe inquiry and who admitted to being a \"peeping Tom\" in Templeton Woods was tried for the murder in 2007, after it was heard that DNA was found on exhibits that had only a 1 in 40 million chance of belonging to anyone else. He also admitted being in the woods that night.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/1972_Ford_Cortina_1600_Base_Estate_Front.jpg/1280px-1972_Ford_Cortina_1600_Base_Estate_Front.jpg",
+      "width": 1280,
+      "height": 619,
+      "page": "https://commons.wikimedia.org/wiki/File:1972_Ford_Cortina_1600_Base_Estate_Front.jpg",
+      "artist": "Vauxford",
+      "license": "CC BY-SA 4.0",
+      "caption": ""
+     }
+    },
+    {
+     "text": "However, he was found not guilty by a majority decision at the conclusion of the trial. Afterwards, police said they were not looking for anyone else in connection with the murder. In 2004, both the Lannen and McCabe cases featured on the STV documentary series Unsolved, which focused on some of Scotland's most notorious unsolved murders.",
      "image": null
     }
    ],
    "truncated": false,
-   "readSeconds": 44
+   "readSeconds": 90
   },
   {
-   "id": "75363036",
-   "title": "HMS Alpheus",
-   "description": "Royal Navy fifth-rate frigate",
+   "id": "5154616",
+   "title": "Londonistan",
+   "description": "Sobriquet referring to London and its growing Muslim population",
    "topic": "london",
    "topicLabel": "London",
-   "url": "https://en.wikipedia.org/wiki/HMS_Alpheus",
+   "url": "https://en.wikipedia.org/wiki/Londonistan",
    "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/GRANICUS_1813_RMG_J7705.png/1280px-GRANICUS_1813_RMG_J7705.png",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Islam_Greater_London_2011_census.png/1280px-Islam_Greater_London_2011_census.png",
     "width": 1280,
-    "height": 443,
-    "page": "https://commons.wikimedia.org/wiki/File:GRANICUS_1813_RMG_J7705.png",
-    "artist": "Sir William Rule & Henry Peake",
-    "license": "Public domain"
+    "height": 989,
+    "page": "https://commons.wikimedia.org/wiki/File:Islam_Greater_London_2011_census.png",
+    "artist": "SkateTier",
+    "license": "CC BY-SA 3.0"
    },
    "cards": [
     {
-     "text": "HMS Alpheus was a 36-gun Scamander-class frigate of the Royal Navy. Commissioned in May 1814, the ship was sent to serve on the East Indies Station. She served mostly uneventfully at Macao and Manila; in the latter location the ship's captain was discovered by the Spanish to be using his barge to smuggle dollars.",
+     "text": "\"Londonistan\" (also Londonabad) is a sobriquet referring to the British capital of London and the alleged growing influence of its Muslim population in the late 20th- and early 21st-century. The word is a portmanteau of the UK's capital and the Persian suffixes -stan, and -abad, meaning \"land\", and \"town of\" respectively, used by several countries in South and Central Asia.",
      "image": null
     },
     {
-     "text": "In December 1815 the ship was deemed to be in such bad condition with rot that she was sent home, described by William Henry Dillon, captain of an accompanying vessel, as \"in a very crazy state\". Having received a refit at Bombay, Alpheus returned to England in December 1816 and saw no further service. The frigate was paid off and then sold at Sheerness in the following year.",
+     "text": "The term has been used in a number of publications, including The New York Times, Vanity Fair, The Weekly Standard, and in the 2006 book Londonistan: How Britain is Creating a Terror State Within.",
      "image": null
     }
    ],
    "truncated": false,
-   "readSeconds": 36
+   "readSeconds": 29
   },
   {
-   "id": "23070506",
-   "title": "Vita Sancti Wilfrithi",
-   "description": "8th-century Latin biography of Wilfrid",
-   "topic": "medieval-england",
-   "topicLabel": "Medieval England",
-   "url": "https://en.wikipedia.org/wiki/Vita_Sancti_Wilfrithi",
+   "id": "84144",
+   "title": "Cynric",
+   "description": "King of Wessex from 534 to 560",
+   "topic": "folklore",
+   "topicLabel": "Folklore",
+   "url": "https://en.wikipedia.org/wiki/Cynric",
    "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Hexhamfromeddius.jpg/1280px-Hexhamfromeddius.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Britain.circa.540.jpg/1280px-Britain.circa.540.jpg",
     "width": 1280,
-    "height": 1837,
-    "page": "https://commons.wikimedia.org/wiki/File:Hexhamfromeddius.jpg",
-    "artist": "medieval scribe, 11th century",
-    "license": "Public domain"
+    "height": 1760,
+    "page": "https://commons.wikimedia.org/wiki/File:Britain.circa.540.jpg",
+    "artist": "myself",
+    "license": "CC BY-SA 3.0"
    },
    "cards": [
     {
-     "text": "The Vita Sancti Wilfrithi or Life of St Wilfrid (spelled \"Wilfrid\" in the modern era) is an early 8th-century hagiographic text recounting the life of the Northumbrian bishop, Wilfrid. Although a hagiography, it has few miracles, while its main concerns are with the politics of the Northumbrian church and the history of the monasteries of Ripon and Hexham.",
+     "text": "Cynric was King of Wessex from 534 to 560. Everything known about him comes from the Anglo-Saxon Chronicle. There, he is stated to have been the son of Cerdic, who is considered the founder of the kingdom of Wessex. However, the Anglian King-list and parts of the West Saxon Genealogical Regnal List (which may partly derive from the Anglian King-list and was a source for the Chronicle), instead says that Cynric was the son of Cerdic's son Creoda.",
      "image": null
     },
     {
-     "text": "It is one of a collection of historical sources from the late 7th- and early 8th-centuries, along with the anonymous Vita Sancti Cuthberti, the works of Bede and Adomnán's Vita Sancti Columbae, that detail the Christianisation of Great Britain and make the period the best documented period in English history before the age of Alfred the Great.",
+     "text": "Similarly, the paternal genealogy of Alfred the Great given in Asser's The Life of King Alfred, includes the name Creoda, while the account of the king's maternal ancestry in the same work calls Cynric son of Cerdic.",
      "image": null
     }
    ],
@@ -500,260 +180,456 @@
    "readSeconds": 34
   },
   {
-   "id": "235450",
-   "title": "Nine Worthies",
-   "description": "Medieval personifications of chivalry",
-   "topic": "folklore",
-   "topicLabel": "Folklore",
-   "url": "https://en.wikipedia.org/wiki/Nine_Worthies",
+   "id": "10406897",
+   "title": "Statue of Queen Victoria, Bristol",
+   "description": "Statue in Bristol, England",
+   "topic": "bristol",
+   "topicLabel": "Bristol",
+   "url": "https://en.wikipedia.org/wiki/Statue_of_Queen_Victoria,_Bristol",
    "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/9_gute_Helden_im_Hansasaal_des_Rathauses_K%C3%B6ln_-_Gesamtansicht%2C_crop-6243.jpg/1280px-9_gute_Helden_im_Hansasaal_des_Rathauses_K%C3%B6ln_-_Gesamtansicht%2C_crop-6243.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Queen_Victoria_statue%2C_College_Green%2C_Bristol_-_DSC05683.JPG/1280px-Queen_Victoria_statue%2C_College_Green%2C_Bristol_-_DSC05683.JPG",
     "width": 1280,
-    "height": 512,
-    "page": "https://commons.wikimedia.org/wiki/File:9_gute_Helden_im_Hansasaal_des_Rathauses_K%C3%B6ln_-_Gesamtansicht,_crop-6243.jpg",
-    "artist": "Raimond Spekking",
-    "license": "CC BY-SA 4.0"
+    "height": 1707,
+    "page": "https://commons.wikimedia.org/wiki/File:Queen_Victoria_statue,_College_Green,_Bristol_-_DSC05683.JPG",
+    "artist": "Rept0n1x",
+    "license": "CC BY-SA 3.0"
    },
    "cards": [
     {
-     "text": "The Nine Worthies are nine historical, scriptural, and legendary men of distinction who personify the ideals of chivalry established in the Middle Ages, whose lives were deemed a valuable study for aspirants to chivalric status. All were commonly referred to as 'Princes', regardless of their historical titles. In French they are called Les Neuf Preux or \"Nine Valiants\", giving a more specific idea of the moral virtues they exemplified: those of soldierly courage and generalship.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/0/00/Nurembergworthies.jpg",
-      "width": 1280,
-      "height": 960,
-      "page": "https://commons.wikimedia.org/wiki/File:Nurembergworthies.jpg",
-      "artist": "Anne97432",
-      "license": "CC BY-SA 4.0",
-      "caption": "Statues of the Nine Worthies on the Schöne Brunnen (beautiful fountain) in Nuremberg (1385–1396). Visible on the fountain, from left to right are: Judah Maccabee, David (with harp), Julius Caesar, Alexander. The figure in the left foreground, St Mark, with his lion, is part of another group"
-     }
+     "text": "The Statue of Queen Victoria by Joseph Edgar Boehm stands on College Green, Bristol, England. It is Grade II listed. The statue was planned as part of the celebrations of the Golden Jubilee of Queen Victoria and was erected on the apex of College Green, displacing a replica of the medieval Bristol High Cross, which was moved to the centre of the Green.",
+     "image": null
     },
     {
-     "text": "In Italy they are known as i Nove Prodi. The Nine Worthies include three pagans (Hector, Alexander the Great, and Julius Caesar), three Jews (Joshua, David, and Judas Maccabeus), and three Christians (King Arthur, Charlemagne, and Godfrey of Bouillon).",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Fl-_1v_Livro_do_Armeiro-Mor%2C_Rei_David.jpg/1280px-Fl-_1v_Livro_do_Armeiro-Mor%2C_Rei_David.jpg",
-      "width": 1280,
-      "height": 1682,
-      "page": "https://commons.wikimedia.org/wiki/File:Fl-_1v_Livro_do_Armeiro-Mor,_Rei_David.jpg",
-      "artist": "João do Cró",
-      "license": "Public domain",
-      "caption": "David, in Livro do Armeiro-Mor (fl 1v), a Portuguese armorial from 1509. The book opens with ten full-page illustrations of the Nine Worthies and Bertrand du Guesclin."
-     }
+     "text": "The round steps of limestone ashlar lead to a square copper base with fish, putti, and inscribed panels, which support the marble statue. The figure of Queen Victoria is holding a sceptre and orb which are now broken. The statue itself is 8 feet 6 inches high and weighs four tons. It was unveiled on 25 July 1888 by Prince Albert Victor of Wales, one of Victoria's grandsons.",
+     "image": null
+    },
+    {
+     "text": "The statue is one of a series of very similar statues Boehm made for the Queen's Jubilee to stand at Windsor, Balmoral Castle, Sydney, and Pietermaritzburg. When it was put into place, a glass time capsule was incorporated into the plinth. This was uncovered during works in 2004 and given to Bristol City Museum and Art Gallery. The statue has been moved several times.",
+     "image": null
     }
    ],
    "truncated": false,
-   "readSeconds": 42
+   "readSeconds": 55
   },
   {
-   "id": "77897538",
-   "title": "Holzgerlingen figure",
-   "description": "",
+   "id": "78377652",
+   "title": "Celtic stone idols",
+   "description": "Northern European stone sculptures",
    "topic": "ireland",
    "topicLabel": "Ireland",
-   "url": "https://en.wikipedia.org/wiki/Holzgerlingen_figure",
+   "url": "https://en.wikipedia.org/wiki/Celtic_stone_idols",
    "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Statue_of_Holzgerlingen%2C_Googles_Arts_%26_Culture_%28cropped%29.png/1280px-Statue_of_Holzgerlingen%2C_Googles_Arts_%26_Culture_%28cropped%29.png",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Two-headed_%27herm%27_6017_from_Roquepertuse_%28Marseille%2C_Mus_d%27arch_med%29.jpg/1280px-Two-headed_%27herm%27_6017_from_Roquepertuse_%28Marseille%2C_Mus_d%27arch_med%29.jpg",
     "width": 1280,
-    "height": 2152,
-    "page": "https://commons.wikimedia.org/wiki/File:Statue_of_Holzgerlingen,_Googles_Arts_%26_Culture_(cropped).png",
-    "artist": "Landesmuseum Württemberg, Stuttgart / P. Frankenstein; H. Zwietasch",
-    "license": "CC BY-SA 4.0"
+    "height": 930,
+    "page": "https://commons.wikimedia.org/wiki/File:Two-headed_%27herm%27_6017_from_Roquepertuse_(Marseille,_Mus_d%27arch_med).jpg",
+    "artist": "Mark Landon",
+    "license": "CC BY 4.0"
    },
    "cards": [
     {
-     "text": "The Holzgerlingen figure is a two-faced anthropomorphic statue of the early to middle La Tène culture. The statue depicts a human figure from the belt up, each side carved with a mirror image of the other, wearing a horn-like headdress which is probably an example of the Celtic leaf-crown motif.",
+     "text": "Celtic stone idols are Northern European stone sculptures dated to the northern continent's Iron Age, that are believed to represent Celtic gods. The majority contain one or more human heads, which may have one or more faces. It is thought that the heads were often placed on top of pillar stones and were a centrepiece at cultic worship sites.",
      "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/9/97/Holzgerlingen_figure%2C_Robert_Knorr.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Testa_in_pietra_con_pi%C3%B9_facce%2C_da_corleck_hill%2C_co._di_cavan%2C_I-II_secolo_dc._02.jpg/1280px-Testa_in_pietra_con_pi%C3%B9_facce%2C_da_corleck_hill%2C_co._di_cavan%2C_I-II_secolo_dc._02.jpg",
       "width": 1280,
-      "height": 934,
-      "page": "https://commons.wikimedia.org/wiki/File:Holzgerlingen_figure,_Robert_Knorr.jpg",
-      "artist": "Robert Knorr",
-      "license": "Public domain",
-      "caption": "Drawing of the front and side of the Holzgerlingen figure's head, showing the original damage to its crown."
+      "height": 1424,
+      "page": "https://commons.wikimedia.org/wiki/File:Testa_in_pietra_con_pi%C3%B9_facce,_da_corleck_hill,_co._di_cavan,_I-II_secolo_dc._02.jpg",
+      "artist": "Sailko",
+      "license": "CC BY 3.0",
+      "caption": "The three faced Corleck Head, Irish, 1st century AD"
      }
     },
     {
-     "text": "The statue is thought to be a Celtic cult object, perhaps representing a god, though it is less often identified as a funerary monument. Over 2 metres tall, the Holzgerlingen figure is the largest known Iron Age statue. It is in the collection of the Landesmuseum Württemberg, Baden-Württemberg, Germany.",
+     "text": "The sculptures are found across Northern Europe but are most numerous in Gaul (roughly today's France, Belgium and Luxembourg) and Britain and Ireland, with the majority dating to the Romano-British (between 43 and 410 AD) and Gallo-Roman periods. Thus, they are sometimes described as a result of cultural exchange between abstract Celtic art and the Roman tradition of monumental stone carving.",
      "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Celts-Iron-age-statues.jpg/1280px-Celts-Iron-age-statues.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Stone_sculpture_of_celtic_hero.jpg/1280px-Stone_sculpture_of_celtic_hero.jpg",
       "width": 1280,
-      "height": 720,
-      "page": "https://commons.wikimedia.org/wiki/File:Celts-Iron-age-statues.jpg",
-      "artist": "Cåsver / Xuan Che",
-      "license": "CC BY 2.0",
-      "caption": "The Holzgerlingen figure besides the Glauberg prince in the Bern Historical Museum."
+      "height": 1594,
+      "page": "https://commons.wikimedia.org/wiki/File:Stone_sculpture_of_celtic_hero.jpg",
+      "artist": "CeStu",
+      "license": "CC BY 3.0",
+      "caption": "The Mšecké Žehrovice Head, Bohemia, c. 150–50 BC"
+     }
+    },
+    {
+     "text": "Parallels are found in contemporary Scandinavia. The faces tend to share several characteristics, including unsophisticated or crude features such as closely set eyes, a long face, broad noses or a slit mouth. Praising this simplicity, the scholar Paul Jacobsthal described the idols as bearing \"the mark of Greek humanity, shining through primitiveness and weirdness\".",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Janus_figures%2C_Caldragh_Graveyard_-_geograph.org.uk_-_885844.jpg",
+      "width": 1280,
+      "height": 960,
+      "page": "https://commons.wikimedia.org/wiki/File:Janus_figures,_Caldragh_Graveyard_-_geograph.org.uk_-_885844.jpg",
+      "artist": "Kenneth Allen",
+      "license": "CC BY-SA 2.0",
+      "caption": "The Boa Island figures, c. 400 – c. 800 AD[8]"
+     }
+    },
+    {
+     "text": "A small number of similar, usually earlier, wooden idols have survived, including the Braak Bog Figures (2nd or 3rd century BC, Northern Germany ) and the Ralaghan Idol (c. 1000 BC, Ireland).",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Head_of_a_Man_Wearing_a_Cap_or_Helmet_MET_DP134445.jpg/1280px-Head_of_a_Man_Wearing_a_Cap_or_Helmet_MET_DP134445.jpg",
+      "width": 1280,
+      "height": 1280,
+      "page": "https://commons.wikimedia.org/wiki/File:Head_of_a_Man_Wearing_a_Cap_or_Helmet_MET_DP134445.jpg",
+      "artist": "Unknown",
+      "license": "CC0",
+      "caption": "Head of a man wearing a cap or helmet, English, possibly c. 2nd or 3rd century AD[13]"
      }
     }
    ],
    "truncated": false,
-   "readSeconds": 38
+   "readSeconds": 74
   },
   {
-   "id": "407442",
-   "title": "George Hamilton, 1st Earl of Orkney",
-   "description": "British army officer (1666–1737)",
+   "id": "5560523",
+   "title": "William of Perth",
+   "description": "Scottish martyred humanitarian",
    "topic": "medieval-scotland",
    "topicLabel": "Medieval Scotland",
-   "url": "https://en.wikipedia.org/wiki/George_Hamilton,_1st_Earl_of_Orkney",
+   "url": "https://en.wikipedia.org/wiki/William_of_Perth",
    "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/1stEarlOfOrkney.jpg/1280px-1stEarlOfOrkney.jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Cathedral_of_Rochester_William_of_Perth.jpg",
     "width": 1280,
-    "height": 1594,
-    "page": "https://commons.wikimedia.org/wiki/File:1stEarlOfOrkney.jpg",
-    "artist": "Martin Maingaud",
+    "height": 2192,
+    "page": "https://commons.wikimedia.org/wiki/File:Cathedral_of_Rochester_William_of_Perth.jpg",
+    "artist": "Unknown authorUnknown author",
     "license": "Public domain"
    },
    "cards": [
     {
-     "text": "Field Marshal George Hamilton, 1st Earl of Orkney, (February 1666 – 29 January 1737), styled Lord George Hamilton from 1666 to 1696, was a British army officer and the first officer of the British Army to be promoted to the rank of field marshal. After commanding a Scots Army regiment for the cause of William of Orange during the Williamite War in Ireland, he commanded another Scottish regiment in the Low Countries during the Nine Years' War.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Coat_of_Arms_of_George_Hamilton%2C_1st_Earl_of_Orkney%2C_KT.png",
-      "width": 1280,
-      "height": 1912,
-      "page": "https://commons.wikimedia.org/wiki/File:Coat_of_Arms_of_George_Hamilton,_1st_Earl_of_Orkney,_KT.png",
-      "artist": "Rs-nourse",
-      "license": "CC BY 4.0",
-      "caption": "Shield of arms of George Hamilton, 1st Earl of Orkney, surmounting the collar of the Order of the Thistle"
-     }
-    },
-    {
-     "text": "Hamilton led the final assault at the Battle of Blenheim attacking the village churchyard with eight infantry battalions and then receiving the surrender of its French defenders during the War of the Spanish Succession. He also led the charge of fifteen infantry battalions in an extremely bloody assault on the French entrenchments at the Battle of Malplaquet. In later life, Hamilton became a Lord of the Bedchamber to George I and was installed as governor of Edinburgh Castle.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/1/1d/King%27s_Horse_at_Ramillies_1706.jpg",
-      "width": 1280,
-      "height": 868,
-      "page": "https://commons.wikimedia.org/wiki/File:King%27s_Horse_at_Ramillies_1706.jpg",
-      "artist": "Unknown",
-      "license": "Public domain",
-      "caption": "The Battle of Ramillies where Hamilton began a diversion and then turned the manoeuvre into a highly successful assault"
-     }
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 52
-  },
-  {
-   "id": "99801",
-   "title": "Quarter days",
-   "description": "Four dates in each year",
-   "topic": "scotland",
-   "topicLabel": "Scotland",
-   "url": "https://en.wikipedia.org/wiki/Quarter_days",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Circular_solar_calendar.png/1280px-Circular_solar_calendar.png",
-    "width": 1280,
-    "height": 1280,
-    "page": "https://commons.wikimedia.org/wiki/File:Circular_solar_calendar.png",
-    "artist": "Douginamug",
-    "license": "CC0"
-   },
-   "cards": [
-    {
-     "text": "In British and Irish tradition, the quarter days are the four dates in each year on which servants were hired, school terms started, and rents were due. They fell on four religious festivals roughly three months apart and close to the two solstices and two equinoxes.",
+     "text": "Saint William of Perth (died c. 1201), also known as Saint William of Rochester or Saint Liam, was a Scottish saint who was martyred in England. He is the patron saint of adopted children. Following his death, he gained local acclaim and was canonised by Pope Alexander IV in 1256.",
      "image": null
     },
     {
-     "text": "The significance of quarter days is now limited, although rents for properties in England are often still due on the old English quarter days. The quarter days have been observed at least since the Middle Ages, and they ensured that debts and unresolved lawsuits were not allowed to linger on. Accounts had to be settled, and a reckoning had to be made and publicly recorded on the quarter days.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Comparative_seasons_wheel.jpg/1280px-Comparative_seasons_wheel.jpg",
-      "width": 1280,
-      "height": 1156,
-      "page": "https://commons.wikimedia.org/wiki/File:Comparative_seasons_wheel.jpg",
-      "artist": "Ccferrie",
-      "license": "CC BY-SA 4.0",
-      "caption": "Diagram comparing the Celtic, astronomical and meteorological calendars"
-     }
+     "text": "William was a devout individual and a baker who gave every tenth loaf of bread to the poor. He adopted an abandoned child and taught him his trade. Years later they set off on a pilgrimage. William was murdered, and his adopted son suspected of the crime intending to rob him. The Bishop of Rochester obtained William's canonization and created a shrine in Rochester Cathedral which drew many pilgrims.",
+     "image": null
     }
    ],
    "truncated": false,
-   "readSeconds": 38
+   "readSeconds": 35
   },
   {
-   "id": "11285495",
-   "title": "Galwyddel",
-   "description": "Sub-Roman Kingdom",
+   "id": "10664766",
+   "title": "Regularis Concordia (Winchester)",
+   "description": "",
    "topic": "medieval-england",
    "topicLabel": "Medieval England",
-   "url": "https://en.wikipedia.org/wiki/Galwyddel",
+   "url": "https://en.wikipedia.org/wiki/Regularis_Concordia_(Winchester)",
    "cover": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/7/79/Hen_Ogledd_Map.png",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Edgar_in_Regularis_Concordia.jpg/1280px-Edgar_in_Regularis_Concordia.jpg",
     "width": 1280,
-    "height": 1109,
-    "page": "https://commons.wikimedia.org/wiki/File:Hen_Ogledd_Map.png",
-    "artist": "Pickled Pigeon",
-    "license": "CC0"
+    "height": 1740,
+    "page": "https://commons.wikimedia.org/wiki/File:Edgar_in_Regularis_Concordia.jpg",
+    "artist": "The original uploader was Mike Christie at English Wikipedia.",
+    "license": "Public domain"
    },
    "cards": [
     {
-     "text": "Galwyddel was a Brythonic kingdom within the Hen Ogledd (\"Old North\") in Sub-Roman Britain. Its area corresponds to modern-day Galloway, Scotland. Galwyddel is believed to have split from the Kingdom of Alt Clut following the death of King Cinuit and his land's division between his sons: Dyfnwal Hen (who became King of Alt Clut); and Tudwal (who became the first King of Galwyddel).",
-     "image": null
+     "text": "The Regularis Concordia was the most important document of the English Benedictine Reform, sanctioned by the Council of Winchester in about 973. The document was compiled by Æthelwold, who was aided by monks from Fleury and Ghent. A synodal council was summoned to construct a common rule of life to be observed by all monasteries.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/The_Entry_into_Jerusalem_-_Benedictional_of_St._Aethelwold_%28971-984%29%2C_f.45v_-_BL_Add_MS_49598.jpg/1280px-The_Entry_into_Jerusalem_-_Benedictional_of_St._Aethelwold_%28971-984%29%2C_f.45v_-_BL_Add_MS_49598.jpg",
+      "width": 1280,
+      "height": 1773,
+      "page": "https://commons.wikimedia.org/wiki/File:The_Entry_into_Jerusalem_-_Benedictional_of_St._Aethelwold_(971-984),_f.45v_-_BL_Add_MS_49598.jpg",
+      "artist": "Unknown",
+      "license": "CC0",
+      "caption": "The Entry into Jerusalem from the Benedictional of Saint Æthelwold (British Library)"
+     }
     },
     {
-     "text": "Galwyddel is believed to have maintained authority over the Isle of Man. Around 550, Galwyddel was invaded and annexed by the Kingdom of Rheged, under King Urien. The Galwyddel King, Senyllt, was forced to flee to Ynys Manau (Isle of Man).",
-     "image": null
+     "text": "The document served as a rule for how monastic life should be performed and included monastic rituals like the procedure for the election of bishops that differed from Continental practice, and which led to a predominantly monastic episcopacy.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/76/Lectionary_183_K068971.JPG",
+      "width": 1280,
+      "height": 1661,
+      "page": "https://commons.wikimedia.org/wiki/File:Lectionary_183_K068971.JPG",
+      "artist": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "caption": "Lectionary 183"
+     }
     }
    ],
    "truncated": false,
-   "readSeconds": 31
+   "readSeconds": 36
   },
   {
-   "id": "1309613",
-   "title": "Wren Day",
-   "description": "Irish and Manx tradition on 26 December",
-   "topic": "folklore",
-   "topicLabel": "Folklore",
-   "url": "https://en.wikipedia.org/wiki/Wren_Day",
+   "id": "18179",
+   "title": "Lammas",
+   "description": "Christian holiday marking the blessing of First Fruits",
+   "topic": "scotland",
+   "topicLabel": "Scotland",
+   "url": "https://en.wikipedia.org/wiki/Lammas",
    "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Wren_used_for_Hunt_the_Wren.jpg/1280px-Wren_used_for_Hunt_the_Wren.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Brot_2010_11_07_000.JPG/1280px-Brot_2010_11_07_000.JPG",
     "width": 1280,
     "height": 853,
-    "page": "https://commons.wikimedia.org/wiki/File:Wren_used_for_Hunt_the_Wren.jpg",
-    "artist": "Manx James",
-    "license": "CC0"
+    "page": "https://commons.wikimedia.org/wiki/File:Brot_2010_11_07_000.JPG",
+    "artist": "Paddy",
+    "license": "CC BY-SA 3.0"
    },
    "cards": [
     {
-     "text": "Wren Day (Irish: Lá an Dreoilín), or Hunt the Wren Day (Manx: Shelg yn Dreean), or Hunt the Wren (Manx: Shelg yn Dreean), is an Irish and Manx custom on 26 December, Saint Stephen's Day (known in most of Ulster as Boxing Day). Traditionally, men and boys hunted a wren, which was revered as the 'king of the birds'.",
-     "image": null
-    },
-    {
-     "text": "They displayed it on top of a staff decorated with holly, ivy and ribbons, or in a decorated box on top of a pole. This was paraded around the neighbourhood by a group of 'Wrenboys'—typically dressed in straw masks, greenery and colourful motley clothing—who sang songs and played music in exchange for donations. This was meant to ensure prosperity for the coming year.",
+     "text": "Lammas (from Old English hlāfmæsse, \"loaf-mass\"), also known as Loaf Mass Day, is a Christian holiday celebrated in some English-speaking countries on 1 August. The name originates from the word \"loaf\" in reference to bread and \"Mass\" in reference to the Eucharist. It is a festival in the liturgical calendar to mark the blessing of the First Fruits of harvest, with a loaf of bread being brought to the church for this purpose.",
      "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/8/8c/St._Stephens_Day_%2826_December%29_in_Dingle%2C_Co_Kerry.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Holy_Trinity_Brompton-2.jpg/1280px-Holy_Trinity_Brompton-2.jpg",
       "width": 1280,
-      "height": 1559,
-      "page": "https://commons.wikimedia.org/wiki/File:St._Stephens_Day_(26_December)_in_Dingle,_Co_Kerry.jpg",
-      "artist": "National Library of Ireland on The Commons",
-      "license": "No restrictions",
-      "caption": "Wrenboys on Saint Stephen's Day in Dingle, Ireland."
+      "height": 853,
+      "page": "https://commons.wikimedia.org/wiki/File:Holy_Trinity_Brompton-2.jpg",
+      "artist": "David Castor (dcastor)",
+      "license": "Public domain",
+      "caption": "On Loaf Mass Day, bread is brought into the parish church to be blessed by a Christian cleric."
      }
     },
     {
-     "text": "Afterwards, the wren was buried. On the Isle of Man, they held a funeral for the wren and danced around a 'wren pole'.  There were similar New Year traditions in parts of western Britain and France until the nineteenth century. There are several folk tales about the origin of the wren hunt. It is speculated that the tradition derives from ancient Celtic paganism and was originally a sacrifice associated with the winter solstice.",
+     "text": "Lammastide falls at the halfway point between the summer solstice and the autumn equinox. Christians also have church processions to bakeries, where those working therein are blessed by Christian clergy. While Lammas is traditionally a Christian holy day, some neopagans have adopted the name and date for one of their harvest festivals in their Wheel of the Year. It is also the same date as the Gaelic harvest festival Lughnasadh.",
      "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Hunt_the_Wren_on_the_beach_at_Port_St._Mary.jpg/1280px-Hunt_the_Wren_on_the_beach_at_Port_St._Mary.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/11/The_Lammas_Fair_Glove%2C_Exeter_-_geograph.org.uk_-_4599549.jpg",
       "width": 1280,
-      "height": 720,
-      "page": "https://commons.wikimedia.org/wiki/File:Hunt_the_Wren_on_the_beach_at_Port_St._Mary.jpg",
-      "artist": "Culture Vannin",
+      "height": 1707,
+      "page": "https://commons.wikimedia.org/wiki/File:The_Lammas_Fair_Glove,_Exeter_-_geograph.org.uk_-_4599549.jpg",
+      "artist": "David Smith",
       "license": "CC BY-SA 2.0",
-      "caption": "Hunt the Wren on the sand at Port St Mary, 2016"
-     }
-    },
-    {
-     "text": "In most places, Wren Day gradually died out following industrialisation, but it has been undergoing a revival since the late 20th century. Today, the wren is no longer hunted, and a mock or stuffed wren is used instead. It is especially popular on the Isle of Man and in Kerry.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Hunt_the_Wren%2C_Ramsey%2C_1904.jpg/1280px-Hunt_the_Wren%2C_Ramsey%2C_1904.jpg",
-      "width": 1280,
-      "height": 1914,
-      "page": "https://commons.wikimedia.org/wiki/File:Hunt_the_Wren,_Ramsey,_1904.jpg",
-      "artist": "Manx James",
-      "license": "CC0",
-      "caption": "Wrenboys in Ramsey, Isle of Man, 1904"
+      "caption": "Exeter's Lammas Fair glove in 2015"
      }
     }
    ],
    "truncated": false,
-   "readSeconds": 80
+   "readSeconds": 49
+  },
+  {
+   "id": "4020807",
+   "title": "Survey of London",
+   "description": "Architectural survey of central London and its suburbs",
+   "topic": "london",
+   "topicLabel": "London",
+   "url": "https://en.wikipedia.org/wiki/Survey_of_London",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Surveyoflondon01lond_0007_%28retouched%29.jpg/1280px-Surveyoflondon01lond_0007_%28retouched%29.jpg",
+    "width": 1280,
+    "height": 1862,
+    "page": "https://commons.wikimedia.org/wiki/File:Surveyoflondon01lond_0007_(retouched).jpg",
+    "artist": "File:Surveyoflondon01lond 0007.jpg: P S King and Son - Publishers of Survey of L",
+    "license": "Public domain"
+   },
+   "cards": [
+    {
+     "text": "The Survey of London is a research project to produce a comprehensive architectural survey of central London and its suburbs, or the area formerly administered by the London County Council. It was founded in 1894 by Charles Robert Ashbee, an Arts-and-Crafts designer, architect and social reformer and was motivated by a desire to record and preserve London's ancient monuments. The first volume was published in 1900, but the completion of the series remains far in the future.",
+     "image": null
+    },
+    {
+     "text": "The London Survey Committee was initially a volunteer effort, but from 1910 published the surveys jointly with the London County Council (later the Greater London Council, GLC). From 1952, the voluntary committee was disbanded, and all survey work was wholly council-run. Following the abolition of the GLC in 1986, responsibility for the survey was taken over by the Royal Commission on the Historical Monuments of England (RCHME).",
+     "image": null
+    },
+    {
+     "text": "Since 2013, it has been administered by The Bartlett School of Architecture, University College London. The series borrows its title from John Stow's A Survay of London (first edition 1598; revised edition 1603).",
+     "image": null
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 50
+  },
+  {
+   "id": "600974",
+   "title": "Joulupöytä",
+   "description": "Traditional assortment of foods served at Christmas in Finland",
+   "topic": "folklore",
+   "topicLabel": "Folklore",
+   "url": "https://en.wikipedia.org/wiki/Joulup%C3%B6yt%C3%A4",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Modern_Finnish_joulup%C3%B6yt%C3%A4.jpg/1280px-Modern_Finnish_joulup%C3%B6yt%C3%A4.jpg",
+    "width": 1280,
+    "height": 960,
+    "page": "https://commons.wikimedia.org/wiki/File:Modern_Finnish_joulup%C3%B6yt%C3%A4.jpg",
+    "artist": "JIP",
+    "license": "CC BY-SA 3.0"
+   },
+   "cards": [
+    {
+     "text": "Joulupöytä is the traditional assortment of foods served on Christmas Eve in Finland. It contains many different dishes, most of them typical for the season. The main dish is usually a large Christmas ham, which is eaten with mustard. The ham is served with a beetroot-carrot-potato-salad called rosolli, alongside mushroom salad and various casseroles (laatikko) made with swede, carrot or potato, occasionally also a liver casserole.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Christmas_ham.jpg/1280px-Christmas_ham.jpg",
+      "width": 1280,
+      "height": 961,
+      "page": "https://commons.wikimedia.org/wiki/File:Christmas_ham.jpg",
+      "artist": "Santeri Viinamäki",
+      "license": "CC BY-SA 4.0",
+      "caption": "Finnish Christmas ham"
+     }
+    },
+    {
+     "text": "Gravlax and herring are also often served, and sometimes lutefisk (lipeäkala), along with boiled potatoes, peas and rye bread. Christmas dessert consists of prune jam tarts, gingerbread biscuits and rice porridge, with plum kisel. The traditional dessert beverage is alcoholic or non-alcoholic mulled wine (glögi in Finnish).",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Joulutorttu_with_coffee_and_gl%C3%B6gg.jpg/1280px-Joulutorttu_with_coffee_and_gl%C3%B6gg.jpg",
+      "width": 1280,
+      "height": 960,
+      "page": "https://commons.wikimedia.org/wiki/File:Joulutorttu_with_coffee_and_gl%C3%B6gg.jpg",
+      "artist": "JIP",
+      "license": "CC BY-SA 4.0",
+      "caption": "Joulutorttu and Glögi"
+     }
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 41
+  },
+  {
+   "id": "23067276",
+   "title": "Winston Theatre",
+   "description": "Theatre in Bristol, England",
+   "topic": "bristol",
+   "topicLabel": "Bristol",
+   "url": "https://en.wikipedia.org/wiki/Winston_Theatre",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/070327_ukbris_ubu01.jpg/1280px-070327_ukbris_ubu01.jpg",
+    "width": 1280,
+    "height": 851,
+    "page": "https://commons.wikimedia.org/wiki/File:070327_ukbris_ubu01.jpg",
+    "artist": "Steinsky",
+    "license": "CC BY-SA 3.0"
+   },
+   "cards": [
+    {
+     "text": "The Winston Theatre is a traditional proscenium arch theatre located in the Bristol Students' Union building, one of the largest students' union buildings in Great Britain. The theatre seats 204, with 5 additional seats for the Front of House staff and 2 spaces for wheelchairs.",
+     "image": null
+    },
+    {
+     "text": "The Theatre has an orchestra pit, fly galleries with winchable lighting bars and hemp bars, a control room, an FOH sound location, two dressing rooms, and a sliding scenery dock door at the rear of the stage (currently disused).  In April 2013 the theatre was temporarily closed for refurbishment as part of the wider refurbishment of the students' union building, and re-opened in February 2015.",
+     "image": null
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 33
+  },
+  {
+   "id": "3968725",
+   "title": "Saint Machar",
+   "description": "Irish saint",
+   "topic": "medieval-scotland",
+   "topicLabel": "Medieval Scotland",
+   "url": "https://en.wikipedia.org/wiki/Saint_Machar",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/The_font_at_St_Machar%27s_Cathedral_by_Hew_Lorimer.jpg/1280px-The_font_at_St_Machar%27s_Cathedral_by_Hew_Lorimer.jpg",
+    "width": 1280,
+    "height": 1922,
+    "page": "https://commons.wikimedia.org/wiki/File:The_font_at_St_Machar%27s_Cathedral_by_Hew_Lorimer.jpg",
+    "artist": "Stephencdickson",
+    "license": "CC BY-SA 4.0"
+   },
+   "cards": [
+    {
+     "text": "Machar was a 6th-century Irish Saint active in Scotland. A Bishop of Irish origin, Machar is said to have been a former nobleman, baptized by St Colman. He came to Iona with Columba and preached in Mull and later ministered to the Picts around Aberdeen. For this reason he was described anachronistically as the first Bishop of the see of Aberdeen.",
+     "image": null
+    },
+    {
+     "text": "His legend, however, in the Aberdeen breviary makes him \"Archbishop of Tours\", appointed by Gregory the Great for the last few years of his life. This story deserves no credence. Water from his well was used for baptism in Aberdeen Cathedral. A few dedications survive from this area.",
+     "image": null
+    },
+    {
+     "text": "Much of what is claimed to be known about St Machar derives from the Aberdeen Breviary, a work compiled in the late fifteenth to early sixteenth centuries, long after the traditional date of Machar's life. It is therefore hard to assess its reliability.",
+     "image": null
+    },
+    {
+     "text": "One recent theory is that St Machar and St Mungo were the same person, on the grounds of a possible link between their names (Colm Ó Baoill, St Machar - some linguistic light?, Innes Review XLIV, pp. 1–13).",
+     "image": null
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 54
+  },
+  {
+   "id": "44822003",
+   "title": "Murder of Hugh Montgomerie",
+   "description": "1586 murder in Scotland",
+   "topic": "scotland",
+   "topicLabel": "Scotland",
+   "url": "https://en.wikipedia.org/wiki/Murder_of_Hugh_Montgomerie",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Lainshaw_Castle_1779.jpg/1280px-Lainshaw_Castle_1779.jpg",
+    "width": 1280,
+    "height": 1495,
+    "page": "https://commons.wikimedia.org/wiki/File:Lainshaw_Castle_1779.jpg",
+    "artist": "Roger Griffith John Ainslie",
+    "license": "Public domain"
+   },
+   "cards": [
+    {
+     "text": "The Murder of Hugh Montgomerie, 4th Earl of Eglinton at the Annick Ford in Stewarton, East Ayrshire, Scotland, took place in 1586 as a consequence of a long running feud between the Montgomeries, Earls of Eglinton and the Cunninghames, Earls of Glencairn, families who were competing for power and influence locally and nationally. The significant repercussions of this act were felt throughout the county of Ayrshire and beyond.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Eglinton_castle_%28old%29.jpg/1280px-Eglinton_castle_%28old%29.jpg",
+      "width": 1280,
+      "height": 603,
+      "page": "https://commons.wikimedia.org/wiki/File:Eglinton_castle_(old).jpg",
+      "artist": "Unknown",
+      "license": "Public domain",
+      "caption": "Eglinton Castle"
+     }
+    },
+    {
+     "text": "The spelling 'Montgomerie' is used throughout for both the family and Montgomery for the clan and clan and district names 'Cunninghame' in the same fashion.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/d8/Eglintonrd.jpg/1280px-Eglintonrd.jpg",
+      "width": 1280,
+      "height": 1530,
+      "page": "https://en.wikipedia.org/wiki/File:Eglintonrd.jpg",
+      "artist": "Unknown",
+      "license": "PD",
+      "caption": "The 1764 coat of arms of the Montgomeries, Earls of Eglinton."
+     }
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 36
+  },
+  {
+   "id": "4160227",
+   "title": "Tower Division",
+   "description": "Historic Liberty of Middlesex, England",
+   "topic": "london",
+   "topicLabel": "London",
+   "url": "https://en.wikipedia.org/wiki/Tower_Division",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Tower_of_London_viewed_from_the_River_Thames.jpg/1280px-Tower_of_London_viewed_from_the_River_Thames.jpg",
+    "width": 1280,
+    "height": 804,
+    "page": "https://commons.wikimedia.org/wiki/File:Tower_of_London_viewed_from_the_River_Thames.jpg",
+    "artist": "Bob Collowan",
+    "license": "CC BY-SA 3.0"
+   },
+   "cards": [
+    {
+     "text": "The Tower Division, originally and alternatively known as the Tower Hamlets was a liberty in England, originally formed to provide a garrison for the Tower of London, and which later came to operate as an independent county and hundred.  The Tower Hamlets had its roots in the older Manor of Stepney, and gained responsibility for providing a garrison to the Tower at an early, but unknown, date in the medieval period.",
+     "image": null
+    },
+    {
+     "text": "The area took its name from these military obligations owed to the Constable of the Tower of London. The term 'Hamlets' probably referred to territorial sub-divisions of Stepney, rather than to the usual meaning of a small village. Early in the 17th century it began to operate as an independent county with the Constable of the Tower acting as Lord Lieutenant, rather than the Lord Lieutenant of Middlesex, as previously.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Tower_plan.JPG",
+      "width": 1280,
+      "height": 1181,
+      "page": "https://commons.wikimedia.org/wiki/File:Tower_plan.JPG",
+      "artist": "The original uploader was Honbicot at English Wikipedia.",
+      "license": "Public domain",
+      "caption": "The Iron Gate stood on the outside of the moat, to the south-east of the Tower"
+     }
+    },
+    {
+     "text": "In this county capacity, the area’s Tower Hamlets Militia gained renown fighting on Parliament’s side during the Wars of the Three Kingdoms. Later in the 17th century, population growth led to the Ossulstone Hundred being broken up and its responsibilities being transferred to four smaller ‘Divisions’; three of these were new units and the fourth was the pre-existing Tower Hamlets, which acquired its alternative name, the 'Tower Division', at this time.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Towrlndn.JPG/1280px-Towrlndn.JPG",
+      "width": 1280,
+      "height": 1440,
+      "page": "https://commons.wikimedia.org/wiki/File:Towrlndn.JPG",
+      "artist": "Author of poems is Charles, Duke of Orléans, illustrated is unknown",
+      "license": "Public domain",
+      "caption": "The once whitewashed White Tower in the 15th century. The Tower was a striking landmark for many miles to the east. The Traitors Gate was also once whitewashed."
+     }
+    },
+    {
+     "text": "In contemporary terms, the liberty covered inner East London, the area now administered by the eponymous modern London Borough of Tower Hamlets together with most of the modern London Borough of Hackney (Shoreditch and Hackney proper). The Liberty was seen as synonymous with East London until East London extended further, east of the Lea and into Essex.",
+     "image": null
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 82
   }
  ]
 }

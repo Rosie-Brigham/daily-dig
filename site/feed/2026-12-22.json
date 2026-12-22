@@ -1,0 +1,635 @@
+{
+ "date": "2026-12-22",
+ "generatedAt": "2026-12-22T12:52:49.298Z",
+ "totalReadSeconds": 767,
+ "posts": [
+  {
+   "id": "31978656",
+   "title": "Caratacus Stone",
+   "description": "Historic site in Somerset, England",
+   "topic": "medieval-england",
+   "topicLabel": "Medieval England",
+   "url": "https://en.wikipedia.org/wiki/Caratacus_Stone",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Caratacus_Stone_full_view.jpg/1280px-Caratacus_Stone_full_view.jpg",
+    "width": 1280,
+    "height": 1912,
+    "page": "https://commons.wikimedia.org/wiki/File:Caratacus_Stone_full_view.jpg",
+    "artist": "NotFromUtrecht",
+    "license": "CC BY-SA 3.0"
+   },
+   "cards": [
+    {
+     "text": "The Caratacus Stone, sometimes known as the Caractacus Stone, is an inscribed stone on Exmoor in Somerset, England. It is thought to date from the 6th century, and it has been a scheduled monument since 1925. The inscription, in Latin, appears to read CARAACI NEPVS, though experts have stated that a bar above the second A forms a ligature meaning that it should be read as CARATACI NEPVS.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Caratacus_Stone_in_May_2014.jpg/1280px-Caratacus_Stone_in_May_2014.jpg",
+      "width": 1280,
+      "height": 2138,
+      "page": "https://commons.wikimedia.org/wiki/File:Caratacus_Stone_in_May_2014.jpg",
+      "artist": "Ethan Doyle White",
+      "license": "CC BY-SA 3.0",
+      "caption": ""
+     }
+    },
+    {
+     "text": "It is possible that there was more text on the stone that has weathered away. The inscription, which can be translated as \"grandson or immediate descendant of Caratacus\", has led to the general opinion that the stone was probably erected as a memorial to a person who claimed the first-century British chieftain Caratacus as an ancestor.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Caratacus_Stone_from_above.jpg/1280px-Caratacus_Stone_from_above.jpg",
+      "width": 1280,
+      "height": 2138,
+      "page": "https://commons.wikimedia.org/wiki/File:Caratacus_Stone_from_above.jpg",
+      "artist": "Ethan Doyle White",
+      "license": "CC BY-SA 3.0",
+      "caption": ""
+     }
+    },
+    {
+     "text": "The first mention of the stone was in 1219, when it was described in a perambulation of the Royal Forest of Exmoor as \"the Langeston\". In 1890 the letter N (which is reversed) was missing from the inscription, but by 1919 the missing piece had been found and was cemented back in place. In 1906 a shelter was erected over the stone, and an excavation in 1937 revealed that the stone was not associated with a burial site.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Latin_engraving_on_the_Caratacus_Stone.jpg/1280px-Latin_engraving_on_the_Caratacus_Stone.jpg",
+      "width": 1280,
+      "height": 2138,
+      "page": "https://commons.wikimedia.org/wiki/File:Latin_engraving_on_the_Caratacus_Stone.jpg",
+      "artist": "Ethan Doyle White",
+      "license": "CC BY-SA 3.0",
+      "caption": ""
+     }
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 69
+  },
+  {
+   "id": "72690117",
+   "title": "Murder of Elizabeth McCabe",
+   "description": "1980 murder case in Scotland",
+   "topic": "scotland",
+   "topicLabel": "Scotland",
+   "url": "https://en.wikipedia.org/wiki/Murder_of_Elizabeth_McCabe",
+   "cover": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Entrance_to_Templeton_Woods_-_geograph.org.uk_-_4102983.jpg",
+    "width": 1280,
+    "height": 850,
+    "page": "https://commons.wikimedia.org/wiki/File:Entrance_to_Templeton_Woods_-_geograph.org.uk_-_4102983.jpg",
+    "artist": "Mike Pennington",
+    "license": "CC BY-SA 2.0"
+   },
+   "cards": [
+    {
+     "text": "The February 1980 murder of Elizabeth McCabe in Dundee, Scotland is one of Scotland's most notorious unsolved murders, and led to one of Scotland's largest manhunts. McCabe had disappeared after a night out at Teazer's Disco in Dundee city centre, and was found strangled to death two weeks later in Templeton Woods on the outskirts of the city.",
+     "image": null
+    },
+    {
+     "text": "This was only 11 months after another woman, 18-year-old Carol Lannen, had been found dead only 150 yards away in the same woods, leading to the killings being labelled the Templeton Woods murders in the press and causing many to fear that there was a serial killer at large in the city at the time, although police have not linked the murders.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/72/The_Bank_Bar%2C_Dundee_%28geograph_6900126%29.jpg",
+      "width": 1280,
+      "height": 1289,
+      "page": "https://commons.wikimedia.org/wiki/File:The_Bank_Bar,_Dundee_(geograph_6900126).jpg",
+      "artist": "JThomas",
+      "license": "CC BY-SA 2.0",
+      "caption": ""
+     }
+    },
+    {
+     "text": "The case was re-opened with advances in DNA profiling in 2004, and was briefly one of seven cases officially linked to serial killer Angus Sinclair as part of an inquiry named Operation Trinity, before Sinclair was conclusively eliminated from the cases.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/03/The_Trades_House_Bar%2C_Dundee_%28geograph_6900132%29.jpg",
+      "width": 1280,
+      "height": 1019,
+      "page": "https://commons.wikimedia.org/wiki/File:The_Trades_House_Bar,_Dundee_(geograph_6900132).jpg",
+      "artist": "JThomas",
+      "license": "CC BY-SA 2.0",
+      "caption": ""
+     }
+    },
+    {
+     "text": "However, a taxi driver and criminal who had been a suspect in the original McCabe inquiry and who admitted to being a \"peeping Tom\" in Templeton Woods was tried for the murder in 2007, after it was heard that DNA was found on exhibits that had only a 1 in 40 million chance of belonging to anyone else. He also admitted being in the woods that night.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/1972_Ford_Cortina_1600_Base_Estate_Front.jpg/1280px-1972_Ford_Cortina_1600_Base_Estate_Front.jpg",
+      "width": 1280,
+      "height": 619,
+      "page": "https://commons.wikimedia.org/wiki/File:1972_Ford_Cortina_1600_Base_Estate_Front.jpg",
+      "artist": "Vauxford",
+      "license": "CC BY-SA 4.0",
+      "caption": ""
+     }
+    },
+    {
+     "text": "However, he was found not guilty by a majority decision at the conclusion of the trial. Afterwards, police said they were not looking for anyone else in connection with the murder. In 2004, both the Lannen and McCabe cases featured on the STV documentary series Unsolved, which focused on some of Scotland's most notorious unsolved murders.",
+     "image": null
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 90
+  },
+  {
+   "id": "5154616",
+   "title": "Londonistan",
+   "description": "Sobriquet referring to London and its growing Muslim population",
+   "topic": "london",
+   "topicLabel": "London",
+   "url": "https://en.wikipedia.org/wiki/Londonistan",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Islam_Greater_London_2011_census.png/1280px-Islam_Greater_London_2011_census.png",
+    "width": 1280,
+    "height": 989,
+    "page": "https://commons.wikimedia.org/wiki/File:Islam_Greater_London_2011_census.png",
+    "artist": "SkateTier",
+    "license": "CC BY-SA 3.0"
+   },
+   "cards": [
+    {
+     "text": "\"Londonistan\" (also Londonabad) is a sobriquet referring to the British capital of London and the alleged growing influence of its Muslim population in the late 20th- and early 21st-century. The word is a portmanteau of the UK's capital and the Persian suffixes -stan, and -abad, meaning \"land\", and \"town of\" respectively, used by several countries in South and Central Asia.",
+     "image": null
+    },
+    {
+     "text": "The term has been used in a number of publications, including The New York Times, Vanity Fair, The Weekly Standard, and in the 2006 book Londonistan: How Britain is Creating a Terror State Within.",
+     "image": null
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 29
+  },
+  {
+   "id": "84144",
+   "title": "Cynric",
+   "description": "King of Wessex from 534 to 560",
+   "topic": "folklore",
+   "topicLabel": "Folklore",
+   "url": "https://en.wikipedia.org/wiki/Cynric",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Britain.circa.540.jpg/1280px-Britain.circa.540.jpg",
+    "width": 1280,
+    "height": 1760,
+    "page": "https://commons.wikimedia.org/wiki/File:Britain.circa.540.jpg",
+    "artist": "myself",
+    "license": "CC BY-SA 3.0"
+   },
+   "cards": [
+    {
+     "text": "Cynric was King of Wessex from 534 to 560. Everything known about him comes from the Anglo-Saxon Chronicle. There, he is stated to have been the son of Cerdic, who is considered the founder of the kingdom of Wessex. However, the Anglian King-list and parts of the West Saxon Genealogical Regnal List (which may partly derive from the Anglian King-list and was a source for the Chronicle), instead says that Cynric was the son of Cerdic's son Creoda.",
+     "image": null
+    },
+    {
+     "text": "Similarly, the paternal genealogy of Alfred the Great given in Asser's The Life of King Alfred, includes the name Creoda, while the account of the king's maternal ancestry in the same work calls Cynric son of Cerdic.",
+     "image": null
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 34
+  },
+  {
+   "id": "10406897",
+   "title": "Statue of Queen Victoria, Bristol",
+   "description": "Statue in Bristol, England",
+   "topic": "bristol",
+   "topicLabel": "Bristol",
+   "url": "https://en.wikipedia.org/wiki/Statue_of_Queen_Victoria,_Bristol",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Queen_Victoria_statue%2C_College_Green%2C_Bristol_-_DSC05683.JPG/1280px-Queen_Victoria_statue%2C_College_Green%2C_Bristol_-_DSC05683.JPG",
+    "width": 1280,
+    "height": 1707,
+    "page": "https://commons.wikimedia.org/wiki/File:Queen_Victoria_statue,_College_Green,_Bristol_-_DSC05683.JPG",
+    "artist": "Rept0n1x",
+    "license": "CC BY-SA 3.0"
+   },
+   "cards": [
+    {
+     "text": "The Statue of Queen Victoria by Joseph Edgar Boehm stands on College Green, Bristol, England. It is Grade II listed. The statue was planned as part of the celebrations of the Golden Jubilee of Queen Victoria and was erected on the apex of College Green, displacing a replica of the medieval Bristol High Cross, which was moved to the centre of the Green.",
+     "image": null
+    },
+    {
+     "text": "The round steps of limestone ashlar lead to a square copper base with fish, putti, and inscribed panels, which support the marble statue. The figure of Queen Victoria is holding a sceptre and orb which are now broken. The statue itself is 8 feet 6 inches high and weighs four tons. It was unveiled on 25 July 1888 by Prince Albert Victor of Wales, one of Victoria's grandsons.",
+     "image": null
+    },
+    {
+     "text": "The statue is one of a series of very similar statues Boehm made for the Queen's Jubilee to stand at Windsor, Balmoral Castle, Sydney, and Pietermaritzburg. When it was put into place, a glass time capsule was incorporated into the plinth. This was uncovered during works in 2004 and given to Bristol City Museum and Art Gallery. The statue has been moved several times.",
+     "image": null
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 55
+  },
+  {
+   "id": "78377652",
+   "title": "Celtic stone idols",
+   "description": "Northern European stone sculptures",
+   "topic": "ireland",
+   "topicLabel": "Ireland",
+   "url": "https://en.wikipedia.org/wiki/Celtic_stone_idols",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Two-headed_%27herm%27_6017_from_Roquepertuse_%28Marseille%2C_Mus_d%27arch_med%29.jpg/1280px-Two-headed_%27herm%27_6017_from_Roquepertuse_%28Marseille%2C_Mus_d%27arch_med%29.jpg",
+    "width": 1280,
+    "height": 930,
+    "page": "https://commons.wikimedia.org/wiki/File:Two-headed_%27herm%27_6017_from_Roquepertuse_(Marseille,_Mus_d%27arch_med).jpg",
+    "artist": "Mark Landon",
+    "license": "CC BY 4.0"
+   },
+   "cards": [
+    {
+     "text": "Celtic stone idols are Northern European stone sculptures dated to the northern continent's Iron Age, that are believed to represent Celtic gods. The majority contain one or more human heads, which may have one or more faces. It is thought that the heads were often placed on top of pillar stones and were a centrepiece at cultic worship sites.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Testa_in_pietra_con_pi%C3%B9_facce%2C_da_corleck_hill%2C_co._di_cavan%2C_I-II_secolo_dc._02.jpg/1280px-Testa_in_pietra_con_pi%C3%B9_facce%2C_da_corleck_hill%2C_co._di_cavan%2C_I-II_secolo_dc._02.jpg",
+      "width": 1280,
+      "height": 1424,
+      "page": "https://commons.wikimedia.org/wiki/File:Testa_in_pietra_con_pi%C3%B9_facce,_da_corleck_hill,_co._di_cavan,_I-II_secolo_dc._02.jpg",
+      "artist": "Sailko",
+      "license": "CC BY 3.0",
+      "caption": "The three faced Corleck Head, Irish, 1st century AD"
+     }
+    },
+    {
+     "text": "The sculptures are found across Northern Europe but are most numerous in Gaul (roughly today's France, Belgium and Luxembourg) and Britain and Ireland, with the majority dating to the Romano-British (between 43 and 410 AD) and Gallo-Roman periods. Thus, they are sometimes described as a result of cultural exchange between abstract Celtic art and the Roman tradition of monumental stone carving.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Stone_sculpture_of_celtic_hero.jpg/1280px-Stone_sculpture_of_celtic_hero.jpg",
+      "width": 1280,
+      "height": 1594,
+      "page": "https://commons.wikimedia.org/wiki/File:Stone_sculpture_of_celtic_hero.jpg",
+      "artist": "CeStu",
+      "license": "CC BY 3.0",
+      "caption": "The Mšecké Žehrovice Head, Bohemia, c. 150–50 BC"
+     }
+    },
+    {
+     "text": "Parallels are found in contemporary Scandinavia. The faces tend to share several characteristics, including unsophisticated or crude features such as closely set eyes, a long face, broad noses or a slit mouth. Praising this simplicity, the scholar Paul Jacobsthal described the idols as bearing \"the mark of Greek humanity, shining through primitiveness and weirdness\".",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Janus_figures%2C_Caldragh_Graveyard_-_geograph.org.uk_-_885844.jpg",
+      "width": 1280,
+      "height": 960,
+      "page": "https://commons.wikimedia.org/wiki/File:Janus_figures,_Caldragh_Graveyard_-_geograph.org.uk_-_885844.jpg",
+      "artist": "Kenneth Allen",
+      "license": "CC BY-SA 2.0",
+      "caption": "The Boa Island figures, c. 400 – c. 800 AD[8]"
+     }
+    },
+    {
+     "text": "A small number of similar, usually earlier, wooden idols have survived, including the Braak Bog Figures (2nd or 3rd century BC, Northern Germany ) and the Ralaghan Idol (c. 1000 BC, Ireland).",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Head_of_a_Man_Wearing_a_Cap_or_Helmet_MET_DP134445.jpg/1280px-Head_of_a_Man_Wearing_a_Cap_or_Helmet_MET_DP134445.jpg",
+      "width": 1280,
+      "height": 1280,
+      "page": "https://commons.wikimedia.org/wiki/File:Head_of_a_Man_Wearing_a_Cap_or_Helmet_MET_DP134445.jpg",
+      "artist": "Unknown",
+      "license": "CC0",
+      "caption": "Head of a man wearing a cap or helmet, English, possibly c. 2nd or 3rd century AD[13]"
+     }
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 74
+  },
+  {
+   "id": "5560523",
+   "title": "William of Perth",
+   "description": "Scottish martyred humanitarian",
+   "topic": "medieval-scotland",
+   "topicLabel": "Medieval Scotland",
+   "url": "https://en.wikipedia.org/wiki/William_of_Perth",
+   "cover": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Cathedral_of_Rochester_William_of_Perth.jpg",
+    "width": 1280,
+    "height": 2192,
+    "page": "https://commons.wikimedia.org/wiki/File:Cathedral_of_Rochester_William_of_Perth.jpg",
+    "artist": "Unknown authorUnknown author",
+    "license": "Public domain"
+   },
+   "cards": [
+    {
+     "text": "Saint William of Perth (died c. 1201), also known as Saint William of Rochester or Saint Liam, was a Scottish saint who was martyred in England. He is the patron saint of adopted children. Following his death, he gained local acclaim and was canonised by Pope Alexander IV in 1256.",
+     "image": null
+    },
+    {
+     "text": "William was a devout individual and a baker who gave every tenth loaf of bread to the poor. He adopted an abandoned child and taught him his trade. Years later they set off on a pilgrimage. William was murdered, and his adopted son suspected of the crime intending to rob him. The Bishop of Rochester obtained William's canonization and created a shrine in Rochester Cathedral which drew many pilgrims.",
+     "image": null
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 35
+  },
+  {
+   "id": "10664766",
+   "title": "Regularis Concordia (Winchester)",
+   "description": "",
+   "topic": "medieval-england",
+   "topicLabel": "Medieval England",
+   "url": "https://en.wikipedia.org/wiki/Regularis_Concordia_(Winchester)",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Edgar_in_Regularis_Concordia.jpg/1280px-Edgar_in_Regularis_Concordia.jpg",
+    "width": 1280,
+    "height": 1740,
+    "page": "https://commons.wikimedia.org/wiki/File:Edgar_in_Regularis_Concordia.jpg",
+    "artist": "The original uploader was Mike Christie at English Wikipedia.",
+    "license": "Public domain"
+   },
+   "cards": [
+    {
+     "text": "The Regularis Concordia was the most important document of the English Benedictine Reform, sanctioned by the Council of Winchester in about 973. The document was compiled by Æthelwold, who was aided by monks from Fleury and Ghent. A synodal council was summoned to construct a common rule of life to be observed by all monasteries.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/The_Entry_into_Jerusalem_-_Benedictional_of_St._Aethelwold_%28971-984%29%2C_f.45v_-_BL_Add_MS_49598.jpg/1280px-The_Entry_into_Jerusalem_-_Benedictional_of_St._Aethelwold_%28971-984%29%2C_f.45v_-_BL_Add_MS_49598.jpg",
+      "width": 1280,
+      "height": 1773,
+      "page": "https://commons.wikimedia.org/wiki/File:The_Entry_into_Jerusalem_-_Benedictional_of_St._Aethelwold_(971-984),_f.45v_-_BL_Add_MS_49598.jpg",
+      "artist": "Unknown",
+      "license": "CC0",
+      "caption": "The Entry into Jerusalem from the Benedictional of Saint Æthelwold (British Library)"
+     }
+    },
+    {
+     "text": "The document served as a rule for how monastic life should be performed and included monastic rituals like the procedure for the election of bishops that differed from Continental practice, and which led to a predominantly monastic episcopacy.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/76/Lectionary_183_K068971.JPG",
+      "width": 1280,
+      "height": 1661,
+      "page": "https://commons.wikimedia.org/wiki/File:Lectionary_183_K068971.JPG",
+      "artist": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "caption": "Lectionary 183"
+     }
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 36
+  },
+  {
+   "id": "18179",
+   "title": "Lammas",
+   "description": "Christian holiday marking the blessing of First Fruits",
+   "topic": "scotland",
+   "topicLabel": "Scotland",
+   "url": "https://en.wikipedia.org/wiki/Lammas",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Brot_2010_11_07_000.JPG/1280px-Brot_2010_11_07_000.JPG",
+    "width": 1280,
+    "height": 853,
+    "page": "https://commons.wikimedia.org/wiki/File:Brot_2010_11_07_000.JPG",
+    "artist": "Paddy",
+    "license": "CC BY-SA 3.0"
+   },
+   "cards": [
+    {
+     "text": "Lammas (from Old English hlāfmæsse, \"loaf-mass\"), also known as Loaf Mass Day, is a Christian holiday celebrated in some English-speaking countries on 1 August. The name originates from the word \"loaf\" in reference to bread and \"Mass\" in reference to the Eucharist. It is a festival in the liturgical calendar to mark the blessing of the First Fruits of harvest, with a loaf of bread being brought to the church for this purpose.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Holy_Trinity_Brompton-2.jpg/1280px-Holy_Trinity_Brompton-2.jpg",
+      "width": 1280,
+      "height": 853,
+      "page": "https://commons.wikimedia.org/wiki/File:Holy_Trinity_Brompton-2.jpg",
+      "artist": "David Castor (dcastor)",
+      "license": "Public domain",
+      "caption": "On Loaf Mass Day, bread is brought into the parish church to be blessed by a Christian cleric."
+     }
+    },
+    {
+     "text": "Lammastide falls at the halfway point between the summer solstice and the autumn equinox. Christians also have church processions to bakeries, where those working therein are blessed by Christian clergy. While Lammas is traditionally a Christian holy day, some neopagans have adopted the name and date for one of their harvest festivals in their Wheel of the Year. It is also the same date as the Gaelic harvest festival Lughnasadh.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/11/The_Lammas_Fair_Glove%2C_Exeter_-_geograph.org.uk_-_4599549.jpg",
+      "width": 1280,
+      "height": 1707,
+      "page": "https://commons.wikimedia.org/wiki/File:The_Lammas_Fair_Glove,_Exeter_-_geograph.org.uk_-_4599549.jpg",
+      "artist": "David Smith",
+      "license": "CC BY-SA 2.0",
+      "caption": "Exeter's Lammas Fair glove in 2015"
+     }
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 49
+  },
+  {
+   "id": "4020807",
+   "title": "Survey of London",
+   "description": "Architectural survey of central London and its suburbs",
+   "topic": "london",
+   "topicLabel": "London",
+   "url": "https://en.wikipedia.org/wiki/Survey_of_London",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Surveyoflondon01lond_0007_%28retouched%29.jpg/1280px-Surveyoflondon01lond_0007_%28retouched%29.jpg",
+    "width": 1280,
+    "height": 1862,
+    "page": "https://commons.wikimedia.org/wiki/File:Surveyoflondon01lond_0007_(retouched).jpg",
+    "artist": "File:Surveyoflondon01lond 0007.jpg: P S King and Son - Publishers of Survey of L",
+    "license": "Public domain"
+   },
+   "cards": [
+    {
+     "text": "The Survey of London is a research project to produce a comprehensive architectural survey of central London and its suburbs, or the area formerly administered by the London County Council. It was founded in 1894 by Charles Robert Ashbee, an Arts-and-Crafts designer, architect and social reformer and was motivated by a desire to record and preserve London's ancient monuments. The first volume was published in 1900, but the completion of the series remains far in the future.",
+     "image": null
+    },
+    {
+     "text": "The London Survey Committee was initially a volunteer effort, but from 1910 published the surveys jointly with the London County Council (later the Greater London Council, GLC). From 1952, the voluntary committee was disbanded, and all survey work was wholly council-run. Following the abolition of the GLC in 1986, responsibility for the survey was taken over by the Royal Commission on the Historical Monuments of England (RCHME).",
+     "image": null
+    },
+    {
+     "text": "Since 2013, it has been administered by The Bartlett School of Architecture, University College London. The series borrows its title from John Stow's A Survay of London (first edition 1598; revised edition 1603).",
+     "image": null
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 50
+  },
+  {
+   "id": "600974",
+   "title": "Joulupöytä",
+   "description": "Traditional assortment of foods served at Christmas in Finland",
+   "topic": "folklore",
+   "topicLabel": "Folklore",
+   "url": "https://en.wikipedia.org/wiki/Joulup%C3%B6yt%C3%A4",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Modern_Finnish_joulup%C3%B6yt%C3%A4.jpg/1280px-Modern_Finnish_joulup%C3%B6yt%C3%A4.jpg",
+    "width": 1280,
+    "height": 960,
+    "page": "https://commons.wikimedia.org/wiki/File:Modern_Finnish_joulup%C3%B6yt%C3%A4.jpg",
+    "artist": "JIP",
+    "license": "CC BY-SA 3.0"
+   },
+   "cards": [
+    {
+     "text": "Joulupöytä is the traditional assortment of foods served on Christmas Eve in Finland. It contains many different dishes, most of them typical for the season. The main dish is usually a large Christmas ham, which is eaten with mustard. The ham is served with a beetroot-carrot-potato-salad called rosolli, alongside mushroom salad and various casseroles (laatikko) made with swede, carrot or potato, occasionally also a liver casserole.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Christmas_ham.jpg/1280px-Christmas_ham.jpg",
+      "width": 1280,
+      "height": 961,
+      "page": "https://commons.wikimedia.org/wiki/File:Christmas_ham.jpg",
+      "artist": "Santeri Viinamäki",
+      "license": "CC BY-SA 4.0",
+      "caption": "Finnish Christmas ham"
+     }
+    },
+    {
+     "text": "Gravlax and herring are also often served, and sometimes lutefisk (lipeäkala), along with boiled potatoes, peas and rye bread. Christmas dessert consists of prune jam tarts, gingerbread biscuits and rice porridge, with plum kisel. The traditional dessert beverage is alcoholic or non-alcoholic mulled wine (glögi in Finnish).",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Joulutorttu_with_coffee_and_gl%C3%B6gg.jpg/1280px-Joulutorttu_with_coffee_and_gl%C3%B6gg.jpg",
+      "width": 1280,
+      "height": 960,
+      "page": "https://commons.wikimedia.org/wiki/File:Joulutorttu_with_coffee_and_gl%C3%B6gg.jpg",
+      "artist": "JIP",
+      "license": "CC BY-SA 4.0",
+      "caption": "Joulutorttu and Glögi"
+     }
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 41
+  },
+  {
+   "id": "23067276",
+   "title": "Winston Theatre",
+   "description": "Theatre in Bristol, England",
+   "topic": "bristol",
+   "topicLabel": "Bristol",
+   "url": "https://en.wikipedia.org/wiki/Winston_Theatre",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/070327_ukbris_ubu01.jpg/1280px-070327_ukbris_ubu01.jpg",
+    "width": 1280,
+    "height": 851,
+    "page": "https://commons.wikimedia.org/wiki/File:070327_ukbris_ubu01.jpg",
+    "artist": "Steinsky",
+    "license": "CC BY-SA 3.0"
+   },
+   "cards": [
+    {
+     "text": "The Winston Theatre is a traditional proscenium arch theatre located in the Bristol Students' Union building, one of the largest students' union buildings in Great Britain. The theatre seats 204, with 5 additional seats for the Front of House staff and 2 spaces for wheelchairs.",
+     "image": null
+    },
+    {
+     "text": "The Theatre has an orchestra pit, fly galleries with winchable lighting bars and hemp bars, a control room, an FOH sound location, two dressing rooms, and a sliding scenery dock door at the rear of the stage (currently disused).  In April 2013 the theatre was temporarily closed for refurbishment as part of the wider refurbishment of the students' union building, and re-opened in February 2015.",
+     "image": null
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 33
+  },
+  {
+   "id": "3968725",
+   "title": "Saint Machar",
+   "description": "Irish saint",
+   "topic": "medieval-scotland",
+   "topicLabel": "Medieval Scotland",
+   "url": "https://en.wikipedia.org/wiki/Saint_Machar",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/The_font_at_St_Machar%27s_Cathedral_by_Hew_Lorimer.jpg/1280px-The_font_at_St_Machar%27s_Cathedral_by_Hew_Lorimer.jpg",
+    "width": 1280,
+    "height": 1922,
+    "page": "https://commons.wikimedia.org/wiki/File:The_font_at_St_Machar%27s_Cathedral_by_Hew_Lorimer.jpg",
+    "artist": "Stephencdickson",
+    "license": "CC BY-SA 4.0"
+   },
+   "cards": [
+    {
+     "text": "Machar was a 6th-century Irish Saint active in Scotland. A Bishop of Irish origin, Machar is said to have been a former nobleman, baptized by St Colman. He came to Iona with Columba and preached in Mull and later ministered to the Picts around Aberdeen. For this reason he was described anachronistically as the first Bishop of the see of Aberdeen.",
+     "image": null
+    },
+    {
+     "text": "His legend, however, in the Aberdeen breviary makes him \"Archbishop of Tours\", appointed by Gregory the Great for the last few years of his life. This story deserves no credence. Water from his well was used for baptism in Aberdeen Cathedral. A few dedications survive from this area.",
+     "image": null
+    },
+    {
+     "text": "Much of what is claimed to be known about St Machar derives from the Aberdeen Breviary, a work compiled in the late fifteenth to early sixteenth centuries, long after the traditional date of Machar's life. It is therefore hard to assess its reliability.",
+     "image": null
+    },
+    {
+     "text": "One recent theory is that St Machar and St Mungo were the same person, on the grounds of a possible link between their names (Colm Ó Baoill, St Machar - some linguistic light?, Innes Review XLIV, pp. 1–13).",
+     "image": null
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 54
+  },
+  {
+   "id": "44822003",
+   "title": "Murder of Hugh Montgomerie",
+   "description": "1586 murder in Scotland",
+   "topic": "scotland",
+   "topicLabel": "Scotland",
+   "url": "https://en.wikipedia.org/wiki/Murder_of_Hugh_Montgomerie",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Lainshaw_Castle_1779.jpg/1280px-Lainshaw_Castle_1779.jpg",
+    "width": 1280,
+    "height": 1495,
+    "page": "https://commons.wikimedia.org/wiki/File:Lainshaw_Castle_1779.jpg",
+    "artist": "Roger Griffith John Ainslie",
+    "license": "Public domain"
+   },
+   "cards": [
+    {
+     "text": "The Murder of Hugh Montgomerie, 4th Earl of Eglinton at the Annick Ford in Stewarton, East Ayrshire, Scotland, took place in 1586 as a consequence of a long running feud between the Montgomeries, Earls of Eglinton and the Cunninghames, Earls of Glencairn, families who were competing for power and influence locally and nationally. The significant repercussions of this act were felt throughout the county of Ayrshire and beyond.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Eglinton_castle_%28old%29.jpg/1280px-Eglinton_castle_%28old%29.jpg",
+      "width": 1280,
+      "height": 603,
+      "page": "https://commons.wikimedia.org/wiki/File:Eglinton_castle_(old).jpg",
+      "artist": "Unknown",
+      "license": "Public domain",
+      "caption": "Eglinton Castle"
+     }
+    },
+    {
+     "text": "The spelling 'Montgomerie' is used throughout for both the family and Montgomery for the clan and clan and district names 'Cunninghame' in the same fashion.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/d8/Eglintonrd.jpg/1280px-Eglintonrd.jpg",
+      "width": 1280,
+      "height": 1530,
+      "page": "https://en.wikipedia.org/wiki/File:Eglintonrd.jpg",
+      "artist": "Unknown",
+      "license": "PD",
+      "caption": "The 1764 coat of arms of the Montgomeries, Earls of Eglinton."
+     }
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 36
+  },
+  {
+   "id": "4160227",
+   "title": "Tower Division",
+   "description": "Historic Liberty of Middlesex, England",
+   "topic": "london",
+   "topicLabel": "London",
+   "url": "https://en.wikipedia.org/wiki/Tower_Division",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Tower_of_London_viewed_from_the_River_Thames.jpg/1280px-Tower_of_London_viewed_from_the_River_Thames.jpg",
+    "width": 1280,
+    "height": 804,
+    "page": "https://commons.wikimedia.org/wiki/File:Tower_of_London_viewed_from_the_River_Thames.jpg",
+    "artist": "Bob Collowan",
+    "license": "CC BY-SA 3.0"
+   },
+   "cards": [
+    {
+     "text": "The Tower Division, originally and alternatively known as the Tower Hamlets was a liberty in England, originally formed to provide a garrison for the Tower of London, and which later came to operate as an independent county and hundred.  The Tower Hamlets had its roots in the older Manor of Stepney, and gained responsibility for providing a garrison to the Tower at an early, but unknown, date in the medieval period.",
+     "image": null
+    },
+    {
+     "text": "The area took its name from these military obligations owed to the Constable of the Tower of London. The term 'Hamlets' probably referred to territorial sub-divisions of Stepney, rather than to the usual meaning of a small village. Early in the 17th century it began to operate as an independent county with the Constable of the Tower acting as Lord Lieutenant, rather than the Lord Lieutenant of Middlesex, as previously.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Tower_plan.JPG",
+      "width": 1280,
+      "height": 1181,
+      "page": "https://commons.wikimedia.org/wiki/File:Tower_plan.JPG",
+      "artist": "The original uploader was Honbicot at English Wikipedia.",
+      "license": "Public domain",
+      "caption": "The Iron Gate stood on the outside of the moat, to the south-east of the Tower"
+     }
+    },
+    {
+     "text": "In this county capacity, the area’s Tower Hamlets Militia gained renown fighting on Parliament’s side during the Wars of the Three Kingdoms. Later in the 17th century, population growth led to the Ossulstone Hundred being broken up and its responsibilities being transferred to four smaller ‘Divisions’; three of these were new units and the fourth was the pre-existing Tower Hamlets, which acquired its alternative name, the 'Tower Division', at this time.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Towrlndn.JPG/1280px-Towrlndn.JPG",
+      "width": 1280,
+      "height": 1440,
+      "page": "https://commons.wikimedia.org/wiki/File:Towrlndn.JPG",
+      "artist": "Author of poems is Charles, Duke of Orléans, illustrated is unknown",
+      "license": "Public domain",
+      "caption": "The once whitewashed White Tower in the 15th century. The Tower was a striking landmark for many miles to the east. The Traitors Gate was also once whitewashed."
+     }
+    },
+    {
+     "text": "In contemporary terms, the liberty covered inner East London, the area now administered by the eponymous modern London Borough of Tower Hamlets together with most of the modern London Borough of Hackney (Shoreditch and Hackney proper). The Liberty was seen as synonymous with East London until East London extended further, east of the Lea and into Essex.",
+     "image": null
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 82
+  }
+ ]
+}
