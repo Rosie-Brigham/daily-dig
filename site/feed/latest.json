@@ -1,38 +1,466 @@
 {
- "date": "2026-12-23",
- "generatedAt": "2026-12-23T12:31:31.370Z",
- "totalReadSeconds": 875,
+ "date": "2026-12-24",
+ "generatedAt": "2026-12-24T12:40:11.008Z",
+ "totalReadSeconds": 721,
  "posts": [
   {
-   "id": "4845225",
-   "title": "Owain Foel",
-   "description": "King of Strathclyde",
+   "id": "3010241",
+   "title": "Metropolitan Water Board",
+   "description": "Public utility supplying water to London 1903–1974",
+   "topic": "london",
+   "topicLabel": "London",
+   "url": "https://en.wikipedia.org/wiki/Metropolitan_Water_Board",
+   "cover": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Metropolitan_Water_Board_Crest.jpg",
+    "width": 1280,
+    "height": 1610,
+    "page": "https://commons.wikimedia.org/wiki/File:Metropolitan_Water_Board_Crest.jpg",
+    "artist": "Loz Pycock",
+    "license": "CC BY-SA 2.0"
+   },
+   "cards": [
+    {
+     "text": "The Metropolitan Water Board was a municipal body formed in 1903 to manage the water supply in London, UK. The members of the board were nominated by the local authorities within its area of supply. In 1904 it took over the water supply functions from the eight private water companies which had previously supplied water to residents of London. The board oversaw a significant expansion of London's water supply infrastructure, building several new reservoirs and water treatment works.",
+     "image": null
+    },
+    {
+     "text": "The Metropolitan Water Board was abolished in 1974 when control was transferred to the Thames Water Authority, which was subsequently re-privatised as Thames Water.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Finsbury_mwb_hq_1.jpg",
+      "width": 1280,
+      "height": 1080,
+      "page": "https://commons.wikimedia.org/wiki/File:Finsbury_mwb_hq_1.jpg",
+      "artist": "Tarquin Binary",
+      "license": "CC BY-SA 2.5",
+      "caption": "The Metropolitan Water Board's former headquarters at New River Head. Now residential (2005)."
+     }
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 35
+  },
+  {
+   "id": "2814304",
+   "title": "Grendel's mother",
+   "description": "Mother of Grendel (Beowulf saga)",
+   "topic": "folklore",
+   "topicLabel": "Folklore",
+   "url": "https://en.wikipedia.org/wiki/Grendel%27s_mother",
+   "cover": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Stories_of_Beowulf_water_witch_trying_to_stab_beowulf.jpg",
+    "width": 1280,
+    "height": 1635,
+    "page": "https://commons.wikimedia.org/wiki/File:Stories_of_Beowulf_water_witch_trying_to_stab_beowulf.jpg",
+    "artist": "Joseph Ratcliffe Skelton",
+    "license": "Public domain"
+   },
+   "cards": [
+    {
+     "text": "Grendel's mother (Old English: Grendles mōdor) is one of three antagonists in the anonymous Old English poem Beowulf (c. 700–1000 AD), the other two being Grendel himself and the dragon. Each antagonist reflects different negative aspects of both the hero Beowulf and the heroic society in which the poem is set. Grendel's mother is introduced in lines 1258b to 1259a as: \"Grendles mother¨.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Beowulf_Cotton_MS_Vitellius_A_XV_f._132r.jpg/1280px-Beowulf_Cotton_MS_Vitellius_A_XV_f._132r.jpg",
+      "width": 1280,
+      "height": 2145,
+      "page": "https://commons.wikimedia.org/wiki/File:Beowulf_Cotton_MS_Vitellius_A_XV_f._132r.jpg",
+      "artist": "anonymous Anglo-Saxon poet",
+      "license": "Public domain",
+      "caption": "The first page of the Beowulf manuscript"
+     }
+    },
+    {
+     "text": "Grendel's mother, who is never given a name in the text, is the subject of an ongoing controversy among medieval scholars. This controversy is due to the ambiguity of a few words in Old English which appear in the original Beowulf manuscript. While there is agreement over the word \"modor\" (mother), the phrase \"ides, aglæcwif\" is the subject of scholarly debate.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/6/61/ValkyrieOnHorse.jpg",
+      "width": 1280,
+      "height": 1280,
+      "page": "https://commons.wikimedia.org/wiki/File:ValkyrieOnHorse.jpg",
+      "artist": "Unknown",
+      "license": "CC SA 1.0",
+      "caption": "A sculpture of a valkyrie on a horse by Stephan Sinding, 1908"
+     }
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 44
+  },
+  {
+   "id": "40030052",
+   "title": "Scottish literature in the Middle Ages",
+   "description": "",
    "topic": "medieval-scotland",
    "topicLabel": "Medieval Scotland",
-   "url": "https://en.wikipedia.org/wiki/Owain_Foel",
+   "url": "https://en.wikipedia.org/wiki/Scottish_literature_in_the_Middle_Ages",
    "cover": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/1/18/Owain_Foel_%28Cambridge_Corpus_Christi_College_139%2C_folio_94v%29_2.jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/79/Gododdin1.jpg",
     "width": 1280,
-    "height": 435,
-    "page": "https://commons.wikimedia.org/wiki/File:Owain_Foel_(Cambridge_Corpus_Christi_College_139,_folio_94v)_2.jpg",
+    "height": 1724,
+    "page": "https://commons.wikimedia.org/wiki/File:Gododdin1.jpg",
+    "artist": "Unknown",
+    "license": "Public domain"
+   },
+   "cards": [
+    {
+     "text": "Scottish literature in the Middle Ages is literature written in Scotland, or by Scottish writers, between the departure of the Romans from Britain in the fifth century, until the establishment of the Renaissance in the late fifteenth century and early sixteenth century. It includes literature written in Brythonic, Scottish Gaelic, Scots, French and Latin.",
+     "image": null
+    },
+    {
+     "text": "Much of the earliest Welsh literature was composed in or near the country now called Scotland, in the Brythonic speech, from which Welsh would be derived. This includes the epic poem The Gododdin, considered the earliest surviving verse from Scotland. Very few works of Gaelic poetry survive from the early medieval period, and most of these are extant in Irish manuscripts.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/4/41/Book_of_Dean_of_Lismore_page.jpg",
+      "width": 1280,
+      "height": 1584,
+      "page": "https://commons.wikimedia.org/wiki/File:Book_of_Dean_of_Lismore_page.jpg",
+      "artist": "Uknown; Rev. Thomas McLoughlan; William F. Skene.",
+      "license": "Public domain",
+      "caption": "Two facsimiles of the Book of the Dean of Lismore"
+     }
+    },
+    {
+     "text": "There are religious works that can be identified as Scottish. In Old English there is the Dream of the Rood, from which lines are found on the Ruthwell Cross, making it the only surviving fragment of Northumbrian Old English from early Medieval Scotland. What is probably the most important work written in early Medieval Scotland, the Vita Columbae by Adomnán, was also written in Latin.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/King_James_I_of_Scotland.jpg/1280px-King_James_I_of_Scotland.jpg",
+      "width": 1280,
+      "height": 1597,
+      "page": "https://commons.wikimedia.org/wiki/File:King_James_I_of_Scotland.jpg",
+      "artist": "anonymous",
+      "license": "Public domain",
+      "caption": "James I, who spent much of his life imprisoned in England, where he gained a reputation as a musician and poet"
+     }
+    },
+    {
+     "text": "As the state of Alba developed into the Kingdom of Scotland from the eighth century, a flourishing literary elite there regularly produced texts in both Gaelic and Latin, sharing a common literary culture with Ireland and elsewhere. It is possible that much Middle Irish literature was written in Medieval Scotland, but has not survived because the Gaelic literary establishment of eastern Scotland died out before the fourteenth century.",
+     "image": null
+    },
+    {
+     "text": "After the Davidian Revolution of the thirteenth century, a flourishing French language culture predominated, while Norse literature was produced from areas of Scandinavian settlement. In the late Middle Ages, Middle Scots became the dominant language of the country. The first surviving major text in Scots literature is John Barbour's Brus (1375). This was followed by major historical works in Latin, including the Chronica Gentis Scotorum of John of Fordun.",
+     "image": null
+    }
+   ],
+   "truncated": true,
+   "readSeconds": 95
+  },
+  {
+   "id": "33861983",
+   "title": "St Margaret's, Cley",
+   "description": "Church in Cley next the Sea Norfolk, England",
+   "topic": "medieval-england",
+   "topicLabel": "Medieval England",
+   "url": "https://en.wikipedia.org/wiki/St_Margaret%27s,_Cley",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Cley_next_the_Sea_church_St_Margaret.JPG/1280px-Cley_next_the_Sea_church_St_Margaret.JPG",
+    "width": 1280,
+    "height": 960,
+    "page": "https://commons.wikimedia.org/wiki/File:Cley_next_the_Sea_church_St_Margaret.JPG",
+    "artist": "Cruccone",
+    "license": "CC BY 3.0"
+   },
+   "cards": [
+    {
+     "text": "St Margaret's is the Anglican parish church of Cley next the Sea, Norfolk, in the deanery of Holt, the Archdeaconry of Lynn and the Diocese of Norwich. The dedication is to St Margaret of Antioch. It is the largest church in the Blakeney Haven area, with a nave to match, and was rebuilt from the 1320s to the mid-1340s. Before the end of the 14th century, a large south porch was added.",
+     "image": null
+    },
+    {
+     "text": "The north and south transepts are derelict. The style is mainly Perpendicular, with some Decorated, and an early English style chancel. It has an octagonal font, carved wooden bench ends and Decorated tracery, and a carved rood screen. St Margaret's is a nationally important building, with a Grade I listing for its exceptional architectural interest. The church has a large number of war memorials.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/4/4d/St_Margaret%27s_church_-_view_west_-_geograph.org.uk_-_842729.jpg",
+      "width": 1280,
+      "height": 960,
+      "page": "https://commons.wikimedia.org/wiki/File:St_Margaret%27s_church_-_view_west_-_geograph.org.uk_-_842729.jpg",
+      "artist": "Evelyn Simak",
+      "license": "CC BY-SA 2.0",
+      "caption": ""
+     }
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 43
+  },
+  {
+   "id": "80055154",
+   "title": "Ursa the Bear",
+   "description": "Public sculpture formerly installed in Bristol, England",
+   "topic": "bristol",
+   "topicLabel": "Bristol",
+   "url": "https://en.wikipedia.org/wiki/Ursa_the_Bear",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Bear_sculpture_at_St_James_Barton_roundabout%2C_Bristol.jpg/1280px-Bear_sculpture_at_St_James_Barton_roundabout%2C_Bristol.jpg",
+    "width": 1280,
+    "height": 2048,
+    "page": "https://commons.wikimedia.org/wiki/File:Bear_sculpture_at_St_James_Barton_roundabout,_Bristol.jpg",
+    "artist": "14GTR",
+    "license": "CC BY-SA 4.0"
+   },
+   "cards": [
+    {
+     "text": "Ursa the Bear was a 12 ft (3.7 m) tall wooden sculpture of a standing bear created by Bristol-based British artist Jamie Gillman. Commissioned in 2012 by the Bearpit Improvement Group and partly funded by Arts Council England, the black-and-white figure stood on the roof of the disused men’s lavatories in St James Barton, Bristol, from May 2013 until September 2019.",
+     "image": null
+    },
+    {
+     "text": "During those six years she became one of the city’s best-known pieces of contemporary public art. The sculpture was dismantled and stored after Bristol City Council cleared the site due to public-safety concerns and redevelopment of the area. Ursa later inspired Bristol Bears' 2023–24 away kit and remains the subject of periodic campaigns for her reinstatement to public view.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Let_Bristol_Breathe_%28Bearpit%29_%2843728566925%29.jpg/1280px-Let_Bristol_Breathe_%28Bearpit%29_%2843728566925%29.jpg",
+      "width": 1280,
+      "height": 960,
+      "page": "https://commons.wikimedia.org/wiki/File:Let_Bristol_Breathe_(Bearpit)_(43728566925).jpg",
+      "artist": "Bristol Green Party",
+      "license": "CC0",
+      "caption": "The statue holding a placard for a clean air protest, organised by the Bristol Green Party, 2016."
+     }
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 39
+  },
+  {
+   "id": "23407867",
+   "title": "The Gathering 2009",
+   "description": "Two-day event celebrating Scottish culture",
+   "topic": "scotland",
+   "topicLabel": "Scotland",
+   "url": "https://en.wikipedia.org/wiki/The_Gathering_2009",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/The_Gathering_2009_-_clan_village.jpg/1280px-The_Gathering_2009_-_clan_village.jpg",
+    "width": 1280,
+    "height": 960,
+    "page": "https://commons.wikimedia.org/wiki/File:The_Gathering_2009_-_clan_village.jpg",
+    "artist": "Graham Nisbet",
+    "license": "CC BY 2.0"
+   },
+   "cards": [
+    {
+     "text": "The Gathering 2009 was a two-day weekend event, celebrating Scottish culture, held between 25 and 26 July 2009, as part of Homecoming 2009. The event was held at Holyrood Park, Scotland, and attracted around 47,000 people from all over the world. Over 125 Scottish clans were represented in what was described as the largest Highland Games in Scotland's history. A clan convention also took place, also the largest recorded meeting of chiefs.",
+     "image": null
+    },
+    {
+     "text": "However, despite being initially hailed as a success, subsequent revelations that the organisers had overseen a £600,000 loss led to the event's finances being described as a fiasco in the Scottish Press.",
+     "image": null
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 31
+  },
+  {
+   "id": "71993303",
+   "title": "Foreign Cattle Market",
+   "description": "Livestock market in Deptford, London, England",
+   "topic": "london",
+   "topicLabel": "London",
+   "url": "https://en.wikipedia.org/wiki/Foreign_Cattle_Market",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Deptford_Cattle_Market.jpg/1280px-Deptford_Cattle_Market.jpg",
+    "width": 1280,
+    "height": 848,
+    "page": "https://commons.wikimedia.org/wiki/File:Deptford_Cattle_Market.jpg",
+    "artist": "ILN staff",
+    "license": "Public domain"
+   },
+   "cards": [
+    {
+     "text": "The Foreign Cattle Market (1872–1913) was one of the two great livestock markets of London. Situated at the former royal Deptford Dockyard on a bend of the River Thames and owned by the City of London, all animals came from overseas, were landed by cattle boat, kept under quarantine conditions, and had to be slaughtered within 10 days of disembarkation.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Demise_of_Smithfield.jpg/1280px-Demise_of_Smithfield.jpg",
+      "width": 1280,
+      "height": 828,
+      "page": "https://commons.wikimedia.org/wiki/File:Demise_of_Smithfield.jpg",
+      "artist": "Unknown caricaturist",
+      "license": "Public domain",
+      "caption": "Demise of overcrowded Smithfield cattle market (satirical print, 1855: British Museum)"
+     }
+    },
+    {
+     "text": "None could leave the market alive: the purpose was to stop the importation of animal diseases. Besides cattle, the market handled sheep, pigs and a few others. It could shelter 8,500 cattle and 20,000 sheep at a time, and had 70 slaughterhouses. It supplied about half the capital's freshly killed meat.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Metropolitan_Cattle_Market.jpg/1280px-Metropolitan_Cattle_Market.jpg",
+      "width": 1280,
+      "height": 761,
+      "page": "https://commons.wikimedia.org/wiki/File:Metropolitan_Cattle_Market.jpg",
+      "artist": "Unknown artist and engraver",
+      "license": "Public domain",
+      "caption": "Metropolitan Cattle Market, Islington (1855), London's first great livestock market"
+     }
+    },
+    {
+     "text": "More than a set of buildings in Deptford, it had trading links with four continents: part of what has been called the first globalisation. Cattle were brought there from the great grasslands of the world: initially, from Western Europe, Austria-Hungary and the steppes of the Russian Empire 30° to the east; but later, and mostly, from the Great Plains of America, literally being rounded up by cowboys.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Rinderpest_tongue_lesions.jpg/1280px-Rinderpest_tongue_lesions.jpg",
+      "width": 1280,
+      "height": 711,
+      "page": "https://commons.wikimedia.org/wiki/File:Rinderpest_tongue_lesions.jpg",
+      "artist": "\"Messrs. Tuson and Burgess\"",
+      "license": "Public domain",
+      "caption": "Cattle plague: post mortem drawing of tongue and throat, 1865 (an early instance of colour printing)"
+     }
+    },
+    {
+     "text": "Such was the volume and quality of the trade that it had an appreciable impact on the livestock industry of the American and Canadian West. Boats also brought live animals across the equator from the pampas of Argentina, and even from the other side of the globe: Australia and New Zealand.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/2/25/1National_humiliation_sermon.jpg",
+      "width": 1280,
+      "height": 1755,
+      "page": "https://commons.wikimedia.org/wiki/File:1National_humiliation_sermon.jpg",
+      "artist": "Unknown typesetter",
+      "license": "Public domain",
+      "caption": "Sermon for the day of public humiliation"
+     }
+    },
+    {
+     "text": "In stormy weather numbers of animals were fatally injured, washed overboard, or jettisoned to save the vessel; others were stifled to death under closed hatches. Prior to the sea voyages most had endured long journeys on tightly packed cattle trains. Both on trains and ships severe methods were used to make recumbent cattle stand up—in case they were trampled to death.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Deptford_Dockyard_1869.jpg/1280px-Deptford_Dockyard_1869.jpg",
+      "width": 1280,
+      "height": 519,
+      "page": "https://commons.wikimedia.org/wiki/File:Deptford_Dockyard_1869.jpg",
+      "artist": "Unidentified artist and engraver",
+      "license": "Public domain",
+      "caption": "The site: the defunct Deptford Dockyard, 1869.  To left, bust of its most famous pupil, Tsar Peter I of Russia. (British Library)"
+     }
+    }
+   ],
+   "truncated": true,
+   "readSeconds": 100
+  },
+  {
+   "id": "4236804",
+   "title": "Yule log (cake)",
+   "description": "Traditional Christmas dessert",
+   "topic": "folklore",
+   "topicLabel": "Folklore",
+   "url": "https://en.wikipedia.org/wiki/Yule_log_(cake)",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/B%C3%BBche_de_No%C3%ABl_chocolat_framboise_maison.jpg/1280px-B%C3%BBche_de_No%C3%ABl_chocolat_framboise_maison.jpg",
+    "width": 1280,
+    "height": 917,
+    "page": "https://commons.wikimedia.org/wiki/File:B%C3%BBche_de_No%C3%ABl_chocolat_framboise_maison.jpg",
+    "artist": "Jebulon",
+    "license": "CC0"
+   },
+   "cards": [
+    {
+     "text": "A Yule log or bûche de Noël (French pronunciation: [byʃ də nɔɛl] ) is a Christmas cake, often served as a dessert, especially in France, Belgium, Luxembourg, Switzerland, Lebanon, Vietnam, and Quebec, Canada. Variants are also served in the United States, United Kingdom, Cambodia, Scandinavia, Portugal, Spain, and Japan.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Yule_Log_Cake.jpg/1280px-Yule_Log_Cake.jpg",
+      "width": 1280,
+      "height": 1327,
+      "page": "https://commons.wikimedia.org/wiki/File:Yule_Log_Cake.jpg",
+      "artist": "ChuKat600",
+      "license": "CC BY-SA 3.0",
+      "caption": ""
+     }
+    },
+    {
+     "text": "Made of sponge cake, to resemble a miniature actual Yule log, it is a form of sweet roulade. It is made from a genoise, generally baked in a large, shallow Swiss roll pan, iced, rolled to form a cylinder, and iced again on the outside. The most common combination is basic yellow sponge cake and chocolate buttercream, though many variations that include chocolate cake, ganache, and icings flavored with espresso or liqueurs exist.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/B%C3%BBche_de_No%C3%ABl_facile_%282014-12-23%29.jpg/1280px-B%C3%BBche_de_No%C3%ABl_facile_%282014-12-23%29.jpg",
+      "width": 1280,
+      "height": 859,
+      "page": "https://commons.wikimedia.org/wiki/File:B%C3%BBche_de_No%C3%ABl_facile_(2014-12-23).jpg",
+      "artist": "Mathieu MD",
+      "license": "CC BY-SA 3.0",
+      "caption": ""
+     }
+    },
+    {
+     "text": "Yule logs are often served with one end cut off and set atop the cake, or protruding from its side to resemble a chopped off branch. A bark-like texture is often produced by dragging a fork through the icing, and powdered sugar sprinkled to resemble snow. Other cake decorations may include actual tree branches, fresh berries, and mushrooms made of meringue or marzipan.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/B%C3%BBche_de_No%C3%ABl_with_marzipan_mushrooms%2C_December_2008.jpg/1280px-B%C3%BBche_de_No%C3%ABl_with_marzipan_mushrooms%2C_December_2008.jpg",
+      "width": 1280,
+      "height": 960,
+      "page": "https://commons.wikimedia.org/wiki/File:B%C3%BBche_de_No%C3%ABl_with_marzipan_mushrooms,_December_2008.jpg",
+      "artist": "Ryan McBride",
+      "license": "CC BY 2.0",
+      "caption": ""
+     }
+    },
+    {
+     "text": "The name bûche de Noël originally referred to the Yule log itself, and was transferred to the dessert after that custom had fallen out of popular use. References to it as bûche de Noël or, in English, Yule Log, can be found from at least the Edwardian era (for example, F. Vine, Saleable Shop Goods (1898 and later).",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/B%C3%BBche_de_No%C3%ABl_in_Colomars.jpg/1280px-B%C3%BBche_de_No%C3%ABl_in_Colomars.jpg",
+      "width": 1280,
+      "height": 960,
+      "page": "https://commons.wikimedia.org/wiki/File:B%C3%BBche_de_No%C3%ABl_in_Colomars.jpg",
+      "artist": "JIP",
+      "license": "CC BY-SA 3.0",
+      "caption": ""
+     }
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 83
+  },
+  {
+   "id": "9477479",
+   "title": "David I and the Scottish Church",
+   "description": "",
+   "topic": "medieval-scotland",
+   "topicLabel": "Medieval Scotland",
+   "url": "https://en.wikipedia.org/wiki/David_I_and_the_Scottish_Church",
+   "cover": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/81/David_Seal_%28ob%29.JPG",
+    "width": 1280,
+    "height": 1298,
+    "page": "https://commons.wikimedia.org/wiki/File:David_Seal_(ob).JPG",
     "artist": "Unknown authorUnknown author",
     "license": "Public domain"
    },
    "cards": [
     {
-     "text": "Owain Foel (fl. 1018), also known as Owain Moel, Owain the Bald, Owen the Bald, and Eugenius Calvus, was an eleventh-century King of Strathclyde. He may have been a son of Máel Coluim, son of Dyfnwal ab Owain, two other rulers of the Kingdom of Strathclyde. Owain Foel is recorded to have supported the Scots at the Battle of Carham in 1018.",
+     "text": "Historical treatment of David I and the Scottish church usually emphasises King David I of Scotland's pioneering role as the instrument of diocesan reorganisation and Norman penetration, beginning with the bishopric of Glasgow while David was Prince of the Cumbrians, and continuing further north after David acceded to the throne of Scotland.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/6/65/Kelso_Abbey_2.jpg",
+      "width": 1280,
+      "height": 1703,
+      "page": "https://commons.wikimedia.org/wiki/File:Kelso_Abbey_2.jpg",
+      "artist": "Mick Knapton at en.wikipedia",
+      "license": "CC BY-SA 3.0",
+      "caption": "The modern ruins of Kelso Abbey. This establishment was originally at Selkirk from 1113, but was moved to Kelso in 1128 to better serve David's southern \"capital\" at Roxburgh."
+     }
+    },
+    {
+     "text": "As well as this and his monastic patronage, focus too is usually given to his role as the defender of the Scottish church's independence from claims of overlordship by the Archbishop of York and the Archbishop of Canterbury.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/c/c1/MelroseAbbey01.jpg",
+      "width": 1280,
+      "height": 840,
+      "page": "https://commons.wikimedia.org/wiki/File:MelroseAbbey01.jpg",
+      "artist": "User:JeremyA",
+      "license": "CC BY-SA 2.5",
+      "caption": "The modern ruins of Melrose Abbey. Founded in 1137, this Cistercian monastery became one of David's greatest legacies."
+     }
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 35
+  },
+  {
+   "id": "53522033",
+   "title": "King John's Hill",
+   "description": "Iron Age hillfort in Hampshire, England",
+   "topic": "medieval-england",
+   "topicLabel": "Medieval England",
+   "url": "https://en.wikipedia.org/wiki/King_John%27s_Hill",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/King_John%27s_Hill%2C_East_Worldham%2C_Hampshire_01.jpg/1280px-King_John%27s_Hill%2C_East_Worldham%2C_Hampshire_01.jpg",
+    "width": 1280,
+    "height": 960,
+    "page": "https://commons.wikimedia.org/wiki/File:King_John%27s_Hill,_East_Worldham,_Hampshire_01.jpg",
+    "artist": "Simon Burchell",
+    "license": "CC BY-SA 4.0"
+   },
+   "cards": [
+    {
+     "text": "King John's Hill is the site of an Iron Age hillfort located in Hampshire, in southeast England. The hill is situated in the parish of Worldham, in East Hampshire District. It is a Scheduled Ancient Monument with a list entry identification number of 1020314, and a Monument Number of 243207.",
      "image": null
     },
     {
-     "text": "Although it is possible that he died in the conflict, no source states as much, and it is uncertain when he died. Owain Foel may be an ancestor—perhaps the father—of a certain Máel Coluim who is described as the \"son of the king of the Cumbrians\" in the 1050s.",
+     "text": "King John's Hill is a small multivallate hillfort, a fort with multiple defensive rings, and has been dated on ceramic evidence to approximately 100 BC. It was later reoccupied during the medieval period, with 13th–14th century AD building traces and pottery fragments. These have been identified as the potential remains of a hunting lodge traditionally said to have been built by King John.",
      "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Uhtred%2C_Earl_of_Northumbria_%28British_Library_Cotton_MS_Tiberius_B_I%2C_folio_153r%29.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/King_John%27s_Hill%2C_East_Worldham%2C_Hampshire_05.jpg/1280px-King_John%27s_Hill%2C_East_Worldham%2C_Hampshire_05.jpg",
       "width": 1280,
-      "height": 295,
-      "page": "https://commons.wikimedia.org/wiki/File:Uhtred,_Earl_of_Northumbria_(British_Library_Cotton_MS_Tiberius_B_I,_folio_153r).jpg",
-      "artist": "Unknown authorUnknown author",
-      "license": "Public domain",
-      "caption": "The name and title of Uhtred as it appears on folio 153r of British Library Cotton Tiberius B I (the \"C\" version of the Anglo-Saxon Chronicle): \"Uhtrede eorle\".[20]"
+      "height": 960,
+      "page": "https://commons.wikimedia.org/wiki/File:King_John%27s_Hill,_East_Worldham,_Hampshire_05.jpg",
+      "artist": "Simon Burchell",
+      "license": "CC BY-SA 4.0",
+      "caption": "King John's Hill from the west"
      }
     }
    ],
@@ -40,696 +468,152 @@
    "readSeconds": 37
   },
   {
-   "id": "29696528",
-   "title": "Relocation of Wimbledon F.C. to Milton Keynes",
-   "description": "Relocation of sport club",
-   "topic": "london",
-   "topicLabel": "London",
-   "url": "https://en.wikipedia.org/wiki/Relocation_of_Wimbledon_F.C._to_Milton_Keynes",
+   "id": "30863983",
+   "title": "Edinburgh 50,000 – The Final Push",
+   "description": "2005 benefit concert in Edinburgh, Scotland",
+   "topic": "scotland",
+   "topicLabel": "Scotland",
+   "url": "https://en.wikipedia.org/wiki/Edinburgh_50,000_%E2%80%93_The_Final_Push",
    "cover": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Womble_Till_I_Die%21_Plough_Lane_gates.jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Cities_participating_in_Live_8.png",
     "width": 1280,
-    "height": 961,
-    "page": "https://commons.wikimedia.org/wiki/File:Womble_Till_I_Die!_Plough_Lane_gates.jpg",
-    "artist": "Anonymous AFC Wimbledon supporter",
+    "height": 713,
+    "page": "https://commons.wikimedia.org/wiki/File:Cities_participating_in_Live_8.png",
+    "artist": "Unknown",
+    "license": "CC BY-SA 3.0"
+   },
+   "cards": [
+    {
+     "text": "Edinburgh 50,000 – The Final Push was part of the series of Live 8 concerts held around the world designed to encourage the leaders congregating at the G8 summit in Gleneagles, Scotland, to consider the plight of those in absolute poverty (see Make Poverty History).",
+     "image": null
+    },
+    {
+     "text": "Held on 6 July 2005, four days after the other concerts, at Murrayfield Stadium, Edinburgh, Scotland, it coincided with the opening day of the 31st G8 summit and a rally in the city centre marking the end of Live 8.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Live_8_-_edinburgh_50000_-_the_final_push_rjl.jpg",
+      "width": 1280,
+      "height": 960,
+      "page": "https://commons.wikimedia.org/wiki/File:Live_8_-_edinburgh_50000_-_the_final_push_rjl.jpg",
+      "artist": "Ricjl",
+      "license": "CC BY-SA 2.5",
+      "caption": "Concert inside Murrayfield Stadium"
+     }
+    },
+    {
+     "text": "The event is also referred to as \"Live 8 Edinburgh\" and \"Live 8 Scotland\". Tickets were allocated by a text lottery. As with the Hyde Park Live 8 concert it overran its official finishing time.",
+     "image": null
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 39
+  },
+  {
+   "id": "22396613",
+   "title": "Pop-up retail",
+   "description": "Retail tactic of opening shops for short periods",
+   "topic": "folklore",
+   "topicLabel": "Folklore",
+   "url": "https://en.wikipedia.org/wiki/Pop-up_retail",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Marmite_pop-up_shop_in_2009.jpg/1280px-Marmite_pop-up_shop_in_2009.jpg",
+    "width": 1280,
+    "height": 960,
+    "page": "https://commons.wikimedia.org/wiki/File:Marmite_pop-up_shop_in_2009.jpg",
+    "artist": "Gilda from London, UK",
     "license": "CC BY-SA 2.0"
    },
    "cards": [
     {
-     "text": "Wimbledon Football Club moved to Milton Keynes in September 2003, 16 months after receiving permission to do so from the Football Association on the basis of a two-to-one decision in favour by an FA-appointed independent commission. The move took the team from South West London, where it had been based since its foundation in 1889, to Milton Keynes, a new town in Buckinghamshire, about 56 miles (90 km) to the northwest of the club's traditional home district Wimbledon.",
+     "text": "Pop-up retail, also known as pop-up store (pop-up shop in the UK, Australia and Ireland) or flash retailing, is a trend of opening short-term sales spaces that last for days to weeks before closing down, often to latch onto a fad or scheduled event.",
      "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/f/f4/ConcreteCows.jpg",
-      "width": 1280,
-      "height": 787,
-      "page": "https://commons.wikimedia.org/wiki/File:ConcreteCows.jpg",
-      "artist": "User:Concrete Cowboy",
-      "license": "CC BY-SA 3.0",
-      "caption": "Liz Leyh's Concrete Cows, a symbol of Milton Keynes created in 1978 (2006 photograph)"
-     }
-    },
-    {
-     "text": "Hugely controversial, the move's authorisation led a group of Wimbledon supporters to form AFC Wimbledon, a new club, on 30 May 2002. The team played home matches in Milton Keynes under the Wimbledon name from September 2003 until June 2004, when after the 2003–04 season it renamed itself Milton Keynes Dons F.C. (MK Dons).",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/0/0f/The_Main_Stand_at_Charlton_from_the_top_of_the_terrace_-_geograph.org.uk_-_1224042.jpg",
-      "width": 1280,
-      "height": 914,
-      "page": "https://commons.wikimedia.org/wiki/File:The_Main_Stand_at_Charlton_from_the_top_of_the_terrace_-_geograph.org.uk_-_1224042.jpg",
-      "artist": "Steve Daniels",
-      "license": "CC BY-SA 2.0",
-      "caption": "A view of The Valley in 1981. Charlton Athletic threatened to leave for the Midlands in 1973, before groundsharing elsewhere in London from 1985 to 1992."
-     }
-    },
-    {
-     "text": "Wimbledon F.C. spent most of its history in non-League football before being elected to the Football League in 1977. A series of club owners believed that its long-term potential was limited by its home ground at Plough Lane, which never changed significantly from the team's non-League days. Meanwhile, the Milton Keynes Development Corporation envisaged a stadium in the town hosting top-flight football and was keen on the idea of an established League team moving there.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Plough_Lane_-_The_former_home_of_Wimbledon_FC_-_geograph.org.uk_-_2102676.jpg/1280px-Plough_Lane_-_The_former_home_of_Wimbledon_FC_-_geograph.org.uk_-_2102676.jpg",
-      "width": 1280,
-      "height": 817,
-      "page": "https://commons.wikimedia.org/wiki/File:Plough_Lane_-_The_former_home_of_Wimbledon_FC_-_geograph.org.uk_-_2102676.jpg",
-      "artist": "Steve Daniels",
-      "license": "CC BY-SA 2.0",
-      "caption": "Wimbledon playing against Oxford United at Plough Lane during the 1981–82 season"
-     }
-    },
-    {
-     "text": "The Wimbledon chairman Ron Noades briefly explored moving Wimbledon to Milton Keynes in 1979, but decided it would not lead to larger crowds. Charlton Athletic briefly mooted a move in 1973, and in the 1980s the Milton Keynes Development Corporation offered a new ground to Luton Town.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Bobbers_Stand_at_Kenilworth_Road%2C_1980.jpg/1280px-Bobbers_Stand_at_Kenilworth_Road%2C_1980.jpg",
-      "width": 1280,
-      "height": 840,
-      "page": "https://commons.wikimedia.org/wiki/File:Bobbers_Stand_at_Kenilworth_Road,_1980.jpg",
-      "artist": "Steve Daniels",
-      "license": "CC BY-SA 2.0",
-      "caption": "Luton Town considered leaving Kenilworth Road (1980 image) for Milton Keynes in the 1980s, reportedly as the \"MK Hatters\"."
-     }
-    },
-    {
-     "text": "Wimbledon rose through the professional divisions unusually rapidly in what has been called a \"fairytale\". By 1986, they had reached the First Division, the top-flight of English football. In 1991, after the Taylor Report ordered the redevelopment of English football grounds, the team entered a groundshare at Crystal Palace's Selhurst Park stadium, about 6 miles (9.7 km) east of Plough Lane.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Selhurst_Park_Stadium.jpg/1280px-Selhurst_Park_Stadium.jpg",
-      "width": 1280,
-      "height": 387,
-      "page": "https://commons.wikimedia.org/wiki/File:Selhurst_Park_Stadium.jpg",
-      "artist": "cpfc86@ntlworld.com",
-      "license": "CC BY-SA 2.0",
-      "caption": "Selhurst Park, photographed in 2011"
-     }
-    }
-   ],
-   "truncated": true,
-   "readSeconds": 106
-  },
-  {
-   "id": "81255422",
-   "title": "Christianisation of East Anglia",
-   "description": "Conversion of the Kingdom of East Anglia to Christianity",
-   "topic": "medieval-england",
-   "topicLabel": "Medieval England",
-   "url": "https://en.wikipedia.org/wiki/Christianisation_of_East_Anglia",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Sutton_Hoo_Christening_Spoons.jpg/1280px-Sutton_Hoo_Christening_Spoons.jpg",
-    "width": 1280,
-    "height": 960,
-    "page": "https://commons.wikimedia.org/wiki/File:Sutton_Hoo_Christening_Spoons.jpg",
-    "artist": "JASpencer",
-    "license": "CC0"
-   },
-   "cards": [
-    {
-     "text": "The Christianisation of East Anglia was a gradual process through which the Kingdom of East Anglia converted from Anglo-Saxon paganism to Christianity during the early 7th century. The process began under the influence of external powers such as Kent and Northumbria, and was closely tied to the wider Christianisation of Anglo-Saxon England.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Sutton_Hoo_burial_site.jpg/1280px-Sutton_Hoo_burial_site.jpg",
-      "width": 1280,
-      "height": 479,
-      "page": "https://commons.wikimedia.org/wiki/File:Sutton_Hoo_burial_site.jpg",
-      "artist": "Alex Healing",
-      "license": "CC BY 2.0",
-      "caption": "Burial site at Sutton Hoo"
-     }
-    },
-    {
-     "text": "Although the earliest royal conversion, Rædwald's, was politically motivated and marked by religious syncretism, the faith became more firmly established under later Wuffinga rulers such as Sigeberht and Anna. Along with the gradual disappearance of pagan rulers by the mid-7th century, continental missionaries, particularly Felix of Burgundy, played a central role in consolidating Christianity within the kingdom leading to a general Christianisation of the population.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Erpenwald_-_John_Speed.JPG",
-      "width": 1280,
-      "height": 963,
-      "page": "https://commons.wikimedia.org/wiki/File:Erpenwald_-_John_Speed.JPG",
-      "artist": "John Speed",
-      "license": "Public domain",
-      "caption": "An imaginary depiction of Eorpwald's murder from John Speed's 1611 Saxon Heptarchy.[13]"
-     }
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 43
-  },
-  {
-   "id": "113616",
-   "title": "Roland",
-   "description": "Frankish military leader under Charlemagne",
-   "topic": "folklore",
-   "topicLabel": "Folklore",
-   "url": "https://en.wikipedia.org/wiki/Roland",
-   "cover": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Gare_Metz_d%C3%A9cor_16.png",
-    "width": 1280,
-    "height": 1707,
-    "page": "https://commons.wikimedia.org/wiki/File:Gare_Metz_d%C3%A9cor_16.png",
-    "artist": "Archimatth",
-    "license": "CC BY-SA 4.0"
-   },
-   "cards": [
-    {
-     "text": "Roland (French pronunciation: [ʁɔ.lɑ̃]; Old Frankish: *Hrōþiland; Medieval Latin: Hruodlandus or Rotholandus; Italian: Orlando or Rolando; died 15 August 778) was a Frankish military leader under Charlemagne who became an epic hero and one of the principal figures in the literary cycle known as the Matter of France. The historical Roland was military governor of the Breton March, responsible for defending Francia's frontier against the Bretons.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Grandes_chroniques_Roland.jpg",
-      "width": 1280,
-      "height": 1355,
-      "page": "https://commons.wikimedia.org/wiki/File:Grandes_chroniques_Roland.jpg",
-      "artist": "Simon Marmion",
-      "license": "Public domain",
-      "caption": ""
-     }
-    },
-    {
-     "text": "His only historical attestation is in Einhard's Vita Karoli Magni, which notes he was part of the Frankish rearguard killed in retribution by the Basques in Iberia at the Battle of Roncevaux Pass. The story of Roland's death at Roncevaux Pass was embellished in later medieval and Renaissance literature. The first and most famous of these epic treatments was the Old French Chanson de Roland of the 11th century.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Bodleian_Libraries%2C_La_Chanson_de_Roland_1r.jpg",
-      "width": 1280,
-      "height": 1736,
-      "page": "https://commons.wikimedia.org/wiki/File:Bodleian_Libraries,_La_Chanson_de_Roland_1r.jpg",
-      "artist": "Unknown",
-      "license": "Public domain",
-      "caption": ""
-     }
-    },
-    {
-     "text": "Two masterpieces of Italian Renaissance poetry, the Orlando Innamorato and Orlando Furioso (by Matteo Maria Boiardo and Ludovico Ariosto, respectively), are even further detached from history than the earlier Chansons, similarly to the later Morgante by Luigi Pulci. Roland is poetically associated with his sword Durendal, his horse Veillantif, and his oliphant horn. In the late 17th century, French Baroque composer Jean-Baptiste Lully wrote an opera titled Roland, based on the story of the title character.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Bremen-1350-Roland-2008-gje.jpg/1280px-Bremen-1350-Roland-2008-gje.jpg",
-      "width": 1280,
-      "height": 1920,
-      "page": "https://commons.wikimedia.org/wiki/File:Bremen-1350-Roland-2008-gje.jpg",
-      "artist": "Gerd Eichmann",
-      "license": "CC BY-SA 4.0",
-      "caption": ""
-     }
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 71
-  },
-  {
-   "id": "80419435",
-   "title": "Boa Island figures",
-   "description": "Stone idols in Northern Ireland",
-   "topic": "ireland",
-   "topicLabel": "Ireland",
-   "url": "https://en.wikipedia.org/wiki/Boa_Island_figures",
-   "cover": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/a/ac/JanusandLustymoreFigures.jpg",
-    "width": 1280,
-    "height": 960,
-    "page": "https://commons.wikimedia.org/wiki/File:JanusandLustymoreFigures.jpg",
-    "artist": "Jon Sullivan",
-    "license": "Public domain"
-   },
-   "cards": [
-    {
-     "text": "The Boa Island figures are two stone idols in the Caldragh graveyard on Boa Island, located near the north shore of Lower Lough Erne in County Fermanagh, Northern Ireland. They are assumed to date from the Irish Iron Age period and consist of two anthropomorphic carved stone statues known as the Lustymore and Dreenan figures.",
-     "image": null
-    },
-    {
-     "text": "They are today placed beside each other in Caldragh graveyard, which itself dates from the early Irish Christian period (400–800 AD). Although both figures are badly damaged from wear, the Dreenan figure is in especially poor condition. Both figures are generally accepted to be the likeness of pagan deities, although which ones has not been established.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/6/66/Boa_island_janus_figure.jpg",
-      "width": 1280,
-      "height": 960,
-      "page": "https://commons.wikimedia.org/wiki/File:Boa_island_janus_figure.jpg",
-      "artist": "Jon Sullivan",
-      "license": "Public domain",
-      "caption": ""
-     }
-    },
-    {
-     "text": "The Nobel Prize winning poet Seamus Heaney celebrated the enigmatic Boa Island bilateral figure's similarity to the Roman deity Janus in his poem \"January God\". The Enniskillen-born poet Francis Harvey published a collection of poems called The Boa Island Janus in 1996.",
-     "image": null
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 48
-  },
-  {
-   "id": "33823350",
-   "title": "Bierkeller Theatre",
-   "description": "",
-   "topic": "bristol",
-   "topicLabel": "Bristol",
-   "url": "https://en.wikipedia.org/wiki/Bierkeller_Theatre",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Bierkeller_Theatre_Logo.jpg/1280px-Bierkeller_Theatre_Logo.jpg",
-    "width": 1280,
-    "height": 482,
-    "page": "https://commons.wikimedia.org/wiki/File:Bierkeller_Theatre_Logo.jpg",
-    "artist": "Dan Francis",
-    "license": "CC BY-SA 4.0"
-   },
-   "cards": [
-    {
-     "text": "The Bierkeller Theatre was a theatre in Broadmead, Bristol, England, located inside Bristol's oldest night club, the Bristol Bierkeller. Previously a host for the Bristol Shakespeare Festival, the Bierkeller Theatre officially opened in mid-January 2012, receiving local, national and international companies.",
-     "image": null
-    },
-    {
-     "text": "The theatre announced its inaugural season, with a production \"Rescue Me!\", from the local company of actors FarOutMan Theatre. Since the opening of the theatre over 150 productions have been staged. An intern scheme for technical staff has been developed with the University of the West of England and Filton College. The theatre also works with students from Bath Spa University.",
-     "image": null
-    },
-    {
-     "text": "The theatre reduced its output after the departure of artistic director, Alex MacMillan, in June 2014 and closed at the same time the Bristol Bierkeller shut down in January 2018.",
-     "image": null
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 38
-  },
-  {
-   "id": "7982641",
-   "title": "Scottish Politician of the Year",
-   "description": "",
-   "topic": "scotland",
-   "topicLabel": "Scotland",
-   "url": "https://en.wikipedia.org/wiki/Scottish_Politician_of_the_Year",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Kelvingrove_Art_Gallery_and_MuseumDSCF0239_01.JPG/1280px-Kelvingrove_Art_Gallery_and_MuseumDSCF0239_01.JPG",
-    "width": 1280,
-    "height": 2182,
-    "page": "https://commons.wikimedia.org/wiki/File:Kelvingrove_Art_Gallery_and_MuseumDSCF0239_01.JPG",
-    "artist": "Johnbod",
-    "license": "CC BY-SA 4.0"
-   },
-   "cards": [
-    {
-     "text": "Scottish Politician of the Year is an annual awards ceremony established in 1999. It is held by The Herald newspaper in Prestonfield House, Edinburgh. Although the initial awards ceremony in 1999 was held at the National Museum of Scotland, Prestonfield House Hotel is considered to be the home of the event, hosting every ceremony since 2000.",
-     "image": null
-    },
-    {
-     "text": "At the 2004 ceremony, former Labour MP, MSP and life peer Mike Watson, set fire to a curtain, and was subsequently convicted of wilful fire raising. Not all of the subsidiary awards are handed out every year.",
-     "image": null
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 28
-  },
-  {
-   "id": "12039693",
-   "title": "Cogad Gáedel re Gallaib",
-   "description": "Medieval Irish text",
-   "topic": "medieval-scotland",
-   "topicLabel": "Medieval Scotland",
-   "url": "https://en.wikipedia.org/wiki/Cogad_G%C3%A1edel_re_Gallaib",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/%27Battle_of_Clontarf%27%2C_oil_on_canvas_painting_by_Hugh_Frazer%2C_1826.jpg/1280px-%27Battle_of_Clontarf%27%2C_oil_on_canvas_painting_by_Hugh_Frazer%2C_1826.jpg",
-    "width": 1280,
-    "height": 852,
-    "page": "https://commons.wikimedia.org/wiki/File:%27Battle_of_Clontarf%27,_oil_on_canvas_painting_by_Hugh_Frazer,_1826.jpg",
-    "artist": "Hugh Frazer",
-    "license": "Public domain"
-   },
-   "cards": [
-    {
-     "text": "Cogad Gáedel re Gallaib (\"The War of the Irish with the Foreigners\") is a medieval Irish text that tells of the depredations of the Vikings and Uí Ímair dynasty in Ireland and the Irish king Brian Boru's great war against them, beginning with the Battle of Sulcoit in 967 and culminating in the Battle of Clontarf in 1014, in which Brian was slain but his forces were victorious.",
-     "image": null
-    },
-    {
-     "text": "The chronicle, which compares King Brian to Augustus and Alexander the Great, was written in the early twelfth century, at least a hundred years after the events it describes. Much of the narrative is drawn from the earlier Annals of Ulster.",
-     "image": null
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 32
-  },
-  {
-   "id": "353422",
-   "title": "Woolwich Dockyard",
-   "description": "Naval dockyard in London, England; in use from 1512 to 1869",
-   "topic": "london",
-   "topicLabel": "London",
-   "url": "https://en.wikipedia.org/wiki/Woolwich_Dockyard",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/London%2C_Woolwich_Dockyard%2C_Clockhouse_Community_Centre.jpg/1280px-London%2C_Woolwich_Dockyard%2C_Clockhouse_Community_Centre.jpg",
-    "width": 1280,
-    "height": 1023,
-    "page": "https://commons.wikimedia.org/wiki/File:London,_Woolwich_Dockyard,_Clockhouse_Community_Centre.jpg",
-    "artist": "Kleon3",
-    "license": "CC BY-SA 4.0"
-   },
-   "cards": [
-    {
-     "text": "Woolwich Dockyard (formally H.M. Dockyard, Woolwich, also known as The King's Yard, Woolwich) was an English naval dockyard along the river Thames at Woolwich—originally in north-west Kent, now in southeast London—where many ships were built from the early 16th century until the late 19th century. William Camden called it 'the Mother Dock of all England'.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Woolwich_Dockyard_RMG_BHC1950.tiff/lossy-page1-1280px-Woolwich_Dockyard_RMG_BHC1950.tiff.jpg",
-      "width": 1280,
-      "height": 796,
-      "page": "https://commons.wikimedia.org/wiki/File:Woolwich_Dockyard_RMG_BHC1950.tiff",
-      "artist": "Nicholas Pocock",
-      "license": "Public domain",
-      "caption": ""
-     }
-    },
-    {
-     "text": "By virtue of the size and quantity of vessels built there, Woolwich Dockyard is described as having been 'among the most important shipyards of seventeenth-century Europe'. During the Age of Sail, the yard continued to be used for shipbuilding and repair work more or less consistently; in the 1830s a specialist factory within the dockyard oversaw the introduction of steam power for ships of the Royal Navy.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Map_of_Woolwich_Dockyard%2C_1774.jpg/1280px-Map_of_Woolwich_Dockyard%2C_1774.jpg",
-      "width": 1280,
-      "height": 482,
-      "page": "https://commons.wikimedia.org/wiki/File:Map_of_Woolwich_Dockyard,_1774.jpg",
-      "artist": "British Library",
-      "license": "No restrictions",
-      "caption": ""
-     }
-    },
-    {
-     "text": "At its largest extent it filled a 56-acre site north of Woolwich Church Street, between Warspite Road and New Ferry Approach; 19th-century naval vessels were fast outgrowing the yard, however, and it eventually closed in 1869 (though a large part of the site remained in military hands for a further century). The former dockyard area is now partly residential, partly industrial, with remnants of its historic past having been restored.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/English_school_-_c._1575%2C_the_Henry_Grace_%C3%A0_Dieu_%28The_Great_Harry%29%2C_oil_on_panel%2C_Sotheby%27s_sale_L09635%2C_Oct._29%2C_2009.jpg/1280px-English_school_-_c._1575%2C_the_Henry_Grace_%C3%A0_Dieu_%28The_Great_Harry%29%2C_oil_on_panel%2C_Sotheby%27s_sale_L09635%2C_Oct._29%2C_2009.jpg",
-      "width": 1280,
-      "height": 1082,
-      "page": "https://commons.wikimedia.org/wiki/File:English_school_-_c._1575,_the_Henry_Grace_%C3%A0_Dieu_(The_Great_Harry),_oil_on_panel,_Sotheby%27s_sale_L09635,_Oct._29,_2009.jpg",
-      "artist": "anonymous / Unidentified painter",
-      "license": "Public domain",
-      "caption": "c. 1575 illustration of Henri Grâce à Dieu, launched at Woolwich Dockyard in 1514."
-     }
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 66
-  },
-  {
-   "id": "4188169",
-   "title": "Anglo-Saxon charters",
-   "description": "Documents dealing with Anglo-Saxon legal affairs",
-   "topic": "medieval-england",
-   "topicLabel": "Medieval England",
-   "url": "https://en.wikipedia.org/wiki/Anglo-Saxon_charters",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Likely_11th-century_copy_of_AD_854_Royal_Charter_issued_by_King_Ethelstane_granting_20_hides_of_land_to_the_monks_of_St._Peter_at_Winchester.jpg/1280px-Likely_11th-century_copy_of_AD_854_Royal_Charter_issued_by_King_Ethelstane_granting_20_hides_of_land_to_the_monks_of_St._Peter_at_Winchester.jpg",
-    "width": 1280,
-    "height": 922,
-    "page": "https://commons.wikimedia.org/wiki/File:Likely_11th-century_copy_of_AD_854_Royal_Charter_issued_by_King_Ethelstane_granting_20_hides_of_land_to_the_monks_of_St._Peter_at_Winchester.jpg",
-    "artist": "University of Edinburgh Heritage Collection.",
-    "license": "CC BY 3.0"
-   },
-   "cards": [
-    {
-     "text": "Anglo-Saxon charters are documents from the early medieval period in England which typically made a grant of land or recorded a privilege. The earliest surviving charters were drawn up in the 670s: the oldest surviving charters granted land to the Church, but from the eighth century, surviving charters were increasingly used to grant land to lay people.",
-     "image": null
-    },
-    {
-     "text": "The term charter covers a range of written legal documentation, including diplomas, writs and wills. A diploma was a royal charter that granted rights over land or other privileges by the king, whereas a writ was an instruction (or prohibition) by the king which may have contained evidence of rights or privileges. Diplomas were usually written on parchment in Latin, but often contained sections in the vernacular, describing the bounds of estates, which often correspond closely to modern parish boundaries.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/e/e2/2008-05-17-SuttonHoo_crop.jpg",
-      "width": 1280,
-      "height": 1014,
-      "page": "https://commons.wikimedia.org/wiki/File:2008-05-17-SuttonHoo_crop.jpg",
-      "artist": "www.gernot-keller.com",
-      "license": "CC BY-SA 2.5",
-      "caption": ""
-     }
-    },
-    {
-     "text": "The writ was authenticated by a seal and gradually replaced the diploma as evidence of land tenure during the late Anglo-Saxon and early Norman periods. Land held by virtue of a charter was known as bookland. Charters have provided historians with fundamental source material for understanding Anglo-Saxon England, complementing the Anglo-Saxon Chronicle and other literary sources. They are catalogued in Peter Sawyer's Annotated List and are usually referred to in the specialist literature by their Sawyer number (e.g. S 407).",
-     "image": null
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 65
-  },
-  {
-   "id": "70330504",
-   "title": "Anne of Denmark and contrary winds",
-   "description": "Weather problems for the new queen of Scotland were interpreted as witchcraft",
-   "topic": "folklore",
-   "topicLabel": "Folklore",
-   "url": "https://en.wikipedia.org/wiki/Anne_of_Denmark_and_contrary_winds",
-   "cover": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Adrian_Vanson_%28d._before_1610%29_%28attributed_to%29_-_Anne_of_Denmark_%281574%E2%80%931619%29%2C_Queen_of_James_VI_and_I_-_PG_1110_-_National_Galleries_of_Scotland.jpg",
-    "width": 1280,
-    "height": 1296,
-    "page": "https://commons.wikimedia.org/wiki/File:Adrian_Vanson_(d._before_1610)_(attributed_to)_-_Anne_of_Denmark_(1574%E2%80%931619),_Queen_of_James_VI_and_I_-_PG_1110_-_National_Galleries_of_Scotland.jpg",
-    "artist": "Attributed to Adrian Vanson",
-    "license": "Public domain"
-   },
-   "cards": [
-    {
-     "text": "Anne of Denmark (1574–1619) was the queen of Scotland from her marriage by proxy to King James VI on 20 August 1589 and queen of England and Ireland from his accession on 24 March 1603 until her death in 1619. When Anne intended to sail to Scotland in 1589 her ship was delayed by adverse weather. Contemporary superstition blamed the delays to her voyage and other misfortunes on \"contrary winds\" summoned by witchcraft.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/1/1f/James-VI-1586-Age-20.jpg",
-      "width": 1280,
-      "height": 1831,
-      "page": "https://commons.wikimedia.org/wiki/File:James-VI-1586-Age-20.jpg",
-      "artist": "Unknown artist of the Scottish school; attributed to Adrian Vanson or the school",
-      "license": "Public domain",
-      "caption": "Portrait of James VI of Scotland in 1586, age 20, attributed to Adrian Vanson"
-     }
-    },
-    {
-     "text": "There were witchcraft trials in Denmark and in Scotland. The King's kinsman, Francis Stewart, 5th Earl of Bothwell came into suspicion. The Chancellor of Scotland John Maitland of Thirlestane, thought to be Bothwell's enemy, was lampooned in a poem Rob Stene's Dream, and Anne of Denmark made Maitland her enemy. Historians continue to investigate these events.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Elizabeth_of_Denmark%2C_Duchess_of_Brunswick-Wolfenb%C3%BCttel.jpg",
-      "width": 1280,
-      "height": 1659,
-      "page": "https://commons.wikimedia.org/wiki/File:Elizabeth_of_Denmark,_Duchess_of_Brunswick-Wolfenb%C3%BCttel.jpg",
-      "artist": "Circle of Robert Peake the elder",
-      "license": "Public domain",
-      "caption": "The King and Queen of Scots attended the wedding of Elisabeth of Denmark.[51]"
-     }
-    },
-    {
-     "text": "James VI wrote verses given the title \"A complaint against the contrary Wyndes that hindered the Queene to com to Scotland from Denmarke\". The historian Liv Helene Willumsen, who examined international correspondence and highlighted examples of the phrase \"contrary winds\", said that in 1589 fears over straightforward events like adverse weather at sea were blamed on supernatural causes, and the powerless and the vulnerable, to bolster personal and royal honour.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Niels_Hemmingsen_2.jpg",
-      "width": 1280,
-      "height": 1497,
-      "page": "https://commons.wikimedia.org/wiki/File:Niels_Hemmingsen_2.jpg",
-      "artist": "Unknown artistUnknown artist",
-      "license": "Public domain",
-      "caption": "James VI had a meeting with the Danish theologian Niels Hemmingsen"
-     }
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 68
-  },
-  {
-   "id": "78027083",
-   "title": "Buste-socle",
-   "description": "",
-   "topic": "ireland",
-   "topicLabel": "Ireland",
-   "url": "https://en.wikipedia.org/wiki/Buste-socle",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Mus%C3%A9eBretagne_-_Statue_barde.jpg/1280px-Mus%C3%A9eBretagne_-_Statue_barde.jpg",
-    "width": 1280,
-    "height": 1921,
-    "page": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9eBretagne_-_Statue_barde.jpg",
-    "artist": "Pymouss",
-    "license": "CC BY-SA 3.0"
-   },
-   "cards": [
-    {
-     "text": "A buste-socle is a type of Iron Age stone statue found in France. Most buste-socles have been found within Armorica (a historical region of Gaul, roughly modern day Brittany), though examples have been found in central and southern France. The statues are busts of male figures which sit on an unworked square base (or socle). These bases were perhaps intended to be buried.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Rodez_-_Mus%C3%A9e_Fenaille_inv._961.1.1.jpg/1280px-Rodez_-_Mus%C3%A9e_Fenaille_inv._961.1.1.jpg",
-      "width": 1280,
-      "height": 1707,
-      "page": "https://commons.wikimedia.org/wiki/File:Rodez_-_Mus%C3%A9e_Fenaille_inv._961.1.1.jpg",
-      "artist": "Olybrius",
-      "license": "CC BY-SA 3.0",
-      "caption": ""
-     }
-    },
-    {
-     "text": "The statues have been dated to within the later La Tène period. Excavations at Paule, Côtes-d'Armor between 1988 and 1997 found four buste-socles. A lyre-playing figure with a torc, named the Bard of Paule, is perhaps the best known buste-socle. It is from the examples found at Paule that archaeologist Yves Menez (in a 1999 article) defined this type. ",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/085_Paule_Statues_second_%C3%A2ge_du_fer.jpg/1280px-085_Paule_Statues_second_%C3%A2ge_du_fer.jpg",
-      "width": 1280,
-      "height": 582,
-      "page": "https://commons.wikimedia.org/wiki/File:085_Paule_Statues_second_%C3%A2ge_du_fer.jpg",
-      "artist": "Moreau.henri",
-      "license": "CC BY-SA 4.0",
-      "caption": ""
-     }
-    },
-    {
-     "text": "Buste-socles usually have a height upwards of 20cm and less than 1 metre. The largest known buste-socle (found in Bozouls, Aveyron) measures 95 cm. On some buste-socles the arms and torso are rendered and on others only the head is (as on a herm). Of those with arms, some have their arms pressed flat against the torso while others hold items.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/9/94/197_Mus%C3%A9e_pr%C3%A9histoire_Penmarc%27h.JPG",
-      "width": 1280,
-      "height": 2390,
-      "page": "https://commons.wikimedia.org/wiki/File:197_Mus%C3%A9e_pr%C3%A9histoire_Penmarc%27h.JPG",
-      "artist": "Moreau.henri",
-      "license": "CC BY-SA 4.0",
-      "caption": ""
-     }
-    },
-    {
-     "text": "The Bard of Paule holds a lyre and the buste-socle from Bozouls wields a dagger. Several buste-socles have been found in archaeological contexts that suggest they were recipients of devotion. A buste-socle found in Tour Magne, Nîmes was mounted in a box into which coins had been thrown. A granite buste-socle found in La Vraie-Croix, Morbihan was ploughed up next to a Roman altar, suggesting that such devotion extended into Roman times.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Mus%C3%A9e_de_Bretagne_Expo_Celtique_-_Buste_1_Morandais_20220917-02.jpg/1280px-Mus%C3%A9e_de_Bretagne_Expo_Celtique_-_Buste_1_Morandais_20220917-02.jpg",
-      "width": 1280,
-      "height": 1738,
-      "page": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_de_Bretagne_Expo_Celtique_-_Buste_1_Morandais_20220917-02.jpg",
-      "artist": "Pymouss",
-      "license": "CC BY-SA 4.0",
-      "caption": ""
-     }
-    },
-    {
-     "text": "However, one buste-socle from Molesme, Côte-d'Or appears to have been part of a late La Tène sanctuary complex and then deliberately buried during the reign of Tiberius.  What these statues were intended to depict is not certain. Menez has suggested the Paule buste-socles were intended as ancestor portraits.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Buste_de_personnage_barbu_avec_torque%2C_2022.0017.1.jpg/1280px-Buste_de_personnage_barbu_avec_torque%2C_2022.0017.1.jpg",
-      "width": 1280,
-      "height": 1920,
-      "page": "https://commons.wikimedia.org/wiki/File:Buste_de_personnage_barbu_avec_torque,_2022.0017.1.jpg",
-      "artist": "Alain Amet",
-      "license": "CC BY 4.0",
-      "caption": ""
-     }
-    }
-   ],
-   "truncated": true,
-   "readSeconds": 103
-  },
-  {
-   "id": "30352514",
-   "title": "Buiston Loch",
-   "description": "Ephemeral lake in Ayrshire, Scotland",
-   "topic": "scotland",
-   "topicLabel": "Scotland",
-   "url": "https://en.wikipedia.org/wiki/Buiston_Loch",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Buiston_Loch_looking_east_towards_Buistonhead.JPG/1280px-Buiston_Loch_looking_east_towards_Buistonhead.JPG",
-    "width": 1280,
-    "height": 958,
-    "page": "https://commons.wikimedia.org/wiki/File:Buiston_Loch_looking_east_towards_Buistonhead.JPG",
-    "artist": "Rosser1954 Roger Griffith",
-    "license": "CC BY-SA 3.0"
-   },
-   "cards": [
-    {
-     "text": "Buiston Loch (NS 416 433), also known as Buston, Biston and Mid Buiston, was situated in the mid-Ayrshire clayland at an altitude of 90 m OD. The loch was natural, sitting in a hollow created by glaciation. The loch waters drained via the Garrier Burn that joins the Bracken and Lochridge Burns before joining the River Irvine.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/East_Ayrshire_UK_relief_location_map.jpg/1280px-East_Ayrshire_UK_relief_location_map.jpg",
-      "width": 1280,
-      "height": 1903,
-      "page": "https://commons.wikimedia.org/wiki/File:East_Ayrshire_UK_relief_location_map.jpg",
-      "artist": "Nilfanion, created using Ordnance Survey data",
-      "license": "CC BY-SA 3.0",
-      "caption": ""
-     }
-    },
-    {
-     "text": "It has been drained since the early 18th century, and is now only visible as an often flooded surface depression in pastureland situated in a low-lying area close to the A735 road between the farms and dwellings of Lochside, Buistonend and Mid-Buiston in the Parishes of Kilmaurs and Stewarton, East Ayrshire, Scotland.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Buiston_Loch_%26_old_Garrier_Burn_outflow.JPG/1280px-Buiston_Loch_%26_old_Garrier_Burn_outflow.JPG",
-      "width": 1280,
-      "height": 958,
-      "page": "https://commons.wikimedia.org/wiki/File:Buiston_Loch_%26_old_Garrier_Burn_outflow.JPG",
-      "artist": "Rosser1954 Roger Griffith",
-      "license": "CC BY-SA 3.0",
-      "caption": "The site of the old Garrier Burn outflow"
-     }
-    },
-    {
-     "text": "It is well documented through the presence of a 2000 year old crannog, first excavated 1880-1 and then documented by Dr. Duncan McNaught, the Kilmaurs parochial schoolmaster. Dr R. Munro and others.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Lochside_Farm%2C_Buiston_Loch.JPG/1280px-Lochside_Farm%2C_Buiston_Loch.JPG",
-      "width": 1280,
-      "height": 958,
-      "page": "https://commons.wikimedia.org/wiki/File:Lochside_Farm,_Buiston_Loch.JPG",
-      "artist": "Rosser1954 Roger Griffith",
-      "license": "CC BY-SA 3.0",
-      "caption": "Lochside Farm"
-     }
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 53
-  },
-  {
-   "id": "2728830",
-   "title": "Constable of the Tower",
-   "description": "Ceremonial role at the Tower of London",
-   "topic": "london",
-   "topicLabel": "London",
-   "url": "https://en.wikipedia.org/wiki/Constable_of_the_Tower",
-   "cover": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Constable_Dannatt.jpg",
-    "width": 1280,
-    "height": 854,
-    "page": "https://commons.wikimedia.org/wiki/File:Constable_Dannatt.jpg",
-    "artist": "Russ London",
-    "license": "CC BY-SA 3.0"
-   },
-   "cards": [
-    {
-     "text": "The Constable of the Tower is the most senior appointment at the Tower of London. In the Middle Ages a constable was the person in charge of a castle when the owner—the king or a nobleman—was not in residence. The Constable of the Tower had a unique importance as the person in charge of the principal fortress defending the capital city of England.",
-     "image": null
-    },
-    {
-     "text": "Today the role of Constable is a ceremonial one and mainly involves taking part in traditional ceremonies within the Tower as well as being part of the community that lives within its perimeter. The Constable is also a trustee of Historic Royal Palaces and of the Royal Armouries.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/2024_Constable%27s_Dues_Ceremony_at_Tower_of_London.jpg/1280px-2024_Constable%27s_Dues_Ceremony_at_Tower_of_London.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/ee/The_Beatles_Double_Decker_Pop-up_Bus.jpg",
       "width": 1280,
       "height": 720,
-      "page": "https://commons.wikimedia.org/wiki/File:2024_Constable%27s_Dues_Ceremony_at_Tower_of_London.jpg",
-      "artist": "Daniel Cooper",
-      "license": "Public domain",
-      "caption": "The 2024 Constable's Dues Ceremony at the Tower of London."
+      "page": "https://commons.wikimedia.org/wiki/File:The_Beatles_Double_Decker_Pop-up_Bus.jpg",
+      "artist": "Vacant",
+      "license": "CC BY-SA 3.0",
+      "caption": "The Beatles double-decker pop-up shop in New York City"
      }
     },
     {
-     "text": "Under the King's Regulations for the Army, the office of Constable is conferred upon a field marshal or a retired general officer for a five-year term. The Constable appointed in 2022 is General Sir Gordon Messenger. The Constable's ceremonial deputy is the Lieutenant of the Tower of London, currently Lieutenant General Sir George Norton; this office is generally entrusted to a general officer of lower rank than the Constable.",
+     "text": "The modern trend of pop-up retail started in Los Angeles in the late 1990s, and went on to become used internationally, being particularly popular in the United States, Canada, United Kingdom and Australia. Pop-up retail was an increasing factor during the retail apocalypse of the 2010s, including seasonal Halloween retailers who operate stores in vacant spaces during the season. In 2018 the pop-up industry was estimated to be worth $50 billion.",
      "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Beauchamp_1430.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Vacant_for_HBO_Game_of_Thrones_UCLA_Bruins_event.jpg",
       "width": 1280,
-      "height": 1750,
-      "page": "https://commons.wikimedia.org/wiki/File:Beauchamp_1430.jpg",
-      "artist": "Photo British Library; painted by or for William Bruges",
-      "license": "Public domain",
-      "caption": ""
-     }
-    },
-    {
-     "text": "At the conclusion of the Constable's installation ceremony, the Lord Chamberlain symbolically hands over the King's House to the Constable. He in turn entrusts it to the Resident Governor, who is responsible for the day-to-day running of the Tower of London.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/9/90/Ralph_Neville%2C_1st_Earl_of_Westmorland.png",
-      "width": 1280,
-      "height": 1574,
-      "page": "https://commons.wikimedia.org/wiki/File:Ralph_Neville,_1st_Earl_of_Westmorland.png",
-      "artist": "Master of the Munich Golden Legend",
-      "license": "Public domain",
-      "caption": ""
+      "height": 578,
+      "page": "https://commons.wikimedia.org/wiki/File:Vacant_for_HBO_Game_of_Thrones_UCLA_Bruins_event.jpg",
+      "artist": "Vacant",
+      "license": "CC BY-SA 3.0",
+      "caption": "HBO Game of Thrones container pop-up in Los Angeles"
      }
     }
    ],
    "truncated": false,
-   "readSeconds": 74
+   "readSeconds": 42
   },
   {
-   "id": "32331172",
-   "title": "Morton Manor",
-   "description": "Manor house in Brading, Isle of Wight, England",
+   "id": "80133797",
+   "title": "Glossed Gospels",
+   "description": "",
    "topic": "medieval-england",
    "topicLabel": "Medieval England",
-   "url": "https://en.wikipedia.org/wiki/Morton_Manor",
+   "url": "https://en.wikipedia.org/wiki/Glossed_Gospels",
    "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Morton_Manor_%28geograph_2931122%29.jpg/1280px-Morton_Manor_%28geograph_2931122%29.jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/en/f/f1/Bodleian_Library_MS._Bodl._243%2C_fol._116r.jpg",
     "width": 1280,
-    "height": 870,
-    "page": "https://commons.wikimedia.org/wiki/File:Morton_Manor_(geograph_2931122).jpg",
-    "artist": "Jo Turner",
-    "license": "CC BY-SA 2.0"
+    "height": 1919,
+    "page": "https://en.wikipedia.org/wiki/File:Bodleian_Library_MS._Bodl._243,_fol._116r.jpg",
+    "artist": "Unknown",
+    "license": "PD"
    },
    "cards": [
     {
-     "text": "Morton Manor (also La Morton or Mourton in the 13th century) is a manor house originating in the 13th century, in Brading, Isle of Wight, England. It is located 1 mile (1.6 km) southwest of Sandown Road. The fairly small 14th-century house was modified in the 19th century. Constructed of varied materials, it was refurbished and extended in the early 20th century in an Arts and Crafts style.",
+     "text": "The Glossed Gospels are a set of late 14th-century Middle English commentaries on the gospels of Matthew, Mark, Luke and John. They are compilations of translated material and not original works. They circulated independently, with most manuscripts containing the text of one or two gospels plus the long commentary. The named \"Glossed Gospels\" is conventional; they are not simply gospels with glosses (annotations).",
      "image": null
     },
     {
-     "text": "The house has a Tudor fireplace in the dining room, with William De Morgan green glazed tiles, and the manor includes a small museum of rural life. In 1998, a plaque was unveiled to commemorate the wartime service of members of the Women's Royal Naval Service. Morton Manor is listed Grade II on the National Heritage List for England. The granary is also Grade II listed.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Gateway_and_steps_at_Morton_Manor_-_geograph.org.uk_-_411869.jpg",
-      "width": 1280,
-      "height": 960,
-      "page": "https://commons.wikimedia.org/wiki/File:Gateway_and_steps_at_Morton_Manor_-_geograph.org.uk_-_411869.jpg",
-      "artist": "Christina Burford",
-      "license": "CC BY-SA 2.0",
-      "caption": "Gateway and steps at Morton Manor"
-     }
+     "text": "The English gospel translation used is an early version of the Wycliffite translation. There was a standard page layout. Two or three verses are presented in large text followed by an equally long or much longer commentary in smaller text. This layout may have been inspired by Peter Lombard's commentary on the Psalter.",
+     "image": null
+    },
+    {
+     "text": "Citations are embedded in the text and not put in the margins, a system that follows Thomas Aquinas' Catena aurea, which was a major source for the Glossed Gospels. Citations are by author and work. The Glossed Gospels have been attributed to John Wycliffe and to John Purvey.",
+     "image": null
+    },
+    {
+     "text": "At the start of the commentaries on Matthew and Luke, the compiler refers to himself as the \"pore caitif\" (poor wretch) and has also been identified with the anonymous author of a catechetical tract known as the Pore Caitif. Glossed Matthew does not draw on the Catena aurea, which suggests that it may have been created separately from the rest.",
+     "image": null
     }
    ],
    "truncated": false,
-   "readSeconds": 43
+   "readSeconds": 62
+  },
+  {
+   "id": "6952649",
+   "title": "WWA Retribution",
+   "description": "",
+   "topic": "scotland",
+   "topicLabel": "Scotland",
+   "url": "https://en.wikipedia.org/wiki/WWA_Retribution",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Wfm_secc_front.jpg/1280px-Wfm_secc_front.jpg",
+    "width": 1280,
+    "height": 958,
+    "page": "https://commons.wikimedia.org/wiki/File:Wfm_secc_front.jpg",
+    "artist": "user:Finlay McWalter",
+    "license": "CC BY-SA 3.0"
+   },
+   "cards": [
+    {
+     "text": "The Retribution was the fourth professional wrestling pay-per-view event produced by World Wrestling All-Stars (WWA). The event took place on December 6, 2002, at the Scottish Exhibition and Conference Centre in Glasgow, Scotland. The event aired in the United States on February 9, 2003, via tape delay.",
+     "image": null
+    },
+    {
+     "text": "Eight professional wrestling matches were contested at the event. Lex Luger defeated Sting in the main event to win the vacant WWA World Heavyweight Championship after previous champion Scott Steiner vacated the title due to leaving WWA to join World Wrestling Entertainment. Predominant matches on the undercard were a three-way match between Sabu, Simon Diamond and Perry Saturn and a title defense of the NWA World Heavyweight Championship by Jeff Jarrett against Nathan Jones.",
+     "image": null
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 36
   }
  ]
 }
