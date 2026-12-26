@@ -1,542 +1,138 @@
 {
- "date": "2026-12-25",
- "generatedAt": "2026-12-25T12:26:48.552Z",
- "totalReadSeconds": 700,
+ "date": "2026-12-26",
+ "generatedAt": "2026-12-26T11:50:12.742Z",
+ "totalReadSeconds": 560,
  "posts": [
   {
-   "id": "71133326",
-   "title": "Nis Puk",
-   "description": "Legendary creature in Danish, Frisian and German mythology",
-   "topic": "folklore",
-   "topicLabel": "Folklore",
-   "url": "https://en.wikipedia.org/wiki/Nis_Puk",
-   "cover": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Sagnskov_Sild_Nis_Puk_4.jpg",
-    "width": 1280,
-    "height": 991,
-    "page": "https://commons.wikimedia.org/wiki/File:Sagnskov_Sild_Nis_Puk_4.jpg",
-    "artist": "KataP39",
-    "license": "CC0"
-   },
-   "cards": [
-    {
-     "text": "The Nis Puk (sometimes also Niß Puk (German: [ˈnɪs pʊk])) is a legendary creature, a kind of Kobold, from Danish-, Low German- and North Frisian-speaking areas of Northern Germany and Southern Denmark, among them Schleswig, today divided into the German Southern Schleswig and Danish Northern Schleswig. It is also known in Denmark itself as nis pug, as a variant of nisse.",
-     "image": null
-    },
-    {
-     "text": "An earlier saying says Nissen does not want to go over the Eideren, i.e. not to Holstein to the South of Schleswig. Depending on the place, it can either appear as a domestic spirit or take on the role of a being generally called Drak or Kobold in Danish and German mythology, an infernal spirit making its owner wealthy by bringing them stolen goods.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/3/33/Nis_Puk_Nykirke.jpg",
-      "width": 1280,
-      "height": 870,
-      "page": "https://commons.wikimedia.org/wiki/File:Nis_Puk_Nykirke.jpg",
-      "artist": "R2D3LA",
-      "license": "CC BY-SA 4.0",
-      "caption": "Statue of Nis Puk in Neukirchen/Nykirke"
-     }
-    },
-    {
-     "text": "The term combines the terms Nisse and Puck. The Nis Puk or Niß Puk can also be referred to as just Niß, Nis or Puk. The figure of the Nisse is widespread in Denmark, Norway, Scania, Halland and Blekinge (here as Goanisse or Godnisse≈the good Nisse), the figure of the Puk can further be found in the (formerly) German-speaking regions of Pomerania and Neumark, belonging partially or completely to Poland today.",
-     "image": null
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 59
-  },
-  {
-   "id": "3892586",
-   "title": "Culture of Scotland in the High Middle Ages",
-   "description": "",
-   "topic": "medieval-scotland",
-   "topicLabel": "Medieval Scotland",
-   "url": "https://en.wikipedia.org/wiki/Culture_of_Scotland_in_the_High_Middle_Ages",
-   "cover": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Alexander_III_and_Ollamh_R%C3%ADgh.JPG",
-    "width": 1280,
-    "height": 1124,
-    "page": "https://commons.wikimedia.org/wiki/File:Alexander_III_and_Ollamh_R%C3%ADgh.JPG",
-    "artist": "Unknown authorUnknown author",
-    "license": "Public domain"
-   },
-   "cards": [
-    {
-     "text": "Culture of Scotland in the High Middle Ages encompasses the various forms of cultural expression that originated from Scotland during the High Medieval period. For the purposes of this article, this period is defined as spanning from the death of Domnall II in 900 to the death of Alexander III in 1286.",
-     "image": null
-    },
-    {
-     "text": "The unity of this period is highlighted by significant breaks in Scottish history due to events such as the Wars of Scottish Independence, the Stewart accession, and subsequent transformations in Scottish society during the fourteenth century and beyond. One distinguishing feature of this period is the predominance of Gaelic culture, which later evolved into a Scoto-Norman French culture during the later medieval period.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Celtic_harp_dsc05425.jpg/1280px-Celtic_harp_dsc05425.jpg",
-      "width": 1280,
-      "height": 1707,
-      "page": "https://commons.wikimedia.org/wiki/File:Celtic_harp_dsc05425.jpg",
-      "artist": "David Monniaux",
-      "license": "CC BY-SA 3.0",
-      "caption": "The harp (or clarsach) was an instrument associated with medieval Scottish culture. This one, now in the Museum of Scotland, is one of only three surviving medieval Gaelic harps."
-     }
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 38
-  },
-  {
-   "id": "25351871",
-   "title": "Aeron (kingdom)",
-   "description": "Post-Roman kingdom in Great Britain",
+   "id": "1224109",
+   "title": "Circumspecte Agatis",
+   "description": "Statute issued in 1285",
    "topic": "medieval-england",
    "topicLabel": "Medieval England",
-   "url": "https://en.wikipedia.org/wiki/Aeron_(kingdom)",
+   "url": "https://en.wikipedia.org/wiki/Circumspecte_Agatis",
    "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Yr.Hen.Ogledd.550.650.Koch.jpg/1280px-Yr.Hen.Ogledd.550.650.Koch.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Royal_Coat_of_Arms_of_England_%281198-1340%29.svg/1280px-Royal_Coat_of_Arms_of_England_%281198-1340%29.svg.png",
     "width": 1280,
-    "height": 1531,
-    "page": "https://commons.wikimedia.org/wiki/File:Yr.Hen.Ogledd.550.650.Koch.jpg",
-    "artist": "myself",
+    "height": 1642,
+    "page": "https://commons.wikimedia.org/wiki/File:Royal_Coat_of_Arms_of_England_(1198-1340).svg",
+    "artist": "Sodacan",
     "license": "CC BY-SA 3.0"
    },
    "cards": [
     {
-     "text": "Aeron was a kingdom of the Brythonic-speaking Hen Ogledd (English: Old North), presumed to have been located in the region of the River Ayr in what is now southwestern Scotland. It existed during the post-Roman era, perhaps earlier, and disappeared before or during the 7th-century conquest of the region by the ascendant Kingdom of Northumbria.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Book.of.Taliesin.facsimile.png",
-      "width": 1280,
-      "height": 1861,
-      "page": "https://commons.wikimedia.org/wiki/File:Book.of.Taliesin.facsimile.png",
-      "artist": "medieval scribe",
-      "license": "Public domain",
-      "caption": "Facsimile of a page from the Book of Taliesin (Folio 13)."
-     }
-    },
-    {
-     "text": "Aeron is incidentally mentioned in the Book of Taliesin in poems of praise to Urien of Rheged. It is the homeland of several heroes in the Book of Aneirin. The families of several of these heroes also appear in royal genealogies associated with the genealogies of the better-known kings of Alt Clut who ruled in southwestern Scotland. This, taken together with the phonetic similarity of Aeron and Ayr, suggests the location of Aeron.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Roman.Scotland.north.84.jpg/1280px-Roman.Scotland.north.84.jpg",
-      "width": 1280,
-      "height": 1098,
-      "page": "https://commons.wikimedia.org/wiki/File:Roman.Scotland.north.84.jpg",
-      "artist": "myself",
-      "license": "CC BY-SA 3.0",
-      "caption": ""
-     }
-    },
-    {
-     "text": "There are no historical records confirming its history or even its existence, only literary references combined with circumstantially consistent genealogies and incidentally relevant historical records.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Britain.north.peoples.Ptolemy.jpg/1280px-Britain.north.peoples.Ptolemy.jpg",
-      "width": 1280,
-      "height": 1859,
-      "page": "https://commons.wikimedia.org/wiki/File:Britain.north.peoples.Ptolemy.jpg",
-      "artist": "(myself)",
-      "license": "CC BY-SA 3.0",
-      "caption": ""
-     }
-    },
-    {
-     "text": "Though Aeron may have been located within the territory of modern Scotland, as a part of Yr Hen Ogledd it is also an intrinsic part of Welsh history, as both the Welsh and the Men of the North (Welsh: Gwŷr y Gogledd) were self-perceived as a single people, collectively referred to in modern Welsh as Cymry.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Northumbria.rise.600.700.jpg/1280px-Northumbria.rise.600.700.jpg",
-      "width": 1280,
-      "height": 1330,
-      "page": "https://commons.wikimedia.org/wiki/File:Northumbria.rise.600.700.jpg",
-      "artist": "myself",
-      "license": "CC BY-SA 3.0",
-      "caption": ""
-     }
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 75
-  },
-  {
-   "id": "69482234",
-   "title": "St. Fillan's Crozier",
-   "description": "8th century Insular crozier crook",
-   "topic": "scotland",
-   "topicLabel": "Scotland",
-   "url": "https://en.wikipedia.org/wiki/St._Fillan%27s_Crozier",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/St_Fillan%E2%80%99s_Crozier_Drop1.jpg/1280px-St_Fillan%E2%80%99s_Crozier_Drop1.jpg",
-    "width": 1280,
-    "height": 2827,
-    "page": "https://commons.wikimedia.org/wiki/File:St_Fillan%E2%80%99s_Crozier_Drop1.jpg",
-    "artist": "Ceoil",
-    "license": "CC0"
-   },
-   "cards": [
-    {
-     "text": "St. Fillan's Crozier is an 8th century Insular crozier crook (or head) traditionally associated with the Irish monk St. Fillan (Gaelic: Fáelán; \"little wolf\"), who lived in the eighth century at Glendochart in Perthshire, central Scotland. Only the crook survives; the staff was lost at an unknown date.",
+     "text": "The statute of Circumspecte agatis (Latin: Statutū Circumspecte Agatis), or Circumspecte Agatis, was an English statute issued in 1285 by King Edward I. It defines the jurisdictions of Church and State, forcing church courts to confine themselves to ecclesiastical cases. This, along with the Articuli Cleri of Edward II, the Act of the 18th of Edward III (1344) and the Charter of Edward IV (1462), eventually settled this long-standing dispute.",
      "image": null
     },
     {
-     "text": "Sometime around the late 13th century it was encased in the Coigreach (or Quigrich), a crosier-shrine of similar size and form built as a protective case, made from silver, gold and rock crystal and dating from the late 13th century, with additions c. the 14th or 15th centuries. The Coigreach was rediscovered in the mid-19th century by the archaeologist Daniel Wilson, who opened it and found St. Fillan's Crozier inside.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/National_Museum_of_Scotland_%2827850493227%29.jpg/1280px-National_Museum_of_Scotland_%2827850493227%29.jpg",
-      "width": 1280,
-      "height": 853,
-      "page": "https://commons.wikimedia.org/wiki/File:National_Museum_of_Scotland_(27850493227).jpg",
-      "artist": "Paul Hudson from United Kingdom",
-      "license": "CC BY 2.0",
-      "caption": "St Fillan's drop-plate, with the Coigreach to the right."
-     }
-    },
-    {
-     "text": "Records show that the original wooden crozier (Scottish Gaelic: Baculus) was used for blessings and as a talisman or battle standard: it is recorded as having been brought onto the field at the Battle of Bannockburn in 1314.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/St_Fillan%E2%80%99s_Crozier.jpg/1280px-St_Fillan%E2%80%99s_Crozier.jpg",
-      "width": 1280,
-      "height": 2103,
-      "page": "https://commons.wikimedia.org/wiki/File:St_Fillan%E2%80%99s_Crozier.jpg",
-      "artist": "Ceoil",
-      "license": "CC0",
-      "caption": ""
-     }
-    },
-    {
-     "text": "It was later thought to be able to heal people and animals, and under the ownership of the Dewars of Glendochart—its hereditary keepers until the mid-18th century—acted as a ceremonial object for oaths of loyalty and dispute settlement, mostly related to the recovery of stolen cattle.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/St_Fillan%E2%80%99s_Crozier._NMS.jpg/1280px-St_Fillan%E2%80%99s_Crozier._NMS.jpg",
-      "width": 1280,
-      "height": 1586,
-      "page": "https://commons.wikimedia.org/wiki/File:St_Fillan%E2%80%99s_Crozier._NMS.jpg",
-      "artist": "Ceoil",
-      "license": "CC0",
-      "caption": ""
-     }
-    },
-    {
-     "text": "Both St. Fillan's Crozier (catalogue nr H.KC 1) and the Coigreach (H.KC 2) are in the collection of the National Museum of Scotland in Edinburgh, where they are displayed in the Kingdom of the Scots gallery, and are described by the museum as an \"object-pair\".",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/The_Coigreach.jpg/1280px-The_Coigreach.jpg",
-      "width": 1280,
-      "height": 1482,
-      "page": "https://commons.wikimedia.org/wiki/File:The_Coigreach.jpg",
-      "artist": "Ceoil",
-      "license": "CC0",
-      "caption": ""
-     }
+     "text": "The original statute issued by Edward I was a response to a dispute involving the bishop of Norwich. The instructions to the king's judges were to:...use yourselves circumspectly in all matters concerning the Bishop of Norwich and his Clergy, not punishing them if they hold Plea in Court Christian, of such things as be meer spiritual, that is to wit, of Penance, enjoined by Prelates for deadly Sin, as Fornication, Adultery, and such like.",
+     "image": null
     }
    ],
    "truncated": false,
-   "readSeconds": 84
+   "readSeconds": 42
   },
   {
-   "id": "458639",
-   "title": "London Docklands Development Corporation",
-   "description": "English regeneration agency (1981–1998)",
-   "topic": "london",
-   "topicLabel": "London",
-   "url": "https://en.wikipedia.org/wiki/London_Docklands_Development_Corporation",
+   "id": "26463372",
+   "title": "Ivar of Waterford",
+   "description": "Norse king",
+   "topic": "medieval-scotland",
+   "topicLabel": "Medieval Scotland",
+   "url": "https://en.wikipedia.org/wiki/Ivar_of_Waterford",
    "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/London_Docklands_1991.jpg/1280px-London_Docklands_1991.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Reginalds_tower_Waterford.jpg/1280px-Reginalds_tower_Waterford.jpg",
     "width": 1280,
-    "height": 862,
-    "page": "https://commons.wikimedia.org/wiki/File:London_Docklands_1991.jpg",
-    "artist": "Felix O",
+    "height": 1920,
+    "page": "https://commons.wikimedia.org/wiki/File:Reginalds_tower_Waterford.jpg",
+    "artist": "Ramón",
     "license": "CC BY-SA 2.0"
    },
    "cards": [
     {
-     "text": "The London Docklands Development Corporation (LDDC) was a quango agency set up by the UK Government in 1981 to regenerate the depressed Docklands area of east London. During its seventeen-year existence, it was responsible for regenerating an area of 22 square kilometres (8.5 sq mi) in the London Boroughs of Newham, Tower Hamlets and Southwark.",
+     "text": "Ivar of Waterford (Irish: Ímar, rí Puirt Láirgi; Old Norse: Ívarr [ˈiːˌwɑrː]; died 1000) was the Norse king of Waterford from at least 969 until his death in the year 1000, and also reigned as King of Dublin, possibly from 989 to 993, and certainly again for less than a year between 994 and 995, returning after his expulsion from the city in 993 by Sigtrygg Silkbeard, who would expel him for good the next time.",
      "image": null
     },
     {
-     "text": "LDDC helped to create Canary Wharf, Surrey Quays Shopping Centre, London City Airport, ExCeL London, London Arena and the Docklands Light Railway, bringing more than 120,000 new jobs to the Docklands and making the area highly sought after for housing. Although initially fiercely resisted by local councils and residents, today it is generally regarded as having been a success and is now used as an example of large-scale regeneration, although tensions between older and more recent residents remain.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Docklands_Enterprise_1987_plaque_25.05.2021_%285%29.jpg/1280px-Docklands_Enterprise_1987_plaque_25.05.2021_%285%29.jpg",
-      "width": 1280,
-      "height": 960,
-      "page": "https://commons.wikimedia.org/wiki/File:Docklands_Enterprise_1987_plaque_25.05.2021_(5).jpg",
-      "artist": "QuintusPetillius",
-      "license": "CC BY-SA 4.0",
-      "caption": "Plaque on commemorative sculpture of 1987 to the London Docklands Development Corporation as seen in 2021"
-     }
+     "text": "Like his relation and contemporary Ivar of Limerick, and with whom he may actually be confused in one or two instances, Ivar's parentage is a little uncertain. However Clare Downham argues that his claim to Dublin and the names of his sons and grandsons suggest he did belong to the Uí Ímair dynasty.",
+     "image": null
+    },
+    {
+     "text": "In 1867 James Henthorn Todd suggested him as a son of another Ímar, slain in battle against Ruaidrí ua Canannáin in 950, and assumed to be a son of the powerful Ragnall ua Ímair, King of Northumbria, who occupied Waterford and raided Munster from it in the second decade of the 10th century before moving on to take Scandinavian York. Ivar of Waterford had children and grandchildren also named Ragnall. Mary Valante agrees with Todd.",
+     "image": null
     }
    ],
    "truncated": false,
-   "readSeconds": 43
+   "readSeconds": 57
   },
   {
-   "id": "22521005",
-   "title": "Cnoc Meadha",
-   "description": "Hill in County Galway, Ireland",
+   "id": "33083791",
+   "title": "Hammersmith Ghost murder case",
+   "description": "1804 English legal case",
    "topic": "folklore",
    "topicLabel": "Folklore",
-   "url": "https://en.wikipedia.org/wiki/Cnoc_Meadha",
+   "url": "https://en.wikipedia.org/wiki/Hammersmith_Ghost_murder_case",
    "cover": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Knockmaa%2C_Co._Galway_-_geograph.org.uk_-_4243753.jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/en/0/02/Hammersmith_Ghost.PNG",
+    "width": 1280,
+    "height": 2135,
+    "page": "https://en.wikipedia.org/wiki/File:Hammersmith_Ghost.PNG",
+    "artist": "Unknown",
+    "license": "Public domain"
+   },
+   "cards": [
+    {
+     "text": "The Hammersmith Ghost murder case of 1804 set a legal precedent in the UK regarding self-defence: that someone could be held liable for their actions even if they were the consequence of a mistaken belief.  Near the end of 1803, many people claimed to have seen or even been attacked by a ghost in the Hammersmith area of London, a ghost believed by locals to be the spirit of a suicide victim.",
+     "image": null
+    },
+    {
+     "text": "On January 3, 1804, a 29-year-old excise officer named Francis Smith, a member of one of the armed patrols set up in the wake of the reports, shot and killed a bricklayer, Thomas Millwood, mistaking the white clothes of Millwood's trade for the shroud of a ghostly apparition. Smith was found guilty of murder and sentenced to death, later commuted to one year's hard labour.",
+     "image": null
+    },
+    {
+     "text": "The issues surrounding the case were not settled for 180 years, until a Court of Appeal decision in 1984.",
+     "image": null
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 45
+  },
+  {
+   "id": "21440987",
+   "title": "London to Lewes Way",
+   "description": "Roman road in England",
+   "topic": "london",
+   "topicLabel": "London",
+   "url": "https://en.wikipedia.org/wiki/London_to_Lewes_Way",
+   "cover": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Edenbridge_6.JPG",
     "width": 1280,
     "height": 960,
-    "page": "https://commons.wikimedia.org/wiki/File:Knockmaa,_Co._Galway_-_geograph.org.uk_-_4243753.jpg",
-    "artist": "Enda O Flaherty",
-    "license": "CC BY-SA 2.0"
-   },
-   "cards": [
-    {
-     "text": "Cnoc Meadha known as Medb's hill (also Cnoc Meádha Siuil referring to its location on the plain of Maigh Seóla, and variously spelled Knockmagha, Knockma, or Knock Ma) is a hill west of Tuam, in the parish of Caherlistrane County Galway, in Ireland.",
-     "image": null
-    },
-    {
-     "text": "It is said in legend to be the residence of Finnbheara, the king of the Connacht fairies. Of four large cairns on the hill, one was thought to be the burial-place of Finnbheara and the other of Queen Medb, whose name may be transformed in the name Cnoc Meadha. Knockma Hill is topped with prehistoric cairns. ",
-     "image": null
-    },
-    {
-     "text": "G. H. Kinahan wrote of the place: The soft breezes that pass one in an evening in West Galway are called fairy paths.",
-     "image": null
-    },
-    {
-     "text": "They are said to be due to the flight of a band of the good people on their way to Cnockmaa (Hill of the Plain), near Castle Hackett, on the east of Lough Corrib, which is their great resort in Connaught. […] A soft hot blast indicates the presence of a good fairy; while a sudden shiver shows that a bad one is near.",
-     "image": null
-    },
-    {
-     "text": "In Evans-Wentz's classic The Fairy-Faith in Celtic Countries, his informant Mr John Glynn, the town clerk of Tuam, mentions that: The whole of Knock Ma (Cnoc Meadha) which probably means Hill of the Plain, is said to be the palace of Finvara, king of the Connaught fairies. There are a good many legends about Finvara, but very few about Queen Maeve in this region.",
-     "image": null
-    }
-   ],
-   "truncated": true,
-   "readSeconds": 69
-  },
-  {
-   "id": "36692202",
-   "title": "Dunscore Old Kirk",
-   "description": "Church in Merkland, Dumfries and Galloway",
-   "topic": "medieval-scotland",
-   "topicLabel": "Medieval Scotland",
-   "url": "https://en.wikipedia.org/wiki/Dunscore_Old_Kirk",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Dunscore_Old_Kirk_-_general_view.JPG/1280px-Dunscore_Old_Kirk_-_general_view.JPG",
-    "width": 1280,
-    "height": 958,
-    "page": "https://commons.wikimedia.org/wiki/File:Dunscore_Old_Kirk_-_general_view.JPG",
-    "artist": "Rosser1954",
-    "license": "CC BY-SA 3.0"
-   },
-   "cards": [
-    {
-     "text": "Dunscore Old Kirk (NGR NX 92661 83241) was a pre-Reformation kirk (church) situated on rising ground off a minor road to Merkland, Parish of Dunscore, Dumfriesshire, Dumfries and Galloway, Scotland; about 3 km from Auldgirth. The church was known locally as the Kirk of Dunscore; it lies close to Fardingwell Farm and was between Isle Tower and Ellisland of Robert Burns, in the eastern part of the Civil Parish of Dunscore.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Old_Dunscore_Kirk_and_graveyard_-_Fergusson_of_Isle.JPG/1280px-Old_Dunscore_Kirk_and_graveyard_-_Fergusson_of_Isle.JPG",
-      "width": 1280,
-      "height": 705,
-      "page": "https://commons.wikimedia.org/wiki/File:Old_Dunscore_Kirk_and_graveyard_-_Fergusson_of_Isle.JPG",
-      "artist": "Rosser1954",
-      "license": "CC BY-SA 3.0",
-      "caption": "The Fergusson of Isle mausoleum."
-     }
-    },
-    {
-     "text": "No identifiable remains of the church can now be seen. The churchyard, consecrated ground, continues to be used for the inhabitants of the local farms, Isle Tower, Friars Carse, etc.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Robert_Riddell_of_Glenriddell%27s_tomb.JPG/1280px-Robert_Riddell_of_Glenriddell%27s_tomb.JPG",
-      "width": 1280,
-      "height": 943,
-      "page": "https://commons.wikimedia.org/wiki/File:Robert_Riddell_of_Glenriddell%27s_tomb.JPG",
-      "artist": "Rosser1954",
-      "license": "CC BY-SA 3.0",
-      "caption": "Robert Riddell's grave."
-     }
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 38
-  },
-  {
-   "id": "3918800",
-   "title": "Snape Anglo-Saxon Cemetery",
-   "description": "Anglo-Saxon burial site",
-   "topic": "medieval-england",
-   "topicLabel": "Medieval England",
-   "url": "https://en.wikipedia.org/wiki/Snape_Anglo-Saxon_Cemetery",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Snape_Mound.jpg/1280px-Snape_Mound.jpg",
-    "width": 1280,
-    "height": 801,
-    "page": "https://commons.wikimedia.org/wiki/File:Snape_Mound.jpg",
-    "artist": "User:Midnightblueowl",
-    "license": "CC BY-SA 3.0"
-   },
-   "cards": [
-    {
-     "text": "The Snape Anglo-Saxon Cemetery is a place of burial dated to the 6th century AD located on Snape Common, near to the town of Aldeburgh in Suffolk, Eastern England. Dating to the early part of the Anglo-Saxon Era of English history, it contains a variety of different forms of burial, with inhumation and cremation burials being found in roughly equal proportions.",
-     "image": null
-    },
-    {
-     "text": "The site is also known for the inclusion of a high status ship burial. A number of these burials were included within burial mounds. The first recorded excavation of the site was conducted by antiquarians in 1827, with a later, more thorough investigation taking place in 1862 under the control of landowner Septimus Davidson.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Snape_A1094.jpg/1280px-Snape_A1094.jpg",
-      "width": 1280,
-      "height": 766,
-      "page": "https://commons.wikimedia.org/wiki/File:Snape_A1094.jpg",
-      "artist": "User:Midnightblueowl",
-      "license": "CC BY-SA 3.0",
-      "caption": "The A1094 road at the point where it bisects the Anglo-Saxon cemetery. On the right hand side is a series of pine trees shielding St Margaret's House from passing traffic."
-     }
-    },
-    {
-     "text": "Artefacts from the earliest excavations soon disappeared, although important finds uncovered from the 1862 excavation included a glass claw beaker and the Snape Ring, now housed in The British Museum, London. During the 20th century, the heathland that the cemetery was on was given over to farmland, with a road and house being constructed atop the site.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Snape_ship_burial_model.jpg/1280px-Snape_ship_burial_model.jpg",
-      "width": 1280,
-      "height": 1738,
-      "page": "https://commons.wikimedia.org/wiki/File:Snape_ship_burial_model.jpg",
-      "artist": "User:Midnightblueowl",
-      "license": "CC BY-SA 3.0",
-      "caption": "Model of the ship burial at Aldeburgh Museum"
-     }
-    },
-    {
-     "text": "Today, the burial mounds themselves are not accessible to the public, although the artefacts uncovered by the excavation are on display at the Aldeburgh Museum in the nearby coastal town of Aldeburgh.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Snape_Boat_Rivets.jpg",
-      "width": 1280,
-      "height": 794,
-      "page": "https://commons.wikimedia.org/wiki/File:Snape_Boat_Rivets.jpg",
-      "artist": "User:Midnightblueowl",
-      "license": "CC BY-SA 3.0",
-      "caption": "Rivets from the Snape ship on exhibit at Aldeburgh Museum"
-     }
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 69
-  },
-  {
-   "id": "44995109",
-   "title": "Murder of James Young",
-   "description": "1848 murder case in Scotland",
-   "topic": "scotland",
-   "topicLabel": "Scotland",
-   "url": "https://en.wikipedia.org/wiki/Murder_of_James_Young",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Fort_Acres_Farm%2C_Symington%2C_East_Ayrshire.JPG/1280px-Fort_Acres_Farm%2C_Symington%2C_East_Ayrshire.JPG",
-    "width": 1280,
-    "height": 766,
-    "page": "https://commons.wikimedia.org/wiki/File:Fort_Acres_Farm,_Symington,_East_Ayrshire.JPG",
-    "artist": "Rosser1954",
-    "license": "CC BY-SA 4.0"
-   },
-   "cards": [
-    {
-     "text": "The teenager James Young was murdered on or near Blackhill Road close to Fortacres Farm (NS 39820 34337), Gatehead, Parish of Dundonald in Ayrshire by James McWheelan also recorded as James McQueen on Friday 26 or the early hours of Saturday 27 May 1848. The site is recorded in one report as being \"on or near\" the Toll Road leading from the Fortacres Farm Toll Bar.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Knowehead_Cottage%2C_Riccarton.JPG/1280px-Knowehead_Cottage%2C_Riccarton.JPG",
-      "width": 1280,
-      "height": 871,
-      "page": "https://commons.wikimedia.org/wiki/File:Knowehead_Cottage,_Riccarton.JPG",
-      "artist": "Rosser1954",
-      "license": "CC BY-SA 4.0",
-      "caption": "Knowehead Farm site in 2015."
-     }
-    },
-    {
-     "text": "The parishes boundaries of Symington, Dundonald and Riccarton, Ayrshire meet in this area. The name James McWheelan will be used for the sake of consistency.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Riccarton_Parish_Cemetery.JPG/1280px-Riccarton_Parish_Cemetery.JPG",
-      "width": 1280,
-      "height": 920,
-      "page": "https://commons.wikimedia.org/wiki/File:Riccarton_Parish_Cemetery.JPG",
-      "artist": "Rosser1954",
-      "license": "CC BY-SA 4.0",
-      "caption": "Riccarton parish cemetery."
-     }
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 36
-  },
-  {
-   "id": "35519979",
-   "title": "American Exhibition",
-   "description": "",
-   "topic": "london",
-   "topicLabel": "London",
-   "url": "https://en.wikipedia.org/wiki/American_Exhibition",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Obverse_Of_Token_From_1887_American_Exhibition_In_London_England.jpg/1280px-Obverse_Of_Token_From_1887_American_Exhibition_In_London_England.jpg",
-    "width": 1280,
-    "height": 1315,
-    "page": "https://commons.wikimedia.org/wiki/File:Obverse_Of_Token_From_1887_American_Exhibition_In_London_England.jpg",
-    "artist": "Jerry \"Woody\" from Edmonton, Canada",
-    "license": "CC BY-SA 2.0"
-   },
-   "cards": [
-    {
-     "text": "The American Exhibition was a world's fair held at Earls Court in West Brompton, London, in 1887, the year of Queen Victoria's golden jubilee. Support for an exhibition had been sought in 1886, but with a loss of support and the British government insisting that an American exhibition not compete with the Colonial and Indian Exhibition, the American Exhibition was deferred to 1887.",
-     "image": null
-    },
-    {
-     "text": "The American aim of participating was to display the latest agricultural, mechanical and textile products and inventions from the United States, but the main attraction was the Wild West show featuring Buffalo Bill, part of Colorado's contribution. Other exhibitions included a showing of Albert Bierstadt's painting of the Bahama Islands: A Nor'wester in the Bahama Island.",
-     "image": null
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 35
-  },
-  {
-   "id": "31826051",
-   "title": "Screaming skull",
-   "description": "Paranormal object",
-   "topic": "folklore",
-   "topicLabel": "Folklore",
-   "url": "https://en.wikipedia.org/wiki/Screaming_skull",
-   "cover": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Attacking_skull_in_The_Screaming_Skull_%2801.02.48%29.jpg",
-    "width": 1280,
-    "height": 853,
-    "page": "https://commons.wikimedia.org/wiki/File:Attacking_skull_in_The_Screaming_Skull_(01.02.48).jpg",
-    "artist": "Alex Nicol (director)",
+    "page": "https://commons.wikimedia.org/wiki/File:Edenbridge_6.JPG",
+    "artist": "Charlesdrakew",
     "license": "Public domain"
    },
    "cards": [
     {
-     "text": "A screaming skull is a paranormal object, a human skull which per legend speaks, screams, or otherwise haunts its environs. The legend is mostly found in England and other English-speaking regions. The Bettiscombe screaming skull of Dorset, England, is attested at least as early as 1897 in the book The Haunted Homes and Family Traditions of Great Britain.",
-     "image": null
-    },
-    {
-     "text": "That book details an alleged visit to Bettiscombe in 1883 by curiosity-seekers to investigate a skull which, according to legend, was of an African slave once owned by the owner of the house. The slave had supposedly died determined to be buried in his homeland, and any attempt to bury his skull elsewhere would cause the skull to scream aloud.",
-     "image": null
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 35
-  },
-  {
-   "id": "11482450",
-   "title": "History of the Outer Hebrides",
-   "description": "History of the Scottish islands",
-   "topic": "medieval-scotland",
-   "topicLabel": "Medieval Scotland",
-   "url": "https://en.wikipedia.org/wiki/History_of_the_Outer_Hebrides",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Atlas_Van_der_Hagen-KW1049B11_038-SCOTIA_REGNUM_cum_insulis_adjacentibus.jpeg/1280px-Atlas_Van_der_Hagen-KW1049B11_038-SCOTIA_REGNUM_cum_insulis_adjacentibus.jpeg",
-    "width": 1280,
-    "height": 995,
-    "page": "https://commons.wikimedia.org/wiki/File:Atlas_Van_der_Hagen-KW1049B11_038-SCOTIA_REGNUM_cum_insulis_adjacentibus.jpeg",
-    "artist": "Joan Blaeu",
-    "license": "Public domain"
-   },
-   "cards": [
-    {
-     "text": "The Hebrides were settled early on in the settlement of the British Isles, perhaps as early as the Mesolithic era, around 8500–8250 BC, after the climatic conditions improved enough to sustain human settlement. There are examples of structures possibly dating from up to 3000 BC, the finest example being the standing stones at Callanish, but some archaeologists date the site as Bronze Age.",
+     "text": "The London to Lewes Way is a 71 kilometres (44 mi) - long Roman road between Watling Street at Peckham and Lewes in Sussex. The road passes through Beckenham and West Wickham, then crosses the North Downs above Titsey, on the county boundary between Surrey and Kent, and is overlain by Edenbridge High Street.",
      "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/9/9e/HakonTheOldAndSkule-Flateyjarbok.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/5/5c/London_to_Lewes_Way_Titsey.jpg",
       "width": 1280,
-      "height": 956,
-      "page": "https://commons.wikimedia.org/wiki/File:HakonTheOldAndSkule-Flateyjarbok.jpg",
-      "artist": "Unknown",
+      "height": 685,
+      "page": "https://commons.wikimedia.org/wiki/File:London_to_Lewes_Way_Titsey.jpg",
+      "artist": "Charlesdrakew",
       "license": "Public domain",
-      "caption": "An illustration of Hákon, King of Norway, and Skule Bårdsson, from Flateyjarbók"
+      "caption": "The line of the road on the North Downs scarp slope"
      }
     },
     {
-     "text": "Little is known of the people who settled in the Hebrides but they were likely of the same Celtic stock that had settled in the rest of Scotland. Settlements at Northton, Harris, have both Beaker & Neolithic dwelling houses, the oldest in the Western Isles, attesting to the settlement.",
+     "text": "The road continues on this alignment onto the high ground of Ashdown Forest, where the more grassy vegetation on the silted up outer ditches contrasts very clearly with surrounding heather in aerial photographs, then descends through Piltdown to Lewes, linking with the Sussex Greensand Way at Barcombe Mills and with a network of roads at Lewes.",
      "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/7/72/Kisimul_Castle.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Ashdown_Forest_Roman_Road.JPG",
       "width": 1280,
-      "height": 854,
-      "page": "https://commons.wikimedia.org/wiki/File:Kisimul_Castle.jpg",
-      "artist": "Paul Store",
-      "license": "CC BY-SA 2.0",
-      "caption": "Kisimul Castle, Barra"
+      "height": 960,
+      "page": "https://commons.wikimedia.org/wiki/File:Ashdown_Forest_Roman_Road.JPG",
+      "artist": "Charlesdrakew",
+      "license": "Public domain",
+      "caption": "The agger marked out on Ashdown Forest at Roman road car park"
      }
     }
    ],
@@ -544,92 +140,280 @@
    "readSeconds": 41
   },
   {
-   "id": "48633551",
-   "title": "Haining Place and the Barony of Haining-Ross",
-   "description": "",
-   "topic": "scotland",
-   "topicLabel": "Scotland",
-   "url": "https://en.wikipedia.org/wiki/Haining_Place_and_the_Barony_of_Haining-Ross",
+   "id": "16000554",
+   "title": "Three Holes Cross",
+   "description": "Medieval site in Cornwall",
+   "topic": "medieval-england",
+   "topicLabel": "Medieval England",
+   "url": "https://en.wikipedia.org/wiki/Three_Holes_Cross",
    "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Haining_Place%2C_east_facing_aspect_and_southern_end.JPG/1280px-Haining_Place%2C_east_facing_aspect_and_southern_end.JPG",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Three_Holes_Cross.jpg/1280px-Three_Holes_Cross.jpg",
     "width": 1280,
-    "height": 793,
-    "page": "https://commons.wikimedia.org/wiki/File:Haining_Place,_east_facing_aspect_and_southern_end.JPG",
-    "artist": "Rosser1954",
-    "license": "CC BY-SA 4.0"
+    "height": 1780,
+    "page": "https://commons.wikimedia.org/wiki/File:Three_Holes_Cross.jpg",
+    "artist": "Theroadislong",
+    "license": "CC BY 3.0"
    },
    "cards": [
     {
-     "text": "Haining Place or The Haining in the Parish of Kilmarnock lies near an old fording place across the Cessnock Water in East Ayrshire, Parish of Riccarton, Scotland. Hanyng (sic) was the caput or laird's dwelling of the Barony of Haining-Ross with a tower house or keep located in a defensive position on a high promontory of land, half encircled by the river.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Scotland_relief_location_map.jpg",
-      "width": 1280,
-      "height": 1683,
-      "page": "https://commons.wikimedia.org/wiki/File:Scotland_relief_location_map.jpg",
-      "artist": "Scotland_location_map.svg: Eric Gaba, NordNordWest derivative work: Uwe Dedering",
-      "license": "CC BY-SA 3.0",
-      "caption": ""
-     }
+     "text": "Three Holes Cross is a medieval wayside cross and junction on the A39 trunk road approximately 2 miles east of Wadebridge, Cornwall, United Kingdom at grid reference SX 01171 73668. The cross is made of granite and stands 1.5 m high. The wheelhead includes four holes of which only three are fully cut through, giving the name of the cross and junction.",
+     "image": null
     },
     {
-     "text": "Later Haining Place may have been a dower house, then a tenanted farm, finally being used as farm workers accommodation. Haining Place is now a ruin following a fire. The old farm of Haining Mains is still located nearby.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Haining_Mains_Farm_from_the_site_of_Greenhead_Cottage%2C_East_Ayrshire.JPG/1280px-Haining_Mains_Farm_from_the_site_of_Greenhead_Cottage%2C_East_Ayrshire.JPG",
-      "width": 1280,
-      "height": 702,
-      "page": "https://commons.wikimedia.org/wiki/File:Haining_Mains_Farm_from_the_site_of_Greenhead_Cottage,_East_Ayrshire.JPG",
-      "artist": "Rosser1954",
-      "license": "CC BY-SA 4.0",
-      "caption": "Haining Mains Farm."
-     }
+     "text": "The cross is a scheduled monument and Grade II listed building. There is a settlement of a few houses nearby. The nearest house, a little way away from the cross was formerly the toll house to allow passage to Wadebridge.",
+     "image": null
+    },
+    {
+     "text": "An Iron Age fort known locally as Kelly Rounds (but mapped by the Ordnance Survey as Castle Killibury) is 300 metres west of Three Holes Cross.",
+     "image": null
     }
    ],
    "truncated": false,
-   "readSeconds": 38
+   "readSeconds": 37
   },
   {
-   "id": "3909421",
-   "title": "Thames Conservancy",
-   "description": "Managed London's River Thames (1857–1909)",
-   "topic": "london",
-   "topicLabel": "London",
-   "url": "https://en.wikipedia.org/wiki/Thames_Conservancy",
+   "id": "8250490",
+   "title": "Diocese of Dunblane",
+   "description": "Historical diocese of Scotland (c. 1155-1689)",
+   "topic": "medieval-scotland",
+   "topicLabel": "Medieval Scotland",
+   "url": "https://en.wikipedia.org/wiki/Diocese_of_Dunblane",
    "cover": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/6/63/Thames_Conservancy_133.jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/51/Diocese_of_Dunblane_%28reign_of_David_I%29.png",
     "width": 1280,
-    "height": 1707,
-    "page": "https://commons.wikimedia.org/wiki/File:Thames_Conservancy_133.jpg",
-    "artist": "Roger W Haworth (talk · contribs)",
-    "license": "CC BY-SA 3.0"
+    "height": 1778,
+    "page": "https://commons.wikimedia.org/wiki/File:Diocese_of_Dunblane_(reign_of_David_I).png",
+    "artist": "self-created",
+    "license": "CC BY 3.0"
    },
    "cards": [
     {
-     "text": "The Thames Conservancy (formally the Conservators of the River Thames) was a body responsible for the management of that river in England. It was founded in 1857 to replace the jurisdiction of the City of London up to Staines. Nine years later it took on the whole river from Cricklade in Wiltshire to the sea at Yantlet Creek on the Isle of Grain.",
+     "text": "The Diocese of Dunblane or Diocese of Strathearn was one of the thirteen historical dioceses of Scotland, before the abolition of episcopacy in the Scottish Church in 1689. Roughly, it embraced the territories covered by the old earldoms of Strathearn and Menteith, covering the western and central portions of Perthshire.",
+     "image": null
+    },
+    {
+     "text": "The first record of its existence is a papal bull from 1155 referring to M. de Dunblan. By the episcopate of Bishop Clement, the cathedral was firmly located in Dunblane, Strathearn, Perth and Kinross. The diocese was led by the Bishop of Dunblane.",
+     "image": null
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 28
+  },
+  {
+   "id": "19044072",
+   "title": "Luck of Edenhall",
+   "description": "14th-century enamelled glass beaker",
+   "topic": "folklore",
+   "topicLabel": "Folklore",
+   "url": "https://en.wikipedia.org/wiki/Luck_of_Edenhall",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Luck_of_Edenhall_VandA_C.1toB-1959.jpg/1280px-Luck_of_Edenhall_VandA_C.1toB-1959.jpg",
+    "width": 1280,
+    "height": 1920,
+    "page": "https://commons.wikimedia.org/wiki/File:Luck_of_Edenhall_VandA_C.1toB-1959.jpg",
+    "artist": "Unknown",
+    "license": "CC BY 2.5"
+   },
+   "cards": [
+    {
+     "text": "The \"Luck of Edenhall\" is an enamelled glass beaker that was made in Syria or Egypt in the middle of the 14th century, elegantly decorated with interlaced arches and arabesques in blue, green, red and white enamel with gilding. The beaker is now known to be an exceptionally fine and pristine example of 14th-century luxury Islamic glass. It is now in the Victoria and Albert Museum in London and is 15.8 cm high and 11.1 cm wide at the brim.",
+     "image": null
+    },
+    {
+     "text": "It had reached Europe by the 15th century, when it was provided with a decorated stiff case in boiled leather with a lid, probably made in France or England, which includes the Christian IHS; this no doubt helped it to survive over the centuries.",
+     "image": null
+    },
+    {
+     "text": "The antiquity of the legend surrounding it has not been determined. A number of rare objects owned by families in the North of England were known as \"lucks\"; the glass is first documented, and named as the \"Luck of Edenhall\", in 1677 in the will of Sir Philip Musgrave.",
+     "image": null
+    },
+    {
+     "text": "Glass drinking vessels very rarely survive—or remain in one family—for long enough to acquire a legendary status, so the successful passing of this vessel through many generations of the Musgrave family of Edenhall, Cumberland is exceptional. Legend has it that this ancient beaker embodied the continuing prosperity of its owners. Telling the story in The Gentleman's Magazine in 1791, the Rev. William Mounsey of Bottesford wrote:",
+     "image": null
+    },
+    {
+     "text": "Tradition our only guide here, says, that a party of Fairies were drinking and making merry round a well near the Hall, called St. Cuthbert's Well; but being interrupted by the intrusion of some curious people, they were frightened, and made a hasty retreat, and left the cup in question: one of the last screaming out;",
+     "image": null
+    }
+   ],
+   "truncated": true,
+   "readSeconds": 81
+  },
+  {
+   "id": "25443032",
+   "title": "Deptford Dockyard",
+   "description": "Naval dockyard and base at Deptford on the River Thames",
+   "topic": "london",
+   "topicLabel": "London",
+   "url": "https://en.wikipedia.org/wiki/Deptford_Dockyard",
+   "cover": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/02/The_%22Royal_George%22_at_Deptford_Showing_the_Launch_of_%22The_Cambridge%22.jpg",
+    "width": 1280,
+    "height": 838,
+    "page": "https://commons.wikimedia.org/wiki/File:The_%22Royal_George%22_at_Deptford_Showing_the_Launch_of_%22The_Cambridge%22.jpg",
+    "artist": "John Cleveley the Elder",
+    "license": "Public domain"
+   },
+   "cards": [
+    {
+     "text": "Deptford Dockyard was an important naval dockyard and base at Deptford on the River Thames, operated by the Royal Navy from the sixteenth to the nineteenth centuries. It built and maintained warships for 350 years, and many significant events and ships have been associated with it.",
      "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/0/01/Embankment_Construction_of_the_Thames_Embankment_ILN_1865.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/3/33/Deptford_Dockyard_-_Joseph_Farington.jpg",
       "width": 1280,
-      "height": 890,
-      "page": "https://commons.wikimedia.org/wiki/File:Embankment_Construction_of_the_Thames_Embankment_ILN_1865.jpg",
-      "artist": "The Illustrated London News",
+      "height": 875,
+      "page": "https://commons.wikimedia.org/wiki/File:Deptford_Dockyard_-_Joseph_Farington.jpg",
+      "artist": "Joseph Farington",
       "license": "Public domain",
-      "caption": "The Victoria Embankment under construction in 1865"
+      "caption": "Painting of the Dockyard by Joseph Farington, c.1794, showing (left to right along the shore):\n - Officers' houses & offices\n - The double dry dock (and  beyond it the smithery)\n - Quadrangular Great Storehouse\n - A pair of shipbuilding slips\n - Wet dock (or basin)\n - Shipbuilding slip\n - Mast houses and mast pond\n - Boat house\n - New mast house and pond\n (See plan below for further details)."
      }
     },
     {
-     "text": "Its territory was reduced when the Tideway (upper and lower estuary) was transferred to the Port of London Authority in 1909. In 1974 the conservancy was taken into the Thames Water Authority, later to devolve to the Environment Agency in almost all respects.",
+     "text": "Founded by Henry VIII in 1513, the dockyard was the most significant royal dockyard of the Tudor period and remained one of the principal naval yards for three hundred years. Important new technological and organisational developments were trialled here, and Deptford came to be associated with the great mariners of the time, including Francis Drake and Walter Raleigh.",
      "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Mapledurham_Watermill_1.JPG/1280px-Mapledurham_Watermill_1.JPG",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Hviii_fireplace%2C_Deptford.jpg/1280px-Hviii_fireplace%2C_Deptford.jpg",
       "width": 1280,
-      "height": 853,
-      "page": "https://commons.wikimedia.org/wiki/File:Mapledurham_Watermill_1.JPG",
-      "artist": "Chris Wood (User:chris_j_wood).",
-      "license": "CC BY-SA 4.0",
-      "caption": "Mapledurham Watermill was one of the 28 mills still operating in 1866"
+      "height": 1962,
+      "page": "https://commons.wikimedia.org/wiki/File:Hviii_fireplace,_Deptford.jpg",
+      "artist": "C.R.B. Barrett",
+      "license": "Public domain",
+      "caption": "Tudor date stone from the Grand Storehouse, marked 'A°X' [in the Year of Christ] and '1513', either side of the royal cypher of Henry VIII."
+     }
+    },
+    {
+     "text": "The yard expanded rapidly throughout the sixteenth and seventeenth centuries, encompassing a large area and serving for a time as the headquarters of naval administration, and the associated Victualling Yard became the Victualling Board's main depot. Emperor Peter the Great visited the yard officially incognito in 1698 to learn shipbuilding techniques. Reaching its zenith in the eighteenth century, it built and refitted exploration ships used by Cook, Vancouver and Bligh, and warships which fought under Nelson.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Deptford_Strond.jpg/1280px-Deptford_Strond.jpg",
+      "width": 1280,
+      "height": 907,
+      "page": "https://commons.wikimedia.org/wiki/File:Deptford_Strond.jpg",
+      "artist": "Unknown",
+      "license": "Public domain",
+      "caption": "The Deptford area on a map owned in 1623 by John Evelyn, a resident of the area. Evelyn's house, Sayes Court, is at the bottom left. Above it is marked \"The K's Ship Yard\", the location of the expanding Deptford Dockyard: the \"Long Store house\" is shown, between the Great Dock and the Treasurer's House, and nearby is \"the Storekeepers house and garden\"."
+     }
+    },
+    {
+     "text": "The dockyard declined in importance after the Napoleonic Wars. Its location upriver on the Thames made access difficult, and the shallow narrow river hampered navigation of the large new warships. The dockyard was largely inactive in the 1830s, but was re-established as a shipbuilding yard in the 1840s. The navy finally closed the dockyard in 1869.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/f/f2/St_Albans_Deptford.jpg",
+      "width": 1280,
+      "height": 747,
+      "page": "https://commons.wikimedia.org/wiki/File:St_Albans_Deptford.jpg",
+      "artist": "John Cleveley the Elder",
+      "license": "Public domain",
+      "caption": "HMS St Albans being floated out of the Great Dock onto the Thames at Deptford in 1747 (depicted by John Cleveley the Elder). Also shown are the Master Shipwright's House (built in 1705, left) and the Great Storehouse (rebuilt by 1739, right)."
+     }
+    },
+    {
+     "text": "While the adjacent victualling yard, that had been established in the 1740s, continued in use until the 1960s, the land used by the dockyard was sold; the area (known as Convoys Wharf) is currently being redeveloped for housing, commercial, leisure and other purposes. Archaeological excavations took place at the dockyard in 2010–12.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/db/HMSBuckingham.jpg",
+      "width": 1280,
+      "height": 858,
+      "page": "https://commons.wikimedia.org/wiki/File:HMSBuckingham.jpg",
+      "artist": "John Cleveley the Elder",
+      "license": "Public domain",
+      "caption": "A newly built ship on the stocks at Deptford, c.1752; possibly the 70-gun HMS Buckingham, a third rate of the 1745 Establishment."
      }
     }
    ],
    "truncated": false,
-   "readSeconds": 40
+   "readSeconds": 99
+  },
+  {
+   "id": "36231899",
+   "title": "Gofraid mac Amlaíb meic Ragnaill",
+   "description": "King of Dublin",
+   "topic": "medieval-scotland",
+   "topicLabel": "Medieval Scotland",
+   "url": "https://en.wikipedia.org/wiki/Gofraid_mac_Amla%C3%ADb_meic_Ragnaill",
+   "cover": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Skuldelev_II.jpg",
+    "width": 1280,
+    "height": 1024,
+    "page": "https://commons.wikimedia.org/wiki/File:Skuldelev_II.jpg",
+    "artist": "Casiopeia",
+    "license": "CC BY-SA 2.0 de"
+   },
+   "cards": [
+    {
+     "text": "Gofraid mac Amlaíb meic Ragnaill (died 1075) was a late eleventh-century King of Dublin. Although the precise identities of his father and grandfather are uncertain, Gofraid was probably a kinsman of his royal predecessor, Echmarcach mac Ragnaill, King of Dublin and the Isles. Gofraid lived in an era when control of the Kingdom of Dublin was fought over by competing Irish overlords.",
+     "image": null
+    },
+    {
+     "text": "In 1052, for example, Echmarcach was forced from the kingdom by the Uí Chennselaig King of Leinster, Diarmait mac Maíl na mBó. When the latter died in 1072, Dublin was seized by the Uí Briain King of Munster, Toirdelbach Ua Briain, a man who either handed the Dublin kingship over to Gofraid, or at least consented to Gofraid's local rule.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Gofraid_mac_Amla%C3%ADb_meic_Ragnaill_%28map%29.png/1280px-Gofraid_mac_Amla%C3%ADb_meic_Ragnaill_%28map%29.png",
+      "width": 1280,
+      "height": 1530,
+      "page": "https://commons.wikimedia.org/wiki/File:Gofraid_mac_Amla%C3%ADb_meic_Ragnaill_(map).png",
+      "artist": "Brianann MacAmhlaidh",
+      "license": "CC BY-SA 4.0",
+      "caption": "Locations relating to Gofraid's life and times."
+     }
+    },
+    {
+     "text": "Gofraid appears to have had little independence from his Uí Briain overlord, as evidence by surviving correspondence between him, Toirdelbach, and Lanfranc, Archbishop of Canterbury. Gofraid's reign came to an end in 1075, when Toirdelbach drove him overseas from Ireland, perhaps to the Kingdom of the Isles, after which he died within the year.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/78/Toirdelbach_Ua_Briain_%28Oxford_Bodleian_Library_MS_Rawlinson_B_488%2C_folio_18v%29.jpg",
+      "width": 1280,
+      "height": 309,
+      "page": "https://commons.wikimedia.org/wiki/File:Toirdelbach_Ua_Briain_(Oxford_Bodleian_Library_MS_Rawlinson_B_488,_folio_18v).jpg",
+      "artist": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "caption": "The name of Toirdelbach Ua Briain as it appears on folio 18v of Oxford Bodleian Library Rawlinson B 488 (the Annals of Tigernach): \"Toirrdelbach h-Úa m-Briain\".[39] Toirdelbach was Gofraid's predecessor in Dublin."
+     }
+    },
+    {
+     "text": "On one hand, it is possible that Gofraid was ejected for involving himself in the Anglo-Danish insurrection against the recently established Norman regime of the Kingdom of England. On the other hand, another possibility is that Gofraid was plotting with the Uí Chennselaig against their Uí Briain overlords. Whatever the case, Gofraid was succeeded in Dublin by Domnall mac Murchada, an Uí Chennselaig dynast.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/02/Sitriuc_mac_Amla%C3%ADb_%28Oxford_Bodleian_Library_MS_Rawlinson_B_489%2C_folio_43v%29.jpg",
+      "width": 1280,
+      "height": 341,
+      "page": "https://commons.wikimedia.org/wiki/File:Sitriuc_mac_Amla%C3%ADb_(Oxford_Bodleian_Library_MS_Rawlinson_B_489,_folio_43v).jpg",
+      "artist": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "caption": "The name of Sitriuc mac Amlaíb as it appears on folio 43v of Oxford Bodleian Library Rawlinson B 489.[49]"
+     }
+    },
+    {
+     "text": "Whether the later ruled with Toirdelbach's consent is likewise uncertain. There is reason to suspect that Gofraid may be identical to Gofraid mac Sitriuc, King of the Isles.",
+     "image": null
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 86
+  },
+  {
+   "id": "898758",
+   "title": "Halga",
+   "description": "Legendary Danish king",
+   "topic": "folklore",
+   "topicLabel": "Folklore",
+   "url": "https://en.wikipedia.org/wiki/Halga",
+   "cover": {
+    "src": "https://upload.wikimedia.org/wikipedia/en/8/85/Helgi_and_Yrsa.jpg",
+    "width": 1280,
+    "height": 2077,
+    "page": "https://en.wikipedia.org/wiki/File:Helgi_and_Yrsa.jpg",
+    "artist": "Unknown",
+    "license": "PD-US"
+   },
+   "cards": [
+    {
+     "text": "Halga, Helgi, Helghe or Helgo was a legendary Danish king living in the early 6th century. His name would in his own language (Proto-Norse) have been *Hailaga (dedicated to the gods).  Scholars generally agree that he appears in both Anglo-Saxon (Beowulf) and Scandinavian tradition (Norse sagas and Danish chronicles). In both traditions, he was a Scylding, the son of Healfdene and the brother of Hroðgar.",
+     "image": null
+    },
+    {
+     "text": "In Beowulf, his relationship to Hroðulf is not explained, but if he was not his father, as in the Scandinavian tradition, he was at least his uncle. Both traditions also mention his family's feud with Froda and Ingeld.  Whereas, not much is said about Halga in Anglo-Saxon sources, much more is said in Scandinavian ones.",
+     "image": null
+    },
+    {
+     "text": "It is also noticed a curb in Halga storyline's direction, all of them containing a version of the story of his incestuous relationship with his own daughter Yrsa. This liaison resulted in Halga's son Hroðulf.",
+     "image": null
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 44
   }
  ]
 }
