@@ -1,238 +1,262 @@
 {
- "date": "2026-12-26",
- "generatedAt": "2026-12-26T11:50:12.742Z",
- "totalReadSeconds": 560,
+ "date": "2026-12-27",
+ "generatedAt": "2026-12-27T11:56:57.219Z",
+ "totalReadSeconds": 575,
  "posts": [
   {
-   "id": "1224109",
-   "title": "Circumspecte Agatis",
-   "description": "Statute issued in 1285",
-   "topic": "medieval-england",
-   "topicLabel": "Medieval England",
-   "url": "https://en.wikipedia.org/wiki/Circumspecte_Agatis",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Royal_Coat_of_Arms_of_England_%281198-1340%29.svg/1280px-Royal_Coat_of_Arms_of_England_%281198-1340%29.svg.png",
-    "width": 1280,
-    "height": 1642,
-    "page": "https://commons.wikimedia.org/wiki/File:Royal_Coat_of_Arms_of_England_(1198-1340).svg",
-    "artist": "Sodacan",
-    "license": "CC BY-SA 3.0"
-   },
-   "cards": [
-    {
-     "text": "The statute of Circumspecte agatis (Latin: Statutū Circumspecte Agatis), or Circumspecte Agatis, was an English statute issued in 1285 by King Edward I. It defines the jurisdictions of Church and State, forcing church courts to confine themselves to ecclesiastical cases. This, along with the Articuli Cleri of Edward II, the Act of the 18th of Edward III (1344) and the Charter of Edward IV (1462), eventually settled this long-standing dispute.",
-     "image": null
-    },
-    {
-     "text": "The original statute issued by Edward I was a response to a dispute involving the bishop of Norwich. The instructions to the king's judges were to:...use yourselves circumspectly in all matters concerning the Bishop of Norwich and his Clergy, not punishing them if they hold Plea in Court Christian, of such things as be meer spiritual, that is to wit, of Penance, enjoined by Prelates for deadly Sin, as Fornication, Adultery, and such like.",
-     "image": null
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 42
-  },
-  {
-   "id": "26463372",
-   "title": "Ivar of Waterford",
-   "description": "Norse king",
-   "topic": "medieval-scotland",
-   "topicLabel": "Medieval Scotland",
-   "url": "https://en.wikipedia.org/wiki/Ivar_of_Waterford",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Reginalds_tower_Waterford.jpg/1280px-Reginalds_tower_Waterford.jpg",
-    "width": 1280,
-    "height": 1920,
-    "page": "https://commons.wikimedia.org/wiki/File:Reginalds_tower_Waterford.jpg",
-    "artist": "Ramón",
-    "license": "CC BY-SA 2.0"
-   },
-   "cards": [
-    {
-     "text": "Ivar of Waterford (Irish: Ímar, rí Puirt Láirgi; Old Norse: Ívarr [ˈiːˌwɑrː]; died 1000) was the Norse king of Waterford from at least 969 until his death in the year 1000, and also reigned as King of Dublin, possibly from 989 to 993, and certainly again for less than a year between 994 and 995, returning after his expulsion from the city in 993 by Sigtrygg Silkbeard, who would expel him for good the next time.",
-     "image": null
-    },
-    {
-     "text": "Like his relation and contemporary Ivar of Limerick, and with whom he may actually be confused in one or two instances, Ivar's parentage is a little uncertain. However Clare Downham argues that his claim to Dublin and the names of his sons and grandsons suggest he did belong to the Uí Ímair dynasty.",
-     "image": null
-    },
-    {
-     "text": "In 1867 James Henthorn Todd suggested him as a son of another Ímar, slain in battle against Ruaidrí ua Canannáin in 950, and assumed to be a son of the powerful Ragnall ua Ímair, King of Northumbria, who occupied Waterford and raided Munster from it in the second decade of the 10th century before moving on to take Scandinavian York. Ivar of Waterford had children and grandchildren also named Ragnall. Mary Valante agrees with Todd.",
-     "image": null
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 57
-  },
-  {
-   "id": "33083791",
-   "title": "Hammersmith Ghost murder case",
-   "description": "1804 English legal case",
-   "topic": "folklore",
-   "topicLabel": "Folklore",
-   "url": "https://en.wikipedia.org/wiki/Hammersmith_Ghost_murder_case",
-   "cover": {
-    "src": "https://upload.wikimedia.org/wikipedia/en/0/02/Hammersmith_Ghost.PNG",
-    "width": 1280,
-    "height": 2135,
-    "page": "https://en.wikipedia.org/wiki/File:Hammersmith_Ghost.PNG",
-    "artist": "Unknown",
-    "license": "Public domain"
-   },
-   "cards": [
-    {
-     "text": "The Hammersmith Ghost murder case of 1804 set a legal precedent in the UK regarding self-defence: that someone could be held liable for their actions even if they were the consequence of a mistaken belief.  Near the end of 1803, many people claimed to have seen or even been attacked by a ghost in the Hammersmith area of London, a ghost believed by locals to be the spirit of a suicide victim.",
-     "image": null
-    },
-    {
-     "text": "On January 3, 1804, a 29-year-old excise officer named Francis Smith, a member of one of the armed patrols set up in the wake of the reports, shot and killed a bricklayer, Thomas Millwood, mistaking the white clothes of Millwood's trade for the shroud of a ghostly apparition. Smith was found guilty of murder and sentenced to death, later commuted to one year's hard labour.",
-     "image": null
-    },
-    {
-     "text": "The issues surrounding the case were not settled for 180 years, until a Court of Appeal decision in 1984.",
-     "image": null
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 45
-  },
-  {
-   "id": "21440987",
-   "title": "London to Lewes Way",
-   "description": "Roman road in England",
+   "id": "569174",
+   "title": "Royal Parks Constabulary",
+   "description": "UK police force",
    "topic": "london",
    "topicLabel": "London",
-   "url": "https://en.wikipedia.org/wiki/London_to_Lewes_Way",
+   "url": "https://en.wikipedia.org/wiki/Royal_Parks_Constabulary",
    "cover": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Edenbridge_6.JPG",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/St._James%27s_Park_fingerpost.jpg/1280px-St._James%27s_Park_fingerpost.jpg",
     "width": 1280,
-    "height": 960,
-    "page": "https://commons.wikimedia.org/wiki/File:Edenbridge_6.JPG",
-    "artist": "Charlesdrakew",
+    "height": 595,
+    "page": "https://commons.wikimedia.org/wiki/File:St._James%27s_Park_fingerpost.jpg",
+    "artist": "Man vyi",
     "license": "Public domain"
    },
    "cards": [
     {
-     "text": "The London to Lewes Way is a 71 kilometres (44 mi) - long Roman road between Watling Street at Peckham and Lewes in Sussex. The road passes through Beckenham and West Wickham, then crosses the North Downs above Titsey, on the county boundary between Surrey and Kent, and is overlain by Edenbridge High Street.",
+     "text": "The Royal Parks Constabulary (RPC) was the police force formerly responsible for the Royal Parks in London and a number of other locations in Greater London, England and Edinburgh, Scotland. Unlike most other police forces operating in England and Wales, the Royal Parks Constabulary did not report to the Home Office, but instead to the Department for Culture, Media and Sport, who provided funding for it through the Royal Parks Agency.",
+     "image": null
+    },
+    {
+     "text": "The force was created in 1872 as the Royal Parks Keepers; keepers were given full police powers within the parks. They were renamed the Royal Parks Constabulary in 1974. Before 1872, Hyde Park had its own constables who lived in some of the entrance lodges and worked out of the rooms inside Marble Arch. One of the last Inspectors of those constables was Samuel Parkes, who won the Victoria Cross in the Charge of the Light Brigade in 1854.",
+     "image": null
+    },
+    {
+     "text": "The constabulary worked towards maintaining the standards of Home Office police forces and all constables were trained at regional training centres, alongside their Home Office colleagues. Unlike council-run parks constabularies, constables of the RPC enjoyed full police powers in the parks under their control and had the power to instigate criminal proceedings for offences committed in the Royal Parks.",
+     "image": null
+    },
+    {
+     "text": "The force did not originally police Hyde Park. Instead, because of the potential for trouble at Speaker's Corner, Hyde Park was policed by the Metropolitan Police from 1867 until 1993. At the beginning of 1993 the policing of Hyde Park was handed over to the Royal Parks Constabulary.",
+     "image": null
+    },
+    {
+     "text": "On 1 April 2004, following a review of the Royal Parks Constabulary by Anthony Speed, the Royal Parks Operational Command Unit of the Metropolitan Police took on the responsibility of policing the Royal Parks in Greater London. The Serious Organised Crime and Police Act 2005 formally abolished the Royal Parks Constabulary in England.",
+     "image": null
+    }
+   ],
+   "truncated": true,
+   "readSeconds": 85
+  },
+  {
+   "id": "4428586",
+   "title": "Diocese of Argyll",
+   "description": "Medieval Scottish diocese",
+   "topic": "medieval-scotland",
+   "topicLabel": "Medieval Scotland",
+   "url": "https://en.wikipedia.org/wiki/Diocese_of_Argyll",
+   "cover": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Diocese_of_Argyll_%28reign_of_David_I%29.png",
+    "width": 1280,
+    "height": 1778,
+    "page": "https://commons.wikimedia.org/wiki/File:Diocese_of_Argyll_(reign_of_David_I).png",
+    "artist": "self-created",
+    "license": "CC BY 3.0"
+   },
+   "cards": [
+    {
+     "text": "The Diocese of Argyll was an ecclesiastical territory or diocese of Scotland in the Middle Ages. The Diocese was led by the Bishop of Argyll, and was based at Lismore. During the Scottish Reformation, the majority of the Scottish established church broke communion with the Pope. The establishment oscillated for a number of years over the question of whether to retain the order of bishops as leaders in the church, as the Church of England had done.",
+     "image": null
+    },
+    {
+     "text": "Eventually the presbyterians, those who do not have bishops, became the majority of the establishment and the post-Reformation Church of Scotland. However, the Scottish Episcopal Church continued to appoint bishops for the ancient dioceses of Scotland. In 1688, the diocese was held with the Diocese of Ross because of a shortage of bishops in the Episcopal Church. This union often included the dioceses of Moray or Caithness through the 17th and 18th centuries.",
+     "image": null
+    },
+    {
+     "text": "In 1819, the ancient Diocese of the Isles was added, and, in 1847, Alexander Ewing became the first Bishop of Argyll and the Isles. In 1878, the Roman Catholic Church founded a new diocese of the same name. Both the Episcopal and Catholic dioceses are now based in Oban.",
+     "image": null
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 56
+  },
+  {
+   "id": "8177770",
+   "title": "Provisions of Westminster",
+   "description": "English constitutional reforms in 1259",
+   "topic": "medieval-england",
+   "topicLabel": "Medieval England",
+   "url": "https://en.wikipedia.org/wiki/Provisions_of_Westminster",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/England_and_France_1259.jpg/1280px-England_and_France_1259.jpg",
+    "width": 1280,
+    "height": 1680,
+    "page": "https://commons.wikimedia.org/wiki/File:England_and_France_1259.jpg",
+    "artist": "Gardiner, School Atlas of English History (1892)",
+    "license": "CC0"
+   },
+   "cards": [
+    {
+     "text": "The Provisions of Westminster (Latin: Provisiones Westmonasterii) of 1259 were part of a series of legislative constitutional reforms that arose out of power struggles between Henry III of England and his barons.",
+     "image": null
+    },
+    {
+     "text": "The King's failed campaigns in France in 1230 and 1242, and his choice of friends and advisers, together with the cost of his failed scheme to make one of his younger sons King of Sicily and help the Pope against the Holy Roman Emperor, led to further disputes with the barons and united opposition in Church and State. Henry's position was not helped by the fact that his lifestyle was extravagant and his tax demands were widely resented.",
+     "image": null
+    },
+    {
+     "text": "The King's accounts show a list of many charitable donations and payments for building works, including the rebuilding of Westminster Abbey, which began in 1245. The Provisions themselves were an enlarged scheme of governmental reform drawn up by the committee of 24 barons who had been originally appointed under the Provisions of Oxford, which the Provisions of Westminster superseded.",
+     "image": null
+    },
+    {
+     "text": "The new document largely reinforced many of the provisions of the earlier Provisions of Oxford, but also provided for additional inheritance and taxation reforms, including the first statutory provisions relating to Mortmain. As a whole the Provisions consisted of a miscellaneous group of administrative and legal measures demanded by the baronial reformers and their allies during the crisis of 1258–65.",
+     "image": null
+    },
+    {
+     "text": "The Provisions were also the first English legislation to deliberately alter existing procedures in the King's courts. The measures were also important for expanding the reform movement from the issue of baronial-royal relations to a redefinition of the barons' relations with their tenants and their mutual rights and responsibilities toward one another as enforced in the lords' own courts.",
+     "image": null
+    }
+   ],
+   "truncated": true,
+   "readSeconds": 79
+  },
+  {
+   "id": "4875566",
+   "title": "1991 Halloween blizzard",
+   "description": "Storm that affected the Upper Midwest of the United States",
+   "topic": "folklore",
+   "topicLabel": "Folklore",
+   "url": "https://en.wikipedia.org/wiki/1991_Halloween_blizzard",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/1991_Halloween_blizzard_1991-10-31_2105Z.jpg/1280px-1991_Halloween_blizzard_1991-10-31_2105Z.jpg",
+    "width": 1280,
+    "height": 1646,
+    "page": "https://commons.wikimedia.org/wiki/File:1991_Halloween_blizzard_1991-10-31_2105Z.jpg",
+    "artist": "AVHRR Imagery from NOAA’s NOAA-11 Satellite, superimposed by ViridLeWiki, data p",
+    "license": "Public domain"
+   },
+   "cards": [
+    {
+     "text": "The 1991 Halloween blizzard was a powerful storm that caused a period of heavy snowfall and ice accumulation, which affected parts of the Upper Midwest of the United States, from October 31 to November 4, 1991.",
+     "image": null
+    },
+    {
+     "text": "Over the last week of October 1991, a large storm system over the Atlantic Ocean (1991 Perfect Storm) blocked most of the weather patterns over the eastern half of the United States, and in turn, moisture from the Gulf of Mexico was funneled straight northward over the affected region.",
      "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/5/5c/London_to_Lewes_Way_Titsey.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/3/39/Surface_map_of_the_United_States_October_30_1991.png",
       "width": 1280,
-      "height": 685,
-      "page": "https://commons.wikimedia.org/wiki/File:London_to_Lewes_Way_Titsey.jpg",
-      "artist": "Charlesdrakew",
+      "height": 999,
+      "page": "https://commons.wikimedia.org/wiki/File:Surface_map_of_the_United_States_October_30_1991.png",
+      "artist": "NOAA",
       "license": "Public domain",
-      "caption": "The line of the road on the North Downs scarp slope"
+      "caption": "Surface map from October 30, 1991. A cold front stretched from the Hudson Bay to the Gulf of Mexico. The extratropical low off the East Coast can be seen, and would later develop into the 1991 Perfect Storm."
      }
     },
     {
-     "text": "The road continues on this alignment onto the high ground of Ashdown Forest, where the more grassy vegetation on the silted up outer ditches contrasts very clearly with surrounding heather in aerial photographs, then descends through Piltdown to Lewes, linking with the Sussex Greensand Way at Barcombe Mills and with a network of roads at Lewes.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Ashdown_Forest_Roman_Road.JPG",
-      "width": 1280,
-      "height": 960,
-      "page": "https://commons.wikimedia.org/wiki/File:Ashdown_Forest_Roman_Road.JPG",
-      "artist": "Charlesdrakew",
-      "license": "Public domain",
-      "caption": "The agger marked out on Ashdown Forest at Roman road car park"
-     }
+     "text": "By the time the precipitation stopped falling, many cities in the eastern half of Minnesota and northwestern Wisconsin had witnessed record early-season snowflake piling accumulations, while parts of southern Minnesota and northern Iowa were crippled by a large ice storm. Arctic air that was pulled southward behind the storm had combined with the heavy snow pack to produce many record low temperatures. Between the blizzard and the ice storm, 22 people were killed and over 100 were injured.",
+     "image": null
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 51
+  },
+  {
+   "id": "81878924",
+   "title": "Paris Garden",
+   "description": "Historic liberty in London",
+   "topic": "london",
+   "topicLabel": "London",
+   "url": "https://en.wikipedia.org/wiki/Paris_Garden",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Paris_Garden.jpg/1280px-Paris_Garden.jpg",
+    "width": 1280,
+    "height": 2106,
+    "page": "https://commons.wikimedia.org/wiki/File:Paris_Garden.jpg",
+    "artist": "Unknown authorUnknown author",
+    "license": "Public domain"
+   },
+   "cards": [
+    {
+     "text": "Paris Garden, Paris Gardens, or Paris Gardens Manor was an area and later liberty in what is today Southwark. It was originally a marshy wetland outside the limits of London and would remain flood-prone until adequate waterworks were completed in the early 19th century.",
+     "image": null
+    },
+    {
+     "text": "The area was owned by the Knights Templar in the 12th century and after their dissolution came into the hands of the Knight's Hospitaller. In the 16th and 17th centuries the area was used as a bear garden, and was a popular site for bearbaiting being described as such in a 1550 poem by Robert Crowley.",
+     "image": null
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 30
+  },
+  {
+   "id": "1864242",
+   "title": "Archdiocese of Glasgow (historic)",
+   "description": "Diocese of the Scottish church",
+   "topic": "medieval-scotland",
+   "topicLabel": "Medieval Scotland",
+   "url": "https://en.wikipedia.org/wiki/Archdiocese_of_Glasgow_(historic)",
+   "cover": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/18/Archdiocese_of_Glasgow_%28reign_of_David_I%29.png",
+    "width": 1280,
+    "height": 1778,
+    "page": "https://commons.wikimedia.org/wiki/File:Archdiocese_of_Glasgow_(reign_of_David_I).png",
+    "artist": "self-created",
+    "license": "CC BY 3.0"
+   },
+   "cards": [
+    {
+     "text": "The Archdiocese of Glasgow was one of the thirteen (after 1633 fourteen) dioceses of the Scottish Christian church. It was the second largest diocese in the Kingdom of Scotland, including Clydesdale, Teviotdale, parts of Tweeddale, Liddesdale, Annandale, Nithsdale, Cunninghame, Kyle, and Strathgryfe, as well as Lennox, Carrick and the part of Galloway known as Desnes.",
+     "image": null
+    },
+    {
+     "text": "Glasgow became an archbishopric in 1492, eventually securing the dioceses of Galloway, Argyll and the Isles as suffragans. The Church of Scotland ceased its allegiance to Rome in 1560, but continued appointing bishops intermittently until 1689, when episcopacy was abolished in the Church of Scotland. Since then, The Scottish Episcopal Church has continued appointing bishops to the diocese (no longer an archdiocese since 1724), which was merged with the Diocese of Galloway in 1837.",
+     "image": null
+    },
+    {
+     "text": "A Roman Catholic jurisdiction named after the medieval archdiocese was also established in 1878.",
+     "image": null
     }
    ],
    "truncated": false,
    "readSeconds": 41
   },
   {
-   "id": "16000554",
-   "title": "Three Holes Cross",
-   "description": "Medieval site in Cornwall",
+   "id": "7488181",
+   "title": "St Edmund's Chapel",
+   "description": "Wayside chapel in Dover, Kent, England",
    "topic": "medieval-england",
    "topicLabel": "Medieval England",
-   "url": "https://en.wikipedia.org/wiki/Three_Holes_Cross",
+   "url": "https://en.wikipedia.org/wiki/St_Edmund%27s_Chapel",
    "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Three_Holes_Cross.jpg/1280px-Three_Holes_Cross.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/St._Edmund%27s_Chapel_in_Dover.jpg/1280px-St._Edmund%27s_Chapel_in_Dover.jpg",
     "width": 1280,
-    "height": 1780,
-    "page": "https://commons.wikimedia.org/wiki/File:Three_Holes_Cross.jpg",
-    "artist": "Theroadislong",
-    "license": "CC BY 3.0"
+    "height": 1707,
+    "page": "https://commons.wikimedia.org/wiki/File:St._Edmund%27s_Chapel_in_Dover.jpg",
+    "artist": "Jim",
+    "license": "CC BY 2.0"
    },
    "cards": [
     {
-     "text": "Three Holes Cross is a medieval wayside cross and junction on the A39 trunk road approximately 2 miles east of Wadebridge, Cornwall, United Kingdom at grid reference SX 01171 73668. The cross is made of granite and stands 1.5 m high. The wheelhead includes four holes of which only three are fully cut through, giving the name of the cross and junction.",
+     "text": "St Edmund's Chapel is a church in Dover, England, dedicated to St Edmund. It was completed in 1262 as a wayside chapel or chapel of rest for the cemetery for the poor beside the Maison Dieu, just outside the enclosed part of the medieval town, a short distance above Biggin Gate, and for pilgrims setting off for Thomas Becket's shrine at Canterbury Cathedral.",
      "image": null
     },
     {
-     "text": "The cross is a scheduled monument and Grade II listed building. There is a settlement of a few houses nearby. The nearest house, a little way away from the cross was formerly the toll house to allow passage to Wadebridge.",
+     "text": "This cemetery had been established by the monks of Dover Priory. The building is about 28 feet in length, by 14 feet broad with walls of rubble masonry two feet thick, with Caen stone quoins and dressings.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Dover_St_Edmunds_Chapel.jpg/1280px-Dover_St_Edmunds_Chapel.jpg",
+      "width": 1280,
+      "height": 960,
+      "page": "https://commons.wikimedia.org/wiki/File:Dover_St_Edmunds_Chapel.jpg",
+      "artist": "Colinward1970",
+      "license": "Public domain",
+      "caption": "The chapel as viewed from Priory Road"
+     }
+    },
+    {
+     "text": "It was first consecrated on Refreshment Sunday 30 March 1253 by Bishop Richard of Chichester, who preached his last sermon on that occasion, saying that he had always longed before his last day to \"consecrate one church at least in honour of Blessed Edmund.\" Next morning during Mass, he fell to the ground, and was carried to bed in the Maison Dieu, where he died on 3 April.",
      "image": null
     },
     {
-     "text": "An Iron Age fort known locally as Kelly Rounds (but mapped by the Ordnance Survey as Castle Killibury) is 300 metres west of Three Holes Cross.",
-     "image": null
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 37
-  },
-  {
-   "id": "8250490",
-   "title": "Diocese of Dunblane",
-   "description": "Historical diocese of Scotland (c. 1155-1689)",
-   "topic": "medieval-scotland",
-   "topicLabel": "Medieval Scotland",
-   "url": "https://en.wikipedia.org/wiki/Diocese_of_Dunblane",
-   "cover": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/5/51/Diocese_of_Dunblane_%28reign_of_David_I%29.png",
-    "width": 1280,
-    "height": 1778,
-    "page": "https://commons.wikimedia.org/wiki/File:Diocese_of_Dunblane_(reign_of_David_I).png",
-    "artist": "self-created",
-    "license": "CC BY 3.0"
-   },
-   "cards": [
-    {
-     "text": "The Diocese of Dunblane or Diocese of Strathearn was one of the thirteen historical dioceses of Scotland, before the abolition of episcopacy in the Scottish Church in 1689. Roughly, it embraced the territories covered by the old earldoms of Strathearn and Menteith, covering the western and central portions of Perthshire.",
+     "text": "His internal organs were then removed in this chapel in preparation for the journey to Chichester Cathedral, where he wished to be buried, and placed in the chapel altar. Because of this and its dedication, it became a place of pilgrimage in its own right.",
      "image": null
     },
     {
-     "text": "The first record of its existence is a papal bull from 1155 referring to M. de Dunblan. By the episcopate of Bishop Clement, the cathedral was firmly located in Dunblane, Strathearn, Perth and Kinross. The diocese was led by the Bishop of Dunblane.",
-     "image": null
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 28
-  },
-  {
-   "id": "19044072",
-   "title": "Luck of Edenhall",
-   "description": "14th-century enamelled glass beaker",
-   "topic": "folklore",
-   "topicLabel": "Folklore",
-   "url": "https://en.wikipedia.org/wiki/Luck_of_Edenhall",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Luck_of_Edenhall_VandA_C.1toB-1959.jpg/1280px-Luck_of_Edenhall_VandA_C.1toB-1959.jpg",
-    "width": 1280,
-    "height": 1920,
-    "page": "https://commons.wikimedia.org/wiki/File:Luck_of_Edenhall_VandA_C.1toB-1959.jpg",
-    "artist": "Unknown",
-    "license": "CC BY 2.5"
-   },
-   "cards": [
-    {
-     "text": "The \"Luck of Edenhall\" is an enamelled glass beaker that was made in Syria or Egypt in the middle of the 14th century, elegantly decorated with interlaced arches and arabesques in blue, green, red and white enamel with gilding. The beaker is now known to be an exceptionally fine and pristine example of 14th-century luxury Islamic glass. It is now in the Victoria and Albert Museum in London and is 15.8 cm high and 11.1 cm wide at the brim.",
-     "image": null
-    },
-    {
-     "text": "It had reached Europe by the 15th century, when it was provided with a decorated stiff case in boiled leather with a lid, probably made in France or England, which includes the Christian IHS; this no doubt helped it to survive over the centuries.",
-     "image": null
-    },
-    {
-     "text": "The antiquity of the legend surrounding it has not been determined. A number of rare objects owned by families in the North of England were known as \"lucks\"; the glass is first documented, and named as the \"Luck of Edenhall\", in 1677 in the will of Sir Philip Musgrave.",
-     "image": null
-    },
-    {
-     "text": "Glass drinking vessels very rarely survive—or remain in one family—for long enough to acquire a legendary status, so the successful passing of this vessel through many generations of the Musgrave family of Edenhall, Cumberland is exceptional. Legend has it that this ancient beaker embodied the continuing prosperity of its owners. Telling the story in The Gentleman's Magazine in 1791, the Rev. William Mounsey of Bottesford wrote:",
-     "image": null
-    },
-    {
-     "text": "Tradition our only guide here, says, that a party of Fairies were drinking and making merry round a well near the Hall, called St. Cuthbert's Well; but being interrupted by the intrusion of some curious people, they were frightened, and made a hasty retreat, and left the cup in question: one of the last screaming out;",
+     "text": "At the dissolution of the monasteries, the chapel, Priory and Maison Dieu were all dissolved in 1544. The rest of its history is sketchy - immediately after the dissolution, it was probably still associated with the fortunes of the Maison Dieu and became part of a victualling store for the Navy, and later became a store-house for the shops which came to be built in Biggin Street.",
      "image": null
     }
    ],
@@ -240,180 +264,132 @@
    "readSeconds": 81
   },
   {
-   "id": "25443032",
-   "title": "Deptford Dockyard",
-   "description": "Naval dockyard and base at Deptford on the River Thames",
+   "id": "13651660",
+   "title": "Tulloch Castle",
+   "description": "Castle in Highland, Scotland",
+   "topic": "folklore",
+   "topicLabel": "Folklore",
+   "url": "https://en.wikipedia.org/wiki/Tulloch_Castle",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Tulloch_Castle_%28geograph_3548404%29.jpg/1280px-Tulloch_Castle_%28geograph_3548404%29.jpg",
+    "width": 1280,
+    "height": 857,
+    "page": "https://commons.wikimedia.org/wiki/File:Tulloch_Castle_(geograph_3548404).jpg",
+    "artist": "Peter Moore",
+    "license": "CC BY-SA 2.0"
+   },
+   "cards": [
+    {
+     "text": "Tulloch Castle is located in the town of Dingwall in the Highlands of Scotland. It dates at least to the late 14th century as the birthplace of Mariota Leslie, daughter of Euphemia I, countess of Ross. Mariota was the wife of Donald Macdonald, Lord of the Isles. Several of Euphemia's children by Walter Leslie were born at Tulloch Castle.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Tulloch_Castle.jpg",
+      "width": 1280,
+      "height": 960,
+      "page": "https://commons.wikimedia.org/wiki/File:Tulloch_Castle.jpg",
+      "artist": "David Maclennan",
+      "license": "CC BY-SA 2.0",
+      "caption": "Tulloch Castle"
+     }
+    },
+    {
+     "text": "Over the years, the castle has served as a family home for members of the Bain of Tulloch family, Clan Davidson, and Vickers family. The castle was used as a hospital after the evacuation of Dunkirk, and then as a hostel for the local education authority. It is currently used as a hotel and conference centre.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/ef/%27Castle%27_near_Drynie_Farm_-_geograph.org.uk_-_124245.jpg",
+      "width": 1280,
+      "height": 854,
+      "page": "https://commons.wikimedia.org/wiki/File:%27Castle%27_near_Drynie_Farm_-_geograph.org.uk_-_124245.jpg",
+      "artist": "Iain Macaulay",
+      "license": "CC BY-SA 2.0",
+      "caption": "Caisteal Gorach"
+     }
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 42
+  },
+  {
+   "id": "51041070",
+   "title": "Wonderground Map",
+   "description": "1914 map of London",
    "topic": "london",
    "topicLabel": "London",
-   "url": "https://en.wikipedia.org/wiki/Deptford_Dockyard",
+   "url": "https://en.wikipedia.org/wiki/Wonderground_Map",
    "cover": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/0/02/The_%22Royal_George%22_at_Deptford_Showing_the_Launch_of_%22The_Cambridge%22.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Wonderground_Map_of_London_Town.jpg/1280px-Wonderground_Map_of_London_Town.jpg",
     "width": 1280,
-    "height": 838,
-    "page": "https://commons.wikimedia.org/wiki/File:The_%22Royal_George%22_at_Deptford_Showing_the_Launch_of_%22The_Cambridge%22.jpg",
-    "artist": "John Cleveley the Elder",
+    "height": 991,
+    "page": "https://commons.wikimedia.org/wiki/File:Wonderground_Map_of_London_Town.jpg",
+    "artist": "MacDonald Gill",
     "license": "Public domain"
    },
    "cards": [
     {
-     "text": "Deptford Dockyard was an important naval dockyard and base at Deptford on the River Thames, operated by the Royal Navy from the sixteenth to the nineteenth centuries. It built and maintained warships for 350 years, and many significant events and ships have been associated with it.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/3/33/Deptford_Dockyard_-_Joseph_Farington.jpg",
-      "width": 1280,
-      "height": 875,
-      "page": "https://commons.wikimedia.org/wiki/File:Deptford_Dockyard_-_Joseph_Farington.jpg",
-      "artist": "Joseph Farington",
-      "license": "Public domain",
-      "caption": "Painting of the Dockyard by Joseph Farington, c.1794, showing (left to right along the shore):\n - Officers' houses & offices\n - The double dry dock (and  beyond it the smithery)\n - Quadrangular Great Storehouse\n - A pair of shipbuilding slips\n - Wet dock (or basin)\n - Shipbuilding slip\n - Mast houses and mast pond\n - Boat house\n - New mast house and pond\n (See plan below for further details)."
-     }
-    },
-    {
-     "text": "Founded by Henry VIII in 1513, the dockyard was the most significant royal dockyard of the Tudor period and remained one of the principal naval yards for three hundred years. Important new technological and organisational developments were trialled here, and Deptford came to be associated with the great mariners of the time, including Francis Drake and Walter Raleigh.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Hviii_fireplace%2C_Deptford.jpg/1280px-Hviii_fireplace%2C_Deptford.jpg",
-      "width": 1280,
-      "height": 1962,
-      "page": "https://commons.wikimedia.org/wiki/File:Hviii_fireplace,_Deptford.jpg",
-      "artist": "C.R.B. Barrett",
-      "license": "Public domain",
-      "caption": "Tudor date stone from the Grand Storehouse, marked 'A°X' [in the Year of Christ] and '1513', either side of the royal cypher of Henry VIII."
-     }
-    },
-    {
-     "text": "The yard expanded rapidly throughout the sixteenth and seventeenth centuries, encompassing a large area and serving for a time as the headquarters of naval administration, and the associated Victualling Yard became the Victualling Board's main depot. Emperor Peter the Great visited the yard officially incognito in 1698 to learn shipbuilding techniques. Reaching its zenith in the eighteenth century, it built and refitted exploration ships used by Cook, Vancouver and Bligh, and warships which fought under Nelson.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Deptford_Strond.jpg/1280px-Deptford_Strond.jpg",
-      "width": 1280,
-      "height": 907,
-      "page": "https://commons.wikimedia.org/wiki/File:Deptford_Strond.jpg",
-      "artist": "Unknown",
-      "license": "Public domain",
-      "caption": "The Deptford area on a map owned in 1623 by John Evelyn, a resident of the area. Evelyn's house, Sayes Court, is at the bottom left. Above it is marked \"The K's Ship Yard\", the location of the expanding Deptford Dockyard: the \"Long Store house\" is shown, between the Great Dock and the Treasurer's House, and nearby is \"the Storekeepers house and garden\"."
-     }
-    },
-    {
-     "text": "The dockyard declined in importance after the Napoleonic Wars. Its location upriver on the Thames made access difficult, and the shallow narrow river hampered navigation of the large new warships. The dockyard was largely inactive in the 1830s, but was re-established as a shipbuilding yard in the 1840s. The navy finally closed the dockyard in 1869.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/f/f2/St_Albans_Deptford.jpg",
-      "width": 1280,
-      "height": 747,
-      "page": "https://commons.wikimedia.org/wiki/File:St_Albans_Deptford.jpg",
-      "artist": "John Cleveley the Elder",
-      "license": "Public domain",
-      "caption": "HMS St Albans being floated out of the Great Dock onto the Thames at Deptford in 1747 (depicted by John Cleveley the Elder). Also shown are the Master Shipwright's House (built in 1705, left) and the Great Storehouse (rebuilt by 1739, right)."
-     }
-    },
-    {
-     "text": "While the adjacent victualling yard, that had been established in the 1740s, continued in use until the 1960s, the land used by the dockyard was sold; the area (known as Convoys Wharf) is currently being redeveloped for housing, commercial, leisure and other purposes. Archaeological excavations took place at the dockyard in 2010–12.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/d/db/HMSBuckingham.jpg",
-      "width": 1280,
-      "height": 858,
-      "page": "https://commons.wikimedia.org/wiki/File:HMSBuckingham.jpg",
-      "artist": "John Cleveley the Elder",
-      "license": "Public domain",
-      "caption": "A newly built ship on the stocks at Deptford, c.1752; possibly the 70-gun HMS Buckingham, a third rate of the 1745 Establishment."
-     }
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 99
-  },
-  {
-   "id": "36231899",
-   "title": "Gofraid mac Amlaíb meic Ragnaill",
-   "description": "King of Dublin",
-   "topic": "medieval-scotland",
-   "topicLabel": "Medieval Scotland",
-   "url": "https://en.wikipedia.org/wiki/Gofraid_mac_Amla%C3%ADb_meic_Ragnaill",
-   "cover": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Skuldelev_II.jpg",
-    "width": 1280,
-    "height": 1024,
-    "page": "https://commons.wikimedia.org/wiki/File:Skuldelev_II.jpg",
-    "artist": "Casiopeia",
-    "license": "CC BY-SA 2.0 de"
-   },
-   "cards": [
-    {
-     "text": "Gofraid mac Amlaíb meic Ragnaill (died 1075) was a late eleventh-century King of Dublin. Although the precise identities of his father and grandfather are uncertain, Gofraid was probably a kinsman of his royal predecessor, Echmarcach mac Ragnaill, King of Dublin and the Isles. Gofraid lived in an era when control of the Kingdom of Dublin was fought over by competing Irish overlords.",
+     "text": "The Wonderground Map (sometimes known as Wonderground) was a 1914 London Underground map designed by MacDonald Gill and commissioned for the underground by Frank Pick, Commercial Manager of the then-Underground Electric Railways Company of London.",
      "image": null
     },
     {
-     "text": "In 1052, for example, Echmarcach was forced from the kingdom by the Uí Chennselaig King of Leinster, Diarmait mac Maíl na mBó. When the latter died in 1072, Dublin was seized by the Uí Briain King of Munster, Toirdelbach Ua Briain, a man who either handed the Dublin kingship over to Gofraid, or at least consented to Gofraid's local rule.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Gofraid_mac_Amla%C3%ADb_meic_Ragnaill_%28map%29.png/1280px-Gofraid_mac_Amla%C3%ADb_meic_Ragnaill_%28map%29.png",
-      "width": 1280,
-      "height": 1530,
-      "page": "https://commons.wikimedia.org/wiki/File:Gofraid_mac_Amla%C3%ADb_meic_Ragnaill_(map).png",
-      "artist": "Brianann MacAmhlaidh",
-      "license": "CC BY-SA 4.0",
-      "caption": "Locations relating to Gofraid's life and times."
-     }
+     "text": "It is known today as the map which \"saved\" the network (described in 2016 as at that time being a \"service on its knees\"), by encouraging travel outside the rush hour; this was at a time when the underground was almost solely used by commuters in the mornings and evenings.",
+     "image": null
     },
     {
-     "text": "Gofraid appears to have had little independence from his Uí Briain overlord, as evidence by surviving correspondence between him, Toirdelbach, and Lanfranc, Archbishop of Canterbury. Gofraid's reign came to an end in 1075, when Toirdelbach drove him overseas from Ireland, perhaps to the Kingdom of the Isles, after which he died within the year.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/7/78/Toirdelbach_Ua_Briain_%28Oxford_Bodleian_Library_MS_Rawlinson_B_488%2C_folio_18v%29.jpg",
-      "width": 1280,
-      "height": 309,
-      "page": "https://commons.wikimedia.org/wiki/File:Toirdelbach_Ua_Briain_(Oxford_Bodleian_Library_MS_Rawlinson_B_488,_folio_18v).jpg",
-      "artist": "Unknown authorUnknown author",
-      "license": "Public domain",
-      "caption": "The name of Toirdelbach Ua Briain as it appears on folio 18v of Oxford Bodleian Library Rawlinson B 488 (the Annals of Tigernach): \"Toirrdelbach h-Úa m-Briain\".[39] Toirdelbach was Gofraid's predecessor in Dublin."
-     }
+     "text": "Pick deliberately decided to commission a map which gave the company, as the BBC put it, a \"stronger brand\" as part of a simultaneous exercise in improving hygiene, punctuality, and image (if only, it has been suggested, by distracting the commuters from their travelling conditions). As part of the latter, he also commissioned the \"iconic\" Johnston typeface for signs and lettering at the same time.",
+     "image": null
     },
     {
-     "text": "On one hand, it is possible that Gofraid was ejected for involving himself in the Anglo-Danish insurrection against the recently established Norman regime of the Kingdom of England. On the other hand, another possibility is that Gofraid was plotting with the Uí Chennselaig against their Uí Briain overlords. Whatever the case, Gofraid was succeeded in Dublin by Domnall mac Murchada, an Uí Chennselaig dynast.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/0/02/Sitriuc_mac_Amla%C3%ADb_%28Oxford_Bodleian_Library_MS_Rawlinson_B_489%2C_folio_43v%29.jpg",
-      "width": 1280,
-      "height": 341,
-      "page": "https://commons.wikimedia.org/wiki/File:Sitriuc_mac_Amla%C3%ADb_(Oxford_Bodleian_Library_MS_Rawlinson_B_489,_folio_43v).jpg",
-      "artist": "Unknown authorUnknown author",
-      "license": "Public domain",
-      "caption": "The name of Sitriuc mac Amlaíb as it appears on folio 43v of Oxford Bodleian Library Rawlinson B 489.[49]"
-     }
+     "text": "Indeed, MacDonald's older brother, Eric Gill, worked with Johnston in creating his typeface. MacDonald was already a renowned decorative map-maker at the time of his commission.",
+     "image": null
     },
     {
-     "text": "Whether the later ruled with Toirdelbach's consent is likewise uncertain. There is reason to suspect that Gofraid may be identical to Gofraid mac Sitriuc, King of the Isles.",
+     "text": "His Wonderland map has been described as a \"mixture of cartoon, fantasy, and topological accuracy\" and became \"an instant hit with the travelling public\"; using solely primary colours, London appears as a medieval town in a medieval map (for instance, using a \"decorative cursive script and dotting chivalric shields\" around the edge), with contemporary aspects interspersed, combined with satirical commentary on \"accent, class and social mobility [that] were major preoccupations of 1914 London\".",
      "image": null
     }
    ],
-   "truncated": false,
-   "readSeconds": 86
+   "truncated": true,
+   "readSeconds": 69
   },
   {
-   "id": "898758",
-   "title": "Halga",
-   "description": "Legendary Danish king",
+   "id": "10439620",
+   "title": "Trysting tree",
+   "description": "Tree chosen as a meeting place",
    "topic": "folklore",
    "topicLabel": "Folklore",
-   "url": "https://en.wikipedia.org/wiki/Halga",
+   "url": "https://en.wikipedia.org/wiki/Trysting_tree",
    "cover": {
-    "src": "https://upload.wikimedia.org/wikipedia/en/8/85/Helgi_and_Yrsa.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Trysting_Tree_-_Millmannoch.JPG/1280px-Trysting_Tree_-_Millmannoch.JPG",
     "width": 1280,
-    "height": 2077,
-    "page": "https://en.wikipedia.org/wiki/File:Helgi_and_Yrsa.jpg",
-    "artist": "Unknown",
-    "license": "PD-US"
+    "height": 1711,
+    "page": "https://commons.wikimedia.org/wiki/File:Trysting_Tree_-_Millmannoch.JPG",
+    "artist": "Rosser1954",
+    "license": "CC BY-SA 3.0"
    },
    "cards": [
     {
-     "text": "Halga, Helgi, Helghe or Helgo was a legendary Danish king living in the early 6th century. His name would in his own language (Proto-Norse) have been *Hailaga (dedicated to the gods).  Scholars generally agree that he appears in both Anglo-Saxon (Beowulf) and Scandinavian tradition (Norse sagas and Danish chronicles). In both traditions, he was a Scylding, the son of Healfdene and the brother of Hroðgar.",
-     "image": null
+     "text": "Trysting trees are trees of any species which have, through their individual prominence, appearance, or position, been chosen as traditional or popular meeting places for meetings for specific purposes. Names, dates, and symbols are sometimes found carved on the bark, favouring trees with smoother bark, such as beech, hornbeam and sycamore.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Ormiston_Yew%2C_East_Lothian_2.JPG/1280px-Ormiston_Yew%2C_East_Lothian_2.JPG",
+      "width": 1280,
+      "height": 960,
+      "page": "https://commons.wikimedia.org/wiki/File:Ormiston_Yew,_East_Lothian_2.JPG",
+      "artist": "Kim Traynor",
+      "license": "CC BY-SA 3.0",
+      "caption": "Ormiston Yew, East Lothian"
+     }
     },
     {
-     "text": "In Beowulf, his relationship to Hroðulf is not explained, but if he was not his father, as in the Scandinavian tradition, he was at least his uncle. Both traditions also mention his family's feud with Froda and Ingeld.  Whereas, not much is said about Halga in Anglo-Saxon sources, much more is said in Scandinavian ones.",
-     "image": null
-    },
-    {
-     "text": "It is also noticed a curb in Halga storyline's direction, all of them containing a version of the story of his incestuous relationship with his own daughter Yrsa. This liaison resulted in Halga's son Hroðulf.",
-     "image": null
+     "text": "Many other forms of landscape features have served as trysting places, such as the Lochmaben Stone on the border of Scotland and England. It was a well known, well recognised and easily located 'marker' on the Scottish Marches and where a number of functions were performed prior to the Union of the Crowns, such as arranging truces, exchanging prisoners, etc.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/3/37/Castanea-sativa.JPG",
+      "width": 1280,
+      "height": 928,
+      "page": "https://commons.wikimedia.org/wiki/File:Castanea-sativa.JPG",
+      "artist": "Sten Porse",
+      "license": "CC BY-SA 3.0",
+      "caption": "The Covin Trysting Sweet Chestnut tree at Bemersyde"
+     }
     }
    ],
    "truncated": false,
-   "readSeconds": 44
+   "readSeconds": 41
   }
  ]
 }
