@@ -1,0 +1,451 @@
+{
+ "date": "2026-12-30",
+ "generatedAt": "2026-12-30T13:00:17.618Z",
+ "totalReadSeconds": 539,
+ "posts": [
+  {
+   "id": "31900316",
+   "title": "Great Victorian Way",
+   "description": "Unbuilt London infrastructure project",
+   "topic": "london",
+   "topicLabel": "London",
+   "url": "https://en.wikipedia.org/wiki/Great_Victorian_Way",
+   "cover": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Map_of_the_Great_Victorian_Way.jpg",
+    "width": 1280,
+    "height": 803,
+    "page": "https://commons.wikimedia.org/wiki/File:Map_of_the_Great_Victorian_Way.jpg",
+    "artist": "Joseph Paxton",
+    "license": "Public domain"
+   },
+   "cards": [
+    {
+     "text": "The Great Victorian Way was an unbuilt infrastructure project, plans for which were presented to the Parliamentary Select Committee on Metropolitan Communications by its designer Joseph Paxton in June 1855. It would have consisted of a ten-mile covered loop around much of central and west London, integrating a glass-roofed street, railways, shops and houses. Three river crossings – two on the main loop and one on a branch – would have continued the arcade, creating inhabited bridges.",
+     "image": null
+    },
+    {
+     "text": "The structure was closely modelled on Paxton's own Crystal Palace. The proposal was sympathetically received by the committee, and also endorsed by Prince Albert prior to the passing of an act of Parliament authorising its construction, but ultimately abandoned on grounds of cost when the Great Stink of 1858 caused all London's infrastructure attention and funds to be devoted to the creation of a functioning sewer network system designed by Sir Joseph Bazalgette.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/2/26/Crystal_Palace2.jpg",
+      "width": 1280,
+      "height": 962,
+      "page": "https://commons.wikimedia.org/wiki/File:Crystal_Palace2.jpg",
+      "artist": "AnonymousUnknown author",
+      "license": "Public domain",
+      "caption": "Paxton's Crystal Palace, on which the Great Victorian Way was modelled"
+     }
+    },
+    {
+     "text": "The later, less ambitious Circle line roughly followed the route of The Great Victorian Way and produced some of its transport benefits.",
+     "image": null
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 53
+  },
+  {
+   "id": "64784538",
+   "title": "St Queran's Well",
+   "description": "Historic site",
+   "topic": "medieval-scotland",
+   "topicLabel": "Medieval Scotland",
+   "url": "https://en.wikipedia.org/wiki/St_Queran%27s_Well",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/St_Queran%27s_Well_02.jpg/1280px-St_Queran%27s_Well_02.jpg",
+    "width": 1280,
+    "height": 960,
+    "page": "https://commons.wikimedia.org/wiki/File:St_Queran%27s_Well_02.jpg",
+    "artist": "C1614",
+    "license": "CC BY-SA 4.0"
+   },
+   "cards": [
+    {
+     "text": "St Queran's Well is a holy well in Dumfries and Galloway, Scotland, located in the parish of Troqueer in the historic county of Kirkcudbrightshire. A spring feeds a 3 ft wide concrete pool surrounded by a ring of stones 10 ft in diameter. In 1892 it was reported that coins and pins were left in the well and ribbons tied to the surrounding bushes as offerings.",
+     "image": null
+    },
+    {
+     "text": "The well was cleaned out in c. 1870 and hundreds of coins were found, the earliest of which dated back to 1560. Ribbons and other offerings are still left around the well today. The well was recorded as St Jardan's well in 1847 in the Ordnance Survey Name Book. It was known as St Jargan's Well in the first half of the seventeenth century.",
+     "image": null
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 38
+  },
+  {
+   "id": "20696342",
+   "title": "Dick Whittington and His Cat",
+   "description": "English folk tale",
+   "topic": "folklore",
+   "topicLabel": "Folklore",
+   "url": "https://en.wikipedia.org/wiki/Dick_Whittington_and_His_Cat",
+   "cover": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/47/Adventuresofwhit00newyiala_0007.jpg",
+    "width": 1280,
+    "height": 1375,
+    "page": "https://commons.wikimedia.org/wiki/File:Adventuresofwhit00newyiala_0007.jpg",
+    "artist": "Unknown (same engraving as in Albany edition, 1847?",
+    "license": "Public domain"
+   },
+   "cards": [
+    {
+     "text": "Dick Whittington and His Cat is the English folklore surrounding the real-life Richard Whittington (c. 1354 – 1423), wealthy merchant and later Lord Mayor of London. The legend describes his rise from poverty-stricken childhood with the fortune he made through the sale of his cat to a rat-infested country.",
+     "image": null
+    },
+    {
+     "text": "Although the real Whittington was actually of high birth and likely did not own a cat, he did become a merchant and politician and was remembered for his public projects and charitable investments.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Guildhall_20130324_132.JPG",
+      "width": 1280,
+      "height": 1998,
+      "page": "https://commons.wikimedia.org/wiki/File:Guildhall_20130324_132.JPG",
+      "artist": "Elisa.rolle",
+      "license": "CC BY-SA 3.0",
+      "caption": "Dick Whittington and His Cat, a statue in the Guildhall, London—Laurence Tindall (1999)[41]"
+     }
+    },
+    {
+     "text": "Another element in the legend is that Dick attempted to flee his service as a scullion one night, heading towards home (or reached Highgate Hill in later tradition), but was dissuaded by the sound of Bow bells, which promised he would be lord mayor of London one day. Since the pre-Victorian era, the story has been a favourite subject of British pantomime, especially during Christmas season.",
+     "image": null
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 47
+  },
+  {
+   "id": "41881213",
+   "title": "St Nicholas' Church, Berden",
+   "description": "Church in Berden, England",
+   "topic": "medieval-england",
+   "topicLabel": "Medieval England",
+   "url": "https://en.wikipedia.org/wiki/St_Nicholas%27_Church,_Berden",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Berden_St_Nicholas_exterior_-_03_from_the_south_west.jpg/1280px-Berden_St_Nicholas_exterior_-_03_from_the_south_west.jpg",
+    "width": 1280,
+    "height": 960,
+    "page": "https://commons.wikimedia.org/wiki/File:Berden_St_Nicholas_exterior_-_03_from_the_south_west.jpg",
+    "artist": "Acabashi",
+    "license": "CC BY-SA 3.0"
+   },
+   "cards": [
+    {
+     "text": "St Nicholas' Church is a Grade I listed parish church in the village of Berden, Essex, England. Of the Early English Gothic style, the church has a Norman nave with 13th-century transepts and a tower dated to the 15th century. It underwent major restoration in 1868.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Berden_St_Nicholas_exterior_-_11_from_the_north_east.jpg/1280px-Berden_St_Nicholas_exterior_-_11_from_the_north_east.jpg",
+      "width": 1280,
+      "height": 960,
+      "page": "https://commons.wikimedia.org/wiki/File:Berden_St_Nicholas_exterior_-_11_from_the_north_east.jpg",
+      "artist": "Acabashi",
+      "license": "CC BY-SA 3.0",
+      "caption": "St Nicholas' from the north east with chancel and north transept"
+     }
+    },
+    {
+     "text": "The church held a 20th-century 38-year revival of a \"Boy Bishop\" miracle play. It contains memorials to significant families of the local Berden Hall and Berden Priory, and to a murdered Berden parish constable. St Nicholas' is part of a joint benefice—sharing a common priest— in the Deanery of Saffron Walden of the Diocese of Chelmsford. Other churches in the group are St Mary the Virgin at Manuden; St Simon and St Jude at Quendon; and All Saints at Rickling.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Berden_St_Nicholas_exterior_-_02_from_the_west.jpg/1280px-Berden_St_Nicholas_exterior_-_02_from_the_west.jpg",
+      "width": 1280,
+      "height": 1707,
+      "page": "https://commons.wikimedia.org/wiki/File:Berden_St_Nicholas_exterior_-_02_from_the_west.jpg",
+      "artist": "Acabashi",
+      "license": "CC BY-SA 3.0",
+      "caption": "Tower from the west"
+     }
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 45
+  },
+  {
+   "id": "67278478",
+   "title": "Mayoralty of Boris Johnson",
+   "description": "2008–2016 mayoralty in London",
+   "topic": "london",
+   "topicLabel": "London",
+   "url": "https://en.wikipedia.org/wiki/Mayoralty_of_Boris_Johnson",
+   "cover": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/44/Boris_Johnson_2014.jpg",
+    "width": 1280,
+    "height": 1575,
+    "page": "https://commons.wikimedia.org/wiki/File:Boris_Johnson_2014.jpg",
+    "artist": "Gareth Milner from London, UK",
+    "license": "CC BY 2.0"
+   },
+   "cards": [
+    {
+     "text": "Boris Johnson served as mayor of London from 1 May 2008 until 5 May 2016, being elected in 2008 and reelected in 2012. During his mayoralty, Johnson oversaw the preparations and hosting of the 2012 Summer Olympics and oversaw the cycle hire scheme. He also introduced the New Routemaster buses and the Thames cable car, while promoting the proposed Garden Bridge over the River Thames; the project was later abandoned after Johnson left office.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Prime_Minister_Boris_Johnson_Portrait_%28cropped%29.jpg/1280px-Prime_Minister_Boris_Johnson_Portrait_%28cropped%29.jpg",
+      "width": 1280,
+      "height": 1777,
+      "page": "https://commons.wikimedia.org/wiki/File:Prime_Minister_Boris_Johnson_Portrait_(cropped).jpg",
+      "artist": "Ben Shread",
+      "license": "OGL 3",
+      "caption": ""
+     }
+    },
+    {
+     "text": "Johnson also banned alcohol consumption on much of London's public transport. Selected as the Conservative candidate for the London mayoral election of 2008, Johnson defeated Labour incumbent Ken Livingstone and resigned his seat as MP for Henley in parliament. During his first term as mayor, he banned alcohol consumption on public transport, introduced the New Routemaster buses and cycle hire scheme, and championed London's financial sector.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Boris_Johnson_on_the_podium.jpg/1280px-Boris_Johnson_on_the_podium.jpg",
+      "width": 1280,
+      "height": 960,
+      "page": "https://commons.wikimedia.org/wiki/File:Boris_Johnson_on_the_podium.jpg",
+      "artist": "Secretlondon",
+      "license": "CC BY-SA 4.0",
+      "caption": "Johnson gave a victory speech in City Hall after being elected as Mayor of London."
+     }
+    },
+    {
+     "text": "During his first term, Johnson was embroiled in several personal scandals, but remained a popular figure in London with a strong celebrity status. In the 2012 mayoral election, he was re-elected mayor, again defeating Livingstone. During his second term he oversaw the 2012 Summer Olympics. In the 2015 general election he was elected MP for Uxbridge and South Ruislip, a position he held from 2015 to 2023, and stepped down as mayor in 2016.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/2011_London_riots.jpg/1280px-2011_London_riots.jpg",
+      "width": 1280,
+      "height": 850,
+      "page": "https://commons.wikimedia.org/wiki/File:2011_London_riots.jpg",
+      "artist": "hughepaul from London, UK",
+      "license": "CC BY 2.0",
+      "caption": "Johnson's response to the 2011 London riots was criticised."
+     }
+    },
+    {
+     "text": "He was succeeded as mayor by Sadiq Khan of the Labour Party. Johnson left office still popular with the people of London, with 52% of Londoners believing he did a \"good job\" as mayor while only 29% believing he did a \"bad job\".",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/4/46/BorisBikes.jpg",
+      "width": 1280,
+      "height": 1021,
+      "page": "https://commons.wikimedia.org/wiki/File:BorisBikes.jpg",
+      "artist": "ZanMan",
+      "license": "CC BY-SA 3.0",
+      "caption": "Johnson implemented Livingstone's idea of a public bicycle system; the result was dubbed the \"Boris Bike\"."
+     }
+    },
+    {
+     "text": "Following his mayoralty, Johnson became a prominent figure in the successful Vote Leave campaign to withdraw the United Kingdom from the European Union, served as foreign secretary under Theresa May from 2016 to 2018, and served as Prime Minister of the United Kingdom and Leader of the Conservative Party from 2019 to 2022.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Arriva_London_bus_LT2_%28LT61_BHT%29_2011_New_Bus_for_London%2C_Victoria_bus_station%2C_route_38%2C_27_February_2012_%281%29.jpg/1280px-Arriva_London_bus_LT2_%28LT61_BHT%29_2011_New_Bus_for_London%2C_Victoria_bus_station%2C_route_38%2C_27_February_2012_%281%29.jpg",
+      "width": 1280,
+      "height": 1265,
+      "page": "https://commons.wikimedia.org/wiki/File:Arriva_London_bus_LT2_(LT61_BHT)_2011_New_Bus_for_London,_Victoria_bus_station,_route_38,_27_February_2012_(1).jpg",
+      "artist": "Tom Page from London, UK (original), cropped by User:Ultra7",
+      "license": "CC BY-SA 2.0",
+      "caption": "The New Routemaster bus introduced by Johnson's administration"
+     }
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 105
+  },
+  {
+   "id": "7741330",
+   "title": "Strathgryffe",
+   "description": "Valley in Scotland",
+   "topic": "medieval-scotland",
+   "topicLabel": "Medieval Scotland",
+   "url": "https://en.wikipedia.org/wiki/Strathgryffe",
+   "cover": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/75/River_Gryffe_Renfrewshire.jpg",
+    "width": 1280,
+    "height": 960,
+    "page": "https://commons.wikimedia.org/wiki/File:River_Gryffe_Renfrewshire.jpg",
+    "artist": "Colin Houston (w:Flickr user col.hou)",
+    "license": "CC BY 2.0"
+   },
+   "cards": [
+    {
+     "text": "Strathgryffe or Gryffe Valley (Scottish Gaelic: Srath Ghriobhaidh) is the strath of River Gryffe, which lies within the historic county of Renfrewshire in the west central Lowlands of Scotland.  Strathgryffe also gives its name to a feudal lordship, which covered the western portion of Renfrewshire in the 12th century and formed the nucleus of the county. The land was originally associated with the House of Stewart, who went on to be monarchs of Scotland and later Great Britain.",
+     "image": null
+    },
+    {
+     "text": "The settlements of Strathgryffe are divided between the council areas of Inverclyde and Renfrewshire and largely follow the flow of the River Gryffe, from Kilmacolm in the far west to where the river meets the Black Cart Water between Houston and Inchinnan. Other significant settlements include Bridge of Weir, Quarriers Village and Crosslee.",
+     "image": null
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 38
+  },
+  {
+   "id": "8813221",
+   "title": "Haytor Granite Tramway",
+   "description": "Horse-drawn tramway built to convey granite (1820-1858)",
+   "topic": "folklore",
+   "topicLabel": "Folklore",
+   "url": "https://en.wikipedia.org/wiki/Haytor_Granite_Tramway",
+   "cover": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/50/050715_067_uk_dev_hay.jpg",
+    "width": 1280,
+    "height": 960,
+    "page": "https://commons.wikimedia.org/wiki/File:050715_067_uk_dev_hay.jpg",
+    "artist": "Steinsky",
+    "license": "CC BY-SA 2.5"
+   },
+   "cards": [
+    {
+     "text": "The Haytor Granite Tramway (also called Heytor) was a tramway built to convey granite from Haytor Down, Dartmoor, Devon to the Stover Canal. It was very unusual in that the track was formed of granite sections, shaped to guide the wheels of horse-drawn wagons.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/4/49/050715_043_uk_dev_quarry.jpg",
+      "width": 1280,
+      "height": 960,
+      "page": "https://commons.wikimedia.org/wiki/File:050715_043_uk_dev_quarry.jpg",
+      "artist": "Steinsky",
+      "license": "CC BY-SA 2.5",
+      "caption": "Haytor quarry today"
+     }
+    },
+    {
+     "text": "It was built in 1820; the granite was in demand in the developing cities of England as masonry to construct public buildings and bridges. In 1850 the quarries employed about 100 men but by 1858 they had closed due to the availability of cheaper Cornish granite. The Haytor rocks and quarries are protected from development and disturbance as a Site of Special Scientific Interest.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Haytor_rails_2.jpg/1280px-Haytor_rails_2.jpg",
+      "width": 1280,
+      "height": 1707,
+      "page": "https://commons.wikimedia.org/wiki/File:Haytor_rails_2.jpg",
+      "artist": "Own Herby talk thyme",
+      "license": "CC BY-SA 3.0",
+      "caption": "Detail of the track on the Haytor Granite Tramway"
+     }
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 40
+  },
+  {
+   "id": "23088277",
+   "title": "Royal charters applying to Cornwall",
+   "description": "",
+   "topic": "medieval-england",
+   "topicLabel": "Medieval England",
+   "url": "https://en.wikipedia.org/wiki/Royal_charters_applying_to_Cornwall",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Open_tinners_workings_Fox_tor_2.jpg/1280px-Open_tinners_workings_Fox_tor_2.jpg",
+    "width": 1280,
+    "height": 960,
+    "page": "https://commons.wikimedia.org/wiki/File:Open_tinners_workings_Fox_tor_2.jpg",
+    "artist": "Own Herby talk thyme",
+    "license": "CC BY-SA 4.0"
+   },
+   "cards": [
+    {
+     "text": "This is a list of charters promulgated by kings of England that specifically relate to Cornwall, which was incorporated into the Kingdom of England late in the Anglo-Saxon period. In the 9th and 10th centuries, the kings of Wessex became the rulers of Cornwall, and after a period of independence during the wars with the Danes, this rule by the kings of England became permanent (see History of Cornwall).",
+     "image": null
+    },
+    {
+     "text": "The charters below relate either to the tin mines of Cornwall and Devon or to the Earldom or Duchy of Cornwall. The stannary charters are dated between 1201 and 1508, the others between 1231 and 1338. In 1337, the earldom of Cornwall was made into a royal duchy to support the heir to the throne.",
+     "image": null
+    },
+    {
+     "text": "Centralisation in the reign of Henry VIII meant that Cornwall's distinct status was no longer recognised in royal documents; though unlike the situation for Wales, no legislation was enacted to formalise this. The rights of the Duke of Cornwall still rely on medieval legislation. When no one is duke of Cornwall, the lands and rights of the Duchy are exercised by the Crown since the heir apparent may not always inherit the Duchy.",
+     "image": null
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 55
+  },
+  {
+   "id": "3774332",
+   "title": "Charles Reed (British politician)",
+   "description": "British politician",
+   "topic": "london",
+   "topicLabel": "London",
+   "url": "https://en.wikipedia.org/wiki/Charles_Reed_(British_politician)",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/7f/CharlesReed.jpg/1280px-CharlesReed.jpg",
+    "width": 1280,
+    "height": 1531,
+    "page": "https://en.wikipedia.org/wiki/File:CharlesReed.jpg",
+    "artist": "R & E Taylor (from signature in sketch)",
+    "license": "PD-US"
+   },
+   "cards": [
+    {
+     "text": "Sir Charles Reed FSA (19 June 1819 – 25 March 1881) was a British politician who served as Member of Parliament for Hackney and for St Ives, Chairman of the London School Board, Director and Trustee of the original Abney Park Cemetery Joint Stock Company, Chairman of the Bunhill Fields Preservation Committee, associate of George Peabody, lay Congregationalist, and owner of a successful commercial type-founding business in London.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/en/f/f1/Charles_Reed_Victorian_Shop.jpg",
+      "width": 1280,
+      "height": 2903,
+      "page": "https://en.wikipedia.org/wiki/File:Charles_Reed_Victorian_Shop.jpg",
+      "artist": "Unknown",
+      "license": "Public domain",
+      "caption": "Reed's Business Premises at No 33 Aldersgate Street, London"
+     }
+    },
+    {
+     "text": "He was elected a Fellow of the Society of Antiquaries, and was knighted by the Queen at Windsor Castle in 1874. As a pastime he collected autograph letters and keys.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/en/thumb/6/6b/Stoke_Newington_Boardschool.jpg/1280px-Stoke_Newington_Boardschool.jpg",
+      "width": 1280,
+      "height": 1299,
+      "page": "https://en.wikipedia.org/wiki/File:Stoke_Newington_Boardschool.jpg",
+      "artist": "Unknown",
+      "license": "Public domain",
+      "caption": "One of the early London School Board schools: Stoke Newington High Street 1877"
+     }
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 38
+  },
+  {
+   "id": "13697562",
+   "title": "Dumbarton Collegiate Church",
+   "description": "Church in Dumbarton, Scotland",
+   "topic": "medieval-scotland",
+   "topicLabel": "Medieval Scotland",
+   "url": "https://en.wikipedia.org/wiki/Dumbarton_Collegiate_Church",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Dumbarton_Municipal_Buildings_and_College_Bow.JPG/1280px-Dumbarton_Municipal_Buildings_and_College_Bow.JPG",
+    "width": 1280,
+    "height": 960,
+    "page": "https://commons.wikimedia.org/wiki/File:Dumbarton_Municipal_Buildings_and_College_Bow.JPG",
+    "artist": "AlasdairW",
+    "license": "CC BY-SA 3.0"
+   },
+   "cards": [
+    {
+     "text": "The Collegiate Church of St Mary, Dumbarton, Scotland, was founded in about 1453 by Isabella, Countess of Lennox and Duchess of Albany. During the medieval period, collegiate churches took on the responsibility of caring for the sick and elderly within their parishes. St Mary's met these needs in a hospital attached to the main church building, and a separate leper house located at a \"safe\" distance from the town centre.",
+     "image": null
+    },
+    {
+     "text": "The church ceased to exist at some time during the Scottish Reformation of the mid-sixteenth century. The site of the collegiate church is now occupied by Dumbarton Central railway station. All that remains of the once extensive building is one of the tower arches. The stone arch was removed in 1850 to a site in Church Street, Dumbarton, and moved again in 1907 to its present location in the grounds of the town's registry office, beside the railway station.",
+     "image": null
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 43
+  },
+  {
+   "id": "63848281",
+   "title": "The Legend of Knockgrafton",
+   "description": "",
+   "topic": "folklore",
+   "topicLabel": "Folklore",
+   "url": "https://en.wikipedia.org/wiki/The_Legend_of_Knockgrafton",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Page_156_illustration_in_More_Celtic_Fairy_Tales.png/1280px-Page_156_illustration_in_More_Celtic_Fairy_Tales.png",
+    "width": 1280,
+    "height": 669,
+    "page": "https://commons.wikimedia.org/wiki/File:Page_156_illustration_in_More_Celtic_Fairy_Tales.png",
+    "artist": "John D. Batten",
+    "license": "Public domain"
+   },
+   "cards": [
+    {
+     "text": "\"The Legend of Knockgrafton\" is an Irish folk tale/fairy tale published by T. Crofton Croker in Fairy Legends and Traditions of the South of Ireland (1825). A humpbacked man named Lusmore delights the fairies by revising their fairy song and has his hump removed, while another hunchback Jack Madden angers them and receives a second hump on top of his own.",
+     "image": null
+    },
+    {
+     "text": "To the fairies' initial chanting of \"Monday, Tuesday\", Lusmore had added \"Wednesday\", but Jack improvised with extra days which the fairies disliked. The tale is classed in the ATU 503 \"The Gifts of the Little People\" tale group, named after Grimms' KHM 182 known as \"Die Geschenke des kleinen Volkes\" in German.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Croker%281834%29Fairy_Legends_p016-melody.jpg",
+      "width": 1280,
+      "height": 1601,
+      "page": "https://commons.wikimedia.org/wiki/File:Croker(1834)Fairy_Legends_p016-melody.jpg",
+      "artist": "Thomas Crofton Croker (1798–1854). Notation attributed to Alexander D. Roche.",
+      "license": "Public domain",
+      "caption": "\"Da Luan\" song.[16]"
+     }
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 37
+  }
+ ]
+}
