@@ -1,283 +1,383 @@
 {
- "date": "2027-01-01",
- "generatedAt": "2027-01-01T13:51:27.997Z",
- "totalReadSeconds": 309,
+ "date": "2027-01-02",
+ "generatedAt": "2027-01-02T12:28:34.831Z",
+ "totalReadSeconds": 439,
  "posts": [
   {
-   "id": "35924910",
-   "title": "Cat Stane",
-   "description": "Inscribed standing stone in Scotland",
-   "topic": "medieval-scotland",
-   "topicLabel": "Medieval Scotland",
-   "url": "https://en.wikipedia.org/wiki/Cat_Stane",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/The_Cat_Stane_at_Edinburgh_Airport_-_geograph.org.uk_-_1735737.jpg/1280px-The_Cat_Stane_at_Edinburgh_Airport_-_geograph.org.uk_-_1735737.jpg",
-    "width": 1280,
-    "height": 854,
-    "page": "https://commons.wikimedia.org/wiki/File:The_Cat_Stane_at_Edinburgh_Airport_-_geograph.org.uk_-_1735737.jpg",
-    "artist": "Calum McRoberts",
-    "license": "CC BY-SA 2.0"
-   },
-   "cards": [
-    {
-     "text": "The Cat Stane, or Catstane, is an inscribed standing stone near Kirkliston, on the outskirts of Edinburgh, in Scotland. It bears a fragmentary inscription dating to the fifth or sixth centuries and was part of a funerary complex consisting of the stone itself, a cairn and a series of cist burials.",
-     "image": null
-    },
-    {
-     "text": "The stone's Latin inscription is interpreted as a dedication to a deceased woman whose remains were interred near the stone. Dates have been ascribed to the stone and its inscription by considering the script used and the results of several excavations conducted in modern times.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Scotland_relief_location_map.jpg",
-      "width": 1280,
-      "height": 1683,
-      "page": "https://commons.wikimedia.org/wiki/File:Scotland_relief_location_map.jpg",
-      "artist": "Scotland_location_map.svg: Eric Gaba, NordNordWest derivative work: Uwe Dedering",
-      "license": "CC BY-SA 3.0",
-      "caption": ""
-     }
-    },
-    {
-     "text": "The stone appears to have been erected in the Bronze Age while the inscription was added in the fifth or sixth centuries AD. During the latter period the area around modern Edinburgh was controlled by the nation known as either the Votadini or the Gododdin.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Cat_Stane%2C_Kirkliston%2C_1860.jpg",
-      "width": 1280,
-      "height": 976,
-      "page": "https://commons.wikimedia.org/wiki/File:Cat_Stane,_Kirkliston,_1860.jpg",
-      "artist": "J Drummond",
-      "license": "Public domain",
-      "caption": ""
-     }
-    },
-    {
-     "text": "The Cat Stane now lies within the perimeter of Edinburgh Airport, making it impossible for the general public to access it. Nearby is the confluence of the Gogar Burn and the River Almond. The stone is a scheduled monument.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Latin_Inscription_on_the_Cat_Stane_at_Edinburgh_Airport_-_geograph.org.uk_-_1735742.jpg/1280px-Latin_Inscription_on_the_Cat_Stane_at_Edinburgh_Airport_-_geograph.org.uk_-_1735742.jpg",
-      "width": 1280,
-      "height": 854,
-      "page": "https://commons.wikimedia.org/wiki/File:Latin_Inscription_on_the_Cat_Stane_at_Edinburgh_Airport_-_geograph.org.uk_-_1735742.jpg",
-      "artist": "Calum McRoberts",
-      "license": "CC BY-SA 2.0",
-      "caption": ""
-     }
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 63
-  },
-  {
-   "id": "1565760",
-   "title": "Childe Rowland",
-   "description": "Fairy tale",
-   "topic": "folklore",
-   "topicLabel": "Folklore",
-   "url": "https://en.wikipedia.org/wiki/Childe_Rowland",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Childe_Rowland.jpg/1280px-Childe_Rowland.jpg",
-    "width": 1280,
-    "height": 1749,
-    "page": "https://commons.wikimedia.org/wiki/File:Childe_Rowland.jpg",
-    "artist": "John D. Batten",
-    "license": "Public domain"
-   },
-   "cards": [
-    {
-     "text": "Childe Rowland is a fairy tale, the most popular version written by Joseph Jacobs in his English Fairy Tales, published in 1890, based on an earlier version published in 1814 by Robert Jamieson. Jamieson's was repeating a \"Scottish ballad\", which he had heard from a tailor.",
-     "image": null
-    },
-    {
-     "text": "Joseph Jacobs called the King of Elfland's palace \"the Dark Tower\" in his version, an addition he made that was not part of the original ballad.  This harks to Shakespeare's King Lear and Robert Browning's poem \"Childe Roland to the Dark Tower Came\". It is Aarne-Thompson-Uther type 312D, \"Rescue by the Brother.\"",
-     "image": null
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 30
-  },
-  {
-   "id": "11820761",
-   "title": "Exchange Alley",
-   "description": "Alleyway in London, England",
+   "id": "55897413",
+   "title": "HM Victualling Yard, Deptford",
+   "description": "",
    "topic": "london",
    "topicLabel": "London",
-   "url": "https://en.wikipedia.org/wiki/Exchange_Alley",
+   "url": "https://en.wikipedia.org/wiki/HM_Victualling_Yard,_Deptford",
    "cover": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/7/78/Change_Alley_eastward_%283164408560%29.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Deptford_Victualling_Yard_-_Main_Gate.jpg/1280px-Deptford_Victualling_Yard_-_Main_Gate.jpg",
     "width": 1280,
-    "height": 1008,
-    "page": "https://commons.wikimedia.org/wiki/File:Change_Alley_eastward_(3164408560).jpg",
-    "artist": "Matt Brown from London, England",
+    "height": 960,
+    "page": "https://commons.wikimedia.org/wiki/File:Deptford_Victualling_Yard_-_Main_Gate.jpg",
+    "artist": "Reading Tom",
     "license": "CC BY 2.0"
    },
    "cards": [
     {
-     "text": "Exchange Alley or Change Alley is a narrow alleyway connecting shops and coffeehouses in an old neighbourhood of the City of London. It served as a convenient shortcut from the Royal Exchange on Cornhill to the Post Office on Lombard Street and remains as one of a number of alleys linking the two streets. Shops once located in Exchange Alley included ship chandlers, makers of navigation instruments such as telescopes, and goldsmiths from Lombardy in Italy.",
+     "text": "HM Victualling Yard, Deptford was Britain's principal naval Victualling Yard. Located next to Deptford Royal Dockyard on the River Thames, it provided victualling services for the Royal Navy for the best part of 300 years (from the mid-17th century through to the early 1960s).",
      "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Edward_Matthew_Ward_%281816-1879%29_-_The_South_Sea_Bubble%2C_a_Scene_in_%27Change_Alley_in_1720_-_N00432_-_National_Gallery.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Deptford_Victualling_Yard_-_Drake%27s_Steps.jpg/1280px-Deptford_Victualling_Yard_-_Drake%27s_Steps.jpg",
       "width": 1280,
-      "height": 874,
-      "page": "https://commons.wikimedia.org/wiki/File:Edward_Matthew_Ward_(1816-1879)_-_The_South_Sea_Bubble,_a_Scene_in_%27Change_Alley_in_1720_-_N00432_-_National_Gallery.jpg",
-      "artist": "Edward Matthew Ward",
-      "license": "Public domain",
-      "caption": "Exchange Alley is featured in Edward Matthew Ward's famous 1847 painting The South Sea Bubble"
+      "height": 960,
+      "page": "https://commons.wikimedia.org/wiki/File:Deptford_Victualling_Yard_-_Drake%27s_Steps.jpg",
+      "artist": "Reading Tom",
+      "license": "CC BY 2.0",
+      "caption": "The river gate at the top of 'Drake's Steps', a long-established landing place on Deptford Strand."
      }
     },
     {
-     "text": "The 17th and 18th century coffeehouses of Exchange Alley, especially Jonathan's and Garraway's, became an early venue for the lively trading of shares and commodities. These activities were the progenitor of the modern London Stock Exchange. Similarly, Lloyd's Coffee House, at No. 16 Lombard Street but originally on Tower Street, was the forerunner of Lloyd's of London, the Lloyd's Register and Lloyd's List. The nearest London Underground station is Bank. The closest mainline railway station is Cannon Street.",
+     "text": "Previously known as the Red House, Deptford, the site with its wharf and storehouses was taken over by the Victualling Commissioners in 1743 to serve as their main operational facility. Rebuilt in the late 18th century, it soon became 'the largest food-processing operation in Britain, if not in Europe'. Beer was brewed on the site, livestock slaughtered for meat, and biscuit, chocolate, mustard, pepper and oatmeal were manufactured there.",
      "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Garraway%27s_Coffee_House.jpg/1280px-Garraway%27s_Coffee_House.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Deptford_Strand_-_geograph.org.uk_-_197080.jpg",
       "width": 1280,
-      "height": 928,
-      "page": "https://commons.wikimedia.org/wiki/File:Garraway%27s_Coffee_House.jpg",
-      "artist": "George Walter Thornbury",
-      "license": "Public domain",
-      "caption": "Exchange Alley in the 1740s"
+      "height": 960,
+      "page": "https://commons.wikimedia.org/wiki/File:Deptford_Strand_-_geograph.org.uk_-_197080.jpg",
+      "artist": "Stephen Craven",
+      "license": "CC BY-SA 2.0",
+      "caption": "Riverside storehouse and administrative office."
+     }
+    },
+    {
+     "text": "After 1858 it was formally known as the Royal Victoria Victualling Yard. Deptford's proximity to the food markets of London made it especially convenient for victualling, and it served the requirements not only of its own neighbouring Dockyard but also those of Woolwich, Sheerness and Chatham, as well as of the fleet and vessels based in the Nore (which was one of the Navy's principal anchorages).",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Deptford_Victualling_Yard_-_Superintendent%27s_House_and_riverside_storehouse.jpg/1280px-Deptford_Victualling_Yard_-_Superintendent%27s_House_and_riverside_storehouse.jpg",
+      "width": 1280,
+      "height": 960,
+      "page": "https://commons.wikimedia.org/wiki/File:Deptford_Victualling_Yard_-_Superintendent%27s_House_and_riverside_storehouse.jpg",
+      "artist": "Reading Tom",
+      "license": "CC BY 2.0",
+      "caption": "Superintendent's House and riverside storehouse."
+     }
+    },
+    {
+     "text": "In addition, it routinely supplied the other naval victualling yards, both at home and abroad, with items of stock (to supplement those sourced or produced locally) ranging from rum, food and tobacco to clothing and medical supplies.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Deptford_Victualling_Yard_-_The_Terrace.jpg/1280px-Deptford_Victualling_Yard_-_The_Terrace.jpg",
+      "width": 1280,
+      "height": 960,
+      "page": "https://commons.wikimedia.org/wiki/File:Deptford_Victualling_Yard_-_The_Terrace.jpg",
+      "artist": "Reading Tom",
+      "license": "CC BY 2.0",
+      "caption": "The Terrace (built to house the other senior officers of the yard)."
      }
     }
    ],
    "truncated": false,
-   "readSeconds": 52
+   "readSeconds": 76
   },
   {
-   "id": "9456070",
-   "title": "England and King David I",
-   "description": "Relationship between England and the Scottish king",
-   "topic": "medieval-england",
-   "topicLabel": "Medieval England",
-   "url": "https://en.wikipedia.org/wiki/England_and_King_David_I",
-   "cover": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/f/f4/David_Seal_%28rev%29.JPG",
-    "width": 1280,
-    "height": 1291,
-    "page": "https://commons.wikimedia.org/wiki/File:David_Seal_(rev).JPG",
-    "artist": "Unknown authorUnknown author",
-    "license": "Public domain"
-   },
-   "cards": [
-    {
-     "text": "The relationship between the Kingdom of England and King David I, who was King of Scotland between 1124 and 1153, was partly shaped by David's relationship with the particular King of England, and partly by David's own ambition. David had a good relationship with and was an ally of Henry I of England, the King who was largely responsible for David's early career.",
-     "image": null
-    },
-    {
-     "text": "After Henry's death, David upheld his support for his niece, the former Empress-consort, Matilda, and expanded his power in northern England in the process, despite his defeat at the Battle of the Standard in 1138.",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/King_Stephen_from_NPG.jpg/1280px-King_Stephen_from_NPG.jpg",
-      "width": 1280,
-      "height": 1670,
-      "page": "https://commons.wikimedia.org/wiki/File:King_Stephen_from_NPG.jpg",
-      "artist": "Unknown authorUnknown author",
-      "license": "Public domain",
-      "caption": "Stephen, King of the English, or Étienne de Blois in French. It was Stephen's \"usurpation\" that David used as \"an excuse\" for warring with England, if it was not the actual reason."
-     }
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 34
-  },
-  {
-   "id": "4487287",
-   "title": "Himelin",
-   "description": "Irish or Scottish priest and saint",
+   "id": "42876198",
+   "title": "Hospital of St John the Baptist, Arbroath",
+   "description": "Hospital in Angus, Scotland",
    "topic": "medieval-scotland",
    "topicLabel": "Medieval Scotland",
-   "url": "https://en.wikipedia.org/wiki/Himelin",
+   "url": "https://en.wikipedia.org/wiki/Hospital_of_St_John_the_Baptist,_Arbroath",
    "cover": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/1/14/Vissenaken_Himelinus_3.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Hospitalfields_Arbroath-2.jpg/1280px-Hospitalfields_Arbroath-2.jpg",
     "width": 1280,
-    "height": 1546,
-    "page": "https://commons.wikimedia.org/wiki/File:Vissenaken_Himelinus_3.jpg",
-    "artist": "Edelhart Kempeneers",
-    "license": "Public domain"
-   },
-   "cards": [
-    {
-     "text": "Saint Himelin (Hymelin, Himelinus) (died Vissenaken, c. 750 AD) was an Irish or Scottish priest who, returning from a pilgrimage to Rome, fell ill when passing through Vissenaken (in present-day part of the municipality Tienen in Belgium). He is said to have been the brother of Rumbold, patron saint of Mechelen.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/4/47/Vissenaken_Himelinus_1.jpg",
-      "width": 1280,
-      "height": 1092,
-      "page": "https://commons.wikimedia.org/wiki/File:Vissenaken_Himelinus_1.jpg",
-      "artist": "Edelhart Kempeneers",
-      "license": "Public domain",
-      "caption": ""
-     }
-    },
-    {
-     "text": "The legend of Saint Himelin states that in Vissenaken he asked a girl for some water. She refused, as there was bubonic plague in the area. However, after much insistence from Himelin, she finally gave him a pitcher of water, which miraculously turned into wine. Himelin died three days later of the plague. He is venerated on 10 March. His cult is confined to Vissenaken.",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Vissenaken_Himelinus_2.jpg",
-      "width": 1280,
-      "height": 1567,
-      "page": "https://commons.wikimedia.org/wiki/File:Vissenaken_Himelinus_2.jpg",
-      "artist": "Edelhart Kempeneers",
-      "license": "Public domain",
-      "caption": ""
-     }
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 42
-  },
-  {
-   "id": "11002511",
-   "title": "Witege",
-   "description": "Character in several Germanic heroic legends",
-   "topic": "folklore",
-   "topicLabel": "Folklore",
-   "url": "https://en.wikipedia.org/wiki/Witege",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/ALPHART.jpg/1280px-ALPHART.jpg",
-    "width": 1280,
-    "height": 1029,
-    "page": "https://commons.wikimedia.org/wiki/File:ALPHART.jpg",
-    "artist": "Max Koch, (1859–1930)",
-    "license": "Public domain"
-   },
-   "cards": [
-    {
-     "text": "Witege, Witige or Wittich (Old English: Wudga, Widia; Gotho-Latin: Vidigoia) or Vidrik \"Vidga\" Verlandsson (Old Norse: Vidrīk + Viðga or Videke + Verlandsson, Vallandsson, or Villandsson) is a character in several Germanic heroic legends, poems about Dietrich von Bern, and later Scandinavian ballads. ",
-     "image": null
-    },
-    {
-     "text": "In German legends, he was one of the warriors of Dietrich von Bern, but betrayed him and took instead the side of his wicked Uncle Ermenrich. In one of the Scandinavian ballads (TSB E 119), he won particular fame in his duel with Langben Rese/Risker (the giant Etgeir in the Þiðrekssaga).",
-     "image": null
-    },
-    {
-     "text": "During the Middle Ages, he became the son of Wayland the Smith and Böðvildr, and this entitled him to carry a hammer and tongs in his coat of arms. Later the origin of his name \"Wayland's son\" was forgotten, but the fame of the character prevailed.",
-     "image": null
-    },
-    {
-     "text": "During the 16th and the 17th centuries, this led to the idea that his name \"Villandsson\" referred to Villand Hundred in Skåne, and the hundred duly began to use his coat of arms as its own. Wudga wielded the sword Mimung, forged by his father, as was the helmet he wore. His mount was the stallion Schimming, one of the finest horses of its age.",
-     "image": null
-    }
-   ],
-   "truncated": false,
-   "readSeconds": 57
-  },
-  {
-   "id": "24245065",
-   "title": "Sulloniacis",
-   "description": "Historic site in England, UK",
-   "topic": "london",
-   "topicLabel": "London",
-   "url": "https://en.wikipedia.org/wiki/Sulloniacis",
-   "cover": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Sulloniacisplaque.jpg/1280px-Sulloniacisplaque.jpg",
-    "width": 1280,
-    "height": 1707,
-    "page": "https://commons.wikimedia.org/wiki/File:Sulloniacisplaque.jpg",
-    "artist": "Stephen2810",
+    "height": 2543,
+    "page": "https://commons.wikimedia.org/wiki/File:Hospitalfields_Arbroath-2.jpg",
+    "artist": "Ray Oaks",
     "license": "CC BY-SA 3.0"
    },
    "cards": [
     {
-     "text": "Sulloniacis or Sulloniacae was a mansio on the Roman road known as Watling Street in Roman Britain. Its existence is known from only one entry in the Antonine Itinerary, a listing of routes and facilities for the cursus publicus, the official courier service of the Roman Empire.",
+     "text": "The Hospital of St John the Baptist, at Arbroath, Scotland, was founded in the early 14th century by the monastic community at Arbroath Abbey. The exact date for the foundation is uncertain, but it is first recorded in 1325 during the time that Bernard of Kilwinning (1324–c.1328) was Abbot of Arbroath. The Abbey itself was founded in 1178 by King William the Lion for a group of Tironensian Benedictine monks from Kelso Abbey.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/8/89/Hospital_St_John_Baptist_Location.jpg",
+      "width": 1280,
+      "height": 1714,
+      "page": "https://commons.wikimedia.org/wiki/File:Hospital_St_John_Baptist_Location.jpg",
+      "artist": "Ray Oaks",
+      "license": "CC BY-SA 3.0",
+      "caption": "Location of the Hospital of St John the Baptist c1352 and Arbroath Abbey."
+     }
+    },
+    {
+     "text": "It was consecrated in 1197. It is possible that the hospital was used by travellers, as a chantry or possibly almshouse. The only visible remains of the medieval hospital are a left hand door arch which has been incorporated into the 19th-century Hospitalfield House. In the nineteenth century a chance location of about 120 skeletons in shallow graves near Hospitalfield House suggests the site of a medieval burial ground.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/6/62/Hospitalfields_Arbroath-3.jpg",
+      "width": 1280,
+      "height": 1811,
+      "page": "https://commons.wikimedia.org/wiki/File:Hospitalfields_Arbroath-3.jpg",
+      "artist": "Ray Oaks",
+      "license": "CC BY-SA 3.0",
+      "caption": "Nineteenth century stone carving from Hospitalfield House signifying the monastic connection of the house to the medieval hospital."
+     }
+    },
+    {
+     "text": "Hospitalfield House is now an arts centre, and inspired the fictional location \"Monkbarns\", the home of Jonathan Oldbuck, title character of Sir Walter Scott’s novel, The Antiquary.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Hospitalfields_Arbroath-1-2.jpg",
+      "width": 1280,
+      "height": 1662,
+      "page": "https://commons.wikimedia.org/wiki/File:Hospitalfields_Arbroath-1-2.jpg",
+      "artist": "Ray Oaks",
+      "license": "CC BY-SA 3.0",
+      "caption": "Andrew Jervise as painted by Patrick Allan-Fraser"
+     }
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 60
+  },
+  {
+   "id": "40342925",
+   "title": "Visionary Heads",
+   "description": "1818 drawings by William Blake",
+   "topic": "folklore",
+   "topicLabel": "Folklore",
+   "url": "https://en.wikipedia.org/wiki/Visionary_Heads",
+   "cover": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/1f/The_Man_Who_Taught_Blake_Painting_in_his_Dreams_counterproof_after_c.1819-20_contrast.jpg",
+    "width": 1280,
+    "height": 1605,
+    "page": "https://commons.wikimedia.org/wiki/File:The_Man_Who_Taught_Blake_Painting_in_his_Dreams_counterproof_after_c.1819-20_contrast.jpg",
+    "artist": "William Blake",
+    "license": "Public domain"
+   },
+   "cards": [
+    {
+     "text": "The Visionary Heads is a series of black chalk and pencil drawings produced by William Blake after 1818 by request of John Varley, the watercolour artist and astrologer. The subjects of the sketches, many of whom are famous historical and mythical characters, appeared to Blake in visions during late night meetings with Varley, as if sitting for portraits. The drawings are contained in three sketchbooks and there are a number of loose leaves indicating the existence of a fourth sketchbook.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/d1/William_Blake_in_Conversation_with_the_Astrologer_John_Varley_-_the_Right_-_by_John_Linnell.jpg",
+      "width": 1280,
+      "height": 785,
+      "page": "https://commons.wikimedia.org/wiki/File:William_Blake_in_Conversation_with_the_Astrologer_John_Varley_-_the_Right_-_by_John_Linnell.jpg",
+      "artist": "John Linnell",
+      "license": "Public domain",
+      "caption": "William Blake in Conversation with the astrologer John Varley, right, by John Linnell, 1818"
+     }
+    },
+    {
+     "text": "Like most of Blake's other works, they have been subject to academic scrutiny and study.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/William_Blake_Portrait_of_John_Varley_c1818_280x192mm_London_Nat_Portrait_Gallery-contrast.jpg/1280px-William_Blake_Portrait_of_John_Varley_c1818_280x192mm_London_Nat_Portrait_Gallery-contrast.jpg",
+      "width": 1280,
+      "height": 1896,
+      "page": "https://commons.wikimedia.org/wiki/File:William_Blake_Portrait_of_John_Varley_c1818_280x192mm_London_Nat_Portrait_Gallery-contrast.jpg",
+      "artist": "William Blake",
+      "license": "Public domain",
+      "caption": "Portrait of John Varley by William Blake, c. 1818; 280x192mm, London National Portrait Gallery"
+     }
+    },
+    {
+     "text": "Among the Visionary Heads drawn by Blake are David, Solomon, Uriah and Bathsheba, Nebuchadnezzar, Saul, Lot, Job, Socrates, his wife Xantippe, Julius Caesar, Christ, Muhammad, Merlin, Boadicea, Charlemagne, Ossian, Robin Hood, Caractacus, King Edward I, his Queen Eleanor, Edward the Black Prince, King Edward III, William Wallace, Wat Tyler, Roger Bacon, John Milton, Voltaire, as well as Devil, Satan, \"Cancer\", The Man Who Built the Pyramids, The Portrait of a Man who instructed Mr Blake in Painting &c in his Dreams, etc. The most famous of that series is Blake's painting of The Ghost of a Flea, made after the Visionary Head of The Ghost of a Flea.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/12/The_Man_who_Built_the_Pyramids_c1825_Linnell_after_Blake_contrast.jpg",
+      "width": 1280,
+      "height": 1759,
+      "page": "https://commons.wikimedia.org/wiki/File:The_Man_who_Built_the_Pyramids_c1825_Linnell_after_Blake_contrast.jpg",
+      "artist": "William Blake",
+      "license": "Public domain",
+      "caption": "p. 102. The Man who Built the Pyramids (Butlin #752)"
+     }
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 69
+  },
+  {
+   "id": "12940654",
+   "title": "PS George Rennie",
+   "description": "",
+   "topic": "london",
+   "topicLabel": "London",
+   "url": "https://en.wikipedia.org/wiki/PS_George_Rennie",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/George_Rennie.JPG/1280px-George_Rennie.JPG",
+    "width": 1280,
+    "height": 960,
+    "page": "https://commons.wikimedia.org/wiki/File:George_Rennie.JPG",
+    "artist": "ROxBo at English Wikipedia",
+    "license": "Public domain"
+   },
+   "cards": [
+    {
+     "text": "PS George Rennie was a steel-hulled ship scuttled in the lee of Hawking Point, Magnetic Island, Queensland, Australia. It was built in 1885 in Middlesex as a 151-gross-ton paddle steamer. In 1896 the vessel was purchased by Howard Smith who converted it into a lighter. Howard Smith used the vessel to transport coal from the anchorage at West Point to Townsville Harbour.",
      "image": null
     },
     {
-     "text": "Sulloniacis, which is recorded in Iter II (Itinerary II) for the route that ran between Portus Ritupis (Richborough, Kent) and Deva Victrix (Chester, Cheshire), was nine Roman miles from Verulamium (St Albans) and 12 from Londinium (London). Roman remains found at Brockley Hill near Edgware in the London Borough of Barnet have been identified as those of Sulloniacis.",
+     "text": "It was scuttled in 1902 to serve as a breakwater for a small jetty in the bay. The remains of the ship can still be seen at low tide from Picnic Bay beach.",
      "image": null
     }
    ],
    "truncated": false,
-   "readSeconds": 31
+   "readSeconds": 29
+  },
+  {
+   "id": "54516887",
+   "title": "Lady's Well, Auchmannoch",
+   "description": "Human settlement in Scotland",
+   "topic": "medieval-scotland",
+   "topicLabel": "Medieval Scotland",
+   "url": "https://en.wikipedia.org/wiki/Lady%27s_Well,_Auchmannoch",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/The_Lady%27s_Well_full_Cross_view%2C_Auchmannoch%2C_Near_Sorn%2C_East_Ayrshire.jpg/1280px-The_Lady%27s_Well_full_Cross_view%2C_Auchmannoch%2C_Near_Sorn%2C_East_Ayrshire.jpg",
+    "width": 1280,
+    "height": 960,
+    "page": "https://commons.wikimedia.org/wiki/File:The_Lady%27s_Well_full_Cross_view,_Auchmannoch,_Near_Sorn,_East_Ayrshire.jpg",
+    "artist": "Rosser1954",
+    "license": "CC BY-SA 4.0"
+   },
+   "cards": [
+    {
+     "text": "The Lady's Well is a natural spring surmounted by a large cross that stands beside the Stra Burn Ford (NS254630) near Auchmannoch House in the Parish of Sorn, East Ayrshire, Scotland. It is associated with the Virgin Mary as a curative well, a Wishing Well and also a Clootie well, additionally Mary Queen of Scots is said to have once watered her horse here.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/The_Lady%27s_Well_Cross%2C_Auchmannoch%2C_Near_Sorn%2C_East_Ayrshire.jpg/1280px-The_Lady%27s_Well_Cross%2C_Auchmannoch%2C_Near_Sorn%2C_East_Ayrshire.jpg",
+      "width": 1280,
+      "height": 960,
+      "page": "https://commons.wikimedia.org/wiki/File:The_Lady%27s_Well_Cross,_Auchmannoch,_Near_Sorn,_East_Ayrshire.jpg",
+      "artist": "Rosser1954",
+      "license": "CC BY-SA 4.0",
+      "caption": "The inscription on the cross is 'The Lady's Well and the date AD 1258 is carved below it."
+     }
+    },
+    {
+     "text": "A large red sandstone cross was erected here at an unrecorded date. The well is also said to have acquired its name through \"..one of the ladies of Auchmannoch family drinking water exclusively from here.\"",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/The_Lady%27s_Well_spring%2C_Auchmannoch%2C_Near_Sorn%2C_East_Ayrshire.jpg/1280px-The_Lady%27s_Well_spring%2C_Auchmannoch%2C_Near_Sorn%2C_East_Ayrshire.jpg",
+      "width": 1280,
+      "height": 1152,
+      "page": "https://commons.wikimedia.org/wiki/File:The_Lady%27s_Well_spring,_Auchmannoch,_Near_Sorn,_East_Ayrshire.jpg",
+      "artist": "Rosser1954",
+      "license": "CC BY-SA 4.0",
+      "caption": "The stone trough and overflow."
+     }
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 38
+  },
+  {
+   "id": "715418",
+   "title": "Aubrey holes",
+   "description": "Ring of chalk pits at Stonehenge",
+   "topic": "folklore",
+   "topicLabel": "Folklore",
+   "url": "https://en.wikipedia.org/wiki/Aubrey_holes",
+   "cover": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/13/Aubreyhole.jpg",
+    "width": 1280,
+    "height": 1707,
+    "page": "https://commons.wikimedia.org/wiki/File:Aubreyhole.jpg",
+    "artist": "Adamsan (talk) (Uploads)",
+    "license": "Public domain"
+   },
+   "cards": [
+    {
+     "text": "The Aubrey holes are a ring of 56 chalk pits at Stonehenge, named after seventeenth-century antiquarian John Aubrey. They date to the earliest phases of Stonehenge in the late fourth and early third millennium BC. Despite decades of argument and analysis, their purpose is still unknown, although an astronomical role has often been suggested.",
+     "image": null
+    },
+    {
+     "text": "Whilst visiting the monument in 1666, Aubrey noticed five circular cavities in the ground and noted them in his records. These features were ignored or not seen by the later antiquarians to investigate the site, and it was not until the 1920s during the work carried out by Colonel William Hawley that Hawley's assistant Robert Newall identified a ring of pits he named in honour of Aubrey and his early survey.",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/5/52/Stonehenge_phase_one.jpg",
+      "width": 1280,
+      "height": 1246,
+      "page": "https://commons.wikimedia.org/wiki/File:Stonehenge_phase_one.jpg",
+      "artist": "Drawing by Adamsan",
+      "license": "CC BY-SA 3.0",
+      "caption": "Plan of Stonehenge 1 with the Aubrey holes shown as white circles. After Cleal et al."
+     }
+    },
+    {
+     "text": "The depressions seen by Aubrey himself are more likely to have been different features from those that bear his name. Mike Pitts in a 1981 article in Nature pointed out that the holes had been backfilled thousands of years before Aubrey visited the site. The presence of later cremation burials and sarsen stone chips in the holes' upper fills supports this.",
+     "image": null
+    },
+    {
+     "text": "That none of the other antiquarians who visited the site noticed any such holes implies that they were not permanent features either. Pitts argues that they were more likely to be the cavities left by features that had recently been removed. He has suggested that perhaps further megaliths stood at Stonehenge which occupied these other holes and have since been lost.",
+     "image": null
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 72
+  },
+  {
+   "id": "59229760",
+   "title": "Londina Illustrata",
+   "description": "Book by W. Herbert and R. Wilkinson",
+   "topic": "london",
+   "topicLabel": "London",
+   "url": "https://en.wikipedia.org/wiki/Londina_Illustrata",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Sadler%27s_Wells_Theatre%2C_with_the_New_River_running_beside%2C_a_Wellcome_V0013566.jpg/1280px-Sadler%27s_Wells_Theatre%2C_with_the_New_River_running_beside%2C_a_Wellcome_V0013566.jpg",
+    "width": 1280,
+    "height": 1061,
+    "page": "https://commons.wikimedia.org/wiki/File:Sadler%27s_Wells_Theatre,_with_the_New_River_running_beside,_a_Wellcome_V0013566.jpg",
+    "artist": "Unknown",
+    "license": "CC BY 4.0"
+   },
+   "cards": [
+    {
+     "text": "Londina Illustrata.",
+     "image": null
+    },
+    {
+     "text": "Graphic and Historic Memorials of Monasteries, Churches, Chapels, Schools, Charitable Foundations, Palaces, Halls, Courts, Processions, Places of Early Amusement and Modern & Present Theatres, In the Cities and Suburbs of London & Westminster was a book published in two volumes by Robert Wilkinson in 1819 & 1825, that had initially been released with William Herbert as groups of engravings between 1808 and 1819 which featured topographical illustrations by some of the foremost engravers and illustrators of the day, of the cities of London and Westminster, the county of Middlesex and some areas south of the River Thames, then in Surrey, such as Southwark.",
+     "image": null
+    },
+    {
+     "text": "Most of the plates carry names of the draughtsman and engraver. A few early artists are included such as Wenceslaus Hollar. More recent draughtsmen included Robert Blemmell Schnebbelie, Frederick Nash, William Capon, George Jones, H. Gardner, George Shepherd, William Goodman, C.J.M. Whichelo, John Carter, Fellows, C. Westmacott, E. Burney, Bartholomew Howlett, Thomas H. Shepherd, Banks, Ravenhill, William Oram. Engravers include James Stow, T.",
+     "image": null
+    },
+    {
+     "text": "Dale, Bartholomew Howlett, John Whichelo, W. Wise, Samuel Rawle, T. Bourne, H. Cook, M. Springsguth, Wenceslaus Hollar, Joseph Skelton, Israel Silvestre, Richard Sawyer, S. Springsguth junr., Taylor.",
+     "image": null
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 55
+  },
+  {
+   "id": "56249627",
+   "title": "Birkwood Castle",
+   "description": "Country house in Lanarkshire, Scotland",
+   "topic": "folklore",
+   "topicLabel": "Folklore",
+   "url": "https://en.wikipedia.org/wiki/Birkwood_Castle",
+   "cover": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Oblique_view_from_driveway_to_SE%2C_through_overgrown_plantings%2C_towards_frontage_of_Birkwood_Castle_-_05_April_2025.jpg/1280px-Oblique_view_from_driveway_to_SE%2C_through_overgrown_plantings%2C_towards_frontage_of_Birkwood_Castle_-_05_April_2025.jpg",
+    "width": 1280,
+    "height": 1158,
+    "page": "https://commons.wikimedia.org/wiki/File:Oblique_view_from_driveway_to_SE,_through_overgrown_plantings,_towards_frontage_of_Birkwood_Castle_-_05_April_2025.jpg",
+    "artist": "Chrisladds",
+    "license": "CC BY-SA 4.0"
+   },
+   "cards": [
+    {
+     "text": "Birkwood Castle, also known as Birkwood House, is a castellated Gothic Revival country house situated in the Greenholm village area of Lesmahagow, South Lanarkshire, Scotland. Built originally as a small Georgian manor, it was greatly expanded by the McKirdy family in the mid-1800s and later 1800s to create the better known 'Birkwood Castle'. In 1923 the building and its policy grounds were purchased by a department of the local authority for use as a hospital.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Oblique_view_from_the_west_towards_the_porte-coch%C3%A8re_of_Birkwood_Castle%2C_showing_part_of_the_main_building_adjoining_it_-_05_April_2025.jpg/1280px-Oblique_view_from_the_west_towards_the_porte-coch%C3%A8re_of_Birkwood_Castle%2C_showing_part_of_the_main_building_adjoining_it_-_05_April_2025.jpg",
+      "width": 1280,
+      "height": 1092,
+      "page": "https://commons.wikimedia.org/wiki/File:Oblique_view_from_the_west_towards_the_porte-coch%C3%A8re_of_Birkwood_Castle,_showing_part_of_the_main_building_adjoining_it_-_05_April_2025.jpg",
+      "artist": "Chrisladds",
+      "license": "CC BY-SA 4.0",
+      "caption": "Oblique view from the west towards the porte-cochère of Birkwood Castle, showing part of the main building adjoining it - 05 April 2025"
+     }
+    },
+    {
+     "text": "Following closure of the institution, attempts have been made to redevelop the building. The house, now in ruin, is on the Buildings at Risk Register, and is the subject of numerous, recent ghostlore associations.",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Detail_looking_up_towards_carved_shield_relief_bearing_a_monogram_datestone_reading_%E2%80%981890%E2%80%99_-_Birkwood_Castle_-_05_April_2025.jpg/1280px-Detail_looking_up_towards_carved_shield_relief_bearing_a_monogram_datestone_reading_%E2%80%981890%E2%80%99_-_Birkwood_Castle_-_05_April_2025.jpg",
+      "width": 1280,
+      "height": 1001,
+      "page": "https://commons.wikimedia.org/wiki/File:Detail_looking_up_towards_carved_shield_relief_bearing_a_monogram_datestone_reading_%E2%80%981890%E2%80%99_-_Birkwood_Castle_-_05_April_2025.jpg",
+      "artist": "Chrisladds",
+      "license": "CC BY-SA 4.0",
+      "caption": "Detail looking up towards carved shield relief bearing a monogram datestone reading ‘1890’ - Birkwood Castle - 05 April 2025"
+     }
+    }
+   ],
+   "truncated": false,
+   "readSeconds": 40
   }
  ]
 }
